@@ -16,7 +16,7 @@ author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste 
 available_languages: ["de", "en"]
 short_title: "Server moderieren"
 sort: 29
-related: ["gameserver/minecraft/setup-simple-voice-chat", "gameserver/minecraft/setup-squaremap", "gameserver/minecraft/change-gamemode", "gameserver/minecraft/change-weather"]
+related: ["gameserver/minecraft/addons/setup-simple-voice-chat", "gameserver/minecraft/addons/setup-squaremap", "gameserver/minecraft/change-gamemode", "gameserver/minecraft/change-weather"]
 ---
 
 > [!WARNING]

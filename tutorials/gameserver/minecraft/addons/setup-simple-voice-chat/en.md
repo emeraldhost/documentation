@@ -15,8 +15,8 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Setup Simple Voice Chat"
-sort: 34
-related: ["gameserver/minecraft/setup-plasmo-voice", "gameserver/minecraft/setup-pl3xmap", "gameserver/minecraft/setup-squaremap", "gameserver/minecraft/change-gamemode"]
+sort: 6
+related: ["gameserver/minecraft/addons/setup-plasmo-voice", "gameserver/minecraft/addons/setup-pl3xmap", "gameserver/minecraft/addons/setup-squaremap", "gameserver/minecraft/change-gamemode"]
 ---
 
 Simple Voice Chat enables proximity voice chat on your Minecraft server – players can talk to each other based on how close they are in-game.

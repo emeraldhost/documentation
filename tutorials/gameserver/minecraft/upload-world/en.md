@@ -16,7 +16,7 @@ author_description: "The EmeraldHost team shares its knowledge so you get the mo
 available_languages: ["de", "en"]
 short_title: "Upload World"
 sort: 27
-related: ["gameserver/minecraft/delete-world", "gameserver/minecraft/create-backup", "gameserver/minecraft/join-server", "gameserver/minecraft/link-java-with-bedrock"]
+related: ["gameserver/minecraft/delete-world", "gameserver/minecraft/create-backup", "gameserver/minecraft/join-server", "gameserver/minecraft/addons/link-java-with-bedrock"]
 ---
 
 The easiest way to upload a world is the **Worlds** page in your dashboard. For very large worlds over 2 GB, use SFTP instead.

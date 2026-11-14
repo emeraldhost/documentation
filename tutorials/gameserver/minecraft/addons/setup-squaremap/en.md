@@ -15,8 +15,8 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Setup squaremap"
-sort: 35
-related: ["gameserver/minecraft/setup-pl3xmap", "gameserver/minecraft/setup-simple-voice-chat", "gameserver/minecraft/change-gamemode", "gameserver/minecraft/moderate-server"]
+sort: 4
+related: ["gameserver/minecraft/addons/setup-pl3xmap", "gameserver/minecraft/addons/setup-simple-voice-chat", "gameserver/minecraft/change-gamemode", "gameserver/minecraft/moderate-server"]
 ---
 
 squaremap creates a minimalistic 2D web map of your Minecraft server. The map is rendered in vanilla style and can be opened directly in a browser.

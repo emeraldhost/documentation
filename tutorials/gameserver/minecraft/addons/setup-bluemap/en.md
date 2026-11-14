@@ -15,8 +15,8 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Setup BlueMap"
-sort: 30
-related: ["gameserver/minecraft/use-tp-command", "gameserver/minecraft/link-java-with-bedrock", "gameserver/minecraft/setup-dynmap", "gameserver/minecraft/setup-plasmo-voice"]
+sort: 1
+related: ["gameserver/minecraft/use-tp-command", "gameserver/minecraft/addons/link-java-with-bedrock", "gameserver/minecraft/addons/setup-dynmap", "gameserver/minecraft/addons/setup-plasmo-voice"]
 ---
 
 BlueMap creates a 3D web map of your Minecraft server that you can view in a browser. The map is rendered as a textured mesh and allows you to fly through the world with a camera.

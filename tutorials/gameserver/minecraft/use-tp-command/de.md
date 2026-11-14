@@ -16,7 +16,7 @@ author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste 
 available_languages: ["de", "en"]
 short_title: "Tp-Befehl verwenden"
 sort: 30
-related: ["gameserver/minecraft/kick-ban-players", "gameserver/minecraft/upload-world", "gameserver/minecraft/link-java-with-bedrock", "gameserver/minecraft/setup-bluemap"]
+related: ["gameserver/minecraft/kick-ban-players", "gameserver/minecraft/upload-world", "gameserver/minecraft/addons/link-java-with-bedrock", "gameserver/minecraft/addons/setup-bluemap"]
 ---
 
 ## Teleport-Befehle im Ingame-Chat nutzen

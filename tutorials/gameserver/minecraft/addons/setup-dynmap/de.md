@@ -15,8 +15,8 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Dynmap einrichten"
-sort: 33
-related: ["gameserver/minecraft/link-java-with-bedrock", "gameserver/minecraft/setup-bluemap", "gameserver/minecraft/setup-plasmo-voice", "gameserver/minecraft/setup-pl3xmap"]
+sort: 2
+related: ["gameserver/minecraft/addons/link-java-with-bedrock", "gameserver/minecraft/addons/setup-bluemap", "gameserver/minecraft/addons/setup-plasmo-voice", "gameserver/minecraft/addons/setup-pl3xmap"]
 ---
 
 Dynmap erstellt eine interaktive Web-Karte Deines Minecraft-Servers, die Du im Browser öffnen kannst – ähnlich wie Google Maps für Deine Welt.

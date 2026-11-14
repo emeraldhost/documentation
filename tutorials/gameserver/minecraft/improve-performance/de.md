@@ -36,7 +36,7 @@ In dieser Anleitung geht es um Server-Lag – und darum, wie Du seine Ursache fi
 [spark](https://spark.lucko.me/) ist ein kostenloser Performance-Profiler für Minecraft-Server. Er zeigt Dir die aktuellen TPS, die Auslastung des Servers und vor allem, **was genau** die Tickzeit verbraucht – statt zu raten, siehst Du die Ursache schwarz auf weiß.
 
 > [!TIP]
-> Eine ausführliche Anleitung zu spark auf allen Plattformen – inklusive Lag-Spitzen, Report-Ansichten und typischer Problem-Muster – findest Du in [spark einrichten](/tutorials/gameserver/minecraft/setup-spark).
+> Eine ausführliche Anleitung zu spark auf allen Plattformen – inklusive Lag-Spitzen, Report-Ansichten und typischer Problem-Muster – findest Du in [spark einrichten](/tutorials/gameserver/minecraft/addons/setup-spark).
 
 > [!NOTE]
 > **spark ist in Paper bereits enthalten**\

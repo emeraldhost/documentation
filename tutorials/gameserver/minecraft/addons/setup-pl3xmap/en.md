@@ -15,8 +15,8 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Setup Pl3xMap"
-sort: 33
-related: ["gameserver/minecraft/setup-dynmap", "gameserver/minecraft/setup-plasmo-voice", "gameserver/minecraft/setup-simple-voice-chat", "gameserver/minecraft/setup-squaremap"]
+sort: 3
+related: ["gameserver/minecraft/addons/setup-dynmap", "gameserver/minecraft/addons/setup-plasmo-voice", "gameserver/minecraft/addons/setup-simple-voice-chat", "gameserver/minecraft/addons/setup-squaremap"]
 ---
 
 Pl3xMap creates a lightweight web map of your Minecraft server in the vanilla rendering style. You can open the map directly in a browser.

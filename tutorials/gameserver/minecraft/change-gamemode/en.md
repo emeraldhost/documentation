@@ -16,7 +16,7 @@ author_description: "The EmeraldHost team shares its knowledge so you get the mo
 available_languages: ["de", "en"]
 short_title: "Change gamemode"
 sort: 36
-related: ["gameserver/minecraft/setup-simple-voice-chat", "gameserver/minecraft/setup-squaremap", "gameserver/minecraft/moderate-server", "gameserver/minecraft/change-weather"]
+related: ["gameserver/minecraft/addons/setup-simple-voice-chat", "gameserver/minecraft/addons/setup-squaremap", "gameserver/minecraft/moderate-server", "gameserver/minecraft/change-weather"]
 ---
 
 > [!WARNING]

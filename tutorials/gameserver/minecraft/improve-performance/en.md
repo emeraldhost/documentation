@@ -36,7 +36,7 @@ This guide is about server lag – and about how to find and fix its cause.
 [spark](https://spark.lucko.me/) is a free performance profiler for Minecraft servers. It shows you the current TPS, the server's load and, most importantly, **what exactly** is consuming the tick time – instead of guessing, you see the cause in black and white.
 
 > [!TIP]
-> A detailed guide to spark on all platforms – including lag spikes, report views and typical problem patterns – can be found in [Setup spark](/tutorials/gameserver/minecraft/setup-spark).
+> A detailed guide to spark on all platforms – including lag spikes, report views and typical problem patterns – can be found in [Setup spark](/tutorials/gameserver/minecraft/addons/setup-spark).
 
 > [!NOTE]
 > **spark is already included in Paper**\

@@ -1,8 +1,8 @@
 ---
-slug: "pl3xmap-einrichten"
+slug: "squaremap-einrichten"
 language: "de"
-title: "So richtest Du Pl3xMap auf einem Minecraft Java Edition Server ein"
-description: "Pl3xMap auf einem Minecraft Java Edition Server einrichten"
+title: "So richtest Du squaremap auf einem Minecraft Java Edition Server ein"
+description: "squaremap auf einem Minecraft Java Edition Server einrichten"
 tags: []
 date: "2026-04-17"
 visibility: "public"
@@ -14,23 +14,23 @@ author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
-short_title: "Pl3xMap einrichten"
-sort: 36
-related: ["gameserver/minecraft/setup-dynmap", "gameserver/minecraft/setup-plasmo-voice", "gameserver/minecraft/setup-simple-voice-chat", "gameserver/minecraft/setup-squaremap"]
+short_title: "squaremap einrichten"
+sort: 4
+related: ["gameserver/minecraft/addons/setup-pl3xmap", "gameserver/minecraft/addons/setup-simple-voice-chat", "gameserver/minecraft/change-gamemode", "gameserver/minecraft/moderate-server"]
 ---
 
-Pl3xMap erstellt eine schlanke Web-Karte Deines Minecraft-Servers im Vanilla-Render-Stil. Die Karte kannst Du direkt im Browser öffnen.
+squaremap erstellt eine minimalistische 2D-Web-Karte Deines Minecraft-Servers. Die Karte wird im Vanilla-Stil gerendert und kann direkt im Browser geöffnet werden.
 
 > [!WARNING]
-> Pl3xMap benötigt einen **eigenen Port** für den Webserver. Verwende **nicht** den Standard-Port Deines Servers!
+> squaremap benötigt einen **eigenen Port** für den Webserver. Verwende **nicht** den Standard-Port Deines Servers!
 
 > [!NOTE]
-> Pl3xMap funktioniert nur mit **Paper**- oder **Purpur**-Servern. Auf Vanilla-, Spigot-, Forge- oder Fabric-Servern läuft es nicht.
+> squaremap funktioniert nur mit **Paper**- oder **Purpur**-Servern. Auf Vanilla-, Spigot-, Forge- oder Fabric-Servern läuft es nicht.
 
 ## Schritt 1: Plugin installieren
 
 1. **Plugin herunterladen**\
-   Lade [Pl3xMap](https://modrinth.com/plugin/pl3xmap) für Deine Server-Version herunter und lege die `.jar`-Datei in den `plugins`-Ordner.
+   Lade [squaremap](https://modrinth.com/plugin/squaremap) für Deine Server-Version herunter und lege die `.jar`-Datei in den `plugins`-Ordner.
 
 2. **Server neu starten**\
    Starte Deinen Server neu, damit die Config-Dateien erstellt werden.
@@ -44,12 +44,12 @@ Pl3xMap erstellt eine schlanke Web-Karte Deines Minecraft-Servers im Vanilla-Ren
    Wähle einen freien Port aus und notiere ihn Dir.
 
 > [!WARNING]
-> Verwende **nicht** den Standard-Port Deines Servers! Pl3xMap benötigt einen separaten Port.
+> Verwende **nicht** den Standard-Port Deines Servers! squaremap benötigt einen separaten Port.
 
 ## Schritt 3: Config-Datei anpassen
 
 1. **Config-Datei öffnen**\
-   Öffne die Datei `plugins/Pl3xMap/config.yml`.
+   Öffne die Datei `plugins/squaremap/config.yml`.
 
 2. **Port-Abschnitt suchen**\
    Suche nach dem Abschnitt `internal-webserver`:

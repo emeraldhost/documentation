@@ -16,7 +16,7 @@ author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste 
 available_languages: ["de", "en"]
 short_title: "Welt Hochladen"
 sort: 24
-related: ["gameserver/minecraft/delete-world", "gameserver/minecraft/create-backup", "gameserver/minecraft/join-server", "gameserver/minecraft/link-java-with-bedrock"]
+related: ["gameserver/minecraft/delete-world", "gameserver/minecraft/create-backup", "gameserver/minecraft/join-server", "gameserver/minecraft/addons/link-java-with-bedrock"]
 ---
 
 Am einfachsten lädst Du eine Welt über die Seite **Welten** in Deinem Dashboard hoch. Für sehr große Welten über 2 GB nutzt Du stattdessen SFTP.

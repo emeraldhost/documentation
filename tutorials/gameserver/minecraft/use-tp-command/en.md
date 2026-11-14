@@ -16,7 +16,7 @@ author_description: "The EmeraldHost team shares its knowledge so you get the mo
 available_languages: ["de", "en"]
 short_title: "Use Tp Command"
 sort: 28
-related: ["gameserver/minecraft/kick-ban-players", "gameserver/minecraft/upload-world", "gameserver/minecraft/link-java-with-bedrock", "gameserver/minecraft/setup-bluemap"]
+related: ["gameserver/minecraft/kick-ban-players", "gameserver/minecraft/upload-world", "gameserver/minecraft/addons/link-java-with-bedrock", "gameserver/minecraft/addons/setup-bluemap"]
 ---
 
 ## Use teleport commands in the in-game chat

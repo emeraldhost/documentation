@@ -15,8 +15,8 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Setup Plasmo Voice"
-sort: 32
-related: ["gameserver/minecraft/setup-bluemap", "gameserver/minecraft/setup-dynmap", "gameserver/minecraft/setup-pl3xmap", "gameserver/minecraft/setup-simple-voice-chat"]
+sort: 5
+related: ["gameserver/minecraft/addons/setup-bluemap", "gameserver/minecraft/addons/setup-dynmap", "gameserver/minecraft/addons/setup-pl3xmap", "gameserver/minecraft/addons/setup-simple-voice-chat"]
 ---
 
 Plasmo Voice brings proximity voice chat to your Minecraft server – similar to Simple Voice Chat, but with additional features like groups and radios.

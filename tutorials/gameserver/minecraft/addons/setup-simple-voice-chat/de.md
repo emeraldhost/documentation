@@ -15,8 +15,8 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Simple Voice Chat einrichten"
-sort: 37
-related: ["gameserver/minecraft/setup-plasmo-voice", "gameserver/minecraft/setup-pl3xmap", "gameserver/minecraft/setup-squaremap", "gameserver/minecraft/change-gamemode"]
+sort: 6
+related: ["gameserver/minecraft/addons/setup-plasmo-voice", "gameserver/minecraft/addons/setup-pl3xmap", "gameserver/minecraft/addons/setup-squaremap", "gameserver/minecraft/change-gamemode"]
 ---
 
 Simple Voice Chat ermöglicht Proximity Voice Chat auf Deinem Minecraft Server – Spieler können miteinander sprechen, je näher sie sich im Spiel sind.

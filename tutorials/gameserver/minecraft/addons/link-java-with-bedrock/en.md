@@ -15,8 +15,8 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Link Java with Bedrock"
-sort: 29
-related: ["gameserver/minecraft/upload-world", "gameserver/minecraft/use-tp-command", "gameserver/minecraft/setup-bluemap", "gameserver/minecraft/setup-dynmap"]
+sort: 8
+related: ["gameserver/minecraft/upload-world", "gameserver/minecraft/use-tp-command", "gameserver/minecraft/addons/setup-bluemap", "gameserver/minecraft/addons/setup-dynmap"]
 ---
 
 With the **GeyserMC** and **Floodgate** plugins, Minecraft Bedrock Edition players (smartphone, console, Windows) can play on your Java server – even without a Java account.
@@ -47,7 +47,7 @@ With the **GeyserMC** and **Floodgate** plugins, Minecraft Bedrock Edition playe
    Choose a free port and note it down.
 
 > [!WARNING]
-> Do **not** use your server's default port! If you use other plugins with their own port (e.g. [Simple Voice Chat](/tutorials/gameserver/minecraft/setup-simple-voice-chat)), each one needs its own port.
+> Do **not** use your server's default port! If you use other plugins with their own port (e.g. [Simple Voice Chat](/tutorials/gameserver/minecraft/addons/setup-simple-voice-chat)), each one needs its own port.
 
 ## Step 3: Configure GeyserMC
 
