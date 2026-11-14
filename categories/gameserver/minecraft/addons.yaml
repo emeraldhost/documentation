@@ -1,7 +1,7 @@
 parent: "gameserver/minecraft"
 
 name:
-  en: "Add-ons"
+  en: "Addons"
   de: "Erweiterungen"
 
 description:
