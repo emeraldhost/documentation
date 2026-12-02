@@ -6,6 +6,7 @@ description: "txAdmin auf einem FiveM Server aktivieren und zum ersten Mal aufru
 tags: []
 date: "2026-08-07"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -14,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "txAdmin aktivieren"
-sort: 11
+sort: 2
 related: ["gameserver/fivem/add-resources", "gameserver/fivem/create-backup", "gameserver/fivem/import-database", "gameserver/fivem/join-server"]
 ---
 
@@ -23,7 +24,7 @@ related: ["gameserver/fivem/add-resources", "gameserver/fivem/create-backup", "g
 ## Was Du vorher brauchst
 
 - Einen hinterlegten [Lizenz Key](/tutorials/gameserver/fivem/set-license-key), damit Dein Server überhaupt startet
-- Einen **Cfx.re Account** – der erste txAdmin-Account wird zwingend mit einem Cfx.re Account verknüpft
+- Einen **Cfx.re Account**, denn der erste txAdmin-Account wird zwingend mit einem Cfx.re Account verknüpft
 
 ## txAdmin aktivieren
 
@@ -34,66 +35,88 @@ related: ["gameserver/fivem/add-resources", "gameserver/fivem/create-backup", "g
    Navigiere zum **Config-Editor**.
 
 3. **txAdmin einschalten**\
-   Trage im Feld **txAdmin** den Wert `1` ein.
+   Schalte im Bereich **Server und txAdmin** die Einstellung **txAdmin** ein.
 
    > [!NOTE]
-   > Mit dem Wert `0` schaltest Du txAdmin wieder aus. Dein Server startet dann direkt mit der `server.cfg` und ohne Web-Oberfläche.
+   > Schaltest Du **txAdmin** wieder aus, startet Dein Server direkt mit der `server.cfg` und ohne Web-Oberfläche.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
 
-## txAdmin Port herausfinden
+## txAdmin aus der Verwaltung öffnen
 
-txAdmin läuft auf einem eigenen Port, getrennt vom Game Port. Diesen Port weist Dir die Verwaltung automatisch zu – Du kannst ihn nicht selbst festlegen.
+Ist txAdmin eingeschaltet, verlinkt die Verwaltung die Web-Oberfläche an mehreren Stellen. Jeder dieser Links öffnet txAdmin in einem neuen Tab:
 
-1. **Port-Übersicht öffnen**\
-   Öffne die Verwaltung Deines Servers und sieh Dir die Port-Übersicht an.
+| Ort | Was Du dort siehst |
+| --- | --- |
+| **Übersicht**, Box **Server Informationen** | Die Zeile **txAdmin** mit dem Link **Öffnen** |
+| Seite **Spieler** | Den Hinweis „Spieler verwaltest Du in txAdmin“ mit dem Button **txAdmin öffnen** |
+| **Config-Editor**, solange die Einrichtung in txAdmin noch offen ist | Den Hinweis „server.cfg ist noch nicht eingerichtet“ mit dem Button **txAdmin öffnen** |
 
-2. **Adresse zusammensetzen**\
-   Notiere Dir die IP-Adresse Deines Servers und den txAdmin Port. Daraus ergibt sich die Adresse der Weboberfläche:
+Auf der Seite **Spieler** siehst Du weiterhin, wer gerade online ist. Banns und Admins legst Du, solange txAdmin aktiv ist, in txAdmin fest. Mehr dazu liest Du unter [Spieler verwalten](/tutorials/gameserver/manage-players).
 
-   ```text
-   http://IP-ADRESSE:TXADMIN-PORT
-   ```
+Im **Config-Editor** bearbeitest Du mit eingeschaltetem txAdmin die `server.cfg` Deines txAdmin-Profils. Bis die Einrichtung in txAdmin abgeschlossen ist, steht dort „Schließe zuerst die Einrichtung in txAdmin ab. Danach bearbeitest Du hier die server.cfg Deines txAdmin-Profils.“ Hast Du die Einrichtung beendet, klicke auf **Erneut prüfen**.
+
+### Hinweis zur PIN
+
+Solange die Einrichtung in txAdmin noch nicht abgeschlossen ist, steht unter dem Link bzw. dem Button zusätzlich: „Beim ersten Login fragt txAdmin nach einer PIN. Du findest sie in der Konsole.“ Mit **Zur Konsole** springst Du direkt zur **Konsole** Deines Servers. Diesen Link siehst Du nur, wenn Du im Team das Recht **Konsole: Befehle senden** hast.
+
+### Wann der Link fehlt
+
+Die Verwaltung zeigt keinen Link zu txAdmin, wenn
+
+- Dir im Team das Recht **Spieler verwalten** fehlt, denn in txAdmin hast Du die volle Kontrolle über Spieler und Admins,
+- **txAdmin** im **Config-Editor** ausgeschaltet ist,
+- die Verwaltung die IP-Adresse oder den txAdmin-Port Deines Servers nicht kennt oder der Port nicht zu den Ports Deines Servers gehört.
+
+### Adresse von Hand aufrufen
+
+Fehlt der Link, setzt Du die Adresse selbst zusammen. Du brauchst die IP-Adresse Deines Servers und den txAdmin-Port. Den Port findest Du im **Config-Editor** im **Expertenmodus** unter **txAdmin-Port**. Er wird automatisch vergeben und lässt sich nicht ändern.
+
+```text
+http://169.254.169.254:TXADMIN-PORT
+```
+
+Ersetze `169.254.169.254` durch die IP-Adresse Deines Servers und `TXADMIN-PORT` durch Deinen txAdmin-Port.
 
 > [!NOTE]
-> Der txAdmin Port ist **nicht** mit dem Game Port identisch. Falls Du unsicher bist, welcher Port der richtige ist: txAdmin gibt die vollständige Adresse beim Start auch in der Server-Konsole aus (siehe nächster Abschnitt).
+> Der txAdmin-Port ist **nicht** mit dem Game-Port identisch. txAdmin gibt die vollständige Adresse beim Start auch in der Server-Konsole aus (siehe nächster Abschnitt).
 
 ## PIN aus der Server-Konsole ablesen
 
-Solange noch kein txAdmin-Account existiert, erzeugt txAdmin beim Start einen vierstelligen PIN und zeigt ihn in der Server-Konsole an. Mit diesem PIN legst Du Deinen ersten Account an.
+Solange noch kein txAdmin-Account existiert, erzeugt txAdmin beim Start eine vierstellige PIN und zeigt sie in der Server-Konsole an. Mit dieser PIN legst Du Deinen ersten Account an.
 
 1. **Konsole öffnen**\
-   Öffne die **Server-Konsole** in der Verwaltung.
+   Öffne die **Konsole** in der Verwaltung, z.B. über den Link **Zur Konsole** neben dem PIN-Hinweis.
 
 2. **Server starten**\
    Starte Deinen Server, falls er noch nicht läuft, und warte, bis der Start durchgelaufen ist.
 
 3. **Kasten mit PIN suchen**\
-   Nach dem Start erscheint in der Konsole ein umrandeter Kasten mit der Adresse der Weboberfläche und darunter dem PIN:
+   Nach dem Start erscheint in der Konsole ein umrandeter Kasten mit der Adresse der Weboberfläche und darunter der PIN:
 
    ```text
    All ready! Please access:
    http://your-public-ip:TXADMIN-PORT/
-   http://IP-ADRESSE:TXADMIN-PORT/
+   http://169.254.169.254:TXADMIN-PORT/
 
    Use the PIN below to register:
    1234
    ```
 
    > [!NOTE]
-   > `your-public-ip` gibt txAdmin wörtlich als Platzhalter aus – nimm stattdessen die IP-Adresse aus Deiner Verwaltung. `TXADMIN-PORT` und `1234` stehen hier für Deinen tatsächlichen Port und Deinen tatsächlichen PIN.
+   > `your-public-ip` gibt txAdmin wörtlich als Platzhalter aus. Nimm stattdessen die IP-Adresse aus Deiner Verwaltung. `169.254.169.254`, `TXADMIN-PORT` und `1234` stehen hier für Deine IP-Adresse, Deinen tatsächlichen Port und Deine tatsächliche PIN.
 
 > [!WARNING]
-> Bei jedem Serverstart wird ein neuer PIN erzeugt, der alte ist danach ungültig. Verwende immer den PIN aus dem letzten Start. Sobald ein Account angelegt ist, erscheint kein PIN mehr in der Konsole.
+> Bei jedem Serverstart wird eine neue PIN erzeugt, die alte ist danach ungültig. Verwende immer die PIN aus dem letzten Start. Sobald ein Account angelegt ist, erscheint keine PIN mehr in der Konsole.
 
 ## Account anlegen
 
 1. **Weboberfläche öffnen**\
-   Rufe `http://IP-ADRESSE:TXADMIN-PORT` in Deinem Browser auf.
+   Klicke in der Verwaltung auf **txAdmin öffnen** oder in der **Übersicht** auf **Öffnen**. Fehlt der Link, rufe die Adresse wie oben beschrieben von Hand auf.
 
 2. **PIN eingeben**\
-   Es erscheint die Seite **No Cfx.re account linked**. Trage dort den vierstelligen PIN aus der Konsole ein und klicke auf **Link Account**.
+   Es erscheint die Seite **No Cfx.re account linked**. Trage dort die vierstellige PIN aus der Konsole ein und klicke auf **Link Account**.
 
 3. **Bei Cfx.re anmelden**\
    Du wirst zur Anmeldung bei Cfx.re weitergeleitet. Melde Dich mit dem Account an, der Dein txAdmin-Hauptadmin werden soll.
@@ -123,11 +146,11 @@ sv_maxclients
 ```
 
 > [!WARNING]
-> Bearbeitest Du diese Zeilen von Hand oder im CFG Editor von txAdmin, sind sie beim nächsten Start wieder weg. Pflege sie stattdessen im **Config-Editor** Deiner Verwaltung. Alle übrigen Zeilen Deiner `server.cfg` bleiben unangetastet.
+> Nutzt Dein txAdmin-Profil die `server.cfg` aus dem Hauptverzeichnis und bearbeitest Du diese Zeilen von Hand oder im CFG Editor von txAdmin, sind sie beim nächsten Start wieder weg. Pflege sie stattdessen im **Config-Editor** Deiner Verwaltung. Alle übrigen Zeilen Deiner `server.cfg` bleiben unangetastet.
 
 ## Zugang zu txAdmin verloren
 
-Wenn Du Dich nicht mehr anmelden kannst, kannst Du die Account-Einrichtung zurücksetzen. Danach zeigt Dir txAdmin beim nächsten Start wieder einen PIN an.
+Wenn Du Dich nicht mehr anmelden kannst, kannst Du die Account-Einrichtung zurücksetzen. Danach zeigt Dir txAdmin beim nächsten Start wieder eine PIN an.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -142,7 +165,7 @@ Wenn Du Dich nicht mehr anmelden kannst, kannst Du die Account-Einrichtung zurü
    Lösche die Datei `/home/container/txData/admins.json`.
 
 4. **Server starten**\
-   Starte Deinen Server und lies den neuen PIN aus der Server-Konsole ab. Lege anschließend wie oben beschrieben einen neuen Account an.
+   Starte Deinen Server und lies die neue PIN aus der Server-Konsole ab. Lege anschließend wie oben beschrieben einen neuen Account an.
 
 > [!IMPORTANT]
 > Beim Löschen der `admins.json` gehen **alle** in txAdmin angelegten Admin-Accounts verloren. Erstelle vorher ein [Backup](/tutorials/gameserver/fivem/create-backup).

@@ -6,6 +6,7 @@ description: "Subdomain eines Gameservers kopieren, ändern oder löschen und Di
 tags: []
 date: "2026-10-20"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -13,15 +14,17 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Subdomain ändern"
-sort: 9
-related: ["gameserver/create-backup", "gameserver/set-up-scheduled-tasks", "gameserver/establish-sftp-connection", "gameserver/create-database"]
+sort: 4
+related: ["gameserver/create-backup", "gameserver/set-up-scheduled-tasks", "gameserver/establish-sftp-connection", "gameserver/create-database", "gameserver/understand-network-and-ports"]
 ---
 
-Jeder Gameserver bekommt bei EmeraldHost automatisch eine eigene Subdomain im Format `<name>.emerald.game`. Statt einer IP-Adresse können sich Deine Spieler mit dieser Adresse verbinden – sie ist leichter zu merken und einfacher weiterzugeben. Du kannst die Subdomain jederzeit ändern, eine andere Domain wählen oder sie löschen.
+Neue Gameserver bekommen bei EmeraldHost automatisch eine eigene Subdomain im Format `<name>.emerald.game`. Hat Dein Server noch keine, steht in der Zeile **Subdomain** „Subdomain erstellen“ und Du legst sie wie unten beschrieben an. Statt einer IP-Adresse können sich Deine Spieler mit dieser Adresse verbinden – sie ist leichter zu merken und einfacher weiterzugeben. Du kannst die Subdomain jederzeit ändern, eine andere Domain wählen oder sie löschen.
 
 ## Subdomain kopieren
 
 Deine aktuelle Subdomain steht in der Verwaltung Deines Servers direkt unter dem Servernamen. Klicke darauf, um sie in die Zwischenablage zu kopieren. Du siehst dann die Meldung „Subdomain erfolgreich kopiert“.
+
+![Kopfzeile des Servers „Pixelschmiede Survival“ mit der markierten Subdomain pixelschmiede.emerald.game unter dem Servernamen](images/03-subdomain-kopieren.webp)
 
 Außerdem findest Du die Subdomain in der **Übersicht** im Bereich **Server Informationen** in der Zeile **Subdomain**.
 
@@ -33,8 +36,12 @@ Außerdem findest Du die Subdomain in der **Übersicht** im Bereich **Server Inf
 2. **Subdomain bearbeiten**\
    Klicke im Bereich **Server Informationen** in der Zeile **Subdomain** auf das Stift-Symbol. Es öffnet sich der Dialog **Subdomain verwalten**.
 
+   ![Karte „Server Informationen“ mit markiertem Eintrag „Subdomain erstellen“ und dem Stift-Symbol in der Zeile „Subdomain“](images/01-subdomain-bearbeiten.webp)
+
 3. **Subdomain wählen**\
    Trage im Feld **Subdomain-Name** den gewünschten Namen ein. Ist der Name noch frei, siehst Du den Hinweis „Diese Subdomain ist verfügbar!“.
+
+   ![Dialog „Subdomain verwalten“ mit dem freien Namen „pixelschmiede“ im Feld „Subdomain-Name“ (1), der Domain emerald.game unter „Domain auswählen“ (2); darunter die Vorschau pixelschmiede.emerald.game](images/02-subdomain-waehlen.webp)
 
 4. **Domain auswählen**\
    Wähle unter **Domain auswählen** die Domain, an die Dein Name angehängt wird. Zur Auswahl stehen:
@@ -67,3 +74,5 @@ meinserver.emerald.game
 
 > [!NOTE]
 > Ob zusätzlich ein Port nötig ist, hängt vom Spiel ab. Läuft Dein Server nicht auf dem Standard-Port des Spiels, müssen Deine Spieler den Port eventuell mit einem Doppelpunkt anhängen, z.B. `meinserver.emerald.game:25570`.
+
+Mehr zu Adresse, IP und Ports Deines Servers erfährst Du unter [Netzwerk und Ports verstehen](/tutorials/gameserver/understand-network-and-ports).

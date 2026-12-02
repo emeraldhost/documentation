@@ -6,7 +6,7 @@ description: "Join an Enshrouded server and find the password"
 tags: []
 date: "2025-06-30"
 visibility: "public"
-updated: "2026-07-30"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["enshrouded"]
 author: "EmeraldHost Team"
@@ -24,7 +24,7 @@ related: ["gameserver/enshrouded/enable-text-chat", "gameserver/enshrouded/enabl
 > [!WARNING]
 > To connect you need the **IP address** and the **Query Port** of your server. You can find the Query Port in the **Config Editor** of your server in the dashboard. Use the **Query Port**, not the Game Port!
 
-The server address is: `IP address:Query Port` (e.g. `123.45.67.89:15637`)
+The server address is: `IP address:Query Port` (e.g. `169.254.169.254:15637`)
 
 ## Find server password
 
@@ -65,7 +65,7 @@ The server password is stored in the `enshrouded_server.json` file (in the user 
    > **Example**
    >
    > ```text
-   > 123.45.67.89:15637
+   > 169.254.169.254:15637
    > ```
 
 5. **Join the server**\

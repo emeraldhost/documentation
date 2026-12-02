@@ -1,35 +1,82 @@
 ---
 slug: "neukunden-rabatt-sichern"
 language: "de"
-title: "Neukunden Rabatt sichern! 🎉"
-description: "Als Neukunde sicherst Du Dir mit dem Gutscheincode wiki10 zehn Prozent Rabatt auf Dein erstes Hosting-Paket bei EmeraldHost."
+title: "So sicherst Du Dir Deinen Neukunden-Rabatt 🎉"
+description: "Als Neukunde mit dem Gutscheincode wiki10 10% Rabatt auf Dein erstes Hosting-Paket bei EmeraldHost sichern"
 tags: []
 date: "2023-10-15"
 visibility: "public"
-updated: "2026-11-04"
+updated: "2026-12-01"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
-short_title: "Neukunden Rabatt sichern! 🎉"
+short_title: "Neukunden-Rabatt sichern"
 sort: 1
 is_featured: true
+related: ["general/billing/redeem-voucher", "general/billing/order-a-server", "general/account/create-account-and-sign-in"]
 ---
 
-Als Gamer möchten wir uns voll und ganz auf unsere Spiele konzentrieren können, ohne uns Gedanken darüber machen zu müssen, ob unser **Hosting-Service** die erforderliche Leistung und Zuverlässigkeit bietet. Deshalb haben wir bei EmeraldHost eine **Hosting-Plattform** geschaffen, die speziell auf die Anforderungen von **Gamern** ausgerichtet ist und eine optimale **Leistung**, **Stabilität** und **Verfügbarkeit** bietet.
+Als Neukunde bekommst Du mit dem **Gutscheincode `wiki10`** unseren exklusiven Wiki-Rabatt von 10% auf Deine erste Bestellung. Du gibst den Code beim Bestellen in der **Bestellübersicht** ein und siehst den Rabatt sofort im Preis. Hier erfährst Du, wer den Code nutzen kann, wie Du ihn einlöst und was eine Fehlermeldung bedeutet.
 
-Bei EmeraldHost bieten wir eine breite Palette an **Hosting-Lösungen** für verschiedene Spiele und Anwendungen an, darunter Domains, Rootserver, TeamSpeak Server und viele Gameserver wie **Minecraft, CS:GO, Ark, Rust** und viele mehr. Egal, ob Du ein Einsteiger oder ein erfahrener Spieler bist, wir haben das richtige **Hosting-Paket** für Dich.
+## Wer als Neukunde gilt
 
-Unsere Server sind mit den neuesten **Hardware- und Software-Technologien** ausgestattet, um eine optimale **Leistung** und **Zuverlässigkeit** zu gewährleisten. Wir bieten auch eine benutzerfreundliche Bedienoberfläche, mit der Du Deine Server einfach verwalten und konfigurieren kannst. Wenn Du einmal **Hilfe** benötigst, steht Dir unser erfahrenes und freundliches **Support-Team** schnell zur Seite.
+Als Neukunde gilt Dein Konto, solange Du damit noch keine eigene Bestellung bezahlt hast. Mit Deiner ersten bezahlten Bestellung über 0 € wirst Du zum Bestandskunden.
 
-Mit EmeraldHost hast Du auch die Möglichkeit, Dein **Server-Hosting** individuell an Deine Bedürfnisse anzupassen. Wir bieten eine Vielzahl von Konfigurationsoptionen, damit Du Deine Server ganz nach Deinen **Wünschen** anpassen kannst. Du kannst auch jederzeit auf die neuesten **Spielversionen** und **-Updates** zugreifen, um sicherzustellen, dass Dein Spiel immer auf dem neuesten Stand ist.
+Nicht als Bestellung zählen:
 
-Als Neukunde profitierst Du von unserem **exklusiven Wiki-Rabatt von 10%**. Gib einfach den **Gutscheincode „`wiki10`“** bei der Bestellung unter „Hast Du einen Rabattcode?“ ein und sichere Dir den Rabatt! Wir sind sicher, dass Du von unseren **Hosting-Lösungen** begeistert sein wirst und wir freuen uns darauf, Dich als Teil unserer wachsenden **Community** von **Gamern** und **Hosting-Kunden** begrüßen zu dürfen.
+- ein kostenloser Test-Server
+- ein geschenkter Server oder eine Bestellung, die durch einen Rabatt 0 € kostet
+- der Kauf einer Geschenkkarte und Spenden
+- Bestellungen, die nicht bezahlt oder abgebrochen wurden
+- Server in einem Team, in das Du nur eingeladen wurdest
 
-Wir sind stolz darauf, dass wir eine **99,9%ige Uptime-Garantie** bieten, um sicherzustellen, dass Dein Server immer **verfügbar** ist, wenn Du ihn brauchst. Wir verwenden auch die neuesten **Sicherheits-** und **Schutztechnologien**, um Deine Daten und Server vor **Bedrohungen** zu schützen.
+Wandelst Du einen Test-Server kostenpflichtig um, ist das Deine erste Bestellung. Eine Erstattung macht Dich nicht wieder zum Neukunden.
 
-Bei EmeraldHost sind wir bestrebt, eine hervorragende **Hosting-Erfahrung** zu bieten, die unsere Kunden glücklich macht. Registriere Dich noch heute als Neukunde und entdecke die Vorteile, die Du mit unserem **Gaming-Hosting-Service genießen kannst**.
+## Gutscheincode wiki10 einlösen
+
+1. **Anmelden**\
+   Melde Dich mit Deinem EmeraldHost-Konto an. Hast Du noch keins, findest Du unter [Konto erstellen und anmelden](/tutorials/general/account/create-account-and-sign-in), wie Du eins anlegst. Ohne Anmeldung zeigt die **Bestellübersicht** statt des Bestellbuttons nur **Anmelden**.
+
+2. **Server zusammenstellen**\
+   Öffne auf emeraldhost.de die Seite des Produkts, das Du bestellen möchtest, und stell Deinen Server zusammen. Wie das im Detail geht, erklärt [Server bestellen](/tutorials/general/billing/order-a-server).
+
+3. **Gutscheinfeld öffnen**\
+   Klicke in der **Bestellübersicht** auf **Hast Du einen Gutschein?**. Es erscheint ein Eingabefeld mit dem Platzhalter **Gutscheincode**.
+
+4. **Code eingeben**\
+   Trag `wiki10` ein und klicke auf **Einlösen**.
+
+5. **Rabatt prüfen**\
+   Ist der Code gültig, erscheinen in der **Bestellübersicht** die **Zwischensumme** ohne Rabatt und darunter **Rabatt** mit Deinem Code `wiki10` und dem abgezogenen Betrag. Der **Gesamtpreis** zeigt dann den reduzierten Preis, daneben durchgestrichen den Preis ohne Rabatt. Fahre mit der Maus über das Info-Symbol neben dem Rabatt. Dort steht, ob er für die gesamte Laufzeit gilt („Rabatt gilt für die gesamte Laufzeit.“) oder nur begrenzt, und im zweiten Fall, was die Laufzeit danach kostet.
+
+6. **Bestellung abschließen**\
+   Klicke auf **Zahlungsmethode auswählen** und wähle eine Zahlungsart. Fehlen in Deinem Konto noch Zahlungsdaten, klicke auf **Zahlungsdaten vervollständigen** und trag sie ein. Setze dann den Haken zur Bestätigung und klicke auf **Kostenpflichtig bestellen**.
+
+> [!TIP]
+> Möchtest Du den Code wieder entfernen, klicke in der Zeile **Rabatt** auf das X neben `wiki10`. Hast Du den Code vor der Anmeldung eingetragen und steht er danach nicht mehr in der **Bestellübersicht**, trag ihn noch einmal ein.
+
+Pro Bestellung gilt nur ein Rabatt. Läuft gerade eine Aktion, die günstiger ist als `wiki10`, wird sie automatisch angewendet und unter dem Gutscheinfeld steht „Die Kampagne ist günstiger. Dein Code wiki10 wird nicht verwendet.“
+
+## Wenn der Code nicht angenommen wird
+
+| Meldung | Bedeutung |
+| --- | --- |
+| „Der eingegebene Gutscheincode ist ungültig.“ | Der Code ist falsch geschrieben, gilt nicht für dieses Produkt oder Dein Konto gilt nicht mehr als Neukunde. Prüfe die Schreibweise `wiki10`. |
+| „Du hast die maximale Anzahl an Verwendungen für diesen Gutschein erreicht.“ | Du hast den Code mit Deinem Konto schon so oft eingelöst, wie er erlaubt. |
+| „Dieser Gutschein ersetzt den Laufzeitrabatt und würde Deine Bestellung teurer machen. Ohne ihn zahlst Du weniger.“ | Für die gewählte Laufzeit gibt es schon einen höheren Rabatt. Bestell ohne den Code. |
+| „Dieser Gutscheincode liegt bereits auf einer Bestellung, deren Zahlung noch offen ist. Schließe sie zuerst ab.“ | Der Code hängt an einer Bestellung, die noch nicht bezahlt ist. Schließ sie ab oder brich sie ab, siehe [Offene Zahlung fortsetzen oder abbrechen](/tutorials/general/billing/resume-or-cancel-open-payment). |
+| „Zu viele Versuche. Bitte warte einen Moment.“ | Du hast in kurzer Zeit zu viele Codes geprüft. Warte kurz und versuch es dann erneut. |
+
+Alle weiteren Meldungen rund um Gutscheincodes findest Du unter [Rabattcode einlösen](/tutorials/general/billing/redeem-voucher).
+
+## Nächste Schritte
+
+- [Server bestellen](/tutorials/general/billing/order-a-server)
+- [Rabattcode einlösen](/tutorials/general/billing/redeem-voucher)
+
+Wenn der Code trotz richtiger Schreibweise nicht funktioniert, öffne im Dashboard ein [Support-Ticket](/tutorials/general/create-support-ticket).
 
 > [!NOTE]
-> Pssst... Wir haben auch einen [Community Discord Server](https://discord.emeraldhost.de/) 🤫 Komm vorbei!
+> Pssst... Wir haben auch einen [Community Discord Server](https://discord.emeraldhost.de/). Komm vorbei!

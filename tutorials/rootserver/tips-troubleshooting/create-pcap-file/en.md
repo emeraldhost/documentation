@@ -6,7 +6,7 @@ description: "Learn how to create a PCAP file on your VPS using tcpdump and send
 tags: []
 date: "2026-02-23"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-01"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -72,13 +72,13 @@ sudo tcpdump -ni eth0 -s 0 -c 100000 -w capture.pcap port 25565
 **Capture only traffic from/to a specific IP:**
 
 ```text
-sudo tcpdump -ni eth0 -s 0 -c 100000 -w capture.pcap host 123.45.67.89
+sudo tcpdump -ni eth0 -s 0 -c 100000 -w capture.pcap host 169.254.169.254
 ```
 
 **Combine port and IP:**
 
 ```text
-sudo tcpdump -ni eth0 -s 0 -c 100000 -w capture.pcap host 123.45.67.89 and port 25565
+sudo tcpdump -ni eth0 -s 0 -c 100000 -w capture.pcap host 169.254.169.254 and port 25565
 ```
 
 **Exclude your own SSH connection** (recommended to prevent your session from skewing the capture):
@@ -99,7 +99,7 @@ sudo tcpdump -ni eth0 -s 0 -c 100000 -w capture.pcap not port 22
 | `-c 100000` | Automatically stop after 100,000 packets |
 | `-w capture.pcap` | Save output to file |
 | `port 25565` | Only traffic on this port |
-| `host 1.2.3.4` | Only traffic from/to this IP |
+| `host 169.254.169.254` | Only traffic from/to this IP |
 | `not port 22` | Exclude SSH traffic |
 
 ## Windows – Wireshark (tshark)
@@ -131,7 +131,7 @@ Download [Wireshark](https://www.wireshark.org/download.html) and install it. Th
 **Capture only traffic from/to a specific IP:**
 
 ```text
-"C:\Program Files\Wireshark\tshark.exe" -i 1 -f "host 123.45.67.89" -c 100000 -w C:\capture.pcap
+"C:\Program Files\Wireshark\tshark.exe" -i 1 -f "host 169.254.169.254" -c 100000 -w C:\capture.pcap
 ```
 
 > [!NOTE]

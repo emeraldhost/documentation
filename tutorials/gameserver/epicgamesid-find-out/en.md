@@ -14,7 +14,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Epic Games ID Find Out"
-sort: 4
+sort: 15
 related: ["gameserver/establish-sftp-connection", "gameserver/create-database", "gameserver/create-backup", "gameserver/steamid64-find-out"]
 ---
 

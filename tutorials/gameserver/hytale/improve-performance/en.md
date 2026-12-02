@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Improve Performance"
-sort: 16
+sort: 26
 related: ["gameserver/hytale/enable-pvp", "gameserver/hytale/enable-whitelist", "gameserver/hytale/add-mods", "gameserver/hytale/item-loss-on-death"]
 ---
 

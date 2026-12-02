@@ -14,7 +14,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Performance-Klasse wechseln"
-sort: 12
+sort: 19
 related: ["gameserver/view-metrics", "gameserver/renew-server", "gameserver/change-resources", "gameserver/set-up-scheduled-tasks", "gameserver/change-subdomain"]
 ---
 
@@ -42,6 +42,8 @@ Den Dialog **Klasse wechseln** erreichst Du in der Verwaltung Deines Servers auf
 - im Dialog **Ressourcen ändern** über den Button **Zur Performance-Klasse**
 - auf der Seite **Metriken** über den Link **Klassen vergleichen**
 
+![Geöffnetes Dropdown „Aktionen“ mit markiertem Eintrag „Klasse wechseln“](images/01-aktionen-klasse-wechseln.webp)
+
 ## Was sich beim Wechsel ändert
 
 Klickst Du in der **Übersicht** auf **Mehr Leistung?**, öffnet sich eine kurze Übersicht des Wechsels „Standard → Performance – eine Klasse höher“. Dort siehst Du unter **Ändert sich** und **Was bleibt gleich**, was sich durch den Wechsel ändert:
@@ -53,6 +55,8 @@ Klickst Du in der **Übersicht** auf **Mehr Leistung?**, öffnet sich eine kurze
 | **Monatspreis** | Alle Dateien, Welten und Backups |
 | **Serveradresse** – „danach neu“ | |
 | **Umzug** – „Server kurz offline“ | |
+
+![Übersicht „Standard → Performance“ hinter dem Link „Mehr Leistung?“: unter „Ändert sich“ Prozessor, Tempo, Monatspreis, die markierte Zeile „Serveradresse“ mit „danach neu“ (1) und Umzug, darunter der markierte Bereich „Was bleibt gleich“ mit 4 GB RAM, 20 GB Speicherplatz und allen Dateien, Welten und Backups (2)](images/02-mehr-leistung-uebersicht.webp)
 
 Hat Dein Server noch keine 14 Tage Laufzeit, steht dort außerdem der Hinweis „Für Performance braucht Dein Server noch mindestens 14 Tage Laufzeit. Verlängere ihn zuerst.“ mit dem Button **Server verlängern**.
 
@@ -66,6 +70,8 @@ Hat Dein Server noch keine 14 Tage Laufzeit, steht dort außerdem der Hinweis �
 
 1. **Klasse wählen**\
    Öffne den Dialog **Klasse wechseln**. Im Schritt **Klasse wählen** wählst Du, wie schnell der Prozessor sein soll, auf dem Dein Server läuft. Deine aktuelle Klasse ist mit **Aktuell** markiert, die Klasse **Performance** mit **Empfohlen**. Du siehst dabei die Angaben **Aktueller Monatspreis** und **Neuer Monatspreis**.
+
+   ![Dialog „Klasse wechseln“ im Schritt „Klasse wählen“ mit der markierten Klasse „Performance“ (1) sowie „Aktueller Monatspreis“ und „Neuer Monatspreis“ (2)](images/03-klasse-waehlen.webp)
 
 2. **Bezahlung**\
    Im Schritt **Bezahlung** bezahlst Du den Betrag, der unten unter **Zu zahlen** steht. Das ist ein anteiliger Betrag, nicht der volle Monatspreis.
@@ -85,6 +91,8 @@ Für einen schnelleren Prozessor braucht Dein Server noch mindestens 14 Tage Lau
 
 1. **Server verlängern**\
    Klicke im Hinweis auf **Server verlängern** und verlängere Deinen Server, z.B. um 30 Tage. Längere Laufzeiten wie 90, 180, 365 oder 730 Tage sind günstiger (bis zu -20 %). Mehr dazu erfährst Du unter [Server verlängern](/tutorials/gameserver/renew-server).
+
+   ![Dialog „Klasse wechseln“ im Schritt „Klasse wählen“ mit dem markierten Hinweis „Bitte erst verlängern“, der aktuellen Restlaufzeit von 4 Tagen und dem Button „Server verlängern“ (1)](images/04-bitte-erst-verlaengern.webp)
 
 2. **Klasse wechseln**\
    Öffne danach erneut **Klasse wechseln** und führe den Wechsel wie oben beschrieben durch.

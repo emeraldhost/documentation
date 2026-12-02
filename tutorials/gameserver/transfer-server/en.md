@@ -6,6 +6,7 @@ description: "Move a game server to another team, transfer it to another user an
 tags: []
 date: "2026-10-20"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -13,8 +14,8 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Transfer Server"
-sort: 14
-related: ["gameserver/change-subdomain", "gameserver/use-instances", "gameserver/create-backup", "gameserver/set-up-scheduled-tasks"]
+sort: 22
+related: ["gameserver/change-subdomain", "gameserver/use-instances", "gameserver/create-backup", "gameserver/set-up-scheduled-tasks", "general/teams/transfer-services"]
 ---
 
 With **Transfer Server** you move your server to another team or hand it over to another user. This is useful, for example, if a fellow player should manage the server themselves from now on.
@@ -27,10 +28,14 @@ With **Transfer Server** you move your server to another team or hand it over to
 2. **Select Transfer Server**\
    Select **Transfer Server**. The dialog offers two tabs: **Change Team** and **Transfer to User**.
 
+   ![Open "Actions" dropdown with the "Transfer server" entry highlighted](images/01-aktionen-server-uebertragen.webp)
+
 ## Move to Another Team
 
 1. **Open Change Team**\
    Select the **Change Team** tab in the dialog.
+
+   !["Transfer server" dialog with the tabs "Switch team" and "Transfer to user" highlighted](images/02-server-uebertragen-tabs.webp)
 
 2. **Select the target team**\
    Select one of your teams as the new destination.
@@ -48,6 +53,8 @@ With **Transfer Server** you move your server to another team or hand it over to
 
 2. **Enter the recipient**\
    In the recipient field, enter the username or e-mail address of the new owner.
+
+   !["Transfer server" dialog on the "Transfer to user" tab with the username "luca" in the "Recipient" field (1) and the "Send request" button highlighted (2)](images/03-nutzer-uebertragen.webp)
 
 3. **Send the request**\
    Send the request. The recipient receives a request and has 7 days to accept it.
@@ -73,3 +80,5 @@ The display name is the name of your server in the dashboard. The server name pl
 
 > [!TIP]
 > If you want to change the address players use to reach your server, see [Change Subdomain](/tutorials/gameserver/change-subdomain).
+
+To learn how transfers also work for root servers and TeamSpeak servers and how the recipient accepts them, see [Transfer servers](/tutorials/general/teams/transfer-services).

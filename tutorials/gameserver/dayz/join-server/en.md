@@ -6,7 +6,7 @@ description: "Join a DayZ server"
 tags: []
 date: "2026-04-08"
 visibility: "public"
-updated: "2026-07-30"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -42,7 +42,7 @@ related: ["gameserver/dayz/enable-crosshair", "gameserver/dayz/enable-third-pers
    > **Example**
    >
    > ```text
-   > 123.45.67.89:27016
+   > 169.254.169.254:27016
    > ```
 
 5. **Connect**\

@@ -6,6 +6,7 @@ description: "Kick and ban players on a Fistful of Frags server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["fistful-of-frags"]
 author: "EmeraldHost Team"
@@ -79,7 +80,7 @@ The duration in minutes goes in front of the SteamID, `0` bans permanently. With
 You ban an IP address accordingly:
 
 ```text
-banip 60 123.45.67.89
+banip 60 169.254.169.254
 ```
 
 ### Save bans permanently
@@ -135,7 +136,7 @@ sm_unban STEAM_0:1:12345678
 ```
 
 ```text
-sm_unban 123.45.67.89
+sm_unban 169.254.169.254
 ```
 
 ## Votekick

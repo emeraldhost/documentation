@@ -6,6 +6,7 @@ description: "Join a Left 4 Dead server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["left-4-dead"]
 author: "EmeraldHost Team"
@@ -90,7 +91,7 @@ The console is disabled by default in Left 4 Dead.
    > **Example**
    >
    > ```text
-   > connect 123.45.67.89:27015
+   > connect 169.254.169.254:27015
    > ```
    >
    > Use the IP address and the Game Port from your dashboard here.
@@ -142,7 +143,7 @@ A search key restricts the server search started from a lobby to servers using t
 Alternatively the lobby leader points the lobby at the server directly. The command is entered in the **game console**, not on the server:
 
 ```text
-mm_dedicated_force_servers 123.45.67.89:27015
+mm_dedicated_force_servers 169.254.169.254:27015
 ```
 
 > [!NOTE]

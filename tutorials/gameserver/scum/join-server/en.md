@@ -6,6 +6,7 @@ description: "Join a SCUM server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["scum"]
 author: "EmeraldHost Team"
@@ -48,7 +49,7 @@ A direct connection is the most reliable way onto your server.
    In the input field for the direct connection (**Direct Connect**), enter the IP address and the port of your server, separated by a colon:
 
    ```text
-   123.45.67.89:7779
+   169.254.169.254:7779
    ```
 
    > [!WARNING]
@@ -78,7 +79,7 @@ You can also store your server permanently in Steam:
    Click on the **Favorites** tab, then on **+** at the bottom right and enter the IP address together with the query port:
 
    ```text
-   123.45.67.89:7779
+   169.254.169.254:7779
    ```
 
 3. **Join**\

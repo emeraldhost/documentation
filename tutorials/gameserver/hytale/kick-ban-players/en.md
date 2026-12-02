@@ -6,7 +6,7 @@ description: "Kick and ban players on a Hytale server"
 tags: []
 date: "2026-01-15"
 visibility: "public"
-updated: "2026-09-27"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["hytale"]
 author: "EmeraldHost Team"
@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Kick & Ban Players"
-sort: 20
+sort: 9
 related: ["gameserver/hytale/item-loss-on-death", "gameserver/hytale/join-server", "gameserver/hytale/pause-game-time", "gameserver/hytale/set-password"]
 ---
 
@@ -67,3 +67,6 @@ Here, too, you can use the UUID instead of the name.
 
 > [!NOTE]
 > The server stores banned players in the `bans.json` file in the main directory. You can ban admins (OPs) directly as well, without removing their rights first.
+
+> [!TIP]
+> Without commands, use the player's detail page: there you ban players with a switch and kick them with the **Kick** button. See [Manage Players](/tutorials/gameserver/hytale/manage-players).

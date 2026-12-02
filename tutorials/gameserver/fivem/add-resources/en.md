@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Add Resources"
-sort: 2
+sort: 7
 related: ["gameserver/fivem/add-admin", "gameserver/fivem/create-backup", "gameserver/fivem/enable-txadmin", "gameserver/fivem/import-database"]
 ---
 

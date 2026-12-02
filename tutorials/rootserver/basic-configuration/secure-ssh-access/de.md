@@ -6,6 +6,7 @@ description: "SSH-Zugang auf einem Linux Rootserver / vServer absichern mit SSH-
 tags: []
 date: "2026-03-16"
 visibility: "public"
+updated: "2026-12-01"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -13,8 +14,8 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "SSH-Zugang absichern"
-sort: 3
-related: ["rootserver/basic-configuration/change-root-password", "rootserver/basic-configuration/install-fail2ban", "rootserver/basic-configuration/install-ufw"]
+sort: 2
+related: ["rootserver/basic-configuration/change-root-password", "rootserver/basic-configuration/install-fail2ban", "rootserver/basic-configuration/install-ufw", "rootserver/dashboard/manage-ssh-keys"]
 ---
 
 Diese Anleitung zeigt Dir, wie Du Deinen Rootserver / vServer vor Angreifern schützt, indem Du SSH-Keys einrichtest, den Root-Login deaktivierst und den SSH-Port änderst.
@@ -186,3 +187,5 @@ ssh -p 2222 root@DEINE_SERVER_IP
 > [!TIP]
 > **Weitere Absicherung**\
 > Für zusätzlichen Schutz richte auch [Fail2Ban](/tutorials/rootserver/basic-configuration/install-fail2ban) und [UFW](/tutorials/rootserver/basic-configuration/install-ufw) ein.
+
+Wie Du SSH-Schlüssel in Deinem EmeraldHost-Konto hinterlegst, damit sie bei der Bestellung eines Rootservers eingerichtet werden, erklärt [SSH-Schlüssel hinterlegen](/tutorials/rootserver/dashboard/manage-ssh-keys).

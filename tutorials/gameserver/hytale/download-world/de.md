@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Welt herunterladen"
-sort: 21
+sort: 24
 related: ["gameserver/hytale/create-new-world", "gameserver/hytale/disable-npcs", "gameserver/hytale/enable-fall-damage", "gameserver/hytale/enable-pvp"]
 ---
 

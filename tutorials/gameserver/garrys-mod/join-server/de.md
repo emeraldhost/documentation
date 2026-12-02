@@ -6,7 +6,7 @@ description: "Einem Garry's Mod Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-01"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -39,7 +39,7 @@ related: ["gameserver/garrys-mod/add-admin", "gameserver/garrys-mod/add-mods", "
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:27015
+   > 169.254.169.254:27015
    > ```
 
 4. **Zu den Favoriten hinzufügen**\
@@ -84,7 +84,7 @@ related: ["gameserver/garrys-mod/add-admin", "gameserver/garrys-mod/add-mods", "
    > **Beispiel**
    >
    > ```text
-   > connect 123.45.67.89:27015
+   > connect 169.254.169.254:27015
    > ```
 
 > [!WARNING]

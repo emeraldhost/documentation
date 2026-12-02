@@ -1,0 +1,11 @@
+sort: 3
+
+parent: "general"
+
+name:
+  en: "Teams"
+  de: "Teams"
+
+description:
+  en: "Guides for teams: invite members, assign roles and permissions and move servers between teams."
+  de: "Anleitungen rund um Deine Teams: Mitglieder einladen, Rollen und Rechte vergeben und Server zwischen Teams verschieben."

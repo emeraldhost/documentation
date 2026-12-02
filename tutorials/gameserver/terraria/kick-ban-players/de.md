@@ -6,6 +6,7 @@ description: "Spieler auf einem Terraria Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["terraria"]
 author: "EmeraldHost Team"
@@ -75,7 +76,7 @@ Einen `unban`-Befehl gibt es nicht. Zum Entbannen bearbeitest Du die Banliste pe
    >
    > ```text
    > //Spielername
-   > 123.45.67.89
+   > 169.254.169.254
    > ```
 
 5. **Server starten**\

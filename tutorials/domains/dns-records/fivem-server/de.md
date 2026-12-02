@@ -6,7 +6,7 @@ description: "Domain mit einem FiveM Server verknüpfen"
 tags: []
 date: "2026-04-07"
 visibility: "public"
-updated: "2026-04-09"
+updated: "2026-12-01"
 cta: "domain"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -15,92 +15,96 @@ author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste 
 available_languages: ["de", "en"]
 short_title: "FiveM Server"
 sort: 1
-related: ["domains/dns-records/minecraft-server", "domains/dns-records/teamspeak-server"]
+related: ["domains/connect-server-to-domain", "domains/dns-records/minecraft-server", "domains/dns-records/teamspeak-server"]
 ---
 
-Du kannst Deinen FiveM Server über eine eigene Domain erreichbar machen, sodass Spieler sich z.B. über `play.deinedomain.de` oder `deinedomain.de` verbinden können – statt über eine IP-Adresse.
+Du kannst Deinen FiveM Server über eine eigene Domain erreichbar machen, sodass Spieler sich z.B. über `play.emerald.game` oder `emerald.game` verbinden können, statt über eine IP-Adresse.
+
+> [!TIP]
+> **Schneller mit Server verbinden**\
+> Läuft Dein Server bei EmeraldHost im selben Team wie Deine Domain, musst Du nichts von Hand eintragen. Mit **Server verbinden** auf der Seite **DNS-Einträge** legen wir den A-Eintrag und den SRV-Eintrag automatisch an. Wie das geht, erfährst Du unter [Server mit Deiner Domain verbinden](/tutorials/domains/connect-server-to-domain). Die Schritte unten brauchst Du, wenn Dein Server woanders läuft oder Du die Einträge selbst anlegen willst.
 
 ## Voraussetzungen
 
 - Eine Domain bei EmeraldHost
 - Die IP-Adresse und den Port Deines FiveM Servers (findest Du in der **Verwaltung** Deines Servers)
 
-## Mit Subdomain verbinden (z.B. play.deinedomain.de)
+## Mit Subdomain verbinden (z.B. play.emerald.game)
 
-1. **DNS-Einstellungen öffnen**\
-   Öffne die Verwaltung Deiner Domain und klicke auf **DNS Einstellungen**.
-
-2. **A-Eintrag erstellen**\
-   Erstelle einen neuen Eintrag mit Typ **A**:
-
-   | Feld | Wert |
-   |------|------|
-   | Typ | `A` |
-   | Name | `play` |
-   | Ziel | Die IP-Adresse Deines Servers |
-
-3. **SRV-Eintrag erstellen**\
-   Erstelle einen neuen Eintrag mit Typ **SRV**, damit FiveM den richtigen Port findet:
-
-   **Name:**
-
-   | Feld | Wert |
-   |------|------|
-   | Service Name | `_cfx` |
-   | Protokoll | `UDP` |
-   | Name | `play` |
-
-   **Ziel:**
-
-   | Feld | Wert |
-   |------|------|
-   | Priorität | `0` |
-   | Gewicht | `5` |
-   | Port | Der Port Deines Servers |
-   | Ziel | `play.deinedomain.de` |
-
-4. **Verbindung testen**\
-   Warte einige Minuten, bis die DNS-Änderungen aktiv sind, und verbinde Dich im Spiel mit `play.deinedomain.de`.
-
-## Ohne Subdomain verbinden (z.B. deinedomain.de)
-
-1. **DNS-Einstellungen öffnen**\
-   Öffne die Verwaltung Deiner Domain und klicke auf **DNS Einstellungen**.
+1. **DNS-Einträge öffnen**\
+   Öffne die Verwaltung Deiner Domain und klicke in der linken Seitenleiste auf **DNS-Einträge**.
 
 2. **A-Eintrag erstellen**\
-   Erstelle einen neuen Eintrag mit Typ **A**:
+   Klicke auf **DNS-Eintrag erstellen** und fülle den Dialog so aus:
 
    | Feld | Wert |
    |------|------|
-   | Typ | `A` |
-   | Name | `@` |
-   | Ziel | Die IP-Adresse Deines Servers |
+   | **Record-Typ** | **A Record (IPv4)** |
+   | **Name** | `play` |
+   | **Wert** | Die IP-Adresse Deines Servers |
+
+   Klicke auf **Erstellen**.
+
+   ![Dialog „DNS-Eintrag erstellen“ mit Record-Typ „A Record (IPv4)“ (1) sowie Name „play“ und der IP-Adresse des FiveM Servers als Wert (2)](images/01-a-eintrag-erstellen.webp)
 
 3. **SRV-Eintrag erstellen**\
-   Erstelle einen neuen Eintrag mit Typ **SRV**:
-
-   **Name:**
+   Klicke erneut auf **DNS-Eintrag erstellen** und lege einen SRV-Eintrag an, damit FiveM den richtigen Port findet:
 
    | Feld | Wert |
    |------|------|
-   | Service Name | `_cfx` |
-   | Protokoll | `UDP` |
-   | Name | leer lassen |
+   | **Record-Typ** | **SRV Record** |
+   | **Service** | `_cfx` |
+   | **Protokoll** | **UDP** |
+   | **Domain** | `play` |
+   | **Priorität** | `0` |
+   | **Gewichtung** | `5` |
+   | **Port** | Der Port Deines Servers |
+   | **Ziel** | `play.emerald.game` |
 
-   **Ziel:**
+   Klicke auf **Erstellen**. Den Punkt am Ende des Ziels ergänzen wir automatisch.
 
-   | Feld | Wert |
-   |------|------|
-   | Priorität | `0` |
-   | Gewicht | `5` |
-   | Port | Der Port Deines Servers |
-   | Ziel | `deinedomain.de` |
+   ![Dialog „DNS-Eintrag erstellen“ mit einem SRV-Eintrag für den FiveM Server: Service „_cfx“ (1), Protokoll UDP, Domain „play“, Priorität 0, Gewichtung 5, Port 30121 (2) und das Ziel play.emerald.game (3)](images/02-srv-eintrag-erstellen.webp)
 
 4. **Verbindung testen**\
-   Warte einige Minuten, bis die DNS-Änderungen aktiv sind, und verbinde Dich im Spiel mit `deinedomain.de`.
+   Warte einige Minuten, bis die DNS-Änderungen aktiv sind, und verbinde Dich im Spiel mit `play.emerald.game`.
+
+## Ohne Subdomain verbinden (z.B. emerald.game)
+
+1. **DNS-Einträge öffnen**\
+   Öffne die Verwaltung Deiner Domain und klicke in der linken Seitenleiste auf **DNS-Einträge**.
+
+2. **A-Eintrag erstellen**\
+   Klicke auf **DNS-Eintrag erstellen** und fülle den Dialog so aus:
+
+   | Feld | Wert |
+   |------|------|
+   | **Record-Typ** | **A Record (IPv4)** |
+   | **Name** | `@` |
+   | **Wert** | Die IP-Adresse Deines Servers |
+
+   Klicke auf **Erstellen**.
+
+3. **SRV-Eintrag erstellen**\
+   Klicke erneut auf **DNS-Eintrag erstellen** und lege einen SRV-Eintrag an, damit FiveM den richtigen Port findet:
+
+   | Feld | Wert |
+   |------|------|
+   | **Record-Typ** | **SRV Record** |
+   | **Service** | `_cfx` |
+   | **Protokoll** | **UDP** |
+   | **Domain** | leer lassen |
+   | **Priorität** | `0` |
+   | **Gewichtung** | `5` |
+   | **Port** | Der Port Deines Servers |
+   | **Ziel** | `emerald.game` |
+
+   Klicke auf **Erstellen**. Den Punkt am Ende des Ziels ergänzen wir automatisch.
+
+4. **Verbindung testen**\
+   Warte einige Minuten, bis die DNS-Änderungen aktiv sind, und verbinde Dich im Spiel mit `emerald.game`.
 
 > [!NOTE]
-> DNS-Änderungen können bis zu 24 Stunden dauern, bis sie weltweit aktiv sind. In der Regel sind sie aber innerhalb weniger Minuten verfügbar.
+> DNS-Änderungen können bis zu 48 Stunden dauern, bis sie weltweit aktiv sind. In der Regel sind sie aber innerhalb weniger Minuten verfügbar.
 
 > [!TIP]
 > Falls Dein Server den Standard-Port `30120` verwendet, reicht der A-Eintrag allein aus. Der SRV-Eintrag wird nur benötigt, wenn Dein Server einen anderen Port verwendet.

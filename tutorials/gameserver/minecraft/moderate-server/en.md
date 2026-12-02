@@ -2,11 +2,11 @@
 slug: "moderate-server"
 language: "en"
 title: "Moderate Your Minecraft Java Edition Server"
-description: "Step-by-step guide on how to moderate your Minecraft Java Edition server via the in-game chat or the server console."
+description: "Moderate your Minecraft Java Edition server on the Players page, via the in-game chat or the console"
 tags: []
 date: "2025-08-09"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -14,18 +14,39 @@ author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
-short_title: "Moderate server"
-sort: 37
+short_title: "Moderate Server"
+sort: 19
 related: ["gameserver/minecraft/addons/setup-simple-voice-chat", "gameserver/minecraft/addons/setup-squaremap", "gameserver/minecraft/change-gamemode", "gameserver/minecraft/change-weather"]
 ---
+
+You kick or ban disruptive players on the **Players** page of your server's dashboard, with a command in the in-game chat or through the **Console**.
+
+## Moderate the server in the dashboard
+
+On the **Players** page you kick, ban and unban players without commands.
+
+1. **Open the players page**\
+   Open your server's dashboard and click **Players** in the left sidebar.
+
+2. **Choose an action**\
+   In the player list, open the menu **…** at the end of the player's row and choose **Kick**, **Ban** or **Unban**. **Kick** only works while your server is running and the player is online. You find banned players in the **Banned** tab.
+
+   ![Player list with the menu of Jonas open, the "Kick" and "Ban" entries are highlighted](images/01-spieler-menue.webp)
+
+3. **Confirm**\
+   Confirm in the dialog with **Kick**, with **Ban** (depending on the chosen duration **Ban permanently** or **Ban for … days**) or with **Lift ban**. If the player is online, the ban disconnects them at once. **Unban** does not lift an IP ban; use `pardon-ip` for that.
+
+   ![Dialog for banning Jonas with the duration choice, the "Ban permanently" button is highlighted](images/02-bannen.webp)
+
+You find the details in [Kick and ban players](/tutorials/gameserver/minecraft/kick-ban-players) and [Manage players](/tutorials/gameserver/minecraft/manage-players).
+
+## Moderate the server via the in-game chat
 
 > [!WARNING]
 > Make sure you have the permissions required to run the command. You can find a guide on how to grant yourself OP rights here: [Guide](/tutorials/gameserver/minecraft/grant-op-rights)
 
-## Moderate the server via the in-game chat
-
 1. **Open the chat**\
-   Open the chat. By default, press the `T` key.
+   Open the chat, by default with the `T` key.
 
 2. **Enter a command**\
    Use one of the following moderation commands in the chat:
@@ -43,11 +64,11 @@ related: ["gameserver/minecraft/addons/setup-simple-voice-chat", "gameserver/min
 > [!WARNING]
 > In the console, all commands must be entered without the leading `/`.
 
-1. **Select your server**\
-   Open your dashboard and select your Minecraft Java Edition server.
+1. **Open the dashboard**\
+   Open your server's dashboard.
 
 2. **Open the console**\
-   Navigate to the server console under the "Overview" menu item.
+   In the left sidebar, click **Console**. You also find the **Live Console** box in your server's **Overview**.
 
 3. **Enter a command**\
    Use one of the following moderation commands in the console:
@@ -59,3 +80,5 @@ related: ["gameserver/minecraft/addons/setup-simple-voice-chat", "gameserver/min
     pardon-ip <IP address>    # Unbans the player's IP from the server
     kick <player> [<reason>]    # Kicks the chosen player from the server
     ```
+
+   !["Live console" card with the start lines of the server, the input with the command kick Jonas Bitte neu verbinden is highlighted](images/03-konsole-kick.webp)

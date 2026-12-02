@@ -6,6 +6,7 @@ description: "Ports in der Windows Firewall auf einem Windows Server freischalte
 tags: []
 date: "2026-06-14"
 visibility: "public"
+updated: "2026-12-01"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -14,7 +15,7 @@ author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste 
 available_languages: ["de", "en"]
 short_title: "Windows Firewall freischalten"
 sort: 3
-related: ["rootserver/windows/connect-to-windows-server", "rootserver/windows/windows-hard-drive-expand"]
+related: ["rootserver/windows/connect-to-windows-server", "rootserver/windows/windows-hard-drive-expand", "rootserver/dashboard/set-up-firewall"]
 ---
 
 Damit Dienste wie Game- oder Webserver von außen erreichbar sind, musst Du die benötigten **Ports** in der Windows Firewall freigeben. Diese Anleitung zeigt Dir beide Wege – über die grafische Oberfläche und über PowerShell.
@@ -66,3 +67,5 @@ Alternativ kannst Du einen Port direkt per PowerShell freigeben – das geht oft
 
 > [!WARNING]
 > Gib nur Ports frei, die tatsächlich benötigt werden. Jeder offene Port vergrößert die Angriffsfläche Deines Servers.
+
+Neben der Windows Firewall gibt es die Firewall in der Verwaltung Deines Servers. Wie Du dort Regeln anlegst, erklärt [Firewall einrichten](/tutorials/rootserver/dashboard/set-up-firewall).

@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Welt-Grenze ändern"
-sort: 23
+sort: 12
 related: ["gameserver/minecraft/change-version", "gameserver/minecraft/change-view-distance", "gameserver/minecraft/change-world-seed", "gameserver/minecraft/create-backup"]
 ---
 
@@ -43,6 +43,8 @@ Der Wert ist der **Durchmesser** in Blöcken, ausgehend vom Mittelpunkt. Beispie
 ```text
 /worldborder set 1000
 ```
+
+![Karte „Live Konsole“ mit den Startzeilen des Servers, das Eingabefeld mit dem Befehl worldborder set 1000 ist markiert](images/01-konsole-worldborder.webp)
 
 ### Größe über Zeit ändern
 

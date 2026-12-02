@@ -6,6 +6,7 @@ description: "Join a HumanitZ server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["humanitz"]
 author: "EmeraldHost Team"
@@ -48,7 +49,7 @@ The direct connection is the most reliable way onto your server.
    > **Example**
    >
    > ```text
-   > IP:   123.45.67.89
+   > IP:   169.254.169.254
    > Port: <Game Port from the dashboard>
    > ```
 

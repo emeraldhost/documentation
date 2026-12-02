@@ -14,7 +14,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Change Performance Class"
-sort: 12
+sort: 19
 related: ["gameserver/view-metrics", "gameserver/renew-server", "gameserver/change-resources", "gameserver/set-up-scheduled-tasks", "gameserver/change-subdomain"]
 ---
 
@@ -42,6 +42,8 @@ You can reach the **Switch class** dialog in your server's dashboard in several 
 - in the **Change Resources** dialog via the **Switch to Performance** button
 - on the **Metrics** page via the **Compare classes** link
 
+![Open "Actions" dropdown with the "Switch class" entry highlighted](images/01-aktionen-klasse-wechseln.webp)
+
 ## What Changes With the Switch
 
 If you click **More performance?** on the **Overview** page, a short overview of the change "Standard → Performance – one class up" opens. Under **Changes** and **What stays the same** it shows what the switch changes:
@@ -53,6 +55,8 @@ If you click **More performance?** on the **Overview** page, a short overview of
 | **Monthly price** | All files, worlds and backups |
 | **Server address** – "new afterwards" | |
 | **Move** – "server briefly offline" | |
+
+!["Standard → Performance" overview behind the "More performance?" link: under "Changes" processor, speed, monthly price, the highlighted "Server address" row with "new afterwards" (1) and move, below it the highlighted "What stays the same" section with 4 GB RAM, 20 GB storage and all files, worlds and backups (2)](images/02-mehr-leistung-uebersicht.webp)
 
 If your server has less than 14 days left, it also shows the notice "For Performance, your server needs at least 14 days left. Renew it first." with the **Renew server** button.
 
@@ -66,6 +70,8 @@ If your server has less than 14 days left, it also shows the notice "For Perform
 
 1. **Choose a class**\
    Open the **Switch class** dialog. In the first step, choose how fast the processor your server runs on should be. Your current class and the recommended **Performance** class are marked. You also see your current and your new monthly price.
+
+   !["Switch class" dialog at the "Choose class" step with the "Performance" class (1) and "Current monthly price" and "New monthly price" (2) highlighted](images/03-klasse-waehlen.webp)
 
 2. **Payment**\
    In the payment step, you pay the amount due shown at the bottom. This is a prorated amount, not the full monthly price.
@@ -85,6 +91,8 @@ For a faster processor, your server needs at least 14 days of remaining runtime.
 
 1. **Renew the server**\
    Click **Renew server** in the notice and renew your server, e.g. by 30 days. Longer runtimes such as 90, 180, 365 or 730 days are cheaper (up to -20 %). To learn more, see [Renew Server](/tutorials/gameserver/renew-server).
+
+   !["Switch class" dialog at the "Choose class" step with the highlighted "Please renew first" note, the current remaining runtime of 4 days and the "Renew server" button (1)](images/04-bitte-erst-verlaengern.webp)
 
 2. **Change the class**\
    Then open **Switch class** again and complete the change as described above.

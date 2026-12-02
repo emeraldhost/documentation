@@ -6,6 +6,7 @@ description: "Einem The Forest Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["the-forest"]
 author: "EmeraldHost Team"
@@ -68,7 +69,7 @@ Wenn Du gezielt über die IP-Adresse beitreten möchtest, trägst Du den Server 
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:27016
+   > 169.254.169.254:27016
    > ```
 
 5. **Liste aktualisieren**\

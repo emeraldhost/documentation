@@ -63,6 +63,8 @@ CPU usage from last 10s, 1m, 15m:
  6%, 6%, 5%  (process)
 ```
 
+![Karte „Live Konsole“ mit der Ausgabe von spark tps (TPS, Tickdauer und CPU-Auslastung), das Eingabefeld mit dem Befehl spark tps ist markiert](images/01-konsole-spark-tps.webp)
+
 - **TPS**: Der Server berechnet die Welt im Idealfall 20-mal pro Sekunde. Werte unter 18 bedeuten spürbaren Lag.
 - **Tick durations**: Wie lange ein Tick dauert (kürzester, Median, 95-%-Wert, längster). Für 20 TPS darf ein Tick **höchstens 50 ms** dauern. Das ist die wichtigste Zahl.
 - **CPU**: Wird oft falsch gedeutet – siehe „Häufige Missverständnisse“ weiter unten.

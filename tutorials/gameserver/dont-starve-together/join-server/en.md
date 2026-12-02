@@ -6,6 +6,7 @@ description: "Join a Don’t Starve Together server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["dont-starve-together"]
 author: "EmeraldHost Team"
@@ -54,14 +55,14 @@ There are two ways to join your server: through the in-game server browser or th
    Enter the command with the IP address and the Game Port of your server and confirm with Enter:
 
    ```text
-   c_connect("123.45.67.89", 10999)
+   c_connect("169.254.169.254", 10999)
    ```
 
 4. **Connect with a password**\
    If a password is set on your server, add it as the third value:
 
    ```text
-   c_connect("123.45.67.89", 10999, "myPassword")
+   c_connect("169.254.169.254", 10999, "myPassword")
    ```
 
 > [!TIP]

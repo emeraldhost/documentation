@@ -14,7 +14,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Kick & Ban Players"
-sort: 7
+sort: 10
 related: ["gameserver/fivem/import-database", "gameserver/fivem/join-server", "gameserver/fivem/set-license-key", "gameserver/fivem/set-port"]
 ---
 

@@ -6,6 +6,7 @@ description: "Einem BeamMP Server beitreten"
 tags: []
 date: "2026-04-09"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["beammp"]
 author: "EmeraldHost Team"
@@ -52,7 +53,7 @@ related: ["gameserver/beammp/enable-chat-logging", "gameserver/beammp/enable-pri
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:30814
+   > 169.254.169.254:30814
    > ```
 
 4. **Verbinden**\

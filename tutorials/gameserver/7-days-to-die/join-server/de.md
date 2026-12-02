@@ -6,7 +6,7 @@ description: "Einem 7 Days to Die Server beitreten"
 tags: []
 date: "2026-03-18"
 visibility: "public"
-updated: "2026-04-09"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["7-days-to-die"]
 author: "EmeraldHost Team"
@@ -42,7 +42,7 @@ related: ["gameserver/7-days-to-die/download-savegame", "gameserver/7-days-to-di
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:26900
+   > 169.254.169.254:26900
    > ```
 
 5. **Verbinden**\
@@ -77,7 +77,7 @@ related: ["gameserver/7-days-to-die/download-savegame", "gameserver/7-days-to-di
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:26900
+   > 169.254.169.254:26900
    > ```
 
 4. **Verbinden**\

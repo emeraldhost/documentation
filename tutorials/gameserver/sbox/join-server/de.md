@@ -6,6 +6,7 @@ description: "Einem s&box Server beitreten"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["sbox"]
 author: "EmeraldHost Team"
@@ -67,7 +68,7 @@ Es gibt drei Wege auf Deinen Server: über den Serverbrowser im Spiel, über ein
    > **Beispiel**
    >
    > ```text
-   > connect 123.45.67.89:27031
+   > connect 169.254.169.254:27031
    > ```
 
 > [!WARNING]

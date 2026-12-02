@@ -6,7 +6,7 @@ description: "Connect a domain to a FiveM server"
 tags: []
 date: "2026-04-07"
 visibility: "public"
-updated: "2026-04-09"
+updated: "2026-12-01"
 cta: "domain"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -15,92 +15,96 @@ author_description: "The EmeraldHost team shares its knowledge so you get the mo
 available_languages: ["de", "en"]
 short_title: "FiveM Server"
 sort: 1
-related: ["domains/dns-records/minecraft-server", "domains/dns-records/teamspeak-server"]
+related: ["domains/connect-server-to-domain", "domains/dns-records/minecraft-server", "domains/dns-records/teamspeak-server"]
 ---
 
-You can make your FiveM server reachable via your own domain, so players can connect using e.g. `play.yourdomain.com` or `yourdomain.com` – instead of an IP address.
+You can make your FiveM server reachable via your own domain, so players can connect using e.g. `play.emerald.game` or `emerald.game` instead of an IP address.
+
+> [!TIP]
+> **Faster with Connect Server**\
+> If your server runs at EmeraldHost in the same team as your domain, you do not have to enter anything by hand. With **Connect Server** on the **DNS Records** page we create the A record and the SRV record automatically. How this works is explained in [Connect a server to your domain](/tutorials/domains/connect-server-to-domain). You need the steps below if your server runs elsewhere or you want to create the records yourself.
 
 ## Requirements
 
 - A domain with EmeraldHost
 - The IP address and port of your FiveM server (you can find these in the **dashboard** of your server)
 
-## Connect with subdomain (e.g. play.yourdomain.com)
+## Connect with subdomain (e.g. play.emerald.game)
 
-1. **Open DNS settings**\
-   Open the management of your domain and click on **DNS Settings**.
-
-2. **Create A record**\
-   Create a new record with type **A**:
-
-   | Field | Value |
-   |-------|-------|
-   | Type | `A` |
-   | Name | `play` |
-   | Target | Your server IP address |
-
-3. **Create SRV record**\
-   Create a new record with type **SRV** so FiveM can find the correct port:
-
-   **Name:**
-
-   | Field | Value |
-   |-------|-------|
-   | Service Name | `_cfx` |
-   | Protocol | `UDP` |
-   | Name | `play` |
-
-   **Target:**
-
-   | Field | Value |
-   |-------|-------|
-   | Priority | `0` |
-   | Weight | `5` |
-   | Port | Your server port |
-   | Target | `play.yourdomain.com` |
-
-4. **Test connection**\
-   Wait a few minutes for the DNS changes to take effect, then connect in-game using `play.yourdomain.com`.
-
-## Connect without subdomain (e.g. yourdomain.com)
-
-1. **Open DNS settings**\
-   Open the management of your domain and click on **DNS Settings**.
+1. **Open DNS records**\
+   Open your domain's dashboard and click **DNS Records** in the left sidebar.
 
 2. **Create A record**\
-   Create a new record with type **A**:
+   Click **Create DNS record** and fill in the dialog as follows:
 
    | Field | Value |
    |-------|-------|
-   | Type | `A` |
-   | Name | `@` |
-   | Target | Your server IP address |
+   | **Record Type** | **A Record (IPv4)** |
+   | **Name** | `play` |
+   | **Value** | Your server IP address |
+
+   Click **Create**.
+
+   !["Create DNS record" dialog with record type "A Record (IPv4)" (1) and name "play" with the IP address of the FiveM server as value (2)](images/01-a-eintrag-erstellen.en.webp)
 
 3. **Create SRV record**\
-   Create a new record with type **SRV**:
-
-   **Name:**
+   Click **Create DNS record** again and create an SRV record so FiveM can find the correct port:
 
    | Field | Value |
    |-------|-------|
-   | Service Name | `_cfx` |
-   | Protocol | `UDP` |
-   | Name | leave empty |
+   | **Record Type** | **SRV Record** |
+   | **Service** | `_cfx` |
+   | **Protocol** | **UDP** |
+   | **Domain** | `play` |
+   | **Priority** | `0` |
+   | **Weight** | `5` |
+   | **Port** | Your server port |
+   | **Target** | `play.emerald.game` |
 
-   **Target:**
+   Click **Create**. We add the dot at the end of the target automatically.
 
-   | Field | Value |
-   |-------|-------|
-   | Priority | `0` |
-   | Weight | `5` |
-   | Port | Your server port |
-   | Target | `yourdomain.com` |
+   !["Create DNS record" dialog with an SRV record for the FiveM server: service "_cfx" (1), protocol UDP, domain "play", priority 0, weight 5, port 30121 (2) and the target play.emerald.game (3)](images/02-srv-eintrag-erstellen.en.webp)
 
 4. **Test connection**\
-   Wait a few minutes for the DNS changes to take effect, then connect in-game using `yourdomain.com`.
+   Wait a few minutes for the DNS changes to take effect, then connect in-game using `play.emerald.game`.
+
+## Connect without subdomain (e.g. emerald.game)
+
+1. **Open DNS records**\
+   Open your domain's dashboard and click **DNS Records** in the left sidebar.
+
+2. **Create A record**\
+   Click **Create DNS record** and fill in the dialog as follows:
+
+   | Field | Value |
+   |-------|-------|
+   | **Record Type** | **A Record (IPv4)** |
+   | **Name** | `@` |
+   | **Value** | Your server IP address |
+
+   Click **Create**.
+
+3. **Create SRV record**\
+   Click **Create DNS record** again and create an SRV record so FiveM can find the correct port:
+
+   | Field | Value |
+   |-------|-------|
+   | **Record Type** | **SRV Record** |
+   | **Service** | `_cfx` |
+   | **Protocol** | **UDP** |
+   | **Domain** | leave empty |
+   | **Priority** | `0` |
+   | **Weight** | `5` |
+   | **Port** | Your server port |
+   | **Target** | `emerald.game` |
+
+   Click **Create**. We add the dot at the end of the target automatically.
+
+4. **Test connection**\
+   Wait a few minutes for the DNS changes to take effect, then connect in-game using `emerald.game`.
 
 > [!NOTE]
-> DNS changes can take up to 24 hours to propagate worldwide. However, they are usually available within a few minutes.
+> DNS changes can take up to 48 hours to propagate worldwide. However, they are usually available within a few minutes.
 
 > [!TIP]
 > If your server uses the default port `30120`, the A record alone is sufficient. The SRV record is only needed if your server uses a different port.

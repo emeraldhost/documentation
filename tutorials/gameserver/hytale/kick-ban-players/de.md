@@ -6,7 +6,7 @@ description: "Spieler auf einem Hytale Server kicken und bannen"
 tags: []
 date: "2026-01-15"
 visibility: "public"
-updated: "2026-09-27"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["hytale"]
 author: "EmeraldHost Team"
@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Spieler kicken und bannen"
-sort: 18
+sort: 9
 related: ["gameserver/hytale/item-loss-on-death", "gameserver/hytale/join-server", "gameserver/hytale/pause-game-time", "gameserver/hytale/set-password"]
 ---
 
@@ -67,3 +67,6 @@ Auch hier kannst Du statt des Namens die UUID angeben.
 
 > [!NOTE]
 > Gebannte Spieler speichert der Server in der Datei `bans.json` im Hauptverzeichnis. Auch Admins (OPs) kannst Du direkt bannen, ohne ihnen vorher die Rechte zu entziehen.
+
+> [!TIP]
+> Ohne Befehle geht es auf der Detailseite des Spielers: Dort bannst Du Spieler mit einem Schalter und kickst sie über den Button **Kicken**. Wie das funktioniert, erfährst Du unter [Spieler verwalten](/tutorials/gameserver/hytale/manage-players).

@@ -6,7 +6,7 @@ description: "Join a Rust server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
-updated: "2026-05-01"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -36,7 +36,7 @@ related: ["gameserver/rust/create-backup", "gameserver/rust/install-umod", "game
    Enter the following command and press Enter:
 
    ```text
-   client.connect 123.45.67.89:28015
+   client.connect 169.254.169.254:28015
    ```
 
    Replace the IP address and port with those of your server.

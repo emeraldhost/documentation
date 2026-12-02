@@ -14,7 +14,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Epic Games ID Herausfinden"
-sort: 4
+sort: 15
 related: ["gameserver/establish-sftp-connection", "gameserver/create-database", "gameserver/create-backup", "gameserver/steamid64-find-out"]
 ---
 

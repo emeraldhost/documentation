@@ -6,6 +6,7 @@ description: "Einem Minecraft Java Edition Server beitreten"
 tags: []
 date: "2026-04-09"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -14,14 +15,16 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Server beitreten"
-sort: 13
+sort: 2
 related: ["gameserver/minecraft/install-mods", "gameserver/minecraft/install-plugins", "gameserver/minecraft/kick-ban-players", "gameserver/minecraft/upload-world"]
 ---
 
 ## Verbindungsdaten finden
 
 > [!NOTE]
-> Die IP-Adresse und den Port Deines Servers findest Du in der **Verwaltung** Deines Servers unter der Übersicht.
+> Die IP-Adresse und den Port Deines Servers findest Du in der **Verwaltung** Deines Servers direkt unter dem Servernamen und in der **Übersicht** in der Box **Server Informationen**.
+
+![Kopfzeile der Verwaltung des Minecraft-Servers „Pixelschmiede Survival“, die Adresse 169.254.169.254:25565 ist markiert](images/01-server-adresse.webp)
 
 ## Über Direct Connect
 
@@ -41,7 +44,7 @@ related: ["gameserver/minecraft/install-mods", "gameserver/minecraft/install-plu
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:25565
+   > 169.254.169.254:25565
    > ```
 
 5. **Fertig**\

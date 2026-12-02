@@ -6,6 +6,7 @@ description: "Einem Soldat Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["soldat"]
 author: "EmeraldHost Team"
@@ -39,7 +40,7 @@ Die Direktverbindung ist der zuverlässigste Weg auf Deinen Server, weil sie una
    Trage in die Felder für **IP**, **Port** und **Password** die Daten Deines Servers ein:
 
    ```text
-   IP:       123.45.67.89
+   IP:       169.254.169.254
    Port:     <Game Port aus der Verwaltung>
    Password: <Spielpasswort, falls gesetzt>
    ```

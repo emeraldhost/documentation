@@ -6,6 +6,7 @@ description: "Why your domain has to be verified under NIS2 and how to complete 
 tags: []
 date: "2026-07-28"
 visibility: "public"
+updated: "2026-12-01"
 cta: "domain"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -13,8 +14,8 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "NIS2 – Domain Owner Verification"
-sort: 2
-related: ["domains/about-dns-records"]
+sort: 10
+related: ["domains/about-dns-records", "domains/manage-domain-contacts"]
 ---
 
 Since the EU directive **NIS2** came into force, the contact details of domain owners have to be verified. You will receive a one-time email with a confirmation link that you need to click. If you do not confirm in time, your domain will be temporarily **deactivated** – but it will **not be deleted** and is reactivated automatically once you confirm.
@@ -49,17 +50,40 @@ You only have to confirm the stored email address **once** – not with every re
 > [!TIP]
 > Check in advance whether the email address stored for your domain is still up to date and reachable for you. The verification email is only sent to this address.
 
+## Note in your dashboard
+
+If a confirmation is pending for a domain, you also see it in your dashboard:
+
+- In the domain list, the status shows **Confirmation required**, or **Switched off** once the deadline has passed.
+- In the domain's dashboard, the note **Domain owner confirmation required** appears at the top with the deadline and the days left. After the deadline it reads **This domain is switched off**.
+
+The note also names the sender and subject of the verification email, when it was last sent to the domain contact and whether a delivery failed. In that case, check the email address stored as the domain contact. To learn how to change domain contacts, see [Manage domain contacts](/tutorials/domains/manage-domain-contacts).
+
+### Resend the verification email
+
+If you can no longer find the email, request it again right in the note:
+
+1. **Open the dashboard**\
+   In the dashboard, open the **Domain** tab and click the affected domain.
+
+2. **Request the email**\
+   Click **Resend confirmation email** in the note. The registrar then sends the email again to the address of the owner contact.
+
+   !["Domain owner confirmation required" notice in the domain management with the deadline, the sender and subject of the e-mail and the "Resend confirmation e-mail" button highlighted](images/01-hinweis-bestaetigung-erforderlich.webp)
+
+This also works if the domain has already been switched off or has expired. Your team role needs the **Open Domain** permission for it. One email covers all domains that have the same contact stored. After sending, you can only request another email for this contact after 15 minutes, and the button is hidden until then.
+
 ## How to complete the verification
 
 1. **Open your mailbox**\
-   Open the mailbox of the email address stored as the owner contact for your domain (e.g. `your-email@example.com`).
+   Open the mailbox of the email address stored as the owner contact for your domain (e.g. `your-email@emerald.game`).
 
 2. **Find the email**\
    Look for the verification email from `do-not-reply@domain-robot.org`. The subject line can vary and may appear in English or German – for example:
 
    ```text
-   your-domain.com - Owner Verification
-   deine-domain.de - Inhaber-Verifizierung
+   emerald.game - Owner Verification
+   emerald.game - Inhaber-Verifizierung
    Action required – Domain owner verification
    Handlungsbedarf – Verifizierung des Domaininhabers
    ```
@@ -86,7 +110,7 @@ Because such emails are often mistaken for phishing, here are the key characteri
 
 - **The sender is `do-not-reply@domain-robot.org`.**
 - **The link points to `domain-robot.org`.** This is the system of our registrar InterNetX. Hover over the link (without clicking) to see the target in your email program.
-- **Your specific domain is named** (e.g. `your-domain.com`) – depending on the subject line variant, only inside the email itself.
+- **Your specific domain is named** (e.g. `emerald.game`) – depending on the subject line variant, only inside the email itself.
 - **Payment details are never requested** – no credit card, bank details or PayPal access.
 - **You are never asked for a password** – neither your EmeraldHost password nor any other credentials.
 - **There is no file attachment** for you to open.
@@ -109,7 +133,7 @@ If the verification is not completed in time, the domain is **deactivated**. Thi
 Here is how to get your domain back online:
 
 1. **Complete the verification**\
-   Confirm your contact details using the link in the verification email. If you can no longer find the email, request a new link from our [support](https://emeraldhost.de/en/support).
+   Confirm your contact details using the link in the verification email. If you can no longer find the email, click **Resend confirmation email** in the domain's dashboard, as described in the section [Resend the verification email](#resend-the-verification-email).
 
 2. **Wait for automatic reactivation**\
    After a successful confirmation, the domain is reactivated automatically. You do not need to do anything else.
@@ -125,11 +149,11 @@ Contact our [support](https://emeraldhost.de/en/support) if:
 - your stored **data is incomplete** or no longer up to date,
 - you have **not received a verification email**,
 - the **confirmation link has expired** or does not work,
-- you need a **new verification link**,
+- **Resend confirmation email** does not get you a **new verification link**,
 - you are **unsure** whether an email is genuine,
 - your domain has been **deactivated** and you need help reactivating it.
 
 So that we can help you quickly, please provide:
 
-- the affected **domain** (e.g. `your-domain.com`)
-- the stored **email address** (e.g. `your-email@example.com`)
+- the affected **domain** (e.g. `emerald.game`)
+- the stored **email address** (e.g. `your-email@emerald.game`)

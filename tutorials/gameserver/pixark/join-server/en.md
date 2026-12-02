@@ -6,6 +6,7 @@ description: "Join a PixARK server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["pixark"]
 author: "EmeraldHost Team"
@@ -40,7 +41,7 @@ The most reliable way onto your own PixARK server is to add it to your Steam fav
    Enter the IP address and the **Query Port** of your server, separated by a colon:
 
    ```text
-   123.45.67.89:QUERYPORT
+   169.254.169.254:QUERYPORT
    ```
 
    > [!WARNING]

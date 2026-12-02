@@ -6,6 +6,7 @@ description: "Join a Sons Of The Forest server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["sons-of-the-forest"]
 author: "EmeraldHost Team"
@@ -43,7 +44,7 @@ You can join your server directly via its IP address or search for it in the ing
    > **Example**
    >
    > ```text
-   > 123.45.67.89:8766
+   > 169.254.169.254:8766
    > ```
 
 5. **Join the server**\
@@ -84,7 +85,7 @@ You can join your server directly via its IP address or search for it in the ing
    > **Example**
    >
    > ```text
-   > 123.45.67.89:27016
+   > 169.254.169.254:27016
    > ```
 
 5. **Join the server**\

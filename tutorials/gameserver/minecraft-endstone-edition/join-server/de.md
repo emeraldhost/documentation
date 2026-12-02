@@ -6,7 +6,7 @@ description: "Einem Minecraft Endstone Edition Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-20"
+updated: "2026-12-01"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -47,7 +47,7 @@ Endstone startet im Hintergrund den offiziellen Bedrock Dedicated Server. Du ver
 
    ```text
    Server Name:    Mein Endstone Server
-   Server Address: 123.45.67.89
+   Server Address: 169.254.169.254
    Port:           Game Port aus der Verwaltung
    ```
 

@@ -6,6 +6,7 @@ description: "Change the server description and server links on a The Bus server
 tags: []
 date: "2026-10-05"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["the-bus"]
 author: "EmeraldHost Team"
@@ -43,7 +44,7 @@ On your The Bus server you can set a **server description** and **server links**
    "serverDescription": {
        "description": "Relaxed route driving in Berlin – every evening from 7 pm",
        "externalLinks": [
-           { "type": "Website", "link": "https://example.com" },
+           { "type": "Website", "link": "https://emerald.game" },
            { "type": "Discord", "link": "https://discord.gg/example" },
            { "type": "YouTube", "link": "https://youtube.com/@example" }
        ]

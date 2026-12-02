@@ -6,7 +6,7 @@ description: "UFW-Firewall auf einem Linux Rootserver / vServer installieren und
 tags: []
 date: "2025-05-12"
 visibility: "public"
-updated: "2026-03-16"
+updated: "2026-12-01"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -14,8 +14,8 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "UFW installieren"
-sort: 4
-related: ["rootserver/basic-configuration/change-root-password", "rootserver/basic-configuration/install-fail2ban", "rootserver/basic-configuration/secure-ssh-access"]
+sort: 3
+related: ["rootserver/basic-configuration/change-root-password", "rootserver/basic-configuration/install-fail2ban", "rootserver/basic-configuration/secure-ssh-access", "rootserver/dashboard/set-up-firewall"]
 ---
 
 **UFW** (Uncomplicated Firewall) ist ein einfaches Frontend für **iptables**, das die Verwaltung der Server-Firewall deutlich vereinfacht.
@@ -117,3 +117,5 @@ sudo ufw disable
 
 > [!TIP]
 > Für zusätzlichen Schutz vor Brute-Force-Angriffen richte auch [Fail2Ban](/tutorials/rootserver/basic-configuration/install-fail2ban) ein.
+
+Zusätzlich zu UFW kannst Du Regeln auch direkt in der Verwaltung Deines Servers festlegen. Wie das geht und wie beide Firewalls zusammenspielen, erklärt [Firewall einrichten](/tutorials/rootserver/dashboard/set-up-firewall).

@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Backup erstellen"
-sort: 2
+sort: 11
 related: ["gameserver/fivem/add-admin", "gameserver/fivem/add-resources", "gameserver/fivem/enable-txadmin", "gameserver/fivem/import-database"]
 ---
 

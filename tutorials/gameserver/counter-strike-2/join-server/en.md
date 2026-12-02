@@ -6,7 +6,7 @@ description: "Join a Counter-Strike 2 server"
 tags: []
 date: "2026-04-03"
 visibility: "public"
-updated: "2026-04-09"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["counter-strike-2"]
 author: "EmeraldHost Team"
@@ -42,7 +42,7 @@ related: ["gameserver/counter-strike-2/change-map", "gameserver/counter-strike-2
    > **Example**
    >
    > ```text
-   > 123.45.67.89:27015
+   > 169.254.169.254:27015
    > ```
 
 5. **Connect**\
@@ -84,5 +84,5 @@ related: ["gameserver/counter-strike-2/change-map", "gameserver/counter-strike-2
    > **Example**
    >
    > ```text
-   > connect 123.45.67.89:27015
+   > connect 169.254.169.254:27015
    > ```

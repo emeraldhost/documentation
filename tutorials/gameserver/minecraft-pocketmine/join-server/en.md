@@ -6,7 +6,7 @@ description: "Join a Minecraft PocketMine Edition server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-20"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["minecraft-pocketmine"]
 author: "EmeraldHost Team"
@@ -48,7 +48,7 @@ PocketMine-MP is a server software for Minecraft Bedrock Edition. That means you
 
    ```text
    Server Name:    My PocketMine Server
-   Server Address: 123.45.67.89
+   Server Address: 169.254.169.254
    Port:           Game Port from the dashboard
    ```
 

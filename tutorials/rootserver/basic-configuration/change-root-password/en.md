@@ -6,6 +6,7 @@ description: "Change the root password on a Linux root server / vServer"
 tags: []
 date: "2026-04-17"
 visibility: "public"
+updated: "2026-12-01"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -14,10 +15,13 @@ author_description: "The EmeraldHost team shares its knowledge so you get the mo
 available_languages: ["de", "en"]
 short_title: "Change Root Password"
 sort: 1
-related: ["rootserver/basic-configuration/install-fail2ban", "rootserver/basic-configuration/secure-ssh-access", "rootserver/basic-configuration/install-ufw"]
+related: ["rootserver/basic-configuration/install-fail2ban", "rootserver/basic-configuration/secure-ssh-access", "rootserver/basic-configuration/install-ufw", "rootserver/dashboard/show-or-reset-root-password"]
 ---
 
 Using the `passwd` command you can change the password of your current user – or, as root, the password of any other user – directly on the server.
+
+> [!NOTE]
+> The dashboard does not know a password you changed with `passwd`: it keeps showing the old password under **Root Password**. To create a new password directly in the dashboard, use **Rotate Password**, see [Show or reset the root password](/tutorials/rootserver/dashboard/show-or-reset-root-password).
 
 ## Log in as root
 

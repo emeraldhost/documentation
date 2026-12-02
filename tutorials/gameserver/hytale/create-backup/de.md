@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Backup erstellen"
-sort: 2
+sort: 25
 related: ["gameserver/hytale/change-time", "gameserver/hytale/change-weather", "gameserver/hytale/create-new-world", "gameserver/hytale/disable-npcs"]
 ---
 

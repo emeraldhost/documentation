@@ -6,7 +6,7 @@ description: "Einem Palworld Server beitreten"
 tags: []
 date: "2024-01-21"
 visibility: "public"
-updated: "2026-04-09"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["palworld"]
 author: "EmeraldHost Team"
@@ -39,7 +39,7 @@ related: ["gameserver/palworld/enable-raids", "gameserver/palworld/add-mods", "g
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:8211
+   > 169.254.169.254:8211
    > ```
 
 4. **Verbinden**\

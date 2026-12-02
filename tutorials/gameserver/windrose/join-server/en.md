@@ -6,7 +6,7 @@ description: "Join a Windrose server"
 tags: []
 date: "2026-04-14"
 visibility: "public"
-updated: "2026-05-01"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["windrose"]
 author: "EmeraldHost Team"
@@ -69,5 +69,5 @@ To join your server, you need the [invite code](/tutorials/gameserver/windrose/s
    > **Example**
    >
    > ```text
-   > 123.45.67.89:7777
+   > 169.254.169.254:7777
    > ```

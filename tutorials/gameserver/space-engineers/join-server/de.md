@@ -6,6 +6,7 @@ description: "Einem Space Engineers Server beitreten"
 tags: []
 date: "2026-07-08"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -35,7 +36,7 @@ related: ["gameserver/space-engineers/enable-ingame-scripts", "gameserver/space-
    Gib die IP-Adresse und den Port Deines Servers ein:
 
    ```text
-   123.45.67.89:27016
+   169.254.169.254:27016
    ```
 
 4. **Verbinden**\

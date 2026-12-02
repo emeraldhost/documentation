@@ -6,6 +6,7 @@ description: "Einem Left 4 Dead Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["left-4-dead"]
 author: "EmeraldHost Team"
@@ -90,7 +91,7 @@ Die Konsole ist in Left 4 Dead standardmäßig deaktiviert.
    > **Beispiel**
    >
    > ```text
-   > connect 123.45.67.89:27015
+   > connect 169.254.169.254:27015
    > ```
    >
    > Setze hier die IP-Adresse und den Game Port aus Deiner Verwaltung ein.
@@ -142,7 +143,7 @@ Mit einem Suchschlüssel wird die Serversuche aus der Lobby auf Server mit demse
 Alternativ gibt der Lobby-Leiter den Server direkt vor. Der Befehl wird in der **Spielkonsole** eingegeben, nicht auf dem Server:
 
 ```text
-mm_dedicated_force_servers 123.45.67.89:27015
+mm_dedicated_force_servers 169.254.169.254:27015
 ```
 
 > [!NOTE]

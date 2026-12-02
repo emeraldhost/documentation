@@ -6,6 +6,7 @@ description: "Find and fix common problems on a SCP: Secret Laboratory server"
 tags: []
 date: "2026-10-02"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -76,7 +77,7 @@ Almost every problem leaves traces in the server output. The console in the dash
    Enter a valid email address for `contact_email` and make sure that `online_mode` is set to `true` (default):
 
    ```text
-   contact_email: admin@example.com
+   contact_email: admin@emerald.game
    online_mode: true
    ```
 
@@ -87,7 +88,7 @@ Almost every problem leaves traces in the server output. The console in the dash
    If your server is not verified yet, follow the [Get server verified](/tutorials/gameserver/scp-secret-laboratory/get-server-verified) guide. `contact_email` has to be set for this – otherwise the server rejects the `!verify` command.
 
 > [!TIP]
-> Regardless of the server list, your players can always join via Direct Connect – using the IP address and the game port from the **Overview**, e.g. `203.0.113.10:7777`. How this works is shown in [Join server](/tutorials/gameserver/scp-secret-laboratory/join-server).
+> Regardless of the server list, your players can always join via Direct Connect – using the IP address and the game port from the **Overview**, e.g. `169.254.169.254:7777`. How this works is shown in [Join server](/tutorials/gameserver/scp-secret-laboratory/join-server).
 
 ## Version mismatch after a game update
 

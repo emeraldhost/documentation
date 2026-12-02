@@ -6,6 +6,7 @@ description: "Spieler auf einem Left 4 Dead Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["left-4-dead"]
 author: "EmeraldHost Team"
@@ -164,7 +165,7 @@ removeid STEAM_0:1:12345678
 ```
 
 ```text
-removeip 123.45.67.89
+removeip 169.254.169.254
 ```
 
 Führe anschließend erneut `writeid` beziehungsweise `writeip` aus, damit die Änderung dauerhaft gespeichert wird.
@@ -176,5 +177,5 @@ sm_unban STEAM_0:1:12345678
 ```
 
 ```text
-sm_unban 123.45.67.89
+sm_unban 169.254.169.254
 ```

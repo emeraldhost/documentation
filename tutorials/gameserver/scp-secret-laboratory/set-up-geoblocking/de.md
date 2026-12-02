@@ -6,6 +6,7 @@ description: "Geoblocking auf einem SCP: Secret Laboratory Server einrichten"
 tags: []
 date: "2026-10-02"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -135,7 +136,7 @@ Damit können Mitglieder des offiziellen Ban-Teams von Northwood Dein Geoblockin
 Versucht ein Spieler, aus einem gesperrten Land beizutreten, wird er abgewiesen und der Server vermerkt den Versuch in der Konsole der Verwaltung und im Server-Log, z.B.:
 
 ```text
-Player 76561198000000001@steam (203.0.113.10) tried joined from blocked country US.
+Player 76561198000000001@steam (169.254.169.254) tried joined from blocked country US.
 ```
 
 So kannst Du prüfen, ob Dein Geoblocking wie gewünscht greift. Wie Du das Log ausliest, erfährst Du in der Anleitung [Server-Log auslesen](/tutorials/gameserver/scp-secret-laboratory/read-server-log).

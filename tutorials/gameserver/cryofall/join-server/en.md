@@ -6,6 +6,7 @@ description: "Join a CryoFall server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["cryofall"]
 author: "EmeraldHost Team"
@@ -45,7 +46,7 @@ This is the most reliable way – it works even when your server is not listed p
    Enter the IP address and the Game Port of your server, separated by a colon:
 
    ```text
-   123.45.67.89:6000
+   169.254.169.254:6000
    ```
 
    > [!TIP]

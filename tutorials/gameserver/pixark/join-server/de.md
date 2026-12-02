@@ -6,6 +6,7 @@ description: "Einem PixARK Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["pixark"]
 author: "EmeraldHost Team"
@@ -40,7 +41,7 @@ Deinen eigenen PixARK Server erreichst Du am zuverlässigsten, indem Du ihn zuer
    Trage die IP-Adresse und den **Query Port** Deines Servers ein, getrennt durch einen Doppelpunkt:
 
    ```text
-   123.45.67.89:QUERYPORT
+   169.254.169.254:QUERYPORT
    ```
 
    > [!WARNING]

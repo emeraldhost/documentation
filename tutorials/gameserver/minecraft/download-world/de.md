@@ -6,7 +6,7 @@ description: "Welt von einem Minecraft Java Edition Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -15,28 +15,39 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Welt herunterladen"
-sort: 22
+sort: 9
 related: ["gameserver/minecraft/disable-nether", "gameserver/minecraft/disable-locator-bar", "gameserver/minecraft/enable-whitelist", "gameserver/minecraft/fix-server-crashes"]
 ---
 
 Du kannst die Welt Deines Servers jederzeit auf Deinen PC herunterladen, zum Beispiel als zusätzliche Sicherung, zum Archivieren oder um sie auf einen anderen Server zu übertragen.
 
-> [!WARNING]
-> Stoppe Deinen Server, bevor Du die Welt herunterlädst. Während der Server läuft, speichert er regelmäßig, Du könntest sonst einen unvollständigen oder beschädigten Spielstand herunterladen.
-
 ## Welt über die Seite Welten herunterladen
 
-1. **Server stoppen**\
-   Stoppe Deinen Minecraft Java Edition Server über die Verwaltung.
+1. **Welten öffnen**\
+   Öffne die Verwaltung Deines Servers und wähle in der linken Seitenleiste **Welten**. Dort siehst Du alle Welten auf Deinem Server.
 
-2. **Welten öffnen**\
-   Wähle in der Seitenleiste **Welten**. Dort siehst Du alle Welten auf Deinem Server.
+2. **Herunterladen wählen**\
+   Öffne das Menü (**…**) in der Zeile der Welt und wähle **Herunterladen**. Es öffnet sich der Download-Dialog der Welt, für die Welt `world` z.B. mit dem Titel **world herunterladen**.
 
-3. **Welt herunterladen**\
-   Öffne das Menü (…) in der Zeile der Welt und wähle **Herunterladen**. Der Download startet in Deinem Browser.
+   ![Seite „Welten“ mit dem geöffneten Menü der Welt world, der Eintrag „Herunterladen“ ist markiert](images/01-welten-menue.webp)
+
+3. **Archiv erstellen**\
+   Klicke auf **Archiv erstellen**. Wir packen die Welt in ein Archiv im Format `.tar.gz`. Solange das Archiv gepackt wird, zeigt der Dialog **Archiv wird erstellt**.
+
+   ![Dialog „world herunterladen“ mit dem Hinweis auf save-all, der Button „Archiv erstellen“ ist markiert](images/02-world-herunterladen.webp)
+
+4. **Archiv herunterladen**\
+   Ist das Archiv fertig, zeigt der Dialog den Dateinamen unter **Archiv**, die **Größe** und unter **Link**, wie lange das Archiv noch verfügbar ist („Gilt noch …“). Klicke auf **Herunterladen**, der Download startet in Deinem Browser.
+
+> [!NOTE]
+> **Server muss nicht gestoppt sein**\
+> Läuft Dein Server, steckt im Archiv der Stand der letzten Speicherung. Für einen ganz frischen Stand gibst Du vorher `save-all` in der [Konsole](/tutorials/gameserver/use-console) ein, darauf weist Dich auch der Dialog hin.
 
 > [!NOTE]
 > Nether und Ende gehören zu ihrer Welt und werden mit ihr heruntergeladen.
+
+> [!IMPORTANT]
+> Das Archiv steht 30 Minuten lang bereit. Danach ist es nicht mehr verfügbar und Du erstellst bei Bedarf ein neues.
 
 ## Alternative: Welt per SFTP herunterladen
 
@@ -47,7 +58,7 @@ Du kannst die Welt Deines Servers jederzeit auf Deinen PC herunterladen, zum Bei
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
 
 3. **Verzeichnis öffnen**\
-   Wechsle in den Hauptordner Deines Servers – dort liegt auch der Welt-Ordner.
+   Wechsle in den Hauptordner Deines Servers, dort liegt auch der Welt-Ordner.
 
 4. **Welt-Ordner herunterladen**\
    Lade den Welt-Ordner vollständig auf Deinen PC herunter, standardmäßig heißt er `world`. Betreibst Du mehrere Welten parallel, lade jeden der Welt-Ordner einzeln herunter.

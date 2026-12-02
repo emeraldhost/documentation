@@ -6,7 +6,7 @@ description: "Einem Windrose Server beitreten"
 tags: []
 date: "2026-04-14"
 visibility: "public"
-updated: "2026-05-01"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["windrose"]
 author: "EmeraldHost Team"
@@ -69,5 +69,5 @@ Um Deinem Server beizutreten, benötigst Du den [Invite Code](/tutorials/gameser
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:7777
+   > 169.254.169.254:7777
    > ```

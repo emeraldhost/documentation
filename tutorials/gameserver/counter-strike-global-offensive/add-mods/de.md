@@ -6,6 +6,7 @@ description: "Mods und Plugins auf einem Counter-Strike Global Offensive Server 
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["counter-strike-global-offensive"]
 author: "EmeraldHost Team"
@@ -135,7 +136,7 @@ Plugins laufen auf einem Counter-Strike Global Offensive Server über **Metamod:
    ```
 
    ```text
-   sv_downloadurl "https://deine-domain.de/fastdl/"
+   sv_downloadurl "https://emerald.game/fastdl/"
    ```
 
 4. **Server starten**\

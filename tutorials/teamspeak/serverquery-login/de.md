@@ -6,7 +6,7 @@ description: "ServerQuery-Zugang auf Deinem TeamSpeak-Server anlegen und mit YaT
 tags: []
 date: "2023-10-15"
 visibility: "public"
-updated: "2026-09-05"
+updated: "2026-12-01"
 cta: "teamspeak"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -14,8 +14,8 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "ServerQuery Login"
-sort: 2
-related: ["teamspeak/teamspeak-6-server-availability"]
+sort: 3
+related: ["teamspeak/teamspeak-6-server-availability", "teamspeak/overview-and-settings"]
 ---
 
 Um Deinen Server via Query zu verwalten, empfehlen wir das Programm [YaTQA](https://yat.qa/herunterladen/).\
@@ -42,7 +42,9 @@ Zusätzlich benötigst Du Server-Adminrechte auf dem TeamSpeak, um einen Query-Z
    Gehe in unser Dashboard und wähle den TeamSpeak aus, auf dem Du den ServerQuery Login erstellt hast.
 
 6. **Adresse und Ports notieren**\
-   Notiere Dir die IP-Adresse (z.B. 203.0.113.10), den Port hinter Deiner IP-Adresse (z.B. 9001) sowie den darunter stehenden Query-Port (z.B. 9152).
+   Notiere Dir die IP-Adresse (z.B. 169.254.169.254), den Port hinter Deiner IP-Adresse (z.B. 9987) sowie den darunter stehenden Query-Port (z.B. 10011).
+
+   ![Box „Server Informationen“ mit markierter IP-Adresse samt Port und dem darunter stehenden Query Port (1)](images/06-adresse-und-ports.webp)
 
 7. **YaTQA installieren**\
    Installiere [YaTQA](https://yat.qa/herunterladen/) und öffne das Programm.
@@ -62,3 +64,5 @@ Zusätzlich benötigst Du Server-Adminrechte auf dem TeamSpeak, um einen Query-Z
 
 10. **Server auswählen**\
     Um den Server zu verwalten, gehe auf den Reiter „Server“ und dort auf die Option „Server mithilfe des Ports suchen...“. Gib dort den notierten Port ein, der hinter Deiner IP-Adresse stand.
+
+Den **Query Port** Deines Servers findest Du auch in der Übersicht Deines TeamSpeak-Servers, siehe [Übersicht und Einstellungen](/tutorials/teamspeak/overview-and-settings).

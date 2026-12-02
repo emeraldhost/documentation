@@ -14,8 +14,9 @@ few minutes later. No build step, no website account, no special tooling.
 ## What you find here
 
 - **Step-by-step guides** for game servers, root servers, TeamSpeak and domains.
-- **General guides** that apply to every product, for example how to secure your
-  new customer discount.
+- **Account and billing guides** that apply to every product: your account,
+  teams, ordering and billing, for example how to secure your new customer
+  discount.
 - **Screenshots** that belong to a guide, stored next to it.
 - **Category files** that give every section its name and description.
 
@@ -49,7 +50,7 @@ Three rules follow from that layout:
 2. **The path is the category.** There is no category field in the file. Every
    path segment needs a matching file under `categories/`. The middle segments
    are optional: the segment directly below `gameserver/` is the game, under
-   `rootserver/` and `domains/` it groups a topic, for example `linux` or
+   `rootserver/`, `domains/` and `general/` it groups a topic, for example `linux`, `account` or
    `dns-records`. A further optional subcategory may sit between the game and the
    guide, for example `gameserver/minecraft/plugins/<guide>`.
 3. **Both languages live side by side.** `de.md` and `en.md` share the same

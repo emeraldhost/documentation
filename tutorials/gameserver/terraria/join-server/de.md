@@ -6,6 +6,7 @@ description: "Einem Terraria Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["terraria"]
 author: "EmeraldHost Team"
@@ -46,7 +47,7 @@ Terraria hat keinen Ingame-Serverbrowser für dedizierte Server. Du verbindest D
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89
+   > 169.254.169.254
    > ```
 
 6. **Port eingeben**\

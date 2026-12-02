@@ -6,6 +6,7 @@ description: "Mit einem Linux Server per SSH verbinden"
 tags: []
 date: "2026-06-14"
 visibility: "public"
+updated: "2026-12-01"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -79,3 +80,4 @@ Alternativ kannst Du unter Windows den grafischen SSH-Client **PuTTY** verwenden
 ## Nächste Schritte
 
 - [SSH-Zugang absichern](/tutorials/rootserver/basic-configuration/secure-ssh-access) – richte SSH-Keys ein und deaktiviere die Passwort-Anmeldung für mehr Sicherheit.
+- [Root-Passwort anzeigen oder neu setzen](/tutorials/rootserver/dashboard/show-or-reset-root-password): finde das Root-Passwort in der Verwaltung oder erzeuge dort ein neues.

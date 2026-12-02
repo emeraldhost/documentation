@@ -6,6 +6,7 @@ description: "Join a Terraria tModLoader server"
 tags: []
 date: "2026-04-09"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["terraria-tmodloader"]
 author: "EmeraldHost Team"
@@ -41,7 +42,7 @@ related: ["gameserver/terraria-tmodloader/add-world", "gameserver/terraria-tmodl
    > **Example**
    >
    > ```text
-   > IP: 123.45.67.89
+   > IP: 169.254.169.254
    > Port: 7777
    > ```
 

@@ -6,6 +6,7 @@ description: "Admin auf einem Soldat Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["soldat"]
 author: "EmeraldHost Team"
@@ -133,7 +134,7 @@ Dauerhafte Admins werden in der Datei `remote.txt` im Hauptverzeichnis Deines Se
 
    ```text
    127.0.0.1 [!] Host
-   198.51.100.5 [!] Zweiter Eintrag
+   169.254.169.254 [!] Zweiter Eintrag
    ```
 
 4. **Server starten**\

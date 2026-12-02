@@ -6,7 +6,7 @@ description: "Erfahre, wie Du mit MTR oder WinMTR einen Netzwerk-Trace erstellst
 tags: []
 date: "2026-02-19"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-01"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -59,7 +59,7 @@ Unser Support benötigt diese Daten, um Netzwerkprobleme gezielt analysieren und
 | hop1.your-isp.example      - 0  |  200 |  200 |   10 |   13 |   35 |   12 |
 | hop2.transit.example       - 0  |  200 |  200 |   12 |   15 |   38 |   14 |
 | hop3.transit.example       - 0  |  200 |  200 |   16 |   20 |   42 |   18 |
-| 203.0.113.10               - 0  |  200 |  200 |   18 |   22 |   45 |   20 |
+| 169.254.169.254            - 0  |  200 |  200 |   18 |   22 |   45 |   20 |
 | emeraldhost.de             - 0  |  200 |  200 |   19 |   23 |   48 |   21 |
 |_________________________________|______|______|______|______|______|______|
 ```
@@ -102,7 +102,7 @@ HOST:                          Loss%   Snt   Last   Avg  Best  Wrst StDev
   3.|-- hop1.your-isp.example   0.0%   200   10.3  13.1   9.5  35.7   3.4
   4.|-- hop2.transit.example    0.0%   200   12.5  15.3  11.2  38.1   3.6
   5.|-- hop3.transit.example    0.0%   200   16.2  20.1  14.8  42.5   4.1
-  6.|-- 203.0.113.10            0.0%   200   18.4  22.0  16.5  45.3   3.8
+  6.|-- 169.254.169.254         0.0%   200   18.4  22.0  16.5  45.3   3.8
   7.|-- emeraldhost.de          0.0%   200   19.1  23.2  17.0  48.6   4.0
 ```
 

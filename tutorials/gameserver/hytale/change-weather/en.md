@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Change Weather"
-sort: 8
+sort: 18
 related: ["gameserver/hytale/change-server-name", "gameserver/hytale/change-time", "gameserver/hytale/create-backup", "gameserver/hytale/create-new-world"]
 ---
 

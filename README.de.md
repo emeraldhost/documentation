@@ -17,8 +17,9 @@ kein Website-Zugang, keine Spezialwerkzeuge.
 
 - **Schritt-für-Schritt-Anleitungen** zu Gameservern, Rootservern, TeamSpeak
   und Domains.
-- **Allgemeine Anleitungen**, die für jedes Produkt gelten, zum Beispiel wie Du
-  Dir den Neukunden-Rabatt sicherst.
+- **Anleitungen zu Konto und Abrechnung**, die für jedes Produkt gelten: Dein
+  Konto, Teams, Bestellung und Abrechnung, zum Beispiel wie Du Dir den
+  Neukunden-Rabatt sicherst.
 - **Screenshots**, die zu einer Anleitung gehören und direkt daneben liegen.
 - **Kategorie-Dateien**, die jedem Bereich Namen und Beschreibung geben.
 
@@ -53,8 +54,8 @@ Daraus folgen drei Regeln:
 2. **Der Pfad ist die Kategorie.** Ein Kategorie-Feld gibt es in der Datei nicht.
    Für jedes Pfad-Segment muss eine passende Datei unter `categories/` liegen.
    Die mittleren Segmente sind optional: das Segment direkt unter `gameserver/`
-   ist das Spiel, unter `rootserver/` und `domains/` bündelt es ein Thema, zum
-   Beispiel `linux` oder `dns-records`. Zwischen dem Spiel und der Anleitung darf
+   ist das Spiel, unter `rootserver/`, `domains/` und `general/` bündelt es ein Thema, zum
+   Beispiel `linux`, `account` oder `dns-records`. Zwischen dem Spiel und der Anleitung darf
    eine weitere optionale Unterkategorie liegen, zum Beispiel
    `gameserver/minecraft/plugins/<anleitung>`.
 3. **Beide Sprachen liegen nebeneinander.** `de.md` und `en.md` teilen sich den

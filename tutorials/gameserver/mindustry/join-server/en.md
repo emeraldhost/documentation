@@ -6,6 +6,7 @@ description: "Join a Mindustry server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["mindustry"]
 author: "EmeraldHost Team"
@@ -46,7 +47,7 @@ Mindustry offers a real direct connection in its join menu: you enter the **IP a
    > **Example**
    >
    > ```text
-   > 123.45.67.89:<Game Port>
+   > 169.254.169.254:<Game Port>
    > ```
    >
    > Replace the IP address and the Game Port with the values from your **dashboard**.

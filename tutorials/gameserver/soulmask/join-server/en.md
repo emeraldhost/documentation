@@ -6,7 +6,7 @@ description: "Join a Soulmask server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
-updated: "2026-07-30"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -42,7 +42,7 @@ related: ["gameserver/soulmask/download-savegame", "gameserver/soulmask/find-inv
    > **Example**
    >
    > ```text
-   > 123.45.67.89:27015
+   > 169.254.169.254:27015
    > ```
 
 5. **Start Soulmask**\

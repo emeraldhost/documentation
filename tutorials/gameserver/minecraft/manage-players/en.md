@@ -6,7 +6,7 @@ description: "Manage the allowlist, operators, bans, game mode, inventory and st
 tags: []
 date: "2026-10-20"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -15,27 +15,31 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Manage Players"
-sort: 39
+sort: 16
 related: ["gameserver/minecraft/grant-op-rights", "gameserver/minecraft/enable-whitelist", "gameserver/minecraft/kick-ban-players", "gameserver/minecraft/change-gamemode"]
 ---
 
-On the **Players** page of your Minecraft server's dashboard you see who is playing right now, who has been on your server before and who has which permissions. You manage the allowlist, operators and bans in one place – no commands needed.
+On the **Players** page of your Minecraft server's dashboard you see who is playing right now, who has been on your server before and who has which permissions. You manage the allowlist, operators and bans in one place, no commands needed.
 
 > [!NOTE]
-> Changes take effect immediately: every change is sent as a command to your server's **Console**. There you will then see e.g. "Made <name> a server operator".
+> While your server is running, changes take effect right away (except the operator level, see below): every change is sent as a command to your server's **Console**. There you will then see e.g. `Made <name> a server operator`.
+>
+> While your server is off, the page shows the notice "Your server is off". The dashboard then writes changes straight into your server's files, and they apply from the next start. Messages, kicking, the game mode and the actions on the detail page (Heal, Feed, Starve, Kill, Teleport to the spawn point) only work while your server is running. Except for the message to everyone, all of these also only work while the player is online.
 
-## Open the Players Page
+## Open the players page
 
 Open your server's dashboard and click **Players** in the left sidebar.
 
 At the top of the page you find four cards:
 
-- **Online now** – how many players are playing right now, e.g. "1 of 20 slots"
-- **Allowlist** – how many players are on the list, with the **Allowlist on** switch
-- **Operators** – how many players are operators and how many of them are online right now
-- **Banned** – how many players are banned
+- **Online now**: how many players are playing right now, e.g. "1 of 20 slots"
+- **Allowlist**: how many players are on the list, with the **Allowlist on** switch
+- **Operators**: how many players are operators and how many of them are online right now
+- **Banned**: how many players are banned
 
-## Turn the Allowlist On and Off
+![The four cards of the players page: "Online now" (1), "Allowlist" with the "Allowlist active" switch (2), "Operators" and "Banned"](images/01-karten.webp)
+
+## Turn the allowlist on and off
 
 The allowlist (formerly "whitelist") defines who may join your server. While it is off, the card shows "Everyone can join".
 
@@ -43,14 +47,16 @@ The allowlist (formerly "whitelist") defines who may join your server. While it 
    On the **Allowlist** card, turn on the **Allowlist on** switch.
 
 2. **Add players**\
-   Add every player who should still be able to join – see [Add players](#add-players).
+   Add every player who should still be able to join, see [Add players](#add-players).
 
 > [!WARNING]
 > While the allowlist is active, only players on the list can join your server. It is best to add yourself first.
 
-## Search the Player List
+## Search the player list
 
-Below the cards you find the tabs **Online**, **Allowlist**, **Operators**, **Banned** and **All known players**, each with the number of players. Use the search field to find a specific player by name or UUID.
+Below the cards you find the tabs **Online**, **Allowlist**, **Operators**, **Banned** and **All known players**, each with the number of players. Use the **Name or UUID** search field to find a specific player.
+
+![Player list with the tabs Online, Allowlist, Operators, Banned and All known players (1), the "Name or UUID" search field (2) and the right "Operator 4" of Jonas (3)](images/02-spielerliste.webp)
 
 The table shows for each player:
 
@@ -63,18 +69,22 @@ The table shows for each player:
 
 Your server continuously reports to the dashboard who is online.
 
-### Actions in the Player List
+### Actions in the player list
 
 The **…** menu at the end of a row gives you these actions, depending on the player:
 
-- **Details** – opens the [player's detail page](#player-detail-page)
+- **Details**: opens the [player's detail page](#player-detail-page)
 - **Send message**
 - **Kick**
 - **Remove op** and **Change op level**
 - **Add to Allowlist**
 - **Ban**
 
-## Add Players {#add-players}
+![Player list with the menu of Jonas open, the entries "Details" (1) and "Change op level" (2) are highlighted](images/03-zeilenmenue.webp)
+
+<a name="add-players"></a>
+
+## Add players
 
 With **Add player** you can add a player even if they have never been on your server.
 
@@ -90,38 +100,44 @@ With **Add player** you can add a player even if they have never been on your se
    | Option | Effect | Button |
    |--------|--------|--------|
    | **Allowlist** | Counts as soon as you turn on the allowlist. | **Add to Allowlist** |
-   | **Operator** | Gets level 4 and may use every command in the game. | **Make op** |
+   | **Operator** | May use commands in the game, depending on the level. | **Make op** |
    | **Ban** | Can no longer join the server, not even through the allowlist. | **Ban** |
 
 4. **Confirm**\
-   Click the matching button. When banning, you can first enter a reason of up to 120 characters in the **Reason (Optional)** field. The player sees it when trying to join.
+   Click the matching button. While your server is running, a new operator gets the default level from the `server.properties` file. While your server is off, the dashboard adds them to the `ops.json` file with level 4. The dialog hint says level 4, which only applies while the server is stopped. When banning, you can first enter a reason of up to 120 characters in the **Reason** field (optional). The player sees it when trying to join.
 
-## Send a Message to Everyone
+   !["Add player" dialog with the Minecraft name Emma (1), "Allowlist" chosen under "Where to?" (2) and the "Add to Allowlist" button (3)](images/04-spieler-hinzufuegen.webp)
+
+## Send a message to everyone
 
 1. **Open the dialog**\
    Click **Message everyone** at the top. The dialog shows how many players are online right now and will see the message in the chat.
 
 2. **Write the message**\
-   Enter your text in the message field, e.g. "Restart in 5 minutes, find yourselves a safe spot." The message may be up to 200 characters long. Below it you see a preview of how it appears in the chat:
+   Enter your text in the **Message** field, e.g. "Restart in 5 minutes, find yourselves a safe spot." The message may be up to 200 characters long. Below it you see a preview of how it appears in the chat:
 
    ```text
    [Server] Your message
    ```
 
 3. **Send**\
-   Send the message with the button below the field.
+   Click **Send**.
+
+   !["Message to everyone" dialog with the message "Neustart in 5 Minuten, sucht Euch ein sicheres Plätzchen." (1) and the "Send" button (2)](images/05-nachricht-an-alle.webp)
 
 > [!TIP]
 > You don't have to announce restarts by hand: with [scheduled tasks](/tutorials/gameserver/set-up-scheduled-tasks) you can have restarts run automatically.
 
-## Player Detail Page {#player-detail-page}
+<a name="player-detail-page"></a>
 
-If you click a player in the list (or **Details** in the **…** menu), their detail page opens. At the top you see the name, badges such as **Online** or **Op level 4** and the **Kick** and **Ban** buttons. The back link takes you to the **Players** overview.
+## Player detail page
 
-While the player is online, permissions, game mode and kicking take effect immediately. Inventory, position and statistics, on the other hand, show the last save – the info box tells you how many minutes ago that was.
+If you click a player in the list (or **Details** in the **…** menu), their detail page opens. At the top you see the name, badges such as **Online** or **Op level 4** and the **Kick** and **Ban** buttons. **Players** takes you back to the overview.
+
+While the player is online, permissions, game mode and kicking take effect immediately. Inventory, position and statistics, on the other hand, show the last save. The notice at the top of the page tells you how long ago that was, e.g. "2 minutes ago".
 
 > [!NOTE]
-> Minecraft only creates the player's save file once the player has played for the first time and the server has saved. Until then the detail page shows no inventory, position or statistics yet.
+> Minecraft only creates the player's save file once the player has played for the first time and the server has saved. Until then the detail page shows "No save yet".
 
 ### Inventory
 
@@ -129,27 +145,27 @@ The **Inventory** section shows the player's items like in the game: armor, offh
 
 Next to it you see:
 
-- **Used … of 41 slots** – how many inventory slots are filled
-- **In hand** – the item the player is currently holding
-- **Armor** – how many of the 4 armor pieces the player is wearing
-- **Life**, **Hunger** and **Experience** – health, food bar and experience level
+- **Used … of 41 slots**: how many inventory slots are filled
+- **In hand**: the item the player is currently holding
+- **Armor**: how many of the 4 armor pieces the player is wearing
+- **Life**, **Hunger** and **Experience**: health, food bar and experience level
 
 With the **Heal**, **Feed**, **Starve** and **Kill** buttons you refill the player's health or food bar, empty the food bar or kill the player.
 
-The values come from the `world/players/data/<UUID>.dat` file. Below it you see when it was last saved.
+The values come from the `world/players/data/<UUID>.dat` file, on older Minecraft versions from `world/playerdata/<UUID>.dat`. Below it, **Saved …** shows when it was last saved.
 
-### Position and Spawn Point
+### Position and spawn point
 
 In the right column, **Position** shows the player's coordinates (x, y, z) and the dimension they are in.
 
 The **Spawn point** box shows:
 
-- **Spawn point** – where the player respawns, e.g. **World spawn**
-- **Last death** – the dimension and coordinates of the last death
+- **Spawn point**: where the player respawns, e.g. **World spawn**
+- **Last death**: the dimension and coordinates of the last death, e.g. "Overworld at …"
 
 With **Teleport to the spawn point** you send the player back to their spawn point.
 
-### Game Mode
+### Game mode
 
 In the right column you also find the player's UUID (to copy), when they were first and last seen, their play time and the **Game mode**. Choose **Survival**, **Creative**, **Adventure** or **Spectator**. The change takes effect immediately through the console.
 
@@ -159,12 +175,12 @@ In the right column you also find the player's UUID (to copy), when they were fi
 > [!TIP]
 > You set the default game mode for all new players under [Change the game mode](/tutorials/gameserver/minecraft/change-gamemode).
 
-### Permissions and Access
+### Permissions and access
 
 In the **Permissions and access** box you control with switches:
 
-- **On the Allowlist** – the player may join while the allowlist is on
-- **Operator** – the player may use commands in the game, depending on the level
+- **On the Allowlist**: the player may join while the allowlist is on
+- **Operator**: the player may use commands in the game, depending on the level
 
 Under **Operator level** you choose a level from 1 to 4. Level 4 allows every command, `/stop` and `/save-all` too. You can find what each level means under [Grant OP rights](/tutorials/gameserver/minecraft/grant-op-rights#op-level).
 
@@ -182,10 +198,10 @@ Under **Statistics** you see what Minecraft counts for the player across all pla
 | Value | Meaning |
 |-------|---------|
 | **Play time** | how long the player has played on your server in total |
-| **Deaths** | how often the player has died, including when the last death was |
-| **Players defeated** | how many other players they have defeated, with a ratio |
+| **Deaths** | how often the player has died, including where the last one was, e.g. "Last in the Overworld" |
+| **Players defeated** | how many other players they have defeated, with the **Ratio** |
 | **Blocks mined** | how many blocks the player has mined |
 | **Distance** | how far the player has traveled, including the share covered sprinting |
 | **Most mined** | which blocks the player has mined most often |
 
-The values come from the `world/players/stats/<UUID>.json` file.
+The values come from the `world/players/stats/<UUID>.json` file, on older Minecraft versions from `world/stats/<UUID>.json`.

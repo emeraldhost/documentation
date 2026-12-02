@@ -6,6 +6,7 @@ description: "Eigenen Ladebildschirm auf einem Garry's Mod Server einrichten"
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -20,7 +21,7 @@ related: ["gameserver/garrys-mod/configure-server", "gameserver/garrys-mod/set-u
 Während Spieler Deinem Server beitreten, zeigt Garry's Mod einen Ladebildschirm an. Statt des Standard-Ladebildschirms kannst Du eine eigene Webseite anzeigen lassen, zum Beispiel mit Deinem Serverlogo, Deinen Regeln oder einem Fortschrittsbalken. Dafür nutzt Du die ConVar `sv_loadingurl`.
 
 > [!NOTE]
-> Der Ladebildschirm ist eine **Webseite**. Sie liegt nicht auf Deinem Gameserver, sondern muss unter einer eigenen Adresse im Internet erreichbar sein, zum Beispiel `https://example.com/loading/`. Du kannst sie auf Deinem eigenen Webspace hosten oder einen der kostenlosen Ladebildschirm-Generatoren weiter unten verwenden.
+> Der Ladebildschirm ist eine **Webseite**. Sie liegt nicht auf Deinem Gameserver, sondern muss unter einer eigenen Adresse im Internet erreichbar sein, zum Beispiel `https://emerald.game/loading/`. Du kannst sie auf Deinem eigenen Webspace hosten oder einen der kostenlosen Ladebildschirm-Generatoren weiter unten verwenden.
 
 ## Ladebildschirm-Seite erstellen
 
@@ -32,7 +33,7 @@ Wenn Du keine eigene Webseite programmieren möchtest, kannst Du einen kostenlos
 | [gmodload.com](https://gmodload.com/) | Kostenloser Ladebildschirm-Ersteller ohne Programmierung und ohne eigenen Webserver |
 | [Load Seed](https://github.com/glua/load-seed) | Vorlage auf GitHub, um einen eigenen Ladebildschirm zu entwickeln |
 
-Am Ende brauchst Du in jedem Fall die vollständige Adresse Deines Ladebildschirms, zum Beispiel `https://example.com/loading/`.
+Am Ende brauchst Du in jedem Fall die vollständige Adresse Deines Ladebildschirms, zum Beispiel `https://emerald.game/loading/`.
 
 ## Ladebildschirm in der autoexec.cfg eintragen
 
@@ -63,7 +64,7 @@ Das Garry's Mod Wiki beschreibt die Datei `autoexec.cfg` als Speicherort für `s
    Trage dort die Adresse Deines Ladebildschirms ein:
 
    ```text
-   sv_loadingurl "https://example.com/loading/"
+   sv_loadingurl "https://emerald.game/loading/"
    ```
 
    > [!WARNING]
@@ -85,10 +86,10 @@ In der Adresse kannst Du zwei Platzhalter verwenden, die Garry's Mod beim Verbin
 > **Beispiel**
 >
 > ```text
-> sv_loadingurl "https://example.com/loading/?steamid=%s&map=%m"
+> sv_loadingurl "https://emerald.game/loading/?steamid=%s&map=%m"
 > ```
 >
-> Ein Spieler mit der SteamID64 `76561198000000001` sieht auf der Map `gm_flatgrass` dann die Seite `https://example.com/loading/?steamid=76561198000000001&map=gm_flatgrass`.
+> Ein Spieler mit der SteamID64 `76561198000000001` sieht auf der Map `gm_flatgrass` dann die Seite `https://emerald.game/loading/?steamid=76561198000000001&map=gm_flatgrass`.
 
 Deine Webseite kann diese Werte als URL-Parameter auslesen, um zum Beispiel die aktuelle Map anzuzeigen oder Spieler anhand ihrer SteamID wiederzuerkennen.
 

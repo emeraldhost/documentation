@@ -6,7 +6,7 @@ description: "Set up Shifting Sands DLC on a Soulmask server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
-updated: "2026-07-30"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -92,7 +92,7 @@ With the **Shifting Sands** DLC you can set up a server cluster that allows play
    > If the main server's Game Port is `8778`:
    >
    > ```text
-   > -clientserverconnect=123.45.67.89:8782
+   > -clientserverconnect=169.254.169.254:8782
    > ```
 
 5. **Change map**\

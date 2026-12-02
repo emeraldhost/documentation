@@ -6,6 +6,7 @@ description: "Einem CryoFall Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["cryofall"]
 author: "EmeraldHost Team"
@@ -45,7 +46,7 @@ Das ist der zuverlässigste Weg – er funktioniert auch dann, wenn Dein Server 
    Trage die IP-Adresse und den Game Port Deines Servers ein, getrennt durch einen Doppelpunkt:
 
    ```text
-   123.45.67.89:6000
+   169.254.169.254:6000
    ```
 
    > [!TIP]

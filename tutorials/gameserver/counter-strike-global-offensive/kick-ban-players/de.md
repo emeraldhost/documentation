@@ -6,6 +6,7 @@ description: "Spieler auf einem Counter-Strike Global Offensive Server kicken un
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["counter-strike-global-offensive"]
 author: "EmeraldHost Team"
@@ -75,7 +76,7 @@ banid 60 12
 Die Dauer steht in Minuten vor der userid, `0` bannt dauerhaft. Eine IP-Adresse sperrst Du stattdessen mit `addip`:
 
 ```text
-addip 0 123.45.67.89
+addip 0 169.254.169.254
 ```
 
 ### Banns dauerhaft speichern
@@ -173,7 +174,7 @@ removeid STEAM_0:1:12345678
 ```
 
 ```text
-removeip 123.45.67.89
+removeip 169.254.169.254
 ```
 
 Führe anschließend erneut `writeid` beziehungsweise `writeip` aus, damit die Änderung dauerhaft gespeichert wird.
@@ -185,7 +186,7 @@ sm_unban STEAM_0:1:12345678
 ```
 
 ```text
-sm_unban 123.45.67.89
+sm_unban 169.254.169.254
 ```
 
 > [!NOTE]

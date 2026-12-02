@@ -6,6 +6,7 @@ description: "Set up FastDL for custom content on a Garry's Mod server"
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -63,10 +64,10 @@ Players request every file from your webspace address using **the same path** it
 
    > [!TIP]
    > **Example**\
-   > If your webspace is reachable at `https://fastdl.example.com`, a player fetches the file `materials/myserver/logo.vmt` from this address:
+   > If your webspace is reachable at `https://fastdl.emerald.game`, a player fetches the file `materials/myserver/logo.vmt` from this address:
    >
    > ```text
-   > https://fastdl.example.com/materials/myserver/logo.vmt
+   > https://fastdl.emerald.game/materials/myserver/logo.vmt
    > ```
 
 3. **Optionally compress the files**\
@@ -88,7 +89,7 @@ Players request every file from your webspace address using **the same path** it
    The file already contains the line `sv_downloadurl ""`. Enter the address of your webspace between the quotation marks:
 
    ```text
-   sv_downloadurl "https://fastdl.example.com"
+   sv_downloadurl "https://fastdl.emerald.game"
    ```
 
    The address has to point to the directory that contains the `materials/`, `models/` etc. folders.

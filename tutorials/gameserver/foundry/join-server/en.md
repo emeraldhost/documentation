@@ -6,7 +6,7 @@ description: "Join a FOUNDRY server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
-updated: "2026-05-01"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["foundry"]
 author: "EmeraldHost Team"
@@ -39,7 +39,7 @@ related: ["gameserver/foundry/create-backup", "gameserver/foundry/enable-server-
    > **Example**
    >
    > ```text
-   > 123.45.67.89:3724
+   > 169.254.169.254:3724
    > ```
 
 4. **Connect**\

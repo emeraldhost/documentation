@@ -14,7 +14,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Import Database"
-sort: 5
+sort: 9
 related: ["gameserver/fivem/create-backup", "gameserver/fivem/enable-txadmin", "gameserver/fivem/join-server", "gameserver/fivem/kick-ban-players"]
 ---
 

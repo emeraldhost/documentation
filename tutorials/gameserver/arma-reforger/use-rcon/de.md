@@ -6,6 +6,7 @@ description: "RCON auf einem Arma Reforger Server einrichten und verwenden"
 tags: []
 date: "2026-10-02"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["arma-reforger"]
 author: "EmeraldHost Team"
@@ -46,7 +47,7 @@ RCON startet nur, wenn ein RCON-Passwort gesetzt ist.
 Für die Verbindung benötigst Du drei Angaben:
 
 - <b>Adresse</b><br>
-  Die IP-Adresse Deines Servers (ohne Port), z.B. `203.0.113.10`.
+  Die IP-Adresse Deines Servers (ohne Port), z.B. `169.254.169.254`.
 
 - <b>RCON-Port</b><br>
   Den RCON-Port findest Du in der Verwaltung in der **Port-Übersicht**. Der Port wird von uns festgelegt und kann nicht geändert werden.

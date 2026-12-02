@@ -6,6 +6,7 @@ description: "Mods und Plugins auf einem IOSoccer Server hinzufügen"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["iosoccer"]
 author: "EmeraldHost Team"
@@ -150,7 +151,7 @@ Spieler, die eine eigene Karte nicht besitzen, können den Server nicht betreten
 
 ```text
 sv_allowdownload 1
-sv_downloadurl "https://deine-domain.de/fastdl/"
+sv_downloadurl "https://emerald.game/fastdl/"
 ```
 
 > [!NOTE]

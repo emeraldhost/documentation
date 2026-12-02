@@ -14,7 +14,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Fail2Ban installieren"
-sort: 1
+sort: 4
 related: ["rootserver/basic-configuration/change-root-password", "rootserver/basic-configuration/secure-ssh-access", "rootserver/basic-configuration/install-ufw"]
 ---
 

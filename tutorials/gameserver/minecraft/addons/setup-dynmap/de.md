@@ -6,7 +6,7 @@ description: "Dynmap auf einem Minecraft Java Edition Server einrichten"
 tags: []
 date: "2026-04-17"
 visibility: "public"
-updated: "2026-08-20"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -19,37 +19,47 @@ sort: 2
 related: ["gameserver/minecraft/addons/link-java-with-bedrock", "gameserver/minecraft/addons/setup-bluemap", "gameserver/minecraft/addons/setup-plasmo-voice", "gameserver/minecraft/addons/setup-pl3xmap"]
 ---
 
-Dynmap erstellt eine interaktive Web-Karte Deines Minecraft-Servers, die Du im Browser öffnen kannst – ähnlich wie Google Maps für Deine Welt.
+Dynmap erstellt eine interaktive Web-Karte Deines Minecraft-Servers, die Du im Browser öffnen kannst, ähnlich wie Google Maps für Deine Welt.
 
 > [!WARNING]
-> Dynmap benötigt einen **eigenen Port** für den Webserver. Verwende **nicht** den Standard-Port Deines Servers!
+> Dynmap benötigt einen **eigenen Port** für den Webserver. Verwende dafür nicht den **Spiel-Port** Deines Servers.
 
-## Schritt 1: Plugin installieren
+## Schritt 1: Plugin oder Mod installieren
 
-1. **Plugin herunterladen**\
-   Lade [Dynmap](https://www.spigotmc.org/resources/dynmap%C2%AE.274/) für Deine Server-Version herunter.
-   - Für **Fabric/Forge**: Lade die Mod-Version herunter und lege sie in den `mods`-Ordner.
-   - Für **Paper/Spigot/Bukkit**: Lade die Plugin-Version herunter und lege sie in den `plugins`-Ordner.
+> [!TIP]
+> Hat Dein Server in der Seitenleiste den Eintrag **Plugins & Mods**, kannst Du dort nach Dynmap suchen und es direkt installieren. Wie das geht, erfährst Du in [Plugins installieren](/tutorials/gameserver/minecraft/install-plugins) und [Mods hinzufügen](/tutorials/gameserver/minecraft/install-mods). Starte Deinen Server danach neu und mach mit Schritt 2 weiter.
+
+Ohne diese Seite installierst Du Dynmap manuell:
+
+1. **Dynmap herunterladen**\
+   Lade Dynmap für Deine Server-Version herunter.
+   - Für **Fabric/Forge**: Lade die Mod-Version von [Modrinth](https://modrinth.com/plugin/dynmap) herunter und lege sie in den `mods`-Ordner.
+   - Für **Paper/Spigot/Bukkit**: Lade die Plugin-Version von [SpigotMC](https://www.spigotmc.org/resources/dynmap%C2%AE.274/) herunter und lege sie in den `plugins`-Ordner.
 
 2. **Server neu starten**\
    Starte Deinen Server neu, damit die Config-Dateien erstellt werden.
 
-## Schritt 2: Port freischalten
+## Schritt 2: Freien Port wählen
 
 1. **Netzwerk öffnen**\
-   Öffne den Abschnitt **Netzwerk** in Deiner Verwaltung. Dort findest Du eine Übersicht aller verfügbaren Ports.
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Netzwerk**. Dort siehst Du alle Ports, die Deinem Server zugewiesen sind.
 
 2. **Port auswählen**\
-   Wähle einen freien Port aus und notiere ihn Dir.
+   Wähle im Abschnitt **Frei nutzbare Ports** einen Port aus und notiere ihn Dir. Diese Ports kannst Du für eigene Dienste wie den Webserver von Dynmap verwenden, egal ob TCP oder UDP. Eine Firewall-Freischaltung ist nicht erforderlich.
+
+   ![Seite „Netzwerk“ mit den Abschnitten „Spiel-Ports“ und „Frei nutzbare Ports“, der freie Port 169.254.169.254:25570 ist markiert](images/01-freier-port.webp)
 
 > [!WARNING]
-> Verwende **nicht** den Standard-Port Deines Servers! Dynmap benötigt einen separaten Port.
+> Verwende keinen Port aus dem Abschnitt **Spiel-Ports**. Diese Ports nutzt Dein Spiel selbst. Dynmap braucht einen eigenen Port.
+
+> [!NOTE]
+> Ist der Eintrag **Netzwerk** ausgegraut, fehlt Dir in Deinem Team das Recht **Netzwerk ansehen**. Fehlt der Abschnitt **Frei nutzbare Ports**, sind Deinem Server keine frei nutzbaren Ports zugewiesen. Melde Dich in dem Fall über ein [Support-Ticket](/tutorials/general/create-support-ticket).
 
 ## Schritt 3: Config-Datei anpassen
 
 1. **Config-Datei öffnen**\
-   Navigiere im Datei-Browser zur Config-Datei von Dynmap.
-   - **Fabric/Forge**: `config/dynmap/configuration.txt`
+   Navigiere im **Datei-Browser** zur Config-Datei von Dynmap.
+   - **Fabric/Forge**: `dynmap/configuration.txt`
    - **Paper/Spigot/Bukkit**: `plugins/dynmap/configuration.txt`
 
 2. **Port-Zeile suchen**\
@@ -69,6 +79,8 @@ Dynmap erstellt eine interaktive Web-Karte Deines Minecraft-Servers, die Du im B
 4. **Änderungen speichern**\
    Speichere die Datei.
 
+   ![Dialog „Datei bearbeiten“ mit der configuration.txt von Dynmap, die Zeile „webserver-port: 25570“ (1) und der Button „Speichern“ (2) sind markiert](images/02-configuration-txt.webp)
+
 ## Schritt 4: Server neu starten
 
 1. **Server neu starten**\
@@ -82,4 +94,4 @@ Dynmap erstellt eine interaktive Web-Karte Deines Minecraft-Servers, die Du im B
    ```
 
 > [!TIP]
-> Beim ersten Start rendert Dynmap die komplette Welt – das kann je nach Weltgröße einige Stunden dauern. Anschließend werden nur noch Änderungen neu gerendert.
+> Beim ersten Start rendert Dynmap die komplette Welt. Das kann je nach Weltgröße einige Stunden dauern. Anschließend werden nur noch Änderungen neu gerendert.

@@ -6,6 +6,7 @@ description: "Einen Gameserver in ein anderes Team verschieben, an einen anderen
 tags: []
 date: "2026-10-20"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -13,8 +14,8 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Server übertragen"
-sort: 14
-related: ["gameserver/change-subdomain", "gameserver/use-instances", "gameserver/create-backup", "gameserver/set-up-scheduled-tasks"]
+sort: 22
+related: ["gameserver/change-subdomain", "gameserver/use-instances", "gameserver/create-backup", "gameserver/set-up-scheduled-tasks", "general/teams/transfer-services"]
 ---
 
 Über **Server übertragen** verschiebst Du Deinen Server in ein anderes Team oder übergibst ihn an einen anderen Nutzer. Das ist z.B. praktisch, wenn ein Mitspieler den Server künftig selbst verwalten soll.
@@ -27,10 +28,14 @@ related: ["gameserver/change-subdomain", "gameserver/use-instances", "gameserver
 2. **Server übertragen wählen**\
    Wähle **Server übertragen**. Im Dialog stehen Dir zwei Tabs zur Verfügung: **Team wechseln** und **Nutzer übertragen**.
 
+   ![Geöffnetes Dropdown „Aktionen“ mit markiertem Eintrag „Server übertragen“](images/01-aktionen-server-uebertragen.webp)
+
 ## In ein anderes Team verschieben
 
 1. **Team wechseln öffnen**\
    Wähle im Dialog den Tab **Team wechseln**.
+
+   ![Dialog „Server übertragen“ mit den markierten Tabs „Team wechseln“ und „Nutzer übertragen“](images/02-server-uebertragen-tabs.webp)
 
 2. **Ziel-Team wählen**\
    Wähle eines Deiner Teams als neues Ziel.
@@ -48,6 +53,8 @@ related: ["gameserver/change-subdomain", "gameserver/use-instances", "gameserver
 
 2. **Empfänger eintragen**\
    Trag im Feld **Empfänger** den Benutzernamen oder die E-Mail-Adresse des neuen Inhabers ein.
+
+   ![Dialog „Server übertragen“ im Tab „Nutzer übertragen“ mit dem Benutzernamen „luca“ im Feld „Empfänger“ (1) und dem markierten Button „Anfrage senden“ (2)](images/03-nutzer-uebertragen.webp)
 
 3. **Anfrage senden**\
    Klicke auf **Anfrage senden**. Der Empfänger erhält eine Anfrage und hat 7 Tage Zeit, diese anzunehmen.
@@ -73,3 +80,5 @@ Der Anzeigename ist der Name Deines Servers in der Verwaltung. Der Servername, d
 
 > [!TIP]
 > Möchtest Du die Adresse ändern, über die Spieler Deinen Server erreichen, hilft Dir die Anleitung [Subdomain ändern](/tutorials/gameserver/change-subdomain).
+
+Wie Übertragungen auch für Rootserver und TeamSpeak-Server funktionieren und wie der Empfänger sie annimmt, erklärt [Server übertragen](/tutorials/general/teams/transfer-services).

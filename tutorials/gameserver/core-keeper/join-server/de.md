@@ -6,7 +6,7 @@ description: "Einem Core Keeper Server beitreten"
 tags: []
 date: "2026-04-09"
 visibility: "public"
-updated: "2026-09-11"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -47,7 +47,7 @@ Du kannst Deinem Core Keeper Server auf zwei Wegen beitreten: direkt über die *
    > **Beispiel**
    >
    > ```text
-   > IP-Adresse: 123.45.67.89
+   > IP-Adresse: 169.254.169.254
    > Port: 27015
    > ```
 

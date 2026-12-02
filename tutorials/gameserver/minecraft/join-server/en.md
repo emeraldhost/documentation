@@ -6,6 +6,7 @@ description: "Join a Minecraft Java Edition server"
 tags: []
 date: "2026-04-09"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -14,14 +15,16 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Join Server"
-sort: 25
+sort: 2
 related: ["gameserver/minecraft/install-mods", "gameserver/minecraft/install-plugins", "gameserver/minecraft/kick-ban-players", "gameserver/minecraft/upload-world"]
 ---
 
 ## Find connection details
 
 > [!NOTE]
-> You can find the IP address and port of your server in the **dashboard** of your server under the overview.
+> You can find the IP address and port of your server in the **dashboard** of your server right below the server name and in the **Overview** in the **Server Information** box.
+
+![Header of the management page of the Minecraft server "Pixelschmiede Survival", the address 169.254.169.254:25565 is highlighted](images/01-server-adresse.webp)
 
 ## Via Direct Connect
 
@@ -41,7 +44,7 @@ related: ["gameserver/minecraft/install-mods", "gameserver/minecraft/install-plu
    > **Example**
    >
    > ```text
-   > 123.45.67.89:25565
+   > 169.254.169.254:25565
    > ```
 
 5. **Done**\

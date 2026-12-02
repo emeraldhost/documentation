@@ -6,6 +6,7 @@ description: "Einem Terraria tShock Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["terraria-tshock"]
 author: "EmeraldHost Team"
@@ -46,7 +47,7 @@ tShock läuft ausschließlich auf der Serverseite. Du verbindest Dich deshalb mi
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89
+   > 169.254.169.254
    > ```
 
 6. **Port eingeben**\

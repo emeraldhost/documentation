@@ -6,6 +6,7 @@ description: "Join a Quake Live server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["quake-live"]
 author: "EmeraldHost Team"
@@ -53,10 +54,10 @@ The console is the most reliable way onto your server.
 
    > [!TIP]
    > **Example**\
-   > If the dashboard shows the IP `123.45.67.89` and the Game Port `27043`, the command is:
+   > If the dashboard shows the IP `169.254.169.254` and the Game Port `27043`, the command is:
    >
    > ```text
-   > connect 123.45.67.89:27043
+   > connect 169.254.169.254:27043
    > ```
    >
    > Always use the values from your own dashboard here.
@@ -79,7 +80,7 @@ If you set a **Server Password** in the dashboard, you have to set it in the gam
    Then connect as usual:
 
    ```text
-   connect 123.45.67.89:27043
+   connect 169.254.169.254:27043
    ```
 
 > [!NOTE]

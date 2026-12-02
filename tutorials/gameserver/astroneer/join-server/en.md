@@ -6,7 +6,7 @@ description: "Join an Astroneer server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
-updated: "2026-05-01"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["astroneer"]
 author: "EmeraldHost Team"
@@ -34,7 +34,7 @@ To join your server you need the IP address and port of your server as well as t
    Enter the IP address and port of your server in the following format:
 
    ```text
-   123.45.67.89:8777
+   169.254.169.254:8777
    ```
 
 5. **Enter password (optional)**\

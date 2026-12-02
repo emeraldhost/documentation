@@ -6,6 +6,7 @@ description: "Join an IOSoccer server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["iosoccer"]
 author: "EmeraldHost Team"
@@ -60,7 +61,7 @@ You need the developer console for the direct connection. If it does not respond
    > **Example**
    >
    > ```text
-   > connect 123.45.67.89:27015
+   > connect 169.254.169.254:27015
    > ```
    >
    > Use the IP address and the Game Port from your dashboard here.
@@ -72,7 +73,7 @@ You need the developer console for the direct connection. If it does not respond
 > You can also reach your server directly through Steam. Enter the following address in your browser or in the Windows Run dialog – Steam launches the game and connects you automatically:
 >
 > ```text
-> steam://connect/123.45.67.89:27015
+> steam://connect/169.254.169.254:27015
 > ```
 
 ## Via the in-game server browser

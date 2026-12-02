@@ -6,6 +6,7 @@ description: "Einem Voyagers of Nera Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["voyagers-of-nera"]
 author: "EmeraldHost Team"
@@ -65,7 +66,7 @@ Die Direktverbindung ist der zuverlässigste Weg auf Deinen Server.
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:28115
+   > 169.254.169.254:28115
    > ```
    >
    > Die Zahlen im Beispiel sind Platzhalter. Deine tatsächliche IP-Adresse und Deinen Game Port findest Du in der **Verwaltung**.

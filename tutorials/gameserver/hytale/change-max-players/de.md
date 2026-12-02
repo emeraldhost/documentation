@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Max Spieler ändern"
-sort: 6
+sort: 5
 related: ["gameserver/hytale/add-admin", "gameserver/hytale/change-gamemode", "gameserver/hytale/change-max-view-radius", "gameserver/hytale/change-motd"]
 ---
 

@@ -6,7 +6,7 @@ description: "Install and configure UFW firewall on a Linux VPS (Ubuntu/Debian)"
 tags: []
 date: "2025-05-12"
 visibility: "public"
-updated: "2026-03-16"
+updated: "2026-12-01"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -14,8 +14,8 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Install UFW"
-sort: 4
-related: ["rootserver/basic-configuration/change-root-password", "rootserver/basic-configuration/install-fail2ban", "rootserver/basic-configuration/secure-ssh-access"]
+sort: 3
+related: ["rootserver/basic-configuration/change-root-password", "rootserver/basic-configuration/install-fail2ban", "rootserver/basic-configuration/secure-ssh-access", "rootserver/dashboard/set-up-firewall"]
 ---
 
 **UFW** (Uncomplicated Firewall) is a simple frontend for **iptables** that significantly simplifies the management of your server firewall.
@@ -117,3 +117,5 @@ sudo ufw disable
 
 > [!TIP]
 > For additional protection against brute-force attacks, also set up [Fail2Ban](/tutorials/rootserver/basic-configuration/install-fail2ban).
+
+Besides UFW, you can also set rules directly in your server's dashboard. How that works and how both firewalls interact is explained in [Set up the firewall](/tutorials/rootserver/dashboard/set-up-firewall).

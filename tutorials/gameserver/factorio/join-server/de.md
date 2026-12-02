@@ -6,7 +6,7 @@ description: "Einem Factorio Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["factorio"]
 author: "EmeraldHost Team"
@@ -44,7 +44,7 @@ Factorio hat keinen Steam-Server-Browser für Mietserver. Du verbindest Dich sta
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:34197
+   > 169.254.169.254:34197
    > ```
 
 5. **Verbinden**\

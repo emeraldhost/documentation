@@ -6,6 +6,7 @@ description: "Warum Deine Domain nach NIS2 verifiziert werden muss und wie Du di
 tags: []
 date: "2026-07-28"
 visibility: "public"
+updated: "2026-12-01"
 cta: "domain"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -13,8 +14,8 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "NIS2 – Inhaberverifizierung"
-sort: 2
-related: ["domains/about-dns-records"]
+sort: 10
+related: ["domains/about-dns-records", "domains/manage-domain-contacts"]
 ---
 
 Seit Inkrafttreten der EU-Richtlinie **NIS2** müssen die Kontaktdaten von Domaininhabern überprüft werden. Du erhältst dazu einmalig eine E-Mail mit einem Bestätigungslink, den Du anklicken musst. Bestätigst Du nicht fristgerecht, wird Deine Domain vorübergehend **deaktiviert** – sie wird aber **nicht gelöscht** und nach der Bestätigung automatisch wieder freigeschaltet.
@@ -49,17 +50,40 @@ Du musst die hinterlegte E-Mail-Adresse **einmalig** bestätigen – nicht bei j
 > [!TIP]
 > Prüfe vorab, ob die bei Deiner Domain hinterlegte E-Mail-Adresse noch aktuell und für Dich erreichbar ist. Nur an diese Adresse wird die Verifizierungs-E-Mail versendet.
 
+## Hinweis in Deinem Dashboard
+
+Ist für eine Domain eine Bestätigung offen, siehst Du das auch in Deinem Dashboard:
+
+- In der Domainliste steht beim Status **Bestätigung nötig** oder nach Ablauf der Frist **Abgeschaltet**.
+- In der Verwaltung der Domain erscheint oben der Hinweis **Bestätigung des Domaininhabers erforderlich** mit der Frist und den verbleibenden Tagen. Nach Ablauf der Frist lautet er **Diese Domain ist abgeschaltet**.
+
+Der Hinweis nennt Dir außerdem Absender und Betreff der Verifizierungs-E-Mail, wann sie zuletzt an den Domain-Kontakt verschickt wurde und ob eine Zustellung fehlgeschlagen ist. In diesem Fall prüfst Du die E-Mail-Adresse, die als Domain-Kontakt hinterlegt ist. Wie Du Domain-Kontakte änderst, erfährst Du unter [Domain-Kontakte verwalten](/tutorials/domains/manage-domain-contacts).
+
+### Verifizierungs-E-Mail erneut senden
+
+Findest Du die E-Mail nicht mehr, forderst Du sie direkt im Hinweis neu an:
+
+1. **Verwaltung öffnen**\
+   Öffne im Dashboard den Tab **Domain** und klicke auf die betroffene Domain.
+
+2. **E-Mail anfordern**\
+   Klicke im Hinweis auf **Bestätigungs-E-Mail erneut senden**. Der Registrar schickt die E-Mail dann erneut an die Adresse des Inhaber-Kontakts.
+
+   ![Hinweis „Bestätigung des Domaininhabers erforderlich“ in der Domainverwaltung mit Frist, Absender und Betreff der E-Mail und markiertem Button „Bestätigungs-E-Mail erneut senden“](images/01-hinweis-bestaetigung-erforderlich.webp)
+
+Das funktioniert auch, wenn die Domain bereits abgeschaltet oder abgelaufen ist. Du brauchst dafür in Deinem Team die Berechtigung **Domain öffnen**. Eine E-Mail deckt alle Domains ab, bei denen derselbe Kontakt hinterlegt ist. Nach dem Senden kannst Du für diesen Kontakt erst nach 15 Minuten eine weitere E-Mail anfordern, bis dahin ist der Button ausgeblendet.
+
 ## So schließt Du die Verifizierung ab
 
 1. **Postfach öffnen**\
-   Öffne das Postfach der E-Mail-Adresse, die als Inhaberkontakt Deiner Domain hinterlegt ist (z.B. `deine-email@example.de`).
+   Öffne das Postfach der E-Mail-Adresse, die als Inhaberkontakt Deiner Domain hinterlegt ist (z.B. `deine-email@emerald.game`).
 
 2. **E-Mail suchen**\
    Suche nach der Verifizierungs-E-Mail von `do-not-reply@domain-robot.org`. Der Betreff kann unterschiedlich ausfallen – zum Beispiel:
 
    ```text
-   deine-domain.de - Inhaber-Verifizierung
-   deine-domain.de - Owner Verification
+   emerald.game - Inhaber-Verifizierung
+   emerald.game - Owner Verification
    Handlungsbedarf – Verifizierung des Domaininhabers
    Action required – Domain owner verification
    ```
@@ -86,7 +110,7 @@ Weil solche E-Mails oft für Phishing gehalten werden, hier die wichtigsten Merk
 
 - **Als Absender steht `do-not-reply@domain-robot.org`.**
 - **Der Link verweist auf `domain-robot.org`.** Das ist das System unseres Registrars InterNetX. Fahre mit der Maus über den Link (ohne zu klicken), um das Ziel in Deinem E-Mail-Programm anzuzeigen.
-- **Deine konkrete Domain wird genannt** (z.B. `deine-domain.de`) – je nach Betreff-Variante erst in der E-Mail selbst.
+- **Deine konkrete Domain wird genannt** (z.B. `emerald.game`) – je nach Betreff-Variante erst in der E-Mail selbst.
 - **Es werden niemals Zahlungsdaten abgefragt** – weder Kreditkarte, noch Bankverbindung oder PayPal-Zugang.
 - **Es wird niemals nach einem Passwort gefragt** – weder nach Deinem EmeraldHost-Passwort noch nach einem anderen Zugang.
 - **Es hängt keine Datei an**, die Du öffnen sollst.
@@ -109,7 +133,7 @@ Wird die Verifizierung nicht rechtzeitig abgeschlossen, wird die Domain **deakti
 So bekommst Du die Domain wieder online:
 
 1. **Verifizierung nachholen**\
-   Bestätige die Kontaktdaten über den Link in der Verifizierungs-E-Mail. Findest Du die E-Mail nicht mehr, fordere über unseren [Support](https://emeraldhost.de/de/support) einen neuen Link an.
+   Bestätige die Kontaktdaten über den Link in der Verifizierungs-E-Mail. Findest Du die E-Mail nicht mehr, klicke in der Verwaltung der Domain auf **Bestätigungs-E-Mail erneut senden**, wie im Abschnitt [Verifizierungs-E-Mail erneut senden](#verifizierungs-e-mail-erneut-senden) beschrieben.
 
 2. **Automatische Reaktivierung abwarten**\
    Nach erfolgreicher Bestätigung wird die Domain automatisch wieder aktiviert. Du musst nichts weiter tun.
@@ -125,11 +149,11 @@ Melde Dich bei unserem [Support](https://emeraldhost.de/de/support), wenn:
 - Deine hinterlegten **Daten unvollständig** oder nicht mehr aktuell sind,
 - Du **keine Verifizierungs-E-Mail** erhalten hast,
 - der **Bestätigungslink abgelaufen** ist oder nicht funktioniert,
-- Du einen **neuen Verifizierungslink** benötigst,
+- Du über **Bestätigungs-E-Mail erneut senden** keinen **neuen Verifizierungslink** bekommst,
 - Du Dir **unsicher** bist, ob eine E-Mail echt ist,
 - Deine Domain **deaktiviert** wurde und Du Hilfe bei der Reaktivierung brauchst.
 
 Damit wir Dir schnell helfen können, gib bitte an:
 
-- die betroffene **Domain** (z.B. `deine-domain.de`)
-- die hinterlegte **E-Mail-Adresse** (z.B. `deine-email@example.de`)
+- die betroffene **Domain** (z.B. `emerald.game`)
+- die hinterlegte **E-Mail-Adresse** (z.B. `deine-email@emerald.game`)

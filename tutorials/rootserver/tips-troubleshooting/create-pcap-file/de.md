@@ -6,7 +6,7 @@ description: "Erfahre, wie Du mit tcpdump eine PCAP-Datei auf Deinem Rootserver 
 tags: []
 date: "2026-02-23"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-01"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -72,13 +72,13 @@ sudo tcpdump -ni eth0 -s 0 -c 100000 -w capture.pcap port 25565
 **Nur Traffic von/zu einer bestimmten IP:**
 
 ```text
-sudo tcpdump -ni eth0 -s 0 -c 100000 -w capture.pcap host 123.45.67.89
+sudo tcpdump -ni eth0 -s 0 -c 100000 -w capture.pcap host 169.254.169.254
 ```
 
 **Port und IP kombinieren:**
 
 ```text
-sudo tcpdump -ni eth0 -s 0 -c 100000 -w capture.pcap host 123.45.67.89 and port 25565
+sudo tcpdump -ni eth0 -s 0 -c 100000 -w capture.pcap host 169.254.169.254 and port 25565
 ```
 
 **Eigene SSH-Verbindung ausschließen** (empfohlen, damit Deine eigene Sitzung die Aufnahme nicht verfälscht):
@@ -99,7 +99,7 @@ sudo tcpdump -ni eth0 -s 0 -c 100000 -w capture.pcap not port 22
 | `-c 100000` | Nach 100.000 Paketen automatisch stoppen |
 | `-w capture.pcap` | Ausgabe in Datei speichern |
 | `port 25565` | Nur Traffic auf diesem Port |
-| `host 1.2.3.4` | Nur Traffic von/zu dieser IP |
+| `host 169.254.169.254` | Nur Traffic von/zu dieser IP |
 | `not port 22` | SSH-Traffic ausschließen |
 
 ## Windows – Wireshark (tshark)
@@ -131,7 +131,7 @@ Lade [Wireshark](https://www.wireshark.org/download.html) herunter und installie
 **Nur Traffic von/zu einer bestimmten IP:**
 
 ```text
-"C:\Program Files\Wireshark\tshark.exe" -i 1 -f "host 123.45.67.89" -c 100000 -w C:\capture.pcap
+"C:\Program Files\Wireshark\tshark.exe" -i 1 -f "host 169.254.169.254" -c 100000 -w C:\capture.pcap
 ```
 
 > [!NOTE]

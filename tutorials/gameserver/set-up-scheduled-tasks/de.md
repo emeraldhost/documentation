@@ -6,6 +6,7 @@ description: "Automatische Backups, Neustarts und Konsolenbefehle auf einem Game
 tags: []
 date: "2026-10-20"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -13,8 +14,8 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Geplante Aufgaben einrichten"
-sort: 6
-related: ["gameserver/create-backup", "gameserver/establish-sftp-connection", "gameserver/create-database", "gameserver/steamid64-find-out"]
+sort: 10
+related: ["gameserver/create-backup", "gameserver/server-overview-and-power", "gameserver/use-console", "general/teams/manage-roles-and-permissions"]
 ---
 
 Seit EmeraldHost 2.0 kannst Du in der Verwaltung Deines Servers **geplante Aufgaben** anlegen. Damit erledigt Dein Server Dinge automatisch, z.B. regelmäßige Neustarts, Backups oder Konsolenbefehle. Du legst fest, wie oft und um welche Uhrzeit eine Aufgabe läuft, und kannst sie jederzeit pausieren, ändern oder manuell starten.
@@ -24,13 +25,27 @@ Seit EmeraldHost 2.0 kannst Du in der Verwaltung Deines Servers **geplante Aufga
 
 ## Verfügbare Aktionen
 
-| Aktion | Beschreibung |
-| ------ | ------------ |
-| **Start** | Startet Deinen Server. |
-| **Stopp** | Stoppt Deinen Server. |
-| **Neustart** | Startet Deinen Server neu. |
-| **Backup** | Erstellt ein Backup Deines Servers. |
-| **Befehl senden** | Schickt einen Befehl an die Konsole, z.B. eine Nachricht an alle Spieler. |
+| Aktion | Beschreibung | Höchstens alle |
+| ------ | ------------ | -------------- |
+| **Start** | Startet Deinen Server, wenn er aus ist. | 15 Minuten |
+| **Stopp** | Fährt Deinen Server sauber herunter. | 15 Minuten |
+| **Neustart** | Fährt Deinen Server sauber herunter und startet ihn neu. | 30 Minuten |
+| **Backup** | Erstellt ein Backup Deines Servers. | 60 Minuten |
+| **Befehl senden** | Schickt einen Befehl an die Konsole, z.B. eine Nachricht an alle Spieler. | 5 Minuten |
+
+Die Spalte **Höchstens alle** zeigt den kürzesten Abstand zwischen zwei Läufen derselben Aufgabe. Kürzere Abstände bietet Dir der Assistent nicht an, er zeigt dann z.B. „Neustarts laufen höchstens alle 30 Minuten.“ Wechselst Du die Aktion, passt er den Zeitplan automatisch an und weist Dich darauf hin.
+
+## Benötigte Rechte
+
+Bist Du nicht Inhaber des Teams, brauchst Du in Deiner Rolle das Recht **Geplante Aufgaben**. Zusätzlich brauchst Du für jede Aktion das Recht, das diese Aktion auch von Hand verlangt:
+
+| Aktion | Zusätzliches Recht |
+| ------ | ------------------ |
+| **Start**, **Stopp**, **Neustart** | **Starten & Stoppen** |
+| **Befehl senden** | **Konsole: Befehle senden** |
+| **Backup** | **Backups** |
+
+Das gilt für das Anlegen, Bearbeiten, Pausieren, Löschen und manuelle Ausführen einer Aufgabe. Fehlt Dir das Recht für eine Aktion, kannst Du Aufgaben mit dieser Aktion nicht verwalten. Fehlen Dir alle, zeigt der Assistent den Hinweis „Dir fehlen die Rechte für alle Aktionen. Der Inhaber des Teams kann sie Dir freigeben.“ Wie Rollen funktionieren, erfährst Du unter [Rollen und Rechte verwalten](/tutorials/general/teams/manage-roles-and-permissions).
 
 ## Geplante Aufgabe erstellen
 
@@ -43,10 +58,12 @@ Seit EmeraldHost 2.0 kannst Du in der Verwaltung Deines Servers **geplante Aufga
 3. **Aktion wählen**\
    Wähle unter **Aktion**, was automatisch passieren soll. Der **Name** wird aus Aktion und Zeitplan vorgeschlagen, Du kannst ihn aber ändern.
 
-   Bei **Befehl senden** trägst Du im Feld **Befehl** den Befehl so ein, wie Du ihn in der Konsole eingeben würdest – ohne `/` am Anfang.
+   Bei **Befehl senden** trägst Du im Feld **Befehl** den Befehl so ein, wie Du ihn in der Konsole eingeben würdest, ohne `/` am Anfang.
+
+   ![Assistent „Zeitplan erstellen“ im Schritt „Aktion“ mit der gewählten Aktion „Neustart“ (1) und der aktiven Option „Nur wenn der Server läuft“ (2)](images/01-zeitplan-aktion-waehlen.webp)
 
 4. **Nur wenn der Server läuft**\
-   Ist die Option **Nur wenn der Server läuft** aktiv, wird die Aufgabe übersprungen, solange Dein Server ausgeschaltet ist. Klicke anschließend auf **Weiter**.
+   Ist die Option **Nur wenn der Server läuft** aktiv, wird die Aufgabe übersprungen, solange Dein Server ausgeschaltet ist. Bei der Aktion **Start** gibt es diese Option nicht. Klicke anschließend auf **Weiter**.
 
 5. **Zeitplan festlegen**\
    Lege fest, wann und wie oft die Aufgabe laufen soll. Zur Auswahl stehen **Minuten**, **Stunden**, **Wöchentlich** und **Monatlich**. Je nach Auswahl gibst Du z.B. an, alle wie viele Stunden und zu welcher Minute die Aufgabe läuft oder um welche Uhrzeit, und an welchen Tagen (**Täglich**, **Werktags**, **Wochenende** oder einzelne Wochentage). Mit **Nur in einem Zeitfenster** beschränkst Du die Aufgabe auf einen bestimmten Zeitraum. Klicke anschließend auf **Weiter**.
@@ -54,11 +71,15 @@ Seit EmeraldHost 2.0 kannst Du in der Verwaltung Deines Servers **geplante Aufga
    > [!NOTE]
    > Alle Uhrzeiten gelten in Deiner Zeitzone, z.B. Europe/Berlin.
 
+   ![Assistent „Zeitplan erstellen“ im Schritt „Zeitplan“ mit der Auswahl Minuten, Stunden, Wöchentlich und Monatlich (1), den Tagen mit Täglich, Werktags und Wochenende (2) und dem Schalter „Nur in einem Zeitfenster“ (3)](images/02-zeitplan-festlegen.webp)
+
 6. **Zeitplan speichern**\
    Prüfe in der **Übersicht** die Aktion, den Zeitplan und die nächsten Läufe und klicke auf **Zeitplan speichern**. Die Aufgabe ist sofort nach dem Speichern aktiv.
 
 > [!TIP]
 > Unter **Vorlagen** findest Du vorgefertigte Aufgaben, z.B. **Täglicher Neustart um 4 Uhr**, **Tägliches Backup um 3 Uhr** oder **Backup alle 6 Stunden**. Damit legst Du häufige Aufgaben mit wenigen Klicks an.
+
+![Bereich „Vorlagen“ der Seite „Geplante Aufgaben“ mit den Filtern Alle, Backup, Neustart und Befehle und den vorgefertigten Aufgaben; markiert ist die Vorlage „Täglicher Neustart um 4 Uhr“](images/03-vorlagen.webp)
 
 ## Automatische Backups
 
@@ -68,8 +89,15 @@ Für Backups gelten ein paar Besonderheiten:
 - **Backup-Plätze:** Beim Anlegen siehst Du, wie viele Deiner Backup-Plätze bereits belegt sind.
 - **Alte Backups automatisch löschen:** Ist diese Option aktiv und sind alle Plätze belegt, wird das älteste nicht gesperrte Backup gelöscht. Gesperrte Backups werden nie gelöscht.
 
+![Assistent „Zeitplan erstellen“ im Schritt „Aktion“ mit der gewählten Aktion „Backup“; markiert sind die Anzeige „Backup-Plätze“ mit 4 von 5 belegt und der aktive Schalter „Alte Backups automatisch löschen“ (1)](images/04-backup-alte-loeschen.webp)
+
+> [!WARNING]
+> Ist **Alte Backups automatisch löschen** aus und sind alle Backup-Plätze belegt, wird kein neues Backup erstellt und der Lauf schlägt fehl. Dasselbe passiert, wenn alle vorhandenen Backups gesperrt sind.
+
 > [!TIP]
 > Sperre wichtige Backups, damit sie nicht automatisch gelöscht werden. Wie das geht, erfährst Du unter [Backup erstellen](/tutorials/gameserver/create-backup).
+
+Bei einem Test-Server kannst Du keine Backups planen. Die übrigen Aktionen stehen Dir dort zur Verfügung.
 
 ## Beispiel: Täglicher Neustart mit Vorwarnung
 
@@ -83,4 +111,19 @@ Mit zwei Aufgaben kündigst Du einen Neustart vorher im Spiel an:
 
 ## Aufgaben verwalten
 
-Auf der Seite **Geplante Aufgaben** siehst Du alle angelegten Zeitpläne. Dort kannst Du jede Aufgabe pausieren, wieder aktivieren, ändern oder bei Bedarf manuell starten.
+Auf der Seite **Geplante Aufgaben** siehst Du alle angelegten Zeitpläne mit **Häufigkeit**, **Nächste Ausführung** und **Letzte Ausführung**. Jede Zeile hat rechts ein Menü (**…**) mit diesen Einträgen:
+
+| Eintrag | Was passiert |
+| ------- | ------------ |
+| **Jetzt ausführen** | Führt die Aufgabe sofort einmal aus, unabhängig vom Zeitplan. |
+| **Verlauf anzeigen** | Öffnet den **Ausführungsverlauf** mit den bisherigen Läufen und ihrer Ausgabe. Pro Aufgabe bleiben die letzten 50 Läufe gespeichert. |
+| **Bearbeiten** | Öffnet den Assistenten erneut, um Aktion oder Zeitplan zu ändern. Änderungen gelten ab dem nächsten Lauf. |
+| **Deaktivieren** / **Aktivieren** | Pausiert die Aufgabe oder schaltet sie wieder ein. Eine pausierte Aufgabe zeigt unter **Nächste Ausführung** den Eintrag **Pausiert**. |
+| **Löschen** | Entfernt die Aufgabe endgültig. Das lässt sich nicht rückgängig machen. |
+
+![Tabelle der geplanten Aufgaben mit dem geöffneten Menü (…) der Aufgabe „Täglicher Neustart um 4 Uhr“: „Jetzt ausführen“, „Verlauf anzeigen“ (markiert), „Bearbeiten“, „Deaktivieren“ und „Löschen“](images/05-aufgaben-menue.webp)
+
+Im Verlauf kann ein Lauf als **Übersprungen** erscheinen, z.B. wenn **Nur wenn der Server läuft** aktiv war und Dein Server aus war, oder mit dem Hinweis „Ein anderer Zeitplan wird bereits für diesen Server ausgeführt“.
+
+> [!NOTE]
+> Ist die Laufzeit Deines Servers abgelaufen, führt Dich die Verwaltung nur noch zur **Übersicht**. Die Seite **Geplante Aufgaben** erreichst Du erst wieder, wenn Du den Server verlängert hast. Mehr dazu unter [Server verlängern](/tutorials/gameserver/renew-server).

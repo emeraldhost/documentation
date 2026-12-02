@@ -6,6 +6,7 @@ description: "Secure SSH access on a Linux VPS with SSH keys, disable root login
 tags: []
 date: "2026-03-16"
 visibility: "public"
+updated: "2026-12-01"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -13,8 +14,8 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Secure SSH Access"
-sort: 3
-related: ["rootserver/basic-configuration/change-root-password", "rootserver/basic-configuration/install-fail2ban", "rootserver/basic-configuration/install-ufw"]
+sort: 2
+related: ["rootserver/basic-configuration/change-root-password", "rootserver/basic-configuration/install-fail2ban", "rootserver/basic-configuration/install-ufw", "rootserver/dashboard/manage-ssh-keys"]
 ---
 
 This guide shows you how to protect your VPS from attackers by setting up SSH keys, disabling root login and changing the SSH port.
@@ -186,3 +187,5 @@ ssh -p 2222 root@YOUR_SERVER_IP
 > [!TIP]
 > **Further security**\
 > For additional protection, also set up [Fail2Ban](/tutorials/rootserver/basic-configuration/install-fail2ban) and [UFW](/tutorials/rootserver/basic-configuration/install-ufw).
+
+To learn how to store SSH keys in your EmeraldHost account so they are set up when you order a root server, see [Add SSH keys](/tutorials/rootserver/dashboard/manage-ssh-keys).

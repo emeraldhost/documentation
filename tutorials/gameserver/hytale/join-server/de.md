@@ -6,7 +6,7 @@ description: "Einem Hytale Server beitreten"
 tags: []
 date: "2026-01-15"
 visibility: "public"
-updated: "2026-09-27"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["hytale"]
 author: "EmeraldHost Team"
@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Server beitreten"
-sort: 15
+sort: 1
 related: ["gameserver/hytale/add-mods", "gameserver/hytale/item-loss-on-death", "gameserver/hytale/kick-ban-players", "gameserver/hytale/pause-game-time"]
 ---
 
@@ -61,7 +61,7 @@ Um den Server für zukünftige Verbindungen zu speichern:
    Klicke auf **Add Server**. Der Server erscheint nun in Deiner Server-Liste.
 
 > [!NOTE]
-> Hytale unterstützt derzeit keine SRV-Einträge. Verbindest Du Dich über eine eigene Domain, gib den Port daher immer mit an, z.B. `play.example.com:<Game Port>`.
+> Hytale unterstützt derzeit keine SRV-Einträge. Verbindest Du Dich über eine eigene Domain, gib den Port daher immer mit an, z.B. `play.emerald.game:<Game Port>`.
 
 > [!NOTE]
 > Dein Server erscheint nicht automatisch in der **Server Discovery**, der offiziellen Serverliste im Spiel. Server für diese Liste werden im Hytale-Account unter **Server Profiles** eingereicht und von Hytale manuell geprüft. Für den Beitritt über Direct Connect oder Deine Server-Liste ist das nicht nötig.

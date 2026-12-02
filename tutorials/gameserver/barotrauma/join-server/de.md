@@ -6,7 +6,7 @@ description: "Einem Barotrauma Server beitreten"
 tags: []
 date: "2026-04-09"
 visibility: "public"
-updated: "2026-07-30"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -42,7 +42,7 @@ related: ["gameserver/barotrauma/download-savegame", "gameserver/barotrauma/enab
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:27015
+   > 169.254.169.254:27015
    > ```
 
 5. **Barotrauma starten**\

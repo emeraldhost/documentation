@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Add Mods"
-sort: 17
+sort: 20
 related: ["gameserver/hytale/enable-whitelist", "gameserver/hytale/improve-performance", "gameserver/hytale/item-loss-on-death", "gameserver/hytale/join-server"]
 ---
 

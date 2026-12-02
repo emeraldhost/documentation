@@ -6,7 +6,7 @@ description: "Join an Icarus server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
-updated: "2026-05-01"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["icarus"]
 author: "EmeraldHost Team"
@@ -45,7 +45,7 @@ related: ["gameserver/icarus/create-backup", "gameserver/icarus/download-savegam
    > **Example**
    >
    > ```text
-   > 123.45.67.89:17777
+   > 169.254.169.254:17777
    > ```
 
 6. **Connect**\

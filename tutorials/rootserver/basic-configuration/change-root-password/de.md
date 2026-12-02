@@ -6,6 +6,7 @@ description: "Root-Passwort auf einem Linux Rootserver / vServer ändern"
 tags: []
 date: "2026-04-17"
 visibility: "public"
+updated: "2026-12-01"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -13,11 +14,14 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Root-Passwort ändern"
-sort: 2
-related: ["rootserver/basic-configuration/install-fail2ban", "rootserver/basic-configuration/secure-ssh-access", "rootserver/basic-configuration/install-ufw"]
+sort: 1
+related: ["rootserver/basic-configuration/install-fail2ban", "rootserver/basic-configuration/secure-ssh-access", "rootserver/basic-configuration/install-ufw", "rootserver/dashboard/show-or-reset-root-password"]
 ---
 
 Mit dem Befehl `passwd` kannst Du das Passwort Deines aktuellen Benutzers – oder als Root auch das anderer Benutzer – direkt auf dem Server ändern.
+
+> [!NOTE]
+> Ein mit `passwd` geändertes Passwort kennt die Verwaltung nicht: Unter **Root-Passwort** steht dort weiterhin das alte Passwort. Ein neues Passwort direkt über die Verwaltung erzeugst Du mit **Passwort neu generieren**, siehe [Root-Passwort anzeigen oder neu setzen](/tutorials/rootserver/dashboard/show-or-reset-root-password).
 
 ## Als Root anmelden
 

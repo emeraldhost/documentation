@@ -6,6 +6,7 @@ description: "Einem Counter-Strike Global Offensive Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["counter-strike-global-offensive"]
 author: "EmeraldHost Team"
@@ -69,7 +70,7 @@ Counter-Strike Global Offensive wurde in Steam durch Counter-Strike 2 ersetzt. B
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:27015
+   > 169.254.169.254:27015
    > ```
    >
    > Setze hier die IP-Adresse und den Game Port aus Deiner Verwaltung ein.
@@ -109,7 +110,7 @@ Die Konsole ist in Counter-Strike Global Offensive standardmäßig deaktiviert. 
    > **Beispiel**
    >
    > ```text
-   > connect 123.45.67.89:27015
+   > connect 169.254.169.254:27015
    > ```
    >
    > Setze hier die IP-Adresse und den Game Port aus Deiner Verwaltung ein.

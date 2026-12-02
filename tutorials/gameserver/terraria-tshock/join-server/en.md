@@ -6,6 +6,7 @@ description: "Join a Terraria tShock server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["terraria-tshock"]
 author: "EmeraldHost Team"
@@ -46,7 +47,7 @@ tShock runs entirely on the server side. That is why you connect with the comple
    > **Example**
    >
    > ```text
-   > 123.45.67.89
+   > 169.254.169.254
    > ```
 
 6. **Enter the port**\

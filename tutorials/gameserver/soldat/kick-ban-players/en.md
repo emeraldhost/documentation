@@ -6,6 +6,7 @@ description: "Kick and ban players on a Soldat server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["soldat"]
 author: "EmeraldHost Team"
@@ -153,7 +154,7 @@ xxx.xxx.xxx.xxx:duration:reason
 Examples:
 
 ```text
-203.0.113.10:132760800:Banned by an admin
+169.254.169.254:132760800:Banned by an admin
 203.0.113.11:-1000:Banned by an admin
 ```
 

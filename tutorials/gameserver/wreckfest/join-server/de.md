@@ -6,7 +6,7 @@ description: "Einem Wreckfest Server beitreten"
 tags: []
 date: "2026-06-01"
 visibility: "public"
-updated: "2026-07-30"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["wreckfest"]
 author: "EmeraldHost Team"
@@ -58,7 +58,7 @@ Wreckfest greift auf die Steam-Server-Favoriten zurück. Du kannst Deinen Server
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:27015
+   > 169.254.169.254:27015
    > ```
 
 5. **Wreckfest starten**\

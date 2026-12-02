@@ -6,6 +6,7 @@ description: "Einem Necesse Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["necesse"]
 author: "EmeraldHost Team"
@@ -48,7 +49,7 @@ Necesse hat **keinen öffentlichen Serverbrowser**. Du trägst Deinen Server ein
    >
    > ```text
    > Name:  Mein Necesse Server
-   > IP:    123.45.67.89
+   > IP:    169.254.169.254
    > Port:  Game Port aus der Verwaltung
    > ```
 

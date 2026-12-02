@@ -6,6 +6,7 @@ description: "Einem Black Mesa Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["black-mesa"]
 author: "EmeraldHost Team"
@@ -57,10 +58,10 @@ Die Direktverbindung ist der zuverlässigste Weg auf Deinen Server.
 
    > [!TIP]
    > **Beispiel**\
-   > Zeigt Dir die Verwaltung die IP `123.45.67.89` und den Game Port `28015`, lautet der Befehl:
+   > Zeigt Dir die Verwaltung die IP `169.254.169.254` und den Game Port `28015`, lautet der Befehl:
    >
    > ```text
-   > connect 123.45.67.89:28015
+   > connect 169.254.169.254:28015
    > ```
    >
    > Setze hier immer die Werte aus Deiner eigenen Verwaltung ein.

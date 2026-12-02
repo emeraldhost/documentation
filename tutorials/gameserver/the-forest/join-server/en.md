@@ -6,6 +6,7 @@ description: "Join a The Forest server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["the-forest"]
 author: "EmeraldHost Team"
@@ -68,7 +69,7 @@ If you want to join via the IP address specifically, add the server in Steam. Th
    > **Example**
    >
    > ```text
-   > 123.45.67.89:27016
+   > 169.254.169.254:27016
    > ```
 
 5. **Refresh the list**\

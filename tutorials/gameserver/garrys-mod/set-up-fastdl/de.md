@@ -6,6 +6,7 @@ description: "FastDL für eigene Inhalte auf einem Garry's Mod Server einrichten
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -63,10 +64,10 @@ Die Spieler fordern jede Datei unter der Adresse Deines Webspaces mit **demselbe
 
    > [!TIP]
    > **Beispiel**\
-   > Ist Dein Webspace unter `https://fastdl.example.com` erreichbar, ruft ein Spieler die Datei `materials/meinserver/logo.vmt` unter dieser Adresse ab:
+   > Ist Dein Webspace unter `https://fastdl.emerald.game` erreichbar, ruft ein Spieler die Datei `materials/meinserver/logo.vmt` unter dieser Adresse ab:
    >
    > ```text
-   > https://fastdl.example.com/materials/meinserver/logo.vmt
+   > https://fastdl.emerald.game/materials/meinserver/logo.vmt
    > ```
 
 3. **Dateien optional komprimieren**\
@@ -88,7 +89,7 @@ Die Spieler fordern jede Datei unter der Adresse Deines Webspaces mit **demselbe
    In der Datei steht bereits die Zeile `sv_downloadurl ""`. Trage zwischen den Anführungszeichen die Adresse Deines Webspaces ein:
 
    ```text
-   sv_downloadurl "https://fastdl.example.com"
+   sv_downloadurl "https://fastdl.emerald.game"
    ```
 
    Die Adresse muss auf das Verzeichnis zeigen, in dem die Ordner `materials/`, `models/` usw. liegen.
