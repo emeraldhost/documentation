@@ -66,7 +66,7 @@ Wenn Du kein Plugin installieren möchtest, kannst Du die Server-Performance auc
    Navigiere zum **Config-Editor**.
 
 3. **Startparameter anpassen**\
-   Füge im Feld **Zusätzliche Startparameter** Deine gewünschten Parameter hinzu.
+   Wechsle in den **Expertenmodus** und füge im Bereich **Netzwerk und Leistung** im Feld **Zusätzliche Java-Parameter** Deine gewünschten Parameter hinzu.
 
    ```text
    -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200

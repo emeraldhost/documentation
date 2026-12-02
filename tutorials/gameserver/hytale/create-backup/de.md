@@ -49,18 +49,20 @@ Zusätzlich zu den Backups der Verwaltung kann der Hytale Server selbst in regel
    Navigiere zum **Config-Editor**.
 
 3. **Automatische Backups einstellen**\
-   Passe die folgenden Felder an:
+   Passe im Bereich **Backups** die folgenden Felder an:
 
    | Feld | Beschreibung | Standard |
    |------|-------------|----------|
-   | **Aktiviere Auto Server Backup** | `1` schaltet die automatischen Backups ein, `0` schaltet sie aus | `0` |
-   | **Backup Ordner** | Ordner im Hauptverzeichnis, in dem der Server die Backups ablegt | `backups` |
-   | **Backup Intervall** | Abstand zwischen zwei Backups in Minuten | `30` |
+   | **Automatische Welt-Backups** | Schalter, der die automatischen Backups ein- oder ausschaltet | Aus |
+   | **Backup alle** | Abstand zwischen zwei Backups in Minuten, von `1` bis `1440` | `30` |
+   | **Backup-Ordner** | Ordner im Hauptverzeichnis, in dem der Server die Backups ablegt | `backups` |
+
+   Die Felder **Backup alle** und **Backup-Ordner** erscheinen erst, wenn **Automatische Welt-Backups** eingeschaltet ist. Das Feld **Backup-Ordner** siehst Du nur im **Expertenmodus**.
 
 4. **Server neu starten**\
-   Speichere die Einstellungen und starte Deinen Server neu. Das erste automatische Backup legt der Server an, sobald er so lange läuft wie im Feld **Backup Intervall** eingestellt.
+   Speichere die Einstellungen und starte Deinen Server neu. Das erste automatische Backup legt der Server an, sobald er so lange läuft wie im Feld **Backup alle** eingestellt.
 
-Die Backups findest Du per [SFTP](/tutorials/gameserver/establish-sftp-connection) im Ordner `/backups/` bzw. in dem Ordner, den Du im Feld **Backup Ordner** eingetragen hast. Jedes Backup ist eine ZIP-Datei, deren Name dem Zeitpunkt der Erstellung entspricht: `2026-09-27_18-30-00.zip` hat der Server also am 27.09.2026 um 18:30:00 Uhr angelegt. Die Uhrzeit richtet sich nach der Systemzeit des Servers und kann deshalb von Deiner Ortszeit abweichen.
+Die Backups findest Du per [SFTP](/tutorials/gameserver/establish-sftp-connection) im Ordner `/backups/` bzw. in dem Ordner, den Du im Feld **Backup-Ordner** eingetragen hast. Jedes Backup ist eine ZIP-Datei, deren Name dem Zeitpunkt der Erstellung entspricht: `2026-09-27_18-30-00.zip` hat der Server also am 27.09.2026 um 18:30:00 Uhr angelegt. Die Uhrzeit richtet sich nach der Systemzeit des Servers und kann deshalb von Deiner Ortszeit abweichen.
 
 > [!WARNING]
 > Die automatischen Backups enthalten nur den Ordner `universe` mit Deinen Welten und den Spielerdaten. Die `config.json`, die `permissions.json`, die `bans.json` und Deine Mods sind nicht enthalten. Diese sicherst Du über die [Backup-Funktion](/tutorials/gameserver/create-backup) der Verwaltung.

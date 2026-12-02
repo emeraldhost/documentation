@@ -70,12 +70,12 @@ Spieler mit Admin-Rechten können direkt im Spiel weitere Admins ernennen:
 > [!NOTE]
 > Befehle in der Server-Konsole benötigen keinen Schrägstrich (/) am Anfang. Im Spiel muss der Schrägstrich verwendet werden.
 
-## Was bewirkt die Einstellung „Allow operators“?
+## Was bewirkt die Einstellung „Operatoren erlauben“?
 
-Im **Config-Editor** Deiner Verwaltung findest Du das Feld **Allow operators**. Es steht standardmäßig auf `1` und schaltet den Befehl `/op self` frei. Damit kann sich jeder Spieler im Spiel selbst zum Admin machen. Ein weiteres `/op self` entzieht die Rechte wieder.
+Im **Config-Editor** Deiner Verwaltung findest Du im Bereich **Welt und Gameplay** die Einstellung **Operatoren erlauben**. Sie ist standardmäßig eingeschaltet und schaltet den Befehl `/op self` frei. Damit kann sich jeder Spieler im Spiel selbst zum Admin machen. Ein weiteres `/op self` entzieht die Rechte wieder.
 
 > [!WARNING]
-> Solange **Allow operators** auf `1` steht, kann sich jeder Spieler, der Deinem Server beitreten kann, mit `/op self` Admin-Rechte geben. Vergib Admin-Rechte deshalb am besten über die Konsole und setze das Feld danach auf `0`.
+> Solange **Operatoren erlauben** eingeschaltet ist, kann sich jeder Spieler, der Deinem Server beitreten kann, mit `/op self` Admin-Rechte geben. Vergib Admin-Rechte deshalb am besten über die Konsole und schalte die Einstellung danach aus.
 
 So schaltest Du `/op self` ab:
 
@@ -85,11 +85,11 @@ So schaltest Du `/op self` ab:
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Allow operators deaktivieren**\
-   Setze das Feld **Allow operators** auf `0`.
+3. **Operatoren erlauben ausschalten**\
+   Schalte die Einstellung **Operatoren erlauben** aus.
 
 4. **Server neustarten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.
 
 > [!NOTE]
-> Das Feld betrifft nur den Befehl `/op self`. Admins, die Du bereits ernannt hast, behalten ihre Rechte, und `op add` sowie `op remove` funktionieren weiterhin.
+> Die Einstellung betrifft nur den Befehl `/op self`. Admins, die Du bereits ernannt hast, behalten ihre Rechte, und `op add` sowie `op remove` funktionieren weiterhin.

@@ -66,7 +66,7 @@ Via the dashboard, you can add additional startup parameters in the Config Edito
    Navigate to the **Config Editor**.
 
 3. **Adjust Startup Parameters**\
-   Add your desired parameters in the **Additional Startup Parameters** field.
+   Switch to **Expert mode** and add your desired parameters in the **Additional Java parameters** field in the **Network and performance** section.
 
    ```text
    -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200

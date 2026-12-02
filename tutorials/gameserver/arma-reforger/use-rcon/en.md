@@ -50,7 +50,7 @@ You need three pieces of information to connect:
   The IP address of your server (without port), e.g. `169.254.169.254`.
 
 - <b>RCON port</b><br>
-  You can find the RCON port in the dashboard in the **port overview**. The port is assigned by us and cannot be changed.
+  You can find the RCON port in the dashboard on the **Network** page in the **Game ports** section. The port is assigned by us and cannot be changed.
 
 - <b>Password</b><br>
   The password from the **RCON password** field in the **Config Editor**.

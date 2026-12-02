@@ -58,7 +58,7 @@ Early Plugins sind besondere Plugins, die den Code des Servers schon beim Start 
    Stoppe Deinen Server über die Verwaltung.
 
 2. **Early Plugins aktivieren**\
-   Navigiere in der Verwaltung zum **Config-Editor** und setze das Feld **Aktiviere Early Plugins** auf `1`. Ohne diese Einstellung startet der Server nicht von selbst, sobald Early Plugins vorhanden sind, sondern verlangt eine zusätzliche Bestätigung.
+   Navigiere in der Verwaltung zum **Config-Editor**, wechsle in den **Expertenmodus** und schalte im Bereich **Welt und Gameplay** die Einstellung **Early-Plugins zulassen** ein. Ohne diese Einstellung startet der Server nicht von selbst, sobald Early Plugins vorhanden sind, sondern verlangt eine zusätzliche Bestätigung.
 
 3. **Early Plugin hochladen**\
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server und lade die `.jar` Datei in den Ordner `earlyplugins/` im Hauptverzeichnis hoch. Gibt es den Ordner noch nicht, lege ihn an.
@@ -67,7 +67,7 @@ Early Plugins sind besondere Plugins, die den Code des Servers schon beim Start 
    Starte Deinen Server. Wurde das Early Plugin geladen, zeigt die Konsole beim Start die Warnung `This is unsupported and may cause stability issues.` an.
 
 > [!TIP]
-> Um ein Early Plugin zu entfernen, lösche die Datei aus dem Ordner `earlyplugins/`. Liegen dort keine Early Plugins mehr, kannst Du **Aktiviere Early Plugins** wieder auf `0` setzen.
+> Um ein Early Plugin zu entfernen, lösche die Datei aus dem Ordner `earlyplugins/`. Liegen dort keine Early Plugins mehr, kannst Du **Early-Plugins zulassen** wieder ausschalten.
 
 > [!WARNING]
 > Hytale befindet sich im Early Access. Mods können Stabilitätsprobleme verursachen. Nach größeren Hytale-Updates funktionieren ältere Mods teilweise nicht mehr, bis ihr Autor sie aktualisiert hat, und können sogar verhindern, dass Dein Server startet. Erstelle vor der Installation ein [Backup](/tutorials/gameserver/hytale/create-backup) Deines Servers.

@@ -54,7 +54,7 @@ Den Dialog **Ressourcen ändern** erreichst Du auf mehreren Wegen:
    ![Dialog „Ressourcen ändern“ im Schritt „Konfiguration“ mit den Paketen KOHLE (aktuell) und EISEN (gewählt) und markierter Preisanzeige unten: „Zu zahlen“ für den Rest der Laufzeit und „Monatlicher Preis“ 13,99 €](images/02-ressourcen-konfiguration.webp)
 
 4. **Änderung bestätigen**\
-   Prüfe im Schritt **Übersicht** den **Aktuellen Monatspreis**, den **Neuen Monatspreis** und bei einem Paketwechsel das **Neue Paket** und bestätige die Änderung mit **Ressourcen ändern**.
+   Prüfe im Schritt **Übersicht** die Angaben **Aktueller Monatspreis**, **Neuer Monatspreis** und bei einem Paketwechsel **Neues Paket** und bestätige die Änderung mit **Ressourcen ändern**.
 
 > [!NOTE]
 > Hat Dein Server nur noch wenig Laufzeit, zeigt der Dialog für mehr Ressourcen den Hinweis **Bitte erst verlängern**. Verlängere Deinen Server dann zuerst über **Server verlängern**.
