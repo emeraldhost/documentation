@@ -36,7 +36,7 @@ You do not need an account to buy one.
 3. **Set the recipient (optional)**\
    If the code should go straight to the recipient, turn on **Send the gift code directly to the recipient**. Then enter the **Recipient's email** and, if you like, a **Personal message** of up to 500 characters. The recipient's email must differ from yours. Without this option, only you receive the code and pass it on yourself.
 
-   ![Enabled option "Send the voucher code directly to the recipient" (1) with the fields "Recipient email" (2) and "Personal message"](images/03-gutschein-empfaenger-festlegen.webp)
+   ![Enabled option "Send the gift code directly to the recipient" (1) with the fields "Recipient's email" (2) and "Personal message"](images/03-gutschein-empfaenger-festlegen.webp)
 
 4. **Enter your billing details**\
    Click **Continue to billing details**. Under **Your details**, enter your **Email address**, your name and your **Billing address**. We send the code and the invoice to this email address. If you are signed in, we prefill the fields with your saved data, and the email address of your account cannot be changed.
@@ -71,12 +71,12 @@ To redeem a code, you need an EmeraldHost account with a confirmed email address
 1. **Open the menu**\
    In the dashboard, click your profile picture at the top right and choose **Redeem Gift Card**. The **Redeem gift code** dialog opens.
 
-   ![Open menu under the profile picture with the "Redeem voucher" entry highlighted](images/07-gutschein-einloesen-menue.webp)
+   ![Open menu under the profile picture with the "Redeem Gift Card" entry highlighted](images/07-gutschein-einloesen-menue.webp)
 
 2. **Enter the code**\
    Enter your code in the **Gift code** field and click **Redeem now**.
 
-   !["Redeem voucher code" dialog with a code entered in the "Voucher code" field (1) and the "Apply now" button (2)](images/08-gutscheincode-eingeben.webp)
+   !["Redeem gift code" dialog with a code entered in the "Gift code" field (1) and the "Redeem now" button (2)](images/08-gutscheincode-eingeben.webp)
 
 3. **Check your balance**\
    If it worked, you see e.g. "You've successfully redeemed €25.00." and your new balance below it.

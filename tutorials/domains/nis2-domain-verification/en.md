@@ -69,7 +69,7 @@ If you can no longer find the email, request it again right in the note:
 2. **Request the email**\
    Click **Resend confirmation email** in the note. The registrar then sends the email again to the address of the owner contact.
 
-   !["Domain owner confirmation required" notice in the domain management with the deadline, the sender and subject of the e-mail and the "Resend confirmation e-mail" button highlighted](images/01-hinweis-bestaetigung-erforderlich.webp)
+   !["Domain owner confirmation required" notice in the domain management with the deadline, the sender and subject of the e-mail and the "Resend confirmation email" button highlighted](images/01-hinweis-bestaetigung-erforderlich.webp)
 
 This also works if the domain has already been switched off or has expired. Your team role needs the **Open Domain** permission for it. One email covers all domains that have the same contact stored. After sending, you can only request another email for this contact after 15 minutes, and the button is hidden until then.
 

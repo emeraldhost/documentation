@@ -34,12 +34,12 @@ A **backup** saves your complete root server: operating system, programs, settin
 3. **Open the dialog**\
    Click **Create Backup**. The **Create Backup** dialog opens.
 
-   ![Backup list of a rootserver with three backups, one of them locked, and the "Create backup" button highlighted](images/01-backup-erstellen.webp)
+   ![Backup list of a rootserver with three backups, one of them locked, and the "Create Backup" button highlighted](images/01-backup-erstellen.webp)
 
 4. **Name the backup**\
    Under **Backup Name**, enter a name you will recognize later, e.g. "Before Update". Without a name, the backup cannot be started.
 
-   !["Create backup" dialog with the backup name "Vor Update" in the highlighted "Backup name" field](images/02-backup-benennen.webp)
+   !["Create Backup" dialog with the backup name "Vor Update" in the highlighted "Backup Name" field](images/02-backup-benennen.webp)
 
 5. **Start the backup**\
    Click **Create**. You get the message "Backup is being created". The backup appears in the list with the state **In Progress** and changes to **Done** once it has finished. Only then do you also see its size.

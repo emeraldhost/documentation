@@ -60,7 +60,7 @@ This applies to creating, editing, pausing, deleting and manually running a task
 
    For **Send command**, enter the command in the **Command** field just as you would in the console, without a `/` at the start.
 
-   !["Create schedule" wizard at the "Action" step with the action "Restart" selected (1) and the option "Only when the server is running" enabled (2)](images/01-zeitplan-aktion-waehlen.webp)
+   !["Create schedule" wizard at the "Action" step with the action "Restart" selected (1) and the option "Only while the server is running" enabled (2)](images/01-zeitplan-aktion-waehlen.webp)
 
 4. **Only while the server is running**\
    If **Only while the server is running** is enabled, this run is skipped while your server is off. This option is not shown for the **Start** action. Then click **Next**.
@@ -79,7 +79,7 @@ This applies to creating, editing, pausing, deleting and manually running a task
 > [!TIP]
 > Under **Presets** you find ready-made schedules, e.g. **Daily Restart at 4 AM**, **Daily Backup at 3 AM** or **Backup every 6 hours**. This lets you create common tasks with just a few clicks.
 
-!["Templates" section of the "Scheduled tasks" page with the filters All, Backup, Restart and Commands and the ready-made tasks; the template "Täglicher Neustart um 4 Uhr" is highlighted](images/03-vorlagen.webp)
+!["Presets" section of the "Schedules" page with the filters All, Backup, Restart and Commands and the ready-made tasks; the template "Täglicher Neustart um 4 Uhr" is highlighted](images/03-vorlagen.webp)
 
 ## Automatic backups
 
@@ -89,7 +89,7 @@ A few things apply to backups in particular:
 - **Backup slots:** When creating the task, you see how many of your backup slots are already in use.
 - **Auto-cleanup old backups:** If this option is enabled and all slots are in use, the oldest unlocked backup is deleted. Locked backups are never deleted.
 
-!["Create schedule" wizard at the "Action" step with the action "Backup" selected; the "Backup slots" display with 4 of 5 used and the enabled switch "Delete old backups automatically" are highlighted (1)](images/04-backup-alte-loeschen.webp)
+!["Create schedule" wizard at the "Action" step with the action "Backup" selected; the "Backup slots" display with 4 of 5 used and the enabled switch "Auto-cleanup old backups" are highlighted (1)](images/04-backup-alte-loeschen.webp)
 
 > [!WARNING]
 > If **Auto-cleanup old backups** is off and all backup slots are in use, no new backup is created and the run fails. The same happens when all existing backups are locked.
@@ -121,7 +121,7 @@ On the **Schedules** page you see all schedules you have created with **Frequenc
 | **Deactivate** / **Activate** | Pauses the task or turns it back on. A paused task shows **Paused** under **Next Execution**. |
 | **Delete** | Removes the task for good. This cannot be undone. |
 
-![Table of the scheduled tasks with the open menu (…) of the task "Täglicher Neustart um 4 Uhr": "Run now", "Show history" (highlighted), "Edit", "Deactivate" and "Delete"](images/05-aufgaben-menue.webp)
+![Table of the scheduled tasks with the open menu (…) of the task "Täglicher Neustart um 4 Uhr": "Execute Now", "View History" (highlighted), "Edit", "Deactivate" and "Delete"](images/05-aufgaben-menue.webp)
 
 In the history, a run can show up as **Skipped**, e.g. when **Only while the server is running** was enabled and your server was off, or with the hint "Another schedule is already running for this server".
 

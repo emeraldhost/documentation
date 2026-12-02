@@ -34,17 +34,17 @@ With **Connect Server** you make your game server, root server or TeamSpeak serv
 2. **Open the dialog**\
    Click **Connect Server** at the top right. The **Connect Server** dialog opens.
 
-   ![DNS records of a domain with the "Connect server" button highlighted](images/01-server-verbinden-button.webp)
+   ![DNS records of a domain with the "Connect Server" button highlighted](images/01-server-verbinden-button.webp)
 
 3. **Select the server**\
    Under **Server**, select the server you want to connect. The list is grouped into game servers, root servers and TeamSpeak servers and shows the location and address of each server. Use **Search server...** to find it faster. Suspended servers are marked **Suspended**.
 
-   ![Open server list in the "Connect server" dialog with the search term "Pixelschmiede" in the highlighted "Search servers..." field (1) and the matches Pixelschmiede Survival in the Gameserver group and Pixelschmiede Voice in the TeamSpeak group, each with location and address](images/02-serverliste.webp)
+   ![Open server list in the "Connect Server" dialog with the search term "Pixelschmiede" in the highlighted "Search server..." field (1) and the matches Pixelschmiede Survival in the Gameserver group and Pixelschmiede Voice in the TeamSpeak group, each with location and address](images/02-serverliste.webp)
 
 4. **Set the subdomain**\
    Under **Subdomain**, enter the front part of the address, e.g. `play` for `play.emerald.game`. If you want to connect the domain itself, i.e. `emerald.game`, enter `@`. If you leave the field empty, we use the suggestion shown in grey in the field. It is built from the name of your server.
 
-   !["Connect server" dialog with the selected gameserver "Pixelschmiede Survival" (1), the subdomain "play" (2) and the "Connect" button (3)](images/03-server-und-subdomain.en.webp)
+   !["Connect Server" dialog with the selected gameserver "Pixelschmiede Survival" (1), the subdomain "play" (2) and the "Connect" button (3)](images/03-server-und-subdomain.en.webp)
 
 5. **Connect**\
    Click **Connect**. The message "Server connected successfully." appears and the new records are shown in the list.
@@ -61,7 +61,7 @@ The subdomain is either `@` or a single name made of letters, digits and hyphens
 
 ## Which records are created
 
-![DNS table after connecting: the SRV record "_minecraft._tcp.play" and the A record "play" with TTL 300s, both showing the gameserver "Pixelschmiede Survival" in the highlighted "Connected to" column (1)](images/04-verbunden-mit.webp)
+![DNS table after connecting: the SRV record "_minecraft._tcp.play" and the A record "play" with TTL 300s, both showing the gameserver "Pixelschmiede Survival" in the highlighted "Connected with" column (1)](images/04-verbunden-mit.webp)
 
 | Server | Records created |
 | --- | --- |

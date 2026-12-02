@@ -63,7 +63,7 @@ CPU usage from last 10s, 1m, 15m:
  6%, 6%, 5%  (process)
 ```
 
-!["Live console" card with the output of spark tps (TPS, tick durations and CPU usage), the input with the command spark tps is highlighted](images/01-konsole-spark-tps.webp)
+!["Live Console" card with the output of spark tps (TPS, tick durations and CPU usage), the input with the command spark tps is highlighted](images/01-konsole-spark-tps.webp)
 
 - **TPS**: Ideally, the server calculates the world 20 times per second. Values below 18 mean noticeable lag.
 - **Tick durations**: How long a tick takes (shortest, median, 95th percentile, longest). For 20 TPS, a tick may take **at most 50 ms**. This is the most important number.

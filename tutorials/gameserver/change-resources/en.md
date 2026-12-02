@@ -31,7 +31,7 @@ You can reach the **Change resources** dialog in several ways:
 - Open the **Actions** dropdown and select **Change Resources**.
 - In the **Overview**, click the **Change resources** link in the **Resource usage** box.
 
-![Header of a gameserver with the "Change resources" icon highlighted](images/01-kopfzeile-ressourcen-aendern.webp)
+![Header of a gameserver with the "Change Resources" icon highlighted](images/01-kopfzeile-ressourcen-aendern.webp)
 
 ## Adjust RAM and Storage
 
@@ -50,7 +50,7 @@ You can reach the **Change resources** dialog in several ways:
 4. **Check the price**\
    At the bottom of the dialog you see how your selection affects the price and the new **Monthly Price**. If you haven't changed anything, it shows **No Change**.
 
-   !["Configuration" step in the "Change resources" dialog with the "Memory" slider at 8 GB (1), the "Storage" slider (2) and the new value under "Monthly price" below (3)](images/02-arbeitsspeicher-speicherplatz.webp)
+   !["Configuration" step in the "Change resources" dialog with the "Memory" slider at 8 GB (1), the "Storage" slider (2) and the new value under "Monthly Price" below (3)](images/02-arbeitsspeicher-speicherplatz.webp)
 
 5. **Confirm the change**\
    Click **Next**. For an upgrade, choose in the **Payment** step whether you pay the difference now or pay with runtime. Then check your selection in the **Review** step and click **Change resources**.
@@ -100,7 +100,7 @@ Additional CPU cores are not part of **Change Resources** but an addon:
 2. **Choose the CPU cores**\
    For the **Additional CPU** addon, use **–** and **+** to choose how many additional cores you want. As long as you haven't chosen any, it shows **Nothing selected**. The surcharge is shown right away.
 
-   !["Manage addons" dialog at the "Select addons" step with the "Additional CPU" addon set to "+1 Core" (1) and the amount under "To pay" (2) highlighted](images/05-cpu-kerne-waehlen.webp)
+   !["Manage Addons" dialog at the "Select Addons" step with the "Additional CPU" addon set to "+1 Core" (1) and the amount under "To pay" (2) highlighted](images/05-cpu-kerne-waehlen.webp)
 
 3. **Check the price**\
    At the bottom of the dialog you see the prorated amount to pay for the remaining runtime and the new **Monthly price**. Then click **Next**.

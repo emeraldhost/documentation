@@ -43,7 +43,7 @@ To start your FiveM server correctly, you need to set a **license key** in the C
    Navigate to the **Config Editor**.
 
 3. **Enter license key**\
-   Enter the generated key in the **License Key** field.
+   Enter the generated key in the **License key** field.
 
 4. **Restart the server**\
    Save the setting and restart your server.

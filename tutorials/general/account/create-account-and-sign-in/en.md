@@ -29,7 +29,7 @@ With your **EmeraldHost account** you order and manage your servers and domains.
 3. **Accept the terms and privacy policy**\
    Tick **I accept the Terms and Conditions and the Privacy Policy.** You cannot register without this tick.
 
-   !["Create a new account" form with the checkbox "I accept the terms and the privacy policy." highlighted above the "Register for free" button](images/03-registrieren-agb-akzeptieren.webp)
+   !["Register a new account" form with the checkbox "I accept the Terms and Conditions and the Privacy Policy." highlighted above the "Register for free" button](images/03-registrieren-agb-akzeptieren.webp)
 
 4. **Register**\
    Click **Register for free**. We then send you an email to verify your address.
@@ -81,7 +81,7 @@ If you see **Link no longer current** after clicking the link, you changed your 
 3. **Remember me**\
    Tick **Remember me** if you do not want to enter your credentials every time on this device. Only use this on devices that belong to you.
 
-   ![Sign-in form with the "Stay signed in" checkbox highlighted above the "Sign in" button](images/03-anmelden-angemeldet-bleiben.webp)
+   ![Sign-in form with the "Remember me" checkbox highlighted above the "Log in" button](images/03-anmelden-angemeldet-bleiben.webp)
 
 4. **Log in**\
    Click **Log in**. If you set up the authenticator app, a passkey or the email one-time code, a dialog opens next in which you confirm the sign-in.
@@ -108,7 +108,7 @@ You can sign out at any time by clicking your profile picture or username in the
 2. **Enter your email address**\
    Enter your **Email address** and click **Request password reset email**.
 
-   !["Forgot password" form with the "Email address" field (1) and the "Request password reset email" button (2)](images/02-passwort-reset-anfordern.webp)
+   !["Forgot Password" form with the "Email address" field (1) and the "Request password reset email" button (2)](images/02-passwort-reset-anfordern.webp)
 
 3. **Open the email**\
    If an account with this address exists, you receive an email with a link within a few minutes. For security reasons the page always shows the same answer, even if no account with this address exists. The email tells you how long the link is valid.
@@ -132,7 +132,7 @@ You can sign out at any time by clicking your profile picture or username in the
 3. **Enter the passwords**\
    Enter your current **Password**, then your **New Password**, and repeat it in **Confirm New Password**.
 
-   !["Change password" dialog with the fields "Password", "New password" and "Confirm new password" highlighted](images/03-passwort-aendern-dialog.webp)
+   !["Change Password" dialog with the fields "Password", "New Password" and "Confirm New Password" highlighted](images/03-passwort-aendern-dialog.webp)
 
 4. **Save**\
    Click **Save**.

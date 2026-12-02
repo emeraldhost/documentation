@@ -88,7 +88,7 @@ Before deleting, also take care of these points:
 2. **Request the deletion**\
    In the **Permanently delete account** box, click **Request deletion**. **Check your email** appears.
 
-   !["Delete account permanently" box with the "Request deletion" button highlighted](images/02-loeschung-anfordern.webp)
+   !["Permanently delete account" box with the "Request deletion" button highlighted](images/02-loeschung-anfordern.webp)
 
 3. **Open the link in the email**\
    We send a confirmation link to your email address. Open it in the browser in which you are signed in with this account. The link is valid for 1 hour.

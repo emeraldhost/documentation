@@ -81,4 +81,4 @@ You find the details in [Kick and ban players](/tutorials/gameserver/minecraft/k
     kick <player> [<reason>]    # Kicks the chosen player from the server
     ```
 
-   !["Live console" card with the start lines of the server, the input with the command kick Jonas Bitte neu verbinden is highlighted](images/03-konsole-kick.webp)
+   !["Live Console" card with the start lines of the server, the input with the command kick Jonas Bitte neu verbinden is highlighted](images/03-konsole-kick.webp)

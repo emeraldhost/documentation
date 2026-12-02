@@ -28,7 +28,7 @@ You need the **Root Password** to log in to your root server as administrator, e
 2. **Find the row**\
    The **Server Information** box contains the **Root Password** row. The password is hidden at first.
 
-   !["Server information" card with the "Root password" row highlighted: the hidden password, next to it the eye icon "Show password" and the "Regenerate password" icon](images/01-root-passwort-anzeigen.webp)
+   !["Server Information" card with the "Root Password" row highlighted: the hidden password, next to it the eye icon "Show password" and the "Regenerate password" icon](images/01-root-passwort-anzeigen.webp)
 
 3. **Show the password**\
    Click the eye icon **Show password**. **Hide password** hides it again.
@@ -52,7 +52,7 @@ On Linux you log in with the user `root`, on Windows with `Administrator`.
 3. **Generate the password**\
    Click **Rotate Password**. The dashboard generates a random password with 16 characters and sets it directly in your running server for the user `root`.
 
-   !["Regenerate password" dialog with the note that the old password stops working and the "Regenerate password" button highlighted](images/02-passwort-neu-generieren.webp)
+   !["Rotate Password" dialog with the note that the old password stops working and the "Rotate Password" button highlighted](images/02-passwort-neu-generieren.webp)
 
 4. **Check the result**\
    On success, the message "Password rotated" appears and the password is shown under **New Password** in the dialog and in **Server Information**. Store it securely.

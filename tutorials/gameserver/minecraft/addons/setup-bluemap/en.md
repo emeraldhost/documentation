@@ -75,7 +75,7 @@ BlueMap creates a 3D web map of your Minecraft server that you can view in a bro
 4. **Save changes**\
    Save the file.
 
-   ![BlueMap webserver.conf in the "Edit file" dialog with the line port: 25570, the "Save" button is highlighted](images/03-webserver-conf.webp)
+   ![BlueMap webserver.conf in the "Edit File" dialog with the line port: 25570, the "Save" button is highlighted](images/03-webserver-conf.webp)
 
 5. **Allow the download**\
    In the same folder, open `core.conf` and change `accept-download: false` to `accept-download: true`. Save this file as well. Without this setting, BlueMap does not render a map.

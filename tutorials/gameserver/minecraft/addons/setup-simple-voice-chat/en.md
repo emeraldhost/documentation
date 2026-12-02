@@ -81,7 +81,7 @@ Simple Voice Chat enables proximity voice chat on your Minecraft server: players
 4. **Save changes**\
    Save the file.
 
-   ![voicechat-server.properties in the "Edit file" dialog with the line port=25570, the caret in that line, the "Save" button is highlighted](images/03-voicechat-config.webp)
+   ![voicechat-server.properties in the "Edit File" dialog with the line port=25570, the caret in that line, the "Save" button is highlighted](images/03-voicechat-config.webp)
 
 > [!TIP]
 > You can leave the other settings like `bind_address` or `voice_host` at their default values. They work for most servers.

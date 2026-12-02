@@ -59,7 +59,7 @@ Above the list on the right, the two icons switch between the card view and the 
 
 With the **Filters** icon next to it you decide how the list looks:
 
-![Open "Filter" menu (icon highlighted) above the product list on the right, with the fields Default tab, Status, Sort by and Date](images/04-ansicht-und-filter.webp)
+![Open "Filters" menu (icon highlighted) above the product list on the right, with the fields Default tab, Status, Sort by and Date](images/04-ansicht-und-filter.webp)
 
 | Setting | Options |
 | --- | --- |
@@ -152,7 +152,7 @@ On a computer you see the name of your current team at the top of the left sideb
 
 Below your products, the **Getting started with EmeraldHost** checklist helps with your first steps, e.g. **Set your birthdate**, **Enable 2FA or a passkey** or **Complete your billing address**. A click on a step's button takes you straight to the matching page. **Hide step** hides a step you don't want to do.
 
-!["Your start at EmeraldHost" checklist with the "Enter" button of the "Set birth date" step highlighted; the X next to it hides a step](images/03-checkliste-dein-start.webp)
+!["Getting started with EmeraldHost" checklist with the "Add" button of the "Set your birthdate" step highlighted; the X next to it hides a step](images/03-checkliste-dein-start.webp)
 
 The **Discover** section shows current promotions, the affiliate program, credit to give as a gift, your donation page and our Community Discord.
 

@@ -51,7 +51,7 @@ With the **GeyserMC** and **Floodgate** plugins, Minecraft Bedrock Edition playe
 2. **Choose a port**\
    In the **Free-to-use ports** section, choose a port and note it down. You can use these ports for TCP and UDP, no firewall whitelisting is required. Clicking a tile copies the address with its port.
 
-   !["Network" page with the sections "Game ports" and "Freely usable ports", the tile with 169.254.169.254:25570 is highlighted](images/02-freier-port.webp)
+   !["Network" page with the sections "Game ports" and "Free-to-use ports", the tile with 169.254.169.254:25570 is highlighted](images/02-freier-port.webp)
 
 > [!WARNING]
 > Do **not** use a port from the **Game ports** section, including your server's **Game port**. Your game uses these ports itself. If you use other plugins with their own port (e.g. [Simple Voice Chat](/tutorials/gameserver/minecraft/addons/setup-simple-voice-chat)), each one needs its own port.
@@ -83,7 +83,7 @@ With the **GeyserMC** and **Floodgate** plugins, Minecraft Bedrock Edition playe
 4. **Save the changes**\
    Save the file.
 
-   !["Edit file" dialog with the Geyser config.yml: port: 25570 under bedrock and auth-type: floodgate under java, the "Save" button is highlighted](images/03-geyser-config.webp)
+   !["Edit File" dialog with the Geyser config.yml: port: 25570 under bedrock and auth-type: floodgate under java, the "Save" button is highlighted](images/03-geyser-config.webp)
 
 > [!TIP]
 > You can leave the remaining settings at their defaults: `address: 0.0.0.0` and `clone-remote-port: false` are already correct.

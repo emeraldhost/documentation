@@ -45,7 +45,7 @@ You need an authenticator app on your smartphone that creates codes using the TO
 1. **Start the setup**\
    In the **Two-Factor Authentication** card, click **Enable**.
 
-   !["Two-factor authentication" card under Security with the "Enable" button highlighted](images/01-sicherheit-2fa-aktivieren.webp)
+   !["Two-Factor Authentication" card under Security with the "Enable" button highlighted](images/01-sicherheit-2fa-aktivieren.webp)
 
 2. **Confirm your identity**\
    In the **Confirm Password** dialog, enter your current password and click **Confirm**. If you already have a passkey, you also confirm with it afterwards.
@@ -53,7 +53,7 @@ You need an authenticator app on your smartphone that creates codes using the TO
 3. **Scan the QR code**\
    The **Enable Two-Factor Authentication** dialog opens. Scan the QR code with your authenticator app. If that does not work, copy the secret shown under "Can't scan? Copy this secret into your authenticator app." and paste it into the app.
 
-   !["Enable two-factor authentication" dialog with the QR code (1), the key to type in next to it and the six boxes for the confirmation code (2)](images/03-qr-code-scannen.webp)
+   !["Enable Two-Factor Authentication" dialog with the QR code (1), the key to type in next to it and the six boxes for the confirmation code (2)](images/03-qr-code-scannen.webp)
 
 4. **Enter the code**\
    Enter the 6-digit code your app now shows in **Confirmation code**.
@@ -100,7 +100,7 @@ With the **Email One-Time Code** we send a 6-digit code to your email address at
 1. **Start the setup**\
    In the **Email One-Time Code** card, click **Enable** and confirm your password.
 
-   !["Email one-time code" card under Security with the "Enable" button highlighted](images/01-email-einmalcode-aktivieren.webp)
+   !["Email One-Time Code" card under Security with the "Enable" button highlighted](images/01-email-einmalcode-aktivieren.webp)
 
 2. **Request a code**\
    In the **Enable Email One-Time Code** dialog you see your email address under **Code will be sent to**. Click **Send code**.

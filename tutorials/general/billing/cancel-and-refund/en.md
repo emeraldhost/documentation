@@ -28,12 +28,12 @@ To stop your server from continuing, make sure it is not renewed automatically.
 1. **Check auto-renewal**\
    Open your server's dashboard. In the **Overview**, the **Auto-renewal** box shows whether it is **Active** or **Inactive**. If it says **Inactive**, you do not need to do anything else.
 
-   !["Automatic renewal" box on the overview of a server with the status "Active"](images/01-automatische-verlaengerung-pruefen.webp)
+   !["Auto-renewal" box on the overview of a server with the status "Active"](images/01-automatische-verlaengerung-pruefen.webp)
 
 2. **Turn off auto-renewal**\
    If it is **Active**, click the box and then **Deactivate auto-renewal** at the bottom left of the dialog. You see "Auto-renewal disabled".
 
-   !["Automatic renewal" dialog with the "Disable automatic renewal" button at the bottom left highlighted](images/02-automatische-verlaengerung-deaktivieren.webp)
+   !["Auto-renewal" dialog with the "Deactivate auto-renewal" button at the bottom left highlighted](images/02-automatische-verlaengerung-deaktivieren.webp)
 
 3. **Let the server run**\
    Your server keeps running normally until its expiry date. After that it is deactivated, and after the reactivation period it is permanently deleted.

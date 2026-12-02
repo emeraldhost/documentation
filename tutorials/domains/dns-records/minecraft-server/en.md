@@ -45,7 +45,7 @@ You can make your Minecraft server reachable via your own domain, so players can
 
    Click **Create**.
 
-   !["Create DNS record" dialog with record type "A Record (IPv4)" (1) and name "play" with the IP address of the Minecraft server as value (2)](images/01-a-eintrag-erstellen.en.webp)
+   !["Create DNS Record" dialog with record type "A Record (IPv4)" (1) and name "play" with the IP address of the Minecraft server as value (2)](images/01-a-eintrag-erstellen.en.webp)
 
 3. **Create SRV record**\
    Click **Create DNS record** again and create an SRV record so Minecraft can find the correct port:
@@ -63,7 +63,7 @@ You can make your Minecraft server reachable via your own domain, so players can
 
    Click **Create**. We add the dot at the end of the target automatically.
 
-   !["Create DNS record" dialog with an SRV record for the Minecraft server: service "_minecraft" (1), protocol TCP, domain "play", priority 0, weight 5, port 25566 (2) and the target play.emerald.game (3)](images/02-srv-eintrag-erstellen.en.webp)
+   !["Create DNS Record" dialog with an SRV record for the Minecraft server: service "_minecraft" (1), protocol TCP, domain "play", priority 0, weight 5, port 25566 (2) and the target play.emerald.game (3)](images/02-srv-eintrag-erstellen.en.webp)
 
 4. **Test connection**\
    Wait a few minutes for the DNS changes to take effect, then connect in-game using `play.emerald.game`.

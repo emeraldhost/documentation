@@ -57,7 +57,7 @@ Chunks outside the simulation distance are still loaded (as long as they are ins
 5. **Choose how to save**\
    If your server is running, the **Save changes** dialog opens. Under **When saving**, choose either **Restart** or **Keep stopped** and confirm with **Stop, save and start** or **Stop and save**.
 
-   !["Save changes" dialog with the options under "When saving" (1), "Restart" selected, "Without restart" locked, and the "Stop, save and start" button (2)](images/02-aenderungen-speichern.webp)
+   !["Save changes" dialog with the options under "When saving" (1), "Restart" selected, "No restart" locked, and the "Stop, save and start" button (2)](images/02-aenderungen-speichern.webp)
 
 > [!NOTE]
 > The **No restart** option is disabled for this setting. The simulation distance is stored in `server.properties`, which your server overwrites when it stops. That is why the server is stopped before saving.
@@ -82,7 +82,7 @@ You find more about the modes, categories and save options in the guide [Use the
 4. **Change the value**\
    Change the value as required (e.g. `8` or `12`).
 
-   ![server.properties in the "Edit file" dialog with the line simulation-distance=8, the caret in that line, the "Save" button is highlighted](images/03-server-properties-simulation-distance.webp)
+   ![server.properties in the "Edit File" dialog with the line simulation-distance=8, the caret in that line, the "Save" button is highlighted](images/03-server-properties-simulation-distance.webp)
 
 5. **Start the server**\
    Save the file and start your server again.

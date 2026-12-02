@@ -45,7 +45,7 @@ The menu (**…**) at the end of a row takes you to the domain's dashboard with 
 2. **Choose an area**\
    In the left sidebar, under **Management**, you find the areas **Overview**, **DNS Records** and **Redirects**. If an entry is greyed out, you are missing the permission for it or the domain currently does not allow changes (see [Read-only](#read-only)).
 
-   ![Sidebar of the domain management with the sections Overview, DNS records and Redirects highlighted (1) and the card with the domain name for "Switch domain" (2)](images/02-seitenleiste.webp)
+   ![Sidebar of the domain management with the sections Overview, DNS Records and Redirects highlighted (1) and the card with the domain name for "Switch domain" (2)](images/02-seitenleiste.webp)
 
 3. **Open another domain (optional)**\
    Via the card with the domain name at the top of the sidebar you open **Switch domain** and jump straight to another domain.
@@ -75,13 +75,13 @@ Next to the domain name, open the **Actions** dropdown:
 | **Edit Nameservers** | Enter your own nameservers. See [Change nameservers and set up DNSSEC](/tutorials/domains/change-nameservers-and-dnssec). |
 | **Transfer Domain** | Hand the domain over to another team or another user. See [Transfer a domain to another team](/tutorials/domains/transfer-domain-to-another-team). |
 
-![Open "Actions" dropdown of the domain management (1) with Renew, Manage DNS, Redirects, Edit nameservers and Transfer domain](images/04-aktionen-menue.webp)
+![Open "Actions" dropdown of the domain management (1) with Renew, Manage DNS, Redirects, Edit Nameservers and Transfer Domain](images/04-aktionen-menue.webp)
 
 ## The overview
 
 ### Domain information
 
-!["Domain information" box with the status "Active" highlighted (1), below it Domain, Registered and Expires, and the "Automatic renewal" row in the "Active" state with the stored credit card (2)](images/05-domain-informationen.webp)
+!["Domain information" box with the status "Active" highlighted (1), below it Domain, Registered and Expires, and the "Auto-renewal" row in the "Active" state with the stored credit card (2)](images/05-domain-informationen.webp)
 
 The **Domain information** box shows:
 

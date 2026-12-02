@@ -38,7 +38,7 @@ You see which runtimes are available for your server in the **Renew Server** dia
 2. **Choose a duration**\
    In the **Runtime** step, choose how long you want to renew your server. Your game's default runtime is preselected. At the bottom you see the **Total** for the selected duration.
 
-   !["Renew server" dialog at the "Runtime" step with the runtimes from 10 to 730 days and their discounts (1), 30 days preselected, and the total amount at the bottom left (2)](images/02-laufzeit-waehlen.webp)
+   !["Renew Server" dialog at the "Runtime" step with the runtimes from 10 to 730 days and their discounts (1), 30 days preselected, and the total amount at the bottom left (2)](images/02-laufzeit-waehlen.webp)
 
 3. **Choose a payment method**\
    In the **Payment Method** step, choose how you want to pay.
@@ -59,7 +59,7 @@ With automatic renewal, your server is renewed automatically for its default run
 1. **Open auto-renewal**\
    Open your server's **Overview**. As long as your server is not renewed automatically, the **Auto-renewal** box shows "Your server will not renew automatically" and the status **Inactive**. Click this box to open the **Auto-renewal** dialog.
 
-   !["Server information" card with the "Automatic renewal" box highlighted: "Your server is not renewed automatically" and the status "Inactive"](images/03-automatische-verlaengerung-oeffnen.webp)
+   !["Server Information" card with the "Auto-renewal" box highlighted: "Your server will not renew automatically" and the status "Inactive"](images/03-automatische-verlaengerung-oeffnen.webp)
 
 2. **Choose a payment method**\
    In the **Payment method** step, pick a saved payment method or add a new one with **Add new payment method**. The dialog shows you which payment methods are available to you.
@@ -70,7 +70,7 @@ With automatic renewal, your server is renewed automatically for its default run
 4. **Activate**\
    Check the charge period and the **Amount per renewal** in the **Review** and click **Activate**.
 
-   !["Automatic renewal" dialog at the "Summary" step with the charge period, current and new expiry, the credit card as payment method, the "Amount per renewal" (1) and the "Activate" button (2)](images/04-automatische-verlaengerung-aktivieren.webp)
+   !["Auto-renewal" dialog at the "Review" step with the charge period, current and new expiry, the credit card as payment method, the "Amount per renewal" (1) and the "Activate" button (2)](images/04-automatische-verlaengerung-aktivieren.webp)
 
 > [!NOTE]
 > Depending on the payment method, a verification amount of up to €1.00 is charged. We credit this amount to your balance.

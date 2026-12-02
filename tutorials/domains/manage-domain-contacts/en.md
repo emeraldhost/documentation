@@ -37,7 +37,7 @@ In the dashboard, open the **Domain** tab and click your domain. In the **Overvi
 2. **Choose the contacts**\
    In the **Contacts** step, choose one of your domain contacts for **Owner** and **Admin** each, or **Create a new contact**. For the admin you can also choose **Same as owner**. Below the selection you see whether the change is free of charge or what a change costs.
 
-   !["Change contacts" dialog at the "Contacts" step with the newly chosen owner "Jonas" (1) and the admin "Same as owner" (2), below both the note "The change is free."](images/02-kontakte-waehlen.webp)
+   !["Change contacts" dialog at the "Contacts" step with the newly chosen owner "Jonas" (1) and the admin "Same as owner" (2), below both the note "The change is free of charge."](images/02-kontakte-waehlen.webp)
 
 3. **Check the preview**\
    The **Preview** step shows what happens to your domain: "Will be changed", "Costs …" or "Skipped" with the reason.

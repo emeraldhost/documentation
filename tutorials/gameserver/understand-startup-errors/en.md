@@ -55,7 +55,7 @@ Servers that run on Java, such as Minecraft Java Edition, need a specific Java v
 1. **Choose a Java version**\
    In the **Unsupported Java version** dialog, choose a version under **Select Java version**. The dashboard already suggests a fitting version.
 
-   !["Unsupported Java version" dialog with the suggested version "Java 21" under "Select Java version" (1) and the "Update Docker image" button (2)](images/02-java-version-waehlen.webp)
+   !["Unsupported Java version" dialog with the suggested version "Java 21" under "Select Java version" (1) and the "Update Docker Image" button (2)](images/02-java-version-waehlen.webp)
 
 2. **Apply it**\
    Click **Update Docker Image**. The Java version is switched and your server restarts.

@@ -90,7 +90,7 @@ If the author only allows downloads directly at the source, e.g. on CurseForge, 
 2. **Upload the file**\
    Upload the file to the `mods` folder in the [File Manager](/tutorials/gameserver/use-file-browser).
 
-   ![File browser in the mods folder, the "Upload files" button is highlighted](images/04-mods-hochladen.webp)
+   ![File browser in the mods folder, the "Upload Files" button is highlighted](images/04-mods-hochladen.webp)
 
 3. **Restart the server**\
    Restart your server.

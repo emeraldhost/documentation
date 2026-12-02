@@ -41,7 +41,7 @@ If your domain uses the default nameservers, the box lists the EmeraldHost names
 2. **Enter the nameservers**\
    In **Nameserver 1** and **Nameserver 2**, enter the host names your DNS provider gives you, e.g. `ns1.emerald.game` and `ns2.emerald.game`. Two nameservers are required.
 
-   !["Configure nameservers" dialog with the nameservers ns1.emerald.game and ns2.emerald.game entered (1, step 2), the "Add nameserver" button (2, step 3) and "Save" (3, step 4)](images/02-nameserver-konfigurieren.en.webp)
+   !["Configure Nameservers" dialog with the nameservers ns1.emerald.game and ns2.emerald.game entered (1, step 2), the "Add Nameserver" button (2, step 3) and "Save" (3, step 4)](images/02-nameserver-konfigurieren.en.webp)
 
 3. **Add more nameservers**\
    If you need more, click **Add Nameserver**. Up to four nameservers are possible in total. You remove additional fields with the trash icon next to them.

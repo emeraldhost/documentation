@@ -120,7 +120,7 @@ The **Server Information** box in the **Overview** holds the most important deta
 | **Location** | Your server's location with its country. |
 | **Expires** | When your runtime ends. A click opens the renewal. |
 
-!["Server information" card of a running gameserver with the status "Running" (1) and the IP address with port (2) highlighted; below it the "Automatic renewal" box with the status "Inactive"](images/03-server-informationen.webp)
+!["Server Information" card of a running gameserver with the status "Running" (1) and the IP address with port (2) highlighted; below it the "Auto-renewal" box with the status "Inactive"](images/03-server-informationen.webp)
 
 Below it is the **Auto-renewal** switch. To learn how it works, see [Renew your server](/tutorials/gameserver/renew-server).
 

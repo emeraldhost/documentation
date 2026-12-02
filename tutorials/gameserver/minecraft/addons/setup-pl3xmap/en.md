@@ -47,7 +47,7 @@ Pl3xMap creates a lightweight web map of your Minecraft server in the vanilla re
 2. **Choose a port**\
    Choose a port in the **Free-to-use ports** area and note it down. The tiles there are called **Additional port**. No firewall whitelisting is required.
 
-   !["Network" page with the game port 169.254.169.254:25565 and three "Additional port" tiles under "Freely usable ports", the tile 169.254.169.254:25570 is highlighted](images/02-freier-port.webp)
+   !["Network" page with the game port 169.254.169.254:25565 and three "Additional port" tiles under "Free-to-use ports", the tile 169.254.169.254:25570 is highlighted](images/02-freier-port.webp)
 
 > [!WARNING]
 > Do **not** use a port from the **Game ports** area! Your game uses these ports itself. Pl3xMap requires a separate port.
@@ -77,7 +77,7 @@ Pl3xMap creates a lightweight web map of your Minecraft server in the vanilla re
 4. **Save changes**\
    Save the file.
 
-   !["Edit file" dialog with the Pl3xMap config.yml, the line port: 25570 under internal-webserver (1) and the "Save" button (2) are highlighted](images/03-pl3xmap-config.webp)
+   !["Edit File" dialog with the Pl3xMap config.yml, the line port: 25570 under internal-webserver (1) and the "Save" button (2) are highlighted](images/03-pl3xmap-config.webp)
 
 ## Step 4: Restart the server
 

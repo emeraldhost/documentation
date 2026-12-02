@@ -105,7 +105,7 @@ If someone offers you a server, you receive a notification, and **Incoming serve
 3. **Select the target team**\
    Under **Target Team**, select the team that should receive the server. You must own this team; your personal team is always available.
 
-   !["Accept Server Transfer" dialog, "Select team" step: the "Target team" picker set to max.mustermann's Team (1)](images/03-ziel-team-waehlen.webp)
+   !["Accept Server Transfer" dialog, "Select Team" step: the "Target team" picker set to max.mustermann's Team (1)](images/03-ziel-team-waehlen.webp)
 
 4. **Confirm the transfer**\
    Review the summary with price, expiry date and connection address and click **Accept Transfer**. Afterwards you work directly in the selected team.

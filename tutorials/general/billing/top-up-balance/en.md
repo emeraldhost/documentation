@@ -27,17 +27,17 @@ Balance is an amount you load onto your EmeraldHost account in advance. You late
 1. **Open the dialog**\
    In the dashboard, click **Recharge Balance** in the left sidebar. Alternatively, open the menu under your profile picture and choose **Recharge Balance**. The **Recharge Balance** dialog opens.
 
-   ![Open menu under the profile picture with the "Top up balance" entry highlighted](images/01-guthaben-aufladen-oeffnen.webp)
+   ![Open menu under the profile picture with the "Recharge Balance" entry highlighted](images/01-guthaben-aufladen-oeffnen.webp)
 
 2. **Choose a payment method**\
    Pick a payment method. If you have already saved a payment method, you can select it under **Saved payment methods**.
 
-   !["Top up balance" dialog with the payment methods credit card and PayPal under "Select payment method" (1) and the selected credit card under "Saved payment methods" (2)](images/02-zahlungsmethode-waehlen.webp)
+   !["Recharge Balance" dialog with the payment methods credit card and PayPal under "Select payment method" (1) and the selected credit card under "Saved payment methods" (2)](images/02-zahlungsmethode-waehlen.webp)
 
 3. **Set the amount**\
    Enter how much you want to top up under **Amount**, or click one of the suggested amounts. Each top-up can be between €0.50 and €2,500.
 
-   !["Top up balance" dialog with the payment methods and the saved credit card, the "Amount" field (1), the suggested amounts (2) and the "Top up" button (3)](images/03-betrag-festlegen.webp)
+   !["Recharge Balance" dialog with the payment methods and the saved credit card, the "Amount" field (1), the suggested amounts (2) and the "Recharge" button (3)](images/03-betrag-festlegen.webp)
 
 4. **Recharge**\
    Click **Recharge**. With a new payment method we forward you to the payment provider, where you complete the payment. With a saved payment method the amount is charged directly and the dialog closes.

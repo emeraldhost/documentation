@@ -92,7 +92,7 @@ The standard world is the world your server loads on start. In a world's menu (*
 3. **Confirm**\
    Click **Stop, switch and start**, or **Switch and start** if the server is stopped.
 
-   !["Switch to Testwelt" dialog with the note that 2 players are connected and will be disconnected, the "How it works" section (1) and the "Stop, switch and start" button (2) highlighted](images/03-welt-wechseln-bestaetigen.webp)
+   !["Switch to Testwelt" dialog with the note that 2 players are connected and will be disconnected, the "What happens" section (1) and the "Stop, switch and start" button (2) highlighted](images/03-welt-wechseln-bestaetigen.webp)
 
 > [!NOTE]
 > In some games you choose the running world in the game itself, or the server always loads the most recently saved world. Then these two actions are missing, and the page description tells you how your game chooses the world.
@@ -105,7 +105,7 @@ The standard world is the world your server loads on start. In a world's menu (*
 2. **Enter a name**\
    Enter a name under **Name**. The dialog shows which characters your game allows and checks right away whether the name is free.
 
-   !["Create new world" dialog with the name "Abenteuer" (1), the seed 123456789 (2) and the enabled switch "Set as default afterwards" (3)](images/04-neue-welt.webp)
+   !["Create new world" dialog with the name "Abenteuer" (1), the seed 123456789 (2) and the enabled switch "Set as standard afterwards" (3)](images/04-neue-welt.webp)
 
 3. **Enter a seed (optional)**\
    If your game supports a seed, you can enter it in the **Seed** field. The field is optional.
@@ -128,7 +128,7 @@ You bring a world from singleplayer or from another server onto your server with
 2. **Choose the file**\
    Click **Choose file** or drag the file into the **Drop the file here** area. Below the area you see the maximum size per file.
 
-   !["Upload world" dialog with the "Drop file here" field highlighted, including the "Choose file" button and the upload limit "Up to 5 GB per file"](images/05-welt-hochladen.webp)
+   !["Upload world" dialog with the "Drop the file here" field highlighted, including the "Choose file" button and the upload limit "Up to 5 GB per file"](images/05-welt-hochladen.webp)
 
 3. **Upload**\
    Click **Upload**. Keep the window open until the upload is done. Nothing changes on the server until then.
@@ -175,7 +175,7 @@ With **Reset** you delete a world, and the game creates a new one on the next st
 2. **Choose the scope (if offered)**\
    For some games you choose under **Scope** how thoroughly to reset.
 
-   !["Reset world" dialog of a game with several levels: the "Scope" choice with "Everything", "World only" and "Players only" highlighted (1) above the switches "Create backup first" and "Start the server again afterwards"](images/07-welt-zuruecksetzen.webp)
+   !["Reset world" dialog of a game with several levels: the "Scope" choice with "Everything", "World only" and "Players only" highlighted (1) above the switches "Create a backup first" and "Start the server again afterwards"](images/07-welt-zuruecksetzen.webp)
 
 3. **Confirm**\
    Click **Reset** or **Stop, reset and start**.

@@ -32,8 +32,8 @@ We recommend **oxmysql**. It is actively maintained and replaces the outdated re
 
    - **Database Host** (e.g. `db1.cgn1.emeraldhost.de`)
    - **Database Port** (default: `3306`)
-   - **Database Username**
-   - **Database Password**
+   - **Username**
+   - **Password**
    - **Database Name**
 
 > [!IMPORTANT]
@@ -133,7 +133,7 @@ Depending on the format you use, certain special characters are reserved or unsu
 ```
 
 > [!TIP]
-> If your generated password contains one of these characters, use **Generate New Password** in the dashboard until you get a password without them. Alternatively, you can switch to the other connection string format.
+> If your generated password contains one of these characters, use **Rotate Password** in the dashboard until you get a password without them. Alternatively, you can switch to the other connection string format.
 
 > [!WARNING]
 > Do not encode the password (for example `%40` instead of `@`). oxmysql does not decode such encodings and passes them to the database unchanged, so the login will fail as well.

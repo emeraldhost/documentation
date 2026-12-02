@@ -85,7 +85,7 @@ With IPv6 you can create entries for several addresses from your network.
 4. **Add more addresses**\
    Click **Add another rDNS address**. Under **IP Address**, after the network shown, enter the last part of the address, the so-called suffix, e.g. `::1`, and below it the name under **Hostname (PTR)**. The suffix must be within your network and may only appear once. Up to 50 entries are possible in total.
 
-   !["Edit rDNS for IPv6" dialog with the "IPv6 network" note and the main address, with the "Add another rDNS address" button (1) and the new entry with suffix ::1 and the hostname mail.emerald.game (2) highlighted](images/03-rdns-ipv6-weitere-adresse.en.webp)
+   !["Edit rDNS for IPv6" dialog with the "IPv6 Network" note and the main address, with the "Add another rDNS address" button (1) and the new entry with suffix ::1 and the hostname mail.emerald.game (2) highlighted](images/03-rdns-ipv6-weitere-adresse.en.webp)
 
 5. **Save**\
    Click **Save**. If everything worked, "The rDNS entries have been saved." appears.

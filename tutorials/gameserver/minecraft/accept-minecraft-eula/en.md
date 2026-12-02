@@ -62,7 +62,7 @@ If the dialog does not appear, you change the file by hand.
 4. **Save the file**\
    Click **Save** or press `Ctrl+S`.
 
-   !["Edit file" dialog with the file eula.txt, the line eula=true (1) and the "Save" button (2) are highlighted](images/02-eula-txt.webp)
+   !["Edit File" dialog with the file eula.txt, the line eula=true (1) and the "Save" button (2) are highlighted](images/02-eula-txt.webp)
 
 5. **Start the server**\
    Click **Start** in the header.

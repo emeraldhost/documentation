@@ -78,7 +78,7 @@ You find the buttons for this on the right in the header of your server.
 2. **Stop the server**\
    If your server is running, click **Stop**. The **Confirm Stop** dialog opens and points out that every currently connected user will be disconnected. Click **Stop** to turn the server off.
 
-   !["Confirm stop" dialog with the notice that all connected users are disconnected and the "Stop" button highlighted (1)](images/04-stoppen-bestaetigen.webp)
+   !["Confirm Stop" dialog with the notice that all connected users are disconnected and the "Stop" button highlighted (1)](images/04-stoppen-bestaetigen.webp)
 
 3. **Restart the server**\
    Open the **More** dropdown and choose **Restart**, or click the restart icon in the status bar at the top. Confirm in the **Confirm Restart** dialog with **Restart**. The running server is interrupted briefly.

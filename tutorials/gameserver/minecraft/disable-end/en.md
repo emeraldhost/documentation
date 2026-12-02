@@ -67,7 +67,7 @@ If you cannot find the setting, your server has no `bukkit.yml`. That is the cas
    allow-end: false
    ```
 
-   !["Edit file" dialog with bukkit.yml, the second line reads "allow-end: false", the "Save" button is highlighted](images/02-bukkit-yml.webp)
+   !["Edit File" dialog with bukkit.yml, the second line reads "allow-end: false", the "Save" button is highlighted](images/02-bukkit-yml.webp)
 
 5. **Start the server**\
    Save the file and start your server.

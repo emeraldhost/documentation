@@ -71,7 +71,7 @@ If you need a new password, e.g. because someone should no longer know the old c
 2. **Confirm**\
    Click **Generate new password**. After a moment, the message "Password regenerated successfully" appears.
 
-   !["Regenerate FTP password" dialog with the note that the previous password stops working for all gameservers in the team and the "Regenerate" button highlighted](images/02-ftp-passwort-neu-generieren.webp)
+   !["Generate new FTP password" dialog with the note that the previous password stops working for all gameservers in the team and the "Generate new password" button highlighted](images/02-ftp-passwort-neu-generieren.webp)
 
 3. **Update your program**\
    Enter the new password in your SFTP program.

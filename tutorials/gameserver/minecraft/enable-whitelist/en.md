@@ -57,7 +57,7 @@ Alternatively, you can enable the whitelist by command. For this you need access
    /whitelist on
    ```
 
-   !["Live console" card with the start lines of the server, the input with the command whitelist on is highlighted](images/03-konsole-whitelist.webp)
+   !["Live Console" card with the start lines of the server, the input with the command whitelist on is highlighted](images/03-konsole-whitelist.webp)
 
 3. **Add player**\
    In the server console or in-game chat, enter the command to add someone to the whitelist. The command is:

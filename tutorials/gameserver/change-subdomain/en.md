@@ -36,12 +36,12 @@ You can also find the subdomain on the **Overview** page in the **Server Informa
 2. **Edit the subdomain**\
    In the **Server Information** box, click the pencil icon in the **Subdomain** row. The **Manage Subdomain** dialog opens.
 
-   !["Server information" card with the "Create subdomain" entry and the pencil icon in the "Subdomain" row highlighted](images/01-subdomain-bearbeiten.webp)
+   !["Server Information" card with the "Create Subdomain" entry and the pencil icon in the "Subdomain" row highlighted](images/01-subdomain-bearbeiten.webp)
 
 3. **Choose a subdomain**\
    In the **Choose subdomain** step, enter the name you want in the subdomain name field. If the name is still available, a message tells you so.
 
-   !["Manage subdomain" dialog with the available name "pixelschmiede" in the "Subdomain name" field (1), the domain emerald.game under "Select domain" (2); below it the preview pixelschmiede.emerald.game](images/02-subdomain-waehlen.webp)
+   !["Manage Subdomain" dialog with the available name "pixelschmiede" in the "Subdomain Name" field (1), the domain emerald.game under "Select Domain" (2); below it the preview pixelschmiede.emerald.game](images/02-subdomain-waehlen.webp)
 
 4. **Select a domain**\
    Next to the name, choose the domain your name is attached to. The following are available:

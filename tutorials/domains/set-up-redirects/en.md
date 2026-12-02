@@ -57,7 +57,7 @@ If your target URL starts with `https://`, an HTTP redirect is automatically sav
 2. **Enter the name**\
    Under **Name**, enter which address should redirect: `@` for the domain itself (`emerald.game`) or e.g. `www` for `www.emerald.game`.
 
-   !["Create redirect" dialog with name "@" (1), the preselected mode "HTTP Redirect" and the target URL https://emeraldhost.de/shop (2)](images/02-weiterleitung-dialog.en.webp)
+   !["Create Redirect" dialog with name "@" (1), the preselected mode "HTTP Redirect" and the target URL https://emeraldhost.de/shop (2)](images/02-weiterleitung-dialog.en.webp)
 
 3. **Choose the mode**\
    Under **Mode**, choose between **HTTP Redirect** and **Frame Redirect (iframe)**. **HTTP Redirect** is preselected.

@@ -42,7 +42,7 @@ On a larger screen, e.g. on a PC or laptop, you can detach the console from the 
    - **Floating window:** The console appears as a movable window inside the dashboard.
    - **New browser window:** The console opens in a separate window of your browser.
 
-   ![Open menu of the "Detach console" icon at the top right of the "Live console" box with the entries "In own window" and "In new browser window" (1)](images/01-konsole-loesen.webp)
+   ![Open menu of the "Detach console" icon at the top right of the "Live Console" box with the entries "Floating window" and "New browser window" (1)](images/01-konsole-loesen.webp)
 
 3. **Bring the console back**\
    While the console is detached, the box shows the hint "Console detached". Click **Bring back** to return it to the page.

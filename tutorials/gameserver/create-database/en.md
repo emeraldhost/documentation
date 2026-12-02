@@ -37,7 +37,7 @@ You can create your own MySQL databases for your game server, for example for pl
 4. **Enter the database name**\
    Enter a name for your database in the required **Database Name** field, e.g. `plugins`. The name can be at most 48 characters long.
 
-   !["Create database" dialog with the name "plugins" in the "Database name" field (1) and the "Create database" button highlighted (2)](images/01-datenbank-erstellen.webp)
+   !["Create Database" dialog with the name "plugins" in the "Database Name" field (1) and the "Create Database" button highlighted (2)](images/01-datenbank-erstellen.webp)
 
 5. **Create**\
    Click **Create Database**. After the message "Database created", the new database appears in the table.
@@ -85,7 +85,7 @@ The menu (**…**) at the end of a table row offers these actions:
 1. **Open the menu**\
    In the row of your database, click the menu (**…**) and select **Rotate Password**.
 
-   ![Open menu (…) of the database s7_plugins with the "Change password" entry highlighted](images/03-menue-passwort-aendern.webp)
+   ![Open menu (…) of the database s7_plugins with the "Rotate Password" entry highlighted](images/03-menue-passwort-aendern.webp)
 
 2. **Confirm**\
    The **Rotate Password** dialog shows the hint "This will generate a new password. The old password will no longer work." Click **Rotate Password** to generate the new password, or **Cancel** to leave everything unchanged.
@@ -112,12 +112,12 @@ The menu (**…**) at the end of a table row offers these actions:
 3 databases are included by default. If they are not enough, you can book additional slots. Only the owner of the team can do this.
 
 1. **Start the expansion**\
-   On the **Databases** page, click **Add database slots**. The **Change Resources** dialog opens.
+   On the **Databases** page, click **Add database slots**. The **Change resources** dialog opens.
 
 2. **Choose the number**\
    In the **Configuration** step, use the **Databases** slider to set the number you want. The available steps are 3, 4, 5, 10, 15 and 20. 3 are included, further steps cost extra. At the bottom of the dialog you see the price change and the new **Monthly Price**.
 
-   !["Change resources" dialog at the "Configuration" step with the "Databases" slider set to 5 databases (1) and the new monthly price under "Monthly price" (2)](images/04-datenbank-plaetze-regler.webp)
+   !["Change resources" dialog at the "Configuration" step with the "Databases" slider set to 5 databases (1) and the new monthly price under "Monthly Price" (2)](images/04-datenbank-plaetze-regler.webp)
 
 3. **Pay**\
    If you choose a paid step, click **Next** and decide in the **Payment** step whether you pay the difference now (**Pay the difference now**) or pay with runtime (**Pay with runtime**, your server then runs a little shorter). Each option shows until when your server runs afterwards.
@@ -125,7 +125,7 @@ The menu (**…**) at the end of a table row offers these actions:
 4. **Review and finish**\
    Check your selection in the **Review** step and complete the change.
 
-You can find more about the **Change Resources** dialog in [Change Resources](/tutorials/gameserver/change-resources).
+You can find more about the **Change resources** dialog in [Change Resources](/tutorials/gameserver/change-resources).
 
 ## Open phpMyAdmin
 

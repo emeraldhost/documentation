@@ -31,7 +31,7 @@ RCON startet nur, wenn ein RCON-Passwort gesetzt ist.
    Navigiere zum **Config-Editor**.
 
 3. **RCON-Passwort eintragen**\
-   Trage im Feld **RCON Passwort** ein Passwort ein.
+   Trage im Feld **RCON-Passwort** ein Passwort ein.
 
    > [!WARNING]
    > Das RCON-Passwort muss mindestens 3 Zeichen lang sein und darf keine Leerzeichen enthalten. Ohne gültiges Passwort startet RCON nicht.
@@ -40,7 +40,7 @@ RCON startet nur, wenn ein RCON-Passwort gesetzt ist.
    Speichere die Einstellung und starte Deinen Server neu.
 
 > [!IMPORTANT]
-> Behandle das RCON-Passwort wie ein Admin-Passwort und gib es nur an vertrauenswürdige Personen weiter. Wähle außerdem ein anderes Passwort als Dein **Admin Passwort**.
+> Behandle das RCON-Passwort wie ein Admin-Passwort und gib es nur an vertrauenswürdige Personen weiter. Wähle außerdem ein anderes Passwort als Dein **Admin-Passwort**.
 
 ## RCON-Zugangsdaten
 
@@ -53,7 +53,7 @@ Für die Verbindung benötigst Du drei Angaben:
   Den RCON-Port findest Du in der Verwaltung in der **Port-Übersicht**. Der Port wird von uns festgelegt und kann nicht geändert werden.
 
 - <b>Passwort</b><br>
-  Das Passwort aus dem Feld **RCON Passwort** im **Config-Editor**.
+  Das Passwort aus dem Feld **RCON-Passwort** im **Config-Editor**.
 
 > [!NOTE]
 > Adresse, Port und Passwort für RCON werden bei jedem Serverstart aus der Verwaltung in die `config.json` geschrieben. Änderst Du `address`, `port` oder `password` im Bereich `"rcon"` direkt in der Datei, werden diese Werte beim nächsten Start überschrieben. Das Passwort änderst Du deshalb immer in der Verwaltung.

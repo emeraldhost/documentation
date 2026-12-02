@@ -91,7 +91,7 @@ You can use the `gamemode` command in your server's console or in the in-game ch
    gamemode creative <player-name>
    ```
 
-   !["Live console" card with the start lines of the server, the input with the command gamemode creative Luca is highlighted](images/03-konsole-gamemode.webp)
+   !["Live Console" card with the start lines of the server, the input with the command gamemode creative Luca is highlighted](images/03-konsole-gamemode.webp)
 
 ### In the in-game chat
 

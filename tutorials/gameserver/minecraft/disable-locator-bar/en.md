@@ -39,7 +39,7 @@ You can run the command either directly in the in-game chat or via the server co
 > [!NOTE]
 > In the server console, all commands are entered **without** `/`.
 
-!["Live console" card with the start lines of the server, the input with the command gamerule locatorBar false is highlighted](images/01-konsole-gamerule.webp)
+!["Live Console" card with the start lines of the server, the input with the command gamerule locatorBar false is highlighted](images/01-konsole-gamerule.webp)
 
 > [!WARNING]
 > Pay attention to the capitalization: the game rule is `locatorBar` (camelCase), **not** `locatorbar` or `locator_bar`. With the wrong spelling the command fails silently.

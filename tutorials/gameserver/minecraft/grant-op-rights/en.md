@@ -32,7 +32,7 @@ For this way you don't need OP rights in the game yourself.
    Click **Add player**, enter the **Minecraft name**, choose **Operator** under **Where to?** and click **Make op**.\
    If your server is stopped, we add the player to the `ops.json` file with level 4. If your server is running, the entry goes to the console as the command `op` and the player gets the level set under `op-permission-level` in the `server.properties` file.
 
-   !["Add player" dialog with the Minecraft name Emma (1), the "Operator" option picked under "Where to?" (2) and the "Give op" button (3)](images/01-op-geben.webp)
+   !["Add player" dialog with the Minecraft name Emma (1), the "Operator" option picked under "Where to?" (2) and the "Make op" button (3)](images/01-op-geben.webp)
 
 3. **Adjust the level (optional)**\
    Open the player's detail page and choose a level from 1 to 4 under **Operator level** in the **Permissions and access** box. In the **…** menu of the player list you can also use **Change op level** or **Remove op**.
@@ -93,7 +93,7 @@ You can find all features of the page under [Manage players](/tutorials/gameserv
    op <playername>
    ```
 
-   !["Live console" card with the start lines of the server, the input with the command op Jonas is highlighted](images/04-konsole-op.webp)
+   !["Live Console" card with the start lines of the server, the input with the command op Jonas is highlighted](images/04-konsole-op.webp)
 
 <a name="ops-json"></a>
 

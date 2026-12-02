@@ -79,7 +79,7 @@ Without this page, you install Dynmap manually:
 4. **Save changes**\
    Save the file.
 
-   !["Edit file" dialog with the Dynmap configuration.txt, the line "webserver-port: 25570" (1) and the "Save" button (2) are highlighted](images/02-configuration-txt.webp)
+   !["Edit File" dialog with the Dynmap configuration.txt, the line "webserver-port: 25570" (1) and the "Save" button (2) are highlighted](images/02-configuration-txt.webp)
 
 ## Step 4: Restart the server
 

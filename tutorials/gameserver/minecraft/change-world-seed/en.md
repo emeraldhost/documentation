@@ -31,7 +31,7 @@ In the **Config Editor** you set the seed the server uses for its next new world
 2. **Enter the seed**\
    Find the field **Seed** in the **World** section. It carries the badge **New world required**. Enter the seed you want there. If you leave the field empty, it shows **Random** and the server generates a random seed.
 
-   ![Config editor, search "Seed", "World" card: the "Seed" field with the "New world needed" badge and the value -4172144997902289642 is highlighted](images/01-seed.webp)
+   ![Config editor, search "Seed", "World" card: the "Seed" field with the "New world required" badge and the value -4172144997902289642 is highlighted](images/01-seed.webp)
 
 3. **Save**\
    Click **Review and save**. If your server is running, the dialog **Save changes** opens. Under **When saving**, choose **Restart** or **Keep stopped** and confirm.
@@ -60,7 +60,7 @@ This creates an additional world with your seed. Your previous world stays on th
 6. **Create**\
    Click **Create world**. If your server is running, the button reads **Create and restart**.
 
-   !["Create new world" dialog with the name world-2 (1), the seed -4172144997902289642 (2) and the "Set as default afterwards" switch turned on (3)](images/02-neue-welt-anlegen.webp)
+   !["Create new world" dialog with the name world-2 (1), the seed -4172144997902289642 (2) and the "Set as standard afterwards" switch turned on (3)](images/02-neue-welt-anlegen.webp)
 
 Minecraft generates the new world with your seed when the server starts. If your server is stopped, the table shows under the world's name until then that it is created on the next start.
 
@@ -86,7 +86,7 @@ If you do not want an additional world but want to replace your current world wi
 5. **Confirm**\
    Click the button that names the process, e.g. **Stop, reset and start** or **Reset**.
 
-   !["Reset world" dialog for world with the "Will be deleted" list (1), the "Create backup first" switch (2) and the "Stop, reset and start" button (3)](images/03-welt-zuruecksetzen.webp)
+   !["Reset world" dialog for world with the "Deleted" list (1), the "Create a backup first" switch (2) and the "Stop, reset and start" button (3)](images/03-welt-zuruecksetzen.webp)
 
 ## Without the Worlds page
 

@@ -64,7 +64,7 @@ You can run the commands in-game (with [OP rights](/tutorials/gameserver/minecra
 > [!WARNING]
 > In the console, all commands must be entered without `/`!
 
-!["Live console" card with the start lines of the server, the input with the command spark profiler start is highlighted](images/01-konsole-spark.webp)
+!["Live Console" card with the start lines of the server, the input with the command spark profiler start is highlighted](images/01-konsole-spark.webp)
 
 | Command | Description |
 | ------- | ----------- |

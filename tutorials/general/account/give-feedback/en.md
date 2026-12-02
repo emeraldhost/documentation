@@ -50,7 +50,7 @@ When you open the dialog in the dashboard, it shows the title of the page you ar
 5. **Send**\
    Click **Send Feedback**. The message "Thank you!" confirms that your feedback has arrived.
 
-   !["Give feedback" dialog with four stars under "How satisfied are you?" (1), a filled-in message under "What can we improve?" (2) and the "Send feedback" button (3) highlighted](images/02-feedback-senden.webp)
+   !["Give Feedback" dialog with four stars under "How satisfied are you?" (1), a filled-in message under "What can we improve?" (2) and the "Send Feedback" button (3) highlighted](images/02-feedback-senden.webp)
 
 **Send Feedback** stays greyed out until the message is long enough and all required fields are filled in.
 

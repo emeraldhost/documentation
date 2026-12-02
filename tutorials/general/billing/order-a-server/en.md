@@ -88,7 +88,7 @@ The order form consists of numbered steps. Which steps you see depends on the pr
 2. **Choose SSH keys (root servers only)**\
    For root servers, choose in the **SSH Keys** step which keys you will use to log in later. With **Create new SSH key** you add one right away.
 
-   !["SSH keys" step of a rootserver with the existing key "Laptop" and the "Create new SSH key" button (1)](images/08-ssh-schluessel-waehlen.webp)
+   !["SSH Keys" step of a rootserver with the existing key "Laptop" and the "Create new SSH key" button (1)](images/08-ssh-schluessel-waehlen.webp)
 
 3. **Choose a location**\
    In the **Location** step you decide in which data center your server runs. The closer it is to you, the lower your ping, which is the delay of the connection. **Check ping** measures your ping to each location. **Recommended for your region** shows the location closest to you. This hint only appears when there are several locations to choose from.

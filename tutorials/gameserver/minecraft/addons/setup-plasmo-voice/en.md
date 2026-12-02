@@ -48,7 +48,7 @@ Plasmo Voice brings proximity voice chat to your Minecraft server. It is similar
 2. **Choose a free port**\
    The **Free-to-use ports** section lists the additional ports your server has for your own services such as Plasmo Voice, TCP or UDP. No firewall whitelisting is required. Choose one of these ports and note it down.
 
-   !["Network" page with the sections "Game ports" and "Freely usable ports", the tile with 169.254.169.254:25570 is highlighted](images/01-freier-port.webp)
+   !["Network" page with the sections "Game ports" and "Free-to-use ports", the tile with 169.254.169.254:25570 is highlighted](images/01-freier-port.webp)
 
 > [!WARNING]
 > Do **not** use the **Game port** or a port listed under **Game ports**. Your game uses these ports automatically.
@@ -80,7 +80,7 @@ Plasmo Voice brings proximity voice chat to your Minecraft server. It is similar
 4. **Save changes**\
    Save the file.
 
-   !["Edit file" dialog with the Plasmo Voice config.toml and the line port = 25570, the "Save" button is highlighted](images/02-plasmovoice-config.webp)
+   !["Edit File" dialog with the Plasmo Voice config.toml and the line port = 25570, the "Save" button is highlighted](images/02-plasmovoice-config.webp)
 
 > [!TIP]
 > The default value `0` means Plasmo Voice uses your server's **Game port**. To avoid conflicts we recommend using a dedicated port.

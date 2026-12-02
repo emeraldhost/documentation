@@ -34,7 +34,7 @@ With **Transfer Domain** you move a domain to another of your teams or hand it o
 2. **Choose Transfer Domain**\
    Choose **Transfer Domain**. The dialog offers two tabs: **Switch team** and **Transfer to user**.
 
-   ![Open "Actions" dropdown of the domain management with the "Transfer domain" entry highlighted](images/01-domain-uebertragen-menue.webp)
+   ![Open "Actions" dropdown of the domain management with the "Transfer Domain" entry highlighted](images/01-domain-uebertragen-menue.webp)
 
 ## Move to another team you own
 
@@ -44,7 +44,7 @@ With **Transfer Domain** you move a domain to another of your teams or hand it o
 2. **Choose the target team**\
    Under **Target team**, choose one of the teams you own.
 
-   !["Transfer domain" dialog on the "Switch team" tab (1) with the chosen target team "max.mustermann's Team" (2) and the "Move now" button (3)](images/02-team-wechseln.en.webp)
+   !["Transfer Domain" dialog on the "Switch team" tab (1) with the chosen target team "max.mustermann's Team" (2) and the "Move now" button (3)](images/02-team-wechseln.en.webp)
 
 3. **Move the domain**\
    Click **Move now**. The move takes effect immediately and is free. The domain contacts stay unchanged.
@@ -60,7 +60,7 @@ With **Transfer Domain** you move a domain to another of your teams or hand it o
 2. **Enter the recipient**\
    In the **Recipient** field, enter the username or email address of the new owner.
 
-   !["Transfer domain" dialog on the "Transfer to user" tab with the recipient "luca" (1) and the "Send request" button (2)](images/03-nutzer-uebertragen.en.webp)
+   !["Transfer Domain" dialog on the "Transfer to user" tab with the recipient "luca" (1) and the "Send request" button (2)](images/03-nutzer-uebertragen.en.webp)
 
 3. **Send the request**\
    Click **Send request**. The recipient receives a request and has 7 days to accept it.
@@ -95,7 +95,7 @@ When someone offers you a domain, you get a notification and an email. In additi
 4. **Choose the owner contact**\
    In the **Owner Contact** step, pick one of your domain contacts under **Existing contact** or create one under **New contact**. This contact is set as the domain's owner after the transfer. Contacts without a phone number cannot be selected.
 
-   !["Accept domain transfer" dialog at the "Owner contact" step with the "Existing contact" tab (1) and the chosen contact "Max Mustermann" (2)](images/05-inhaber-kontakt-waehlen.en.webp)
+   !["Accept Domain Transfer" dialog at the "Owner Contact" step with the "Existing contact" tab (1) and the chosen contact "Max Mustermann" (2)](images/05-inhaber-kontakt-waehlen.en.webp)
 
 5. **Confirm**\
    Check the summary in the **Confirm** step and click **Accept Transfer**.

@@ -61,7 +61,7 @@ With the `tp` command you teleport yourself or other players to a player or to c
    tp <player name> <X> <Y> <Z> # Teleports a player to a coordinate
    ```
 
-   !["Live console" card with the start lines of the server, the input with the command tp Luca 100 64 200 is highlighted](images/01-konsole-tp.webp)
+   !["Live Console" card with the start lines of the server, the input with the command tp Luca 100 64 200 is highlighted](images/01-konsole-tp.webp)
 
 > [!TIP]
 > You can also send a player back to their spawn point without a command: on the player detail page, click **Teleport to the spawn point** in the **Spawn point** section. This works while your server is running, the player is currently playing on the server and you have the right to manage players. If the spawn point shows **World spawn**, the player file names no spawn point of its own and the button stays disabled. How to open the detail page is explained in the guide [Manage Players](/tutorials/gameserver/minecraft/manage-players).

@@ -30,7 +30,7 @@ On the **DNS Records** page you decide where your domain points: to which server
 
 ## Open DNS records
 
-![Sidebar of the domain management with the "DNS records" entry highlighted](images/01-dns-eintraege-oeffnen.webp)
+![Sidebar of the domain management with the "DNS Records" entry highlighted](images/01-dns-eintraege-oeffnen.webp)
 
 You can reach the page in two ways:
 
@@ -60,7 +60,7 @@ Use the field **Search DNS records...** to filter the list by name, type or valu
 2. **Choose the record type**\
    Under **Record Type**, choose the type, e.g. **A Record (IPv4)**. The fields below adapt to the type.
 
-   !["Create DNS record" dialog with record type "A Record (IPv4)" (1), the fields Name "www", Value 169.254.169.254 and TTL 3600 (2) and the "Create" button (3)](images/03-record-typ-und-felder.en.webp)
+   !["Create DNS Record" dialog with record type "A Record (IPv4)" (1), the fields Name "www", Value 169.254.169.254 and TTL 3600 (2) and the "Create" button (3)](images/03-record-typ-und-felder.en.webp)
 
 3. **Fill in the fields**\
    Enter name, value and TTL. Which fields each type has is shown in the table below.
@@ -112,7 +112,7 @@ The TTL (time to live) tells other servers how many seconds they may remember a 
 - **CAA**: The value has the form `0 issue "letsencrypt.org"`. The tags `issue`, `issuewild` and `iodef` are allowed.
 - **SRV**: Under **Service** you enter the service with an underscore, e.g. `_minecraft`; under **Protocol** you choose **TCP**, **UDP** or **TLS**. The field **Domain** takes the subdomain the record should apply to, e.g. `play`; for the domain itself you leave it empty. **Priority**, **Weight** and **Port** are numbers from `0` to `65535`. **Target** is the hostname the service runs on. Under **Preview:** you see the finished record.
 
-  ![SRV record for a Minecraft server in the "Create DNS record" dialog: service "_minecraft" (1), protocol TCP, domain "play", port 25565 and the highlighted preview of the finished record (2)](images/04-srv-eintrag-vorschau.en.webp)
+  ![SRV record for a Minecraft server in the "Create DNS Record" dialog: service "_minecraft" (1), protocol TCP, domain "play", port 25565 and the highlighted preview of the finished record (2)](images/04-srv-eintrag-vorschau.en.webp)
 
 **Example SRV record for a Minecraft server**
 
@@ -162,7 +162,7 @@ The TTL (time to live) tells other servers how many seconds they may remember a 
 2. **Confirm the deletion**\
    The **Delete DNS Record** dialog shows the name of the record once more. Click **Delete** to remove it, or **Cancel**.
 
-   !["Delete DNS record" dialog with the A record "mc" and the "Delete" button highlighted](images/06-eintrag-loeschen-bestaetigen.webp)
+   !["Delete DNS Record" dialog with the A record "mc" and the "Delete" button highlighted](images/06-eintrag-loeschen-bestaetigen.webp)
 
 > [!WARNING]
 > This action cannot be undone. If you delete a record that your website, your emails or your server need, the service is no longer reachable at that address. Note the value beforehand so you can create the record again if needed.

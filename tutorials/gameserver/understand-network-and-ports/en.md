@@ -79,7 +79,7 @@ If your server has no ports at all, the page shows **No ports found**.
 2. **Copy**\
    Click the tile. The full address of IP address and port is now in your clipboard.
 
-   !["Network" page with the "Game port" tile (169.254.169.254:25565) under "Game ports" (1) and an additional port under "Freely usable ports" (2)](images/01-netzwerk-ports.webp)
+   !["Network" page with the "Game port" tile (169.254.169.254:25565) under "Game ports" (1) and an additional port under "Free-to-use ports" (2)](images/01-netzwerk-ports.webp)
 
 > [!TIP]
 > The fastest way to copy the address for your players is directly in your server's header. To learn how, see [Overview and power](/tutorials/gameserver/server-overview-and-power).

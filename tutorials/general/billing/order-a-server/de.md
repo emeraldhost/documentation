@@ -59,7 +59,7 @@ Bei manchen Gameservern hilft Dir der **Server-Berater**, eine passende Konfigur
 4. **Empfehlung prüfen**\
    Im Schritt **Deine Empfehlung** siehst Du unter **Dein Setup** die empfohlene Ausstattung und unten im Dialog den Preis pro Monat. Unter **Optionale Upgrades** nimmst Du mit **Hinzufügen** weitere Verbesserungen dazu, z.B. mehr Ressourcen oder eine längere Laufzeit, und mit **Entfernen** wieder heraus. Ist für die Empfehlung gerade an keinem Standort Platz frei, steht dort „Für diese Konfiguration ist aktuell kein Standort verfügbar.“
 
-   ![Dialog „Server-Berater“ im Schritt „Deine Empfehlung“ mit der empfohlenen Ausstattung unter „Dein Setup“ für 6,00 € pro Monat (1), den „Optionalen Upgrades“ mit dem Button „Hinzufügen“ (2) und dem Button „Konfiguration übernehmen“ (3)](images/05-server-berater-empfehlung.webp)
+   ![Dialog „Server-Berater“ im Schritt „Deine Empfehlung“ mit der empfohlenen Ausstattung unter „Dein Setup“ für 6,00 € pro Monat (1), dem Bereich „Optionale Upgrades“ mit dem Button „Hinzufügen“ (2) und dem Button „Konfiguration übernehmen“ (3)](images/05-server-berater-empfehlung.webp)
 
 5. **Empfehlung übernehmen**\
    Klicke auf **Konfiguration übernehmen**. Das Bestellformular öffnet sich mit den empfohlenen Werten. Dort kannst Du alles noch anpassen, bevor Du bestellst.

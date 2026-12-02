@@ -28,7 +28,7 @@ Open your server's dashboard and click **Instances** in the left sidebar. At the
 
 The table lists all instances with **Name**, **Product**, **Size**, **Status** (e.g. **Active** or **Archived**) and the date they were **Created**.
 
-!["Game instances" page with the free instance slots (1), the "Create instance" button (2) and the table with the active instance "Pixelschmiede Survival" and the archived instance "Modpack Test", whose menu (…) is highlighted (3)](images/01-instanzen-tabelle.webp)
+!["Game Instances" page with the free instance slots (1), the "Create Instance" button (2) and the table with the active instance "Pixelschmiede Survival" and the archived instance "Modpack Test", whose menu (…) is highlighted (3)](images/01-instanzen-tabelle.webp)
 
 ## Create an instance
 
@@ -41,12 +41,12 @@ The table lists all instances with **Name**, **Product**, **Size**, **Status** (
 3. **Select a game**\
    In the **Select Game** step, search for the game you want or narrow down the selection with the **All Platforms** filter. Select the game and click **Next**.
 
-   !["New instance" dialog, step "Select game": the search for "Minecraft Java" with the "All platforms" filter (1) and the "Minecraft Java Edition" card (2) are highlighted](images/02-spiel-auswaehlen.webp)
+   !["New Instance" dialog, step "Select Game": the search for "Minecraft Java" with the "All Platforms" filter (1) and the "Minecraft Java Edition" card (2) are highlighted](images/02-spiel-auswaehlen.webp)
 
 4. **Configure the instance**\
    In the **Configuration** step, enter a name for the instance. Then use the **Memory** and **Storage** sliders to set how many resources the instance gets. At the bottom you see whether this changes your **Monthly Price**. Then click **Next**.
 
-   !["New instance" dialog, step "Configuration": the instance name (1), the "Memory" slider at 4 GB (2) and at the bottom the "Monthly price" with "No change" (3) highlighted](images/03-konfiguration.webp)
+   !["New Instance" dialog, step "Configuration": the instance name (1), the "Memory" slider at 4 GB (2) and at the bottom the "Monthly Price" with "No change" (3) highlighted](images/03-konfiguration.webp)
 
    > [!NOTE]
    > Which values you can set depends on the game.
@@ -75,7 +75,7 @@ To switch to an archived instance:
 2. **Review the switch**\
    In the **Confirmation** step you see your current instance under **Current Server** and next to it the **Target Instance**, each with its monthly price. Below that, **Instance Name** shows the name of the instance. At the bottom of the dialog you see whether you pay something (**To pay**), get a **Credit**, or whether it shows **No additional cost**. An extra charge is prorated for the remaining runtime.
 
-   !["Switch instance" dialog, step "Confirmation": on the left the current server with Minecraft Java Edition, on the right the "Target instance" with product and monthly price (1), below it the instance name "Modpack Test", at the bottom the "No additional costs" note (2) highlighted](images/05-instanz-wechseln.webp)
+   !["Switch Instance" dialog, step "Confirmation": on the left the current server with Minecraft Java Edition, on the right the "Target Instance" with product and monthly price (1), below it the instance name "Modpack Test", at the bottom the "No additional cost" note (2) highlighted](images/05-instanz-wechseln.webp)
 
 3. **Pay**\
    If you have to pay, choose your payment method in the **Payment** step. Without an extra charge, this step is skipped.

@@ -58,7 +58,7 @@ During this phase the domain is read-only: DNS records, redirects, nameservers a
 4. **Check the overview**\
    The **Overview** step shows **Expired on**, the **Restore deadline**, your payment method and the amount under **Total**.
 
-   !["Restore domain" dialog at the "Summary" step with Expired on and Restore deadline (1), the credit card as payment method and the amount under "Total" (2)](images/04-uebersicht-pruefen.webp)
+   !["Restore domain" dialog at the "Overview" step with Expired on and Restore deadline (1), the credit card as payment method and the amount under "Total" (2)](images/04-uebersicht-pruefen.webp)
 
 5. **Restore**\
    Click **Restore**.
