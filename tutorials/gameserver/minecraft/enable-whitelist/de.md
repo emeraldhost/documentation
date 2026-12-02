@@ -19,7 +19,7 @@ sort: 17
 related: ["gameserver/minecraft/manage-players", "gameserver/minecraft/grant-op-rights", "gameserver/minecraft/kick-ban-players", "gameserver/minecraft/fix-server-crashes"]
 ---
 
-Eine Whitelist ist eine Funktion in Minecraft, die es Serveradministratoren ermöglicht, eine Liste von Spielern zu erstellen, die den Server betreten dürfen, während andere Spieler abgewiesen werden. Es dient dazu, unerwünschte Spieler fernzuhalten und diejenigen zuzulassen, die vom Serverbetreiber genehmigt wurden.
+Eine Whitelist ist eine Funktion in Minecraft, die es Serveradministratoren ermöglicht, eine Liste von Spielern zu erstellen, die den Server betreten dürfen, während andere Spieler abgewiesen werden. Sie dient dazu, unerwünschte Spieler fernzuhalten und diejenigen zuzulassen, die vom Serverbetreiber genehmigt wurden.
 
 > [!NOTE]
 > Im Dashboard heißt die Whitelist „Allowlist“. Gemeint ist dieselbe Funktion.

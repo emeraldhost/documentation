@@ -101,8 +101,7 @@ Mit dem **Shifting Sands** DLC kannst Du einen Server-Cluster einrichten, der es
 6. **Cross-Server aktivieren**\
    Bearbeite auch auf diesem Server die `GameXishu.json` per [SFTP](/tutorials/gameserver/establish-sftp-connection) und setze `KaiQiKuaFu` auf `1`.
 
-7. **Server starten**
-
+7. **Server starten**\
    Speichere die Einstellungen und starte den Client-Server.
 
 ## Zwischen Maps reisen

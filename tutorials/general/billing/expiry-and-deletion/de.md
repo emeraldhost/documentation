@@ -64,7 +64,7 @@ Bleibt Dein Server nach der Verlängerung im Status **Gesperrt**, hat das einen 
 
 ## Mit neuer Konfiguration verlängern
 
-War Dir der bisherige Preis zu hoch oder brauchst Du mehr Leistung, kannst Du einen abgelaufenen **Gameserver** oder **TeamSpeak-Server** direkt beim Verlängern mit anderen Ressourcen reaktivieren. Das geht auf der Serverseite und genauso im Dialog aus dem **Dashboard**. Bei Rootservern gibt es diese Möglichkeit nicht: Verlängere ihn unverändert und passe danach die Ressourcen an, siehe [Ressourcen ändern: Upgrade und Downgrade](/tutorials/general/billing/upgrade-or-downgrade).
+War Dir der bisherige Preis zu hoch oder brauchst Du mehr Leistung, kannst Du einen abgelaufenen **Gameserver** oder **TeamSpeak-Server** direkt beim Verlängern mit anderen Ressourcen reaktivieren. Das geht auf der Serverseite und genauso im Dialog aus dem **Dashboard**. Bei Rootservern gibt es diese Möglichkeit nicht: Verlängere Deinen Rootserver unverändert und passe danach die Ressourcen an, siehe [Ressourcen ändern: Upgrade und Downgrade](/tutorials/general/billing/upgrade-or-downgrade).
 
 1. **Konfiguration anpassen wählen**\
    Wähle im Dialog **Server verlängern** im Schritt **Laufzeit** die gewünschte Laufzeit und darunter **Konfiguration anpassen**. Klicke auf **Weiter**.

@@ -13,7 +13,7 @@ author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
-short_title: "Epic Games ID Herausfinden"
+short_title: "Epic Games ID herausfinden"
 sort: 15
 related: ["gameserver/establish-sftp-connection", "gameserver/create-database", "gameserver/create-backup", "gameserver/steamid64-find-out"]
 ---
@@ -24,7 +24,7 @@ related: ["gameserver/establish-sftp-connection", "gameserver/create-database", 
    Gehe auf die [Epic Games Website](https://www.epicgames.com/site/home).
 
 2. **Anmelden**\
-   Klicke auf „Anmelden“ und melde Dich mit Deinem Epic Games-Konto an.
+   Klicke auf „Anmelden“ und melde Dich mit Deinem Epic-Games-Konto an.
 
 3. **ID finden**\
    Klicke auf „Konto“, dann findest Du Deine Epic Games ID unter „Kontoinformationen“.

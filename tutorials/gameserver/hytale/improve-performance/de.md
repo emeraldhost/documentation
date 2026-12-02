@@ -24,7 +24,7 @@ related: ["gameserver/hytale/enable-pvp", "gameserver/hytale/enable-whitelist", 
 Die Performance eines Hytale-Servers kann durch verschiedene Faktoren beeinflusst werden, darunter die Anzahl der Spieler, die Größe der geladenen Welt und die Server-Konfiguration. In diesem Artikel zeigen wir Dir, wie Du die Performance Deines Hytale-Servers optimieren kannst.
 
 > [!NOTE]
-> Stoppe Deinen Server bevor Du Änderungen an Konfigurationsdateien vornimmst, da diese sonst vom Server überschrieben werden.
+> Stoppe Deinen Server, bevor Du Änderungen an Konfigurationsdateien vornimmst, da diese sonst vom Server überschrieben werden.
 
 ## So optimierst Du die Konfiguration auf einem Hytale Server
 
@@ -86,7 +86,7 @@ Folgende Parameter sind standardmäßig bereits konfiguriert:
 | `-XX:MaxGCPauseMillis=200` | Begrenzt Garbage Collection Pausen auf maximal 200ms |
 
 > [!TIP]
-> Die Standardwerte sind für die meisten Server bereits optimal. Ändere diese nur, wenn Du weißt was Du tust.
+> Die Standardwerte sind für die meisten Server bereits optimal. Ändere diese nur, wenn Du weißt, was Du tust.
 
 ## Empfohlenes Performance-Plugin für Hytale Server
 

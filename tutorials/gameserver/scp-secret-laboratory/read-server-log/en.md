@@ -2,7 +2,7 @@
 slug: "read-server-log"
 language: "en"
 title: "How to Read the Server Log of Your SCP: Secret Laboratory Server"
-description: "Follow the server log of a SCP: Secret Laboratory server in the console and download the log files via SFTP"
+description: "Follow the server log of an SCP: Secret Laboratory server in the console and download the log files via SFTP"
 tags: []
 date: "2026-10-02"
 visibility: "public"

@@ -52,7 +52,7 @@ Jeder Spielstand hat dort einen eigenen Ordner. Navigiere innerhalb Deines Spiel
 ## So lädst Du die Welt hoch
 
 > [!NOTE]
-> Stoppe Deinen Server bevor Du Dateien hochlädst, da diese sonst vom Server überschrieben werden.
+> Stoppe Deinen Server, bevor Du Dateien hochlädst, da diese sonst vom Server überschrieben werden.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.

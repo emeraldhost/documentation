@@ -24,7 +24,7 @@ Ein regelmäßiges Backup Deines FiveM Servers schützt Dich vor Datenverlust �
 ## Wann solltest Du ein Backup erstellen?
 
 - Vor Updates der Server-Version
-- Vor dem Installieren oder Entfernen von Mods, Plugins oder Add-ons
+- Vor dem Installieren oder Entfernen von Mods, Plugins oder Addons
 - Vor größeren Änderungen an der Welt oder Konfiguration
 - In regelmäßigen Abständen, damit Du jederzeit einen sicheren Stand hast
 

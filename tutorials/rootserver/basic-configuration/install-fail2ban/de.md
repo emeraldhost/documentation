@@ -75,7 +75,7 @@ Fail2Ban schützt Deinen Server vor Brute-Force-Angriffen, indem es IP-Adressen 
    |-------------|-------------|
    | `enabled` | Aktiviert den SSH-Schutz |
    | `port` | Der SSH-Port (ändere diesen, falls Du den SSH-Port angepasst hast) |
-   | `maxretry` | Maximale Fehlversuche bevor eine IP gesperrt wird |
+   | `maxretry` | Maximale Fehlversuche, bevor eine IP gesperrt wird |
    | `bantime` | Sperrdauer in Sekunden (3600 = 1 Stunde) |
    | `findtime` | Zeitfenster in Sekunden, in dem die Fehlversuche gezählt werden |
 

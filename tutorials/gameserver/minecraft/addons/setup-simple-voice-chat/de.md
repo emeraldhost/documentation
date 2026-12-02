@@ -19,7 +19,7 @@ sort: 6
 related: ["gameserver/minecraft/addons/setup-plasmo-voice", "gameserver/minecraft/addons/setup-pl3xmap", "gameserver/minecraft/addons/setup-squaremap", "gameserver/minecraft/change-gamemode"]
 ---
 
-Simple Voice Chat ermöglicht Proximity Voice Chat auf Deinem Minecraft Server: Spieler können miteinander sprechen, je näher sie sich im Spiel sind.
+Simple Voice Chat ermöglicht Proximity Voice Chat auf Deinem Minecraft Server: Spieler können miteinander sprechen, je nachdem, wie nah sie sich im Spiel sind.
 
 > [!WARNING]
 > Simple Voice Chat benötigt einen **eigenen Port**. Verwende **nicht** den **Spiel-Port** Deines Servers.

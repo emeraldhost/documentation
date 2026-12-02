@@ -64,7 +64,7 @@ If your server stays in the status **Suspended** after the renewal, there is a r
 
 ## Renew with a new configuration
 
-If the previous price was too high for you or you need more power, you can reactivate an expired **game server** or **TeamSpeak server** with different resources right while renewing. This works on the server page and just the same in the dialog from the **Dashboard**. Root servers do not have this option: renew it unchanged and adjust the resources afterwards, see [Change resources: upgrade and downgrade](/tutorials/general/billing/upgrade-or-downgrade).
+If the previous price was too high for you or you need more power, you can reactivate an expired **game server** or **TeamSpeak server** with different resources right while renewing. This works on the server page and just the same in the dialog from the **Dashboard**. Root servers do not have this option: renew them unchanged and adjust the resources afterwards, see [Change resources: upgrade and downgrade](/tutorials/general/billing/upgrade-or-downgrade).
 
 1. **Choose Adjust configuration**\
    In the **Renew Server** dialog, choose the runtime you want in the **Runtime** step and select **Adjust configuration** below. Click **Next**.

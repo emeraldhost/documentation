@@ -213,7 +213,7 @@ Zwischen den Aufgaben darf ganz normale Prosa stehen, um zu zeigen, dass die Lis
 
 ## 10. Interne Links
 
-Mehr dazu unter [unsere SFTP-Anleitung](/tutorials/gameserver/establish-sftp-connection). Wenn Du Netzwerkprobleme dokumentieren willst, ist [PCAP-Datei erstellen](/tutorials/rootserver/tips-troubleshooting/create-pcap-file) ein guter Startpunkt.
+Mehr dazu unter [unserer SFTP-Anleitung](/tutorials/gameserver/establish-sftp-connection). Wenn Du Netzwerkprobleme dokumentieren willst, ist [PCAP-Datei erstellen](/tutorials/rootserver/tips-troubleshooting/create-pcap-file) ein guter Startpunkt.
 
 ## 11. Externe Links
 

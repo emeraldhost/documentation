@@ -2,7 +2,7 @@
 slug: "troubleshoot-server"
 language: "en"
 title: "How to Troubleshoot Common Problems on Your SCP: Secret Laboratory Server"
-description: "Find and fix common problems on a SCP: Secret Laboratory server"
+description: "Find and fix common problems on an SCP: Secret Laboratory server"
 tags: []
 date: "2026-10-02"
 visibility: "public"

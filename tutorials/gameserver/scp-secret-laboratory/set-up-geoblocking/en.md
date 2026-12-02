@@ -2,7 +2,7 @@
 slug: "set-up-geoblocking"
 language: "en"
 title: "How to Set Up Geoblocking on Your SCP: Secret Laboratory Server"
-description: "Set up geoblocking on a SCP: Secret Laboratory server"
+description: "Set up geoblocking on an SCP: Secret Laboratory server"
 tags: []
 date: "2026-10-02"
 visibility: "public"

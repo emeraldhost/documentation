@@ -20,7 +20,7 @@ related: ["gameserver/hytale/enable-whitelist", "gameserver/hytale/improve-perfo
 ---
 
 > [!NOTE]
-> Stoppe Deinen Server bevor Du Mods installierst, da diese sonst nicht korrekt geladen werden.
+> Stoppe Deinen Server, bevor Du Mods installierst, da diese sonst nicht korrekt geladen werden.
 
 > [!TIP]
 > Mods für Hytale kannst Du z.B. von [CurseForge](https://www.curseforge.com/hytale) herunterladen. Achte darauf, dass der Mod die Hytale-Version Deines Servers unterstützt. Auf CurseForge siehst Du das unter **Game Versions** (z.B. `0.6`). Die Version Deines Servers zeigt die Konsole beim Start an (z.B. `Version: 0.6.8`).

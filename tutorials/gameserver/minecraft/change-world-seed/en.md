@@ -66,10 +66,10 @@ Minecraft generates the new world with your seed when the server starts. If your
 
 ## Reset the current world
 
-If you do not want an additional world but want to replace your current world with a new one, you reset it. The world is deleted in the process, the Nether and the End belong to the world and are deleted with it. On the next start Minecraft creates a new world with the seed from `server.properties`. So enter the seed you want in the **Config Editor** first.
+If you do not want an additional world but want to replace your current world with a new one, you reset it. The world is deleted in the process; the Nether and the End belong to the world and are deleted with it. On the next start Minecraft creates a new world with the seed from `server.properties`. So enter the seed you want in the **Config Editor** first.
 
 > [!CAUTION]
-> Resetting loses the buildings, inventories and the progress of all players in this world. Without a backup it cannot be brought back. Best tell your players beforehand.
+> Resetting loses the buildings, inventories and the progress of all players in this world. Without a backup it cannot be brought back. It is best to tell your players beforehand.
 
 1. **Open Worlds**\
    Click **Worlds** in the left sidebar of your server's dashboard.

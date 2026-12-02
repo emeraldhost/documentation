@@ -2,7 +2,7 @@
 slug: "set-up-server-info"
 language: "en"
 title: "How to Set Up the Server Info on Your SCP: Secret Laboratory Server"
-description: "Set up the server info via Pastebin on a SCP: Secret Laboratory server"
+description: "Set up the server info via Pastebin on an SCP: Secret Laboratory server"
 tags: []
 date: "2026-08-24"
 visibility: "public"

@@ -19,7 +19,7 @@ sort: 24
 related: ["gameserver/use-config-editor", "gameserver/minecraft/change-motd", "gameserver/use-file-browser", "gameserver/minecraft/join-server"]
 ---
 
-The **server icon** is shown left of your server in the multiplayer list. Without an own image Minecraft shows its default one. You upload your own icon in the **Config Editor** of your server, without having to prepare the file yourself.
+The **server icon** is shown left of your server in the multiplayer list. Without a custom image, Minecraft shows its default one. You upload your own icon in the **Config Editor** of your server, without having to prepare the file yourself.
 
 ## Upload a server icon
 

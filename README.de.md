@@ -111,7 +111,7 @@ im Kundenbereich unter
 ## Sprachen
 
 Deutsch und Englisch sind gleichwertig. Eine Anleitung erscheint in beiden
-Sprachen, und ein Reviewer merged keine Anleitung, die es nur in einer Sprache
+Sprachen, und ein Reviewer mergt keine Anleitung, die es nur in einer Sprache
 gibt. Wenn Du nur eine Sprache schreiben kannst, öffne den Pull Request trotzdem
 und schreib es dazu: jemand hilft Dir mit der zweiten Datei.
 

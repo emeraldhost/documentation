@@ -47,7 +47,7 @@ Der Max View Radius bestimmt, wie viele Chunks um einen Spieler herum maximal ge
 ## So änderst Du den Max View Radius per Konfiguration
 
 > [!NOTE]
-> Stoppe Deinen Server bevor Du Änderungen an Konfigurationsdateien vornimmst, da diese sonst vom Server überschrieben werden.
+> Stoppe Deinen Server, bevor Du Änderungen an Konfigurationsdateien vornimmst, da diese sonst vom Server überschrieben werden.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.

@@ -22,7 +22,7 @@ related: ["gameserver/hytale/pause-game-time", "gameserver/hytale/set-password",
 Der World Seed bestimmt, wie die Welt generiert wird. Mit demselben Seed wird immer dieselbe Welt erzeugt - gleiche Landschaften, Berge und Strukturen an den gleichen Koordinaten.
 
 > [!NOTE]
-> Stoppe Deinen Server bevor Du Änderungen an Konfigurationsdateien vornimmst, da diese sonst vom Server überschrieben werden.
+> Stoppe Deinen Server, bevor Du Änderungen an Konfigurationsdateien vornimmst, da diese sonst vom Server überschrieben werden.
 
 ## So zeigst Du den aktuellen Seed an
 
