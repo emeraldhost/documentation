@@ -6,6 +6,7 @@ description: "Admin auf einem Longvinter Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["longvinter"]
 author: "EmeraldHost Team"
@@ -18,10 +19,10 @@ sort: 1
 related: ["gameserver/longvinter/add-savegame", "gameserver/longvinter/create-backup", "gameserver/longvinter/download-savegame", "gameserver/longvinter/join-server"]
 ---
 
-Admins werden auf einem Longvinter Server über die Konfigurationsdatei `Game.ini` festgelegt. Eingetragen wird die **EOS Account ID** des Spielers – eine 32-stellige Zeichenfolge aus Ziffern und Buchstaben.
+Admins legst Du auf Deinem Longvinter Server in der Verwaltung im **Config-Editor** fest. Eingetragen wird die **EOS Account ID** des Spielers – eine 32-stellige Zeichenfolge aus Ziffern und Kleinbuchstaben.
 
 > [!IMPORTANT]
-> Der Schlüssel heißt zwar `AdminSteamID`, erwartet aber trotzdem die **EOS Account ID** und **nicht** die SteamID64. Trägst Du dort eine 17-stellige SteamID64 ein, erhält der Spieler keine Adminrechte.
+> In der `Game.ini` heißt der Schlüssel zwar `AdminSteamID`, er erwartet aber trotzdem die **EOS Account ID** und **nicht** die SteamID64. Eine 17-stellige SteamID64 nimmt das Feld im **Config-Editor** deshalb nicht an.
 
 ## EOS Account ID finden
 
@@ -39,47 +40,35 @@ Admins werden auf einem Longvinter Server über die Konfigurationsdatei `Game.in
 
 ## Admin eintragen
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die **Verwaltung**.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-   > [!WARNING]
-   > Bearbeite die `Game.ini` niemals im laufenden Betrieb. Der Server speichert etwa alle zehn Minuten und überschreibt dabei Deine Änderungen.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
-
-3. **Game.ini öffnen**\
-   Öffne folgende Datei. Existiert sie noch nicht, lege sie an:
+3. **EOS Account ID eintragen**\
+   Trage die ID im Bereich **Allgemein** im Feld **Admins (EOS-IDs)** ein:
 
    ```text
-   /Longvinter/Saved/Config/LinuxServer/Game.ini
+   000000000000000000000000aaaaaaaa
    ```
 
-4. **EOS Account ID eintragen**\
-   Trage die ID in der Sektion `[/Game/Blueprints/Server/GM_Longvinter.GM_Longvinter_C]` beim Schlüssel `AdminSteamID` ein:
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu. Adminrechte werden nur beim Serverstart eingelesen.
 
-   ```ini
-   [/Game/Blueprints/Server/GM_Longvinter.GM_Longvinter_C]
-   AdminSteamID=000000000000000000000000aaaaaaaa
-   ```
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server. Adminrechte werden nur beim Serverstart eingelesen.
+> [!WARNING]
+> Trage Admins nicht direkt in der `Game.ini` ein. Die Verwaltung schreibt den Schlüssel `AdminSteamID` bei jedem Serverstart mit dem Wert aus dem Feld **Admins (EOS-IDs)** neu, eine Änderung in der Datei geht dabei verloren.
 
 ## Mehrere Admins eintragen
 
-Mehrere Admins schreibst Du in dieselbe Zeile und trennst sie durch **genau ein Leerzeichen**:
+Mehrere Admins schreibst Du in dasselbe Feld und trennst sie durch **genau ein Leerzeichen**:
 
-```ini
-[/Game/Blueprints/Server/GM_Longvinter.GM_Longvinter_C]
-AdminSteamID=000000000000000000000000aaaaaaaa 000000000000000000000000bbbbbbbb
+```text
+000000000000000000000000aaaaaaaa 000000000000000000000000bbbbbbbb
 ```
 
 > [!WARNING]
-> Trenne die IDs **nicht** durch Kommas und schreibe sie nicht in mehrere Zeilen. Beides führt dazu, dass keiner der eingetragenen Spieler Adminrechte erhält.
-
-> [!NOTE]
-> Der Schlüssel gehört in die Sektion `[/Game/Blueprints/Server/GM_Longvinter.GM_Longvinter_C]`. In der zweiten Sektion der Datei, `[/Game/Blueprints/Server/GI_AdvancedSessions.GI_AdvancedSessions_C]`, hat er keine Wirkung.
+> Trenne die IDs **nicht** durch Kommas oder Zeilenumbrüche. Das Feld nimmt nur IDs an, die durch ein Leerzeichen getrennt sind.
 
 ## Admin-Panel im Spiel öffnen
 
@@ -93,7 +82,7 @@ AdminSteamID=000000000000000000000000aaaaaaaa 000000000000000000000000bbbbbbbb
    Klicke oben links auf **Admin panel**. Der Eintrag erscheint nur, wenn Deine EOS Account ID korrekt hinterlegt ist.
 
 > [!NOTE]
-> Wird das **Admin panel** nicht angezeigt, prüfe die ID auf Tippfehler, kontrolliere die Sektion in der `Game.ini` und starte den Server neu.
+> Wird das **Admin panel** nicht angezeigt, prüfe die ID im Feld **Admins (EOS-IDs)** auf Tippfehler und starte den Server neu.
 
 > [!TIP]
 > Wie Du als Admin Spieler vom Server entfernst, erfährst Du unter [Spieler kicken & bannen](/tutorials/gameserver/longvinter/kick-ban-players).

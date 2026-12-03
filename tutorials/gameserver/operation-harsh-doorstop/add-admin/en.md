@@ -6,6 +6,7 @@ description: "Add an admin to an Operation Harsh Doorstop server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["operation-harsh-doorstop"]
 author: "EmeraldHost Team"
@@ -24,7 +25,9 @@ Admins are defined through the file `Admins.cfg`. What you enter is the player's
 > Here you can find a guide on how to find your [SteamID64](/tutorials/gameserver/steamid64-find-out).
 
 > [!NOTE]
-> The file `Admins.cfg` is **not** shipped with the server. If it does not exist yet, simply create it yourself.
+> The file `Admins.cfg` is created when your server is installed. At first it only contains comment lines starting with `#`. If it is missing anyway, simply create it yourself.
+>
+> Without SFTP, you edit the file in the dashboard in the **Config Editor** in **Expert mode** under **Files**.
 
 ## Add an admin
 
@@ -42,7 +45,7 @@ Admins are defined through the file `Admins.cfg`. What you enter is the player's
    ```
 
 4. **Enter the SteamID64**\
-   Enter exactly one SteamID64 per line – no names, no comments and no other characters:
+   Enter exactly one SteamID64 per line – no names and no other characters. Lines starting with `#` are comments and are ignored:
 
    ```text
    76561198012345678
@@ -53,7 +56,7 @@ Admins are defined through the file `Admins.cfg`. What you enter is the player's
    Save the file and start your server.
 
 > [!NOTE]
-> The folder `LinuxServer` is only created after the server has fully started once. If you cannot find it, start the server once and connect via SFTP again afterwards.
+> The folder `LinuxServer` is created together with `Admins.cfg` when your server is installed.
 
 ## Use admin commands in game
 
@@ -107,8 +110,8 @@ RELOADSERVERCONFIG
 Among others it refreshes `Admins.cfg`, `Bans.cfg` and `MapCycle.cfg`.
 
 > [!NOTE]
-> **Custom file name**\
-> By default the admin file is called `Admins.cfg`. The startup parameter `-AdminList=FileName.cfg` lets you use a different file name. You usually do not need this – stick with the default.
+> **File name**\
+> On your server the admin file is always called `Admins.cfg`. The startup command is fixed, so you cannot set a custom file name through a startup parameter.
 
 > [!TIP]
 > To learn how to remove players from your server as an admin, see [Kick & Ban Players](/tutorials/gameserver/operation-harsh-doorstop/kick-ban-players).

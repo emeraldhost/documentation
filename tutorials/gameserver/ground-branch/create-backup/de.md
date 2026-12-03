@@ -6,7 +6,7 @@ description: "Backup eines Ground Branch Servers erstellen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["ground-branch"]
 author: "EmeraldHost Team"
@@ -74,7 +74,7 @@ Möchtest Du nur die Servereinstellungen sichern, lädst Du den Konfigurationsor
 | `AdminSetupPassword.txt` | Einmalpasswort für den ersten Admin |
 
 > [!NOTE]
-> Der Ordner `ServerConfig` und die enthaltenen Dateien entstehen erst beim **ersten Serverstart**. Findest Du ihn nicht, starte Deinen Server einmal.
+> Den Ordner `ServerConfig` mit der `Server.ini` legt die Installation an. Die übrigen Dateien entstehen erst beim **ersten Serverstart**, die `mods.txt` erst, wenn Du sie selbst anlegst. Fehlt Dir eine Datei, starte Deinen Server einmal.
 
 > [!TIP]
 > Sperre wichtige Backups (z.B. vor großen Änderungen), damit sie nicht durch automatische Backups überschrieben werden. Lade besonders wichtige Backups zusätzlich auf Deinen PC herunter, falls Dein Backup-Limit erreicht wird.

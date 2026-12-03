@@ -6,6 +6,7 @@ description: "Spieler auf einem SCUM Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scum"]
 author: "EmeraldHost Team"
@@ -113,6 +114,9 @@ Alle Listen liegen per [SFTP](/tutorials/gameserver/establish-sftp-connection) i
 
 2. **Datei bearbeiten**\
    Öffne die gewünschte Datei per SFTP und trage die SteamID64 ein – eine pro Zeile. Existiert die Datei noch nicht, lege sie an.
+
+   > [!TIP]
+   > `BannedUsers.ini`, `ExclusiveUsers.ini` und `WhitelistedUsers.ini` kannst Du auch im **Config-Editor** bearbeiten: Wechsle in den **Expertenmodus** und öffne die gewünschte Datei. Läuft Dein Server noch, stoppt der Config-Editor ihn vor dem Speichern.
 
 3. **Server starten**\
    Speichere die Datei und starte Deinen Server.

@@ -6,6 +6,7 @@ description: "Mods auf einem Don’t Starve Together Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dont-starve-together"]
 author: "EmeraldHost Team"
@@ -70,7 +71,7 @@ Don’t Starve Together bringt ein vollwertiges Mod-System für Server mit. Du m
 ## Mods in der Welt aktivieren
 
 1. **Cluster-Ordner öffnen**\
-   Wechsle in den Ordner, in dem die Datei `cluster.ini` liegt. Das ist Dein Cluster-Ordner. Darin findest Du die Shard-Ordner `Master` (Oberwelt) und, falls die Höhlen aktiv sind, `Caves`.
+   Wechsle in den Ordner `/DoNotStarveTogether/config/server/`. Das ist Dein Cluster-Ordner. Darin findest Du die Shard-Ordner `Master` (Oberwelt) und `Caves` (Höhlen).
 
 2. **modoverrides.lua öffnen**\
    Öffne im Ordner `Master` die Datei `modoverrides.lua`. Existiert sie noch nicht, lege sie neu an:
@@ -102,7 +103,10 @@ Don’t Starve Together bringt ein vollwertiges Mod-System für Server mit. Du m
    ```
 
 5. **Höhlen ergänzen**\
-   Sind die Höhlen auf Deinem Server aktiv, kopiere dieselbe Datei zusätzlich nach `<Cluster-Ordner>/Caves/modoverrides.lua`. Jeder Shard hat seine eigene Mod-Liste.
+   Dein Server startet immer Oberwelt und Höhlen. Kopiere dieselbe Datei deshalb zusätzlich nach `<Cluster-Ordner>/Caves/modoverrides.lua`. Jeder Shard hat seine eigene Mod-Liste.
+
+   > [!TIP]
+   > Beide `modoverrides.lua` kannst Du auch direkt in der Verwaltung bearbeiten: Wechsle im **Config-Editor** in den **Expertenmodus** und öffne die Dateien **Mods Oberwelt** und **Mods Höhlen**.
 
 6. **Server starten**\
    Starte Deinen Server. Beim Start lädt er die eingetragenen Mods herunter und aktiviert sie. Der erste Start kann dadurch etwas länger dauern.

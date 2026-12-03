@@ -6,6 +6,7 @@ description: "Einem American Truck Simulator Server beitreten"
 tags: []
 date: "2026-04-09"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["american-truck-simulator"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/american-truck-simulator/add-mods", "gameserver/american-t
 ## Verbindungsdaten finden
 
 > [!NOTE]
-> Du benötigst die **Search ID** und das **Server Passwort** Deines Servers. Die **Search ID** wird in der **Server-Konsole** angezeigt, sobald der Server gestartet ist. Das **Server Passwort** findest Du in der **Verwaltung** Deines Servers.
+> Du benötigst die **Search ID** und, falls Du eines gesetzt hast, das Passwort Deines Servers. Die **Search ID** wird in der **Konsole** angezeigt, sobald der Server gestartet ist. Das Passwort findest Du in der Verwaltung Deines Servers im **Config-Editor** im Feld **Server-Passwort**. Ist das Feld leer, kann jeder ohne Passwort beitreten.
 
 ## Über die Convoy-Suche
 
@@ -35,7 +36,7 @@ related: ["gameserver/american-truck-simulator/add-mods", "gameserver/american-t
    Wähle **Search Convoy** und gib die **Search ID** Deines Servers ein.
 
 4. **Passwort eingeben**\
-   Gib das **Server Passwort** ein.
+   Gib das Passwort aus dem Feld **Server-Passwort** ein, falls Du eines gesetzt hast.
 
 5. **Verbinden**\
    Klicke auf **Join**, um dem Server beizutreten.

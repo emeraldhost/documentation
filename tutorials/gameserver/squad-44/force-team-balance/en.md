@@ -6,6 +6,7 @@ description: "Force team balance on a Squad 44 server"
 tags: []
 date: "2026-04-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["squad-44"]
 author: "EmeraldHost Team"
@@ -26,10 +27,10 @@ With this setting the server automatically ensures that both teams are filled ev
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Adjust Force Team Balance**\
-   Set the **Force Team Balance** field to the desired value:
-   - `true` – force team balance is enabled
-   - `false` – force team balance is disabled
+3. **Adjust Enforce team balance**\
+   In the **Teams** section, set the **Enforce team balance** switch:
+   - On (default): the server balances the teams automatically when one side has clearly more players
+   - Off: the teams are not balanced automatically
 
 4. **Restart the server**\
    Save the setting and restart your server.

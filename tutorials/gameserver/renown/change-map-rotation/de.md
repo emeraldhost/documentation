@@ -6,6 +6,7 @@ description: "Map Rotation auf einem Renown Server anpassen"
 tags: []
 date: "2026-05-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["renown"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 4
 related: ["gameserver/renown/change-max-players", "gameserver/renown/change-private-session", "gameserver/renown/change-public-server", "gameserver/renown/change-server-name"]
 ---
 
-Die Map Rotation legt fest, welche Maps während des Spiels in welcher Reihenfolge rotiert werden.
+Die Map Rotation legt fest, welche Maps während des Spiels in welcher Reihenfolge rotiert werden. Standardmäßig spielt Dein Server die Survival-Karte Algara Isle (`RSurv-AlgaraIsle_p`).
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -26,11 +27,11 @@ Die Map Rotation legt fest, welche Maps während des Spiels in welcher Reihenfol
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Map Rotation anpassen**\
-   Trage die gewünschten Maps im Feld **Map Rotation** ein und speichere die Einstellung.
+3. **Kartenrotation anpassen**\
+   Trage die gewünschten Maps im Feld **Kartenrotation** (Gruppe **Karten und Spielstand**) ein und speichere die Einstellung. Das Feld darf nicht leer sein.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.
 
 > [!TIP]
-> Damit der Server beim Start die erste Map aus der Rotation lädt, kannst Du zusätzlich die Option [Use First Map](/tutorials/gameserver/renown/enable-use-first-map) aktivieren.
+> Damit der Server beim Start immer die erste Map aus der Rotation lädt, schalte zusätzlich [Mit der ersten Karte starten](/tutorials/gameserver/renown/enable-use-first-map) ein.

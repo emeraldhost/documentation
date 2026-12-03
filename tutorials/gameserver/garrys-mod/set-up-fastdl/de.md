@@ -6,7 +6,7 @@ description: "FastDL für eigene Inhalte auf einem Garry's Mod Server einrichten
 tags: []
 date: "2026-10-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -18,7 +18,7 @@ short_title: "FastDL einrichten"
 sort: 14
 related: ["gameserver/garrys-mod/add-mods", "gameserver/garrys-mod/change-map", "gameserver/garrys-mod/configure-server", "gameserver/garrys-mod/set-up-loading-screen"]
 ---
-Damit Spieler eigene Inhalte Deines Servers wie Modelle, Texturen, Sounds oder Maps sehen, müssen sie diese herunterladen. Mit **FastDL** laden die Spieler diese Dateien beim Beitreten über HTTP von Deinem Webspace herunter. Du hinterlegst dafür die Adresse des Webspaces in der `server.cfg` und legst per Lua fest, welche Dateien heruntergeladen werden sollen.
+Damit Spieler eigene Inhalte Deines Servers wie Modelle, Texturen, Sounds oder Maps sehen, müssen sie diese herunterladen. Mit **FastDL** laden die Spieler diese Dateien beim Beitreten über HTTP von Deinem Webspace herunter. Du hinterlegst dafür die Adresse des Webspaces im **Config-Editor** und legst per Lua fest, welche Dateien heruntergeladen werden sollen.
 
 > [!TIP]
 > Der einfachere und schnellere Weg ist der **Steam Workshop**. Liegen Deine Inhalte im Workshop, nimmst Du sie in Deine Collection auf und lässt sie mit `resource.AddWorkshop` an die Spieler verteilen. Wie das geht, erfährst Du unter [Mods hinzufügen](/tutorials/gameserver/garrys-mod/add-mods). FastDL brauchst Du nur für Inhalte, die es nicht im Workshop gibt.
@@ -78,33 +78,25 @@ Die Spieler fordern jede Datei unter der Adresse Deines Webspaces mit **demselbe
 
 ## Download-URL eintragen
 
-1. **Datei öffnen**\
-   Öffne per [SFTP](/tutorials/gameserver/establish-sftp-connection) folgende Datei:
-
-   ```text
-   /garrysmod/cfg/server.cfg
-   ```
+1. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Servers und navigiere zum **Config-Editor**.
 
 2. **URL eintragen**\
-   In der Datei steht bereits die Zeile `sv_downloadurl ""`. Trage zwischen den Anführungszeichen die Adresse Deines Webspaces ein:
+   Trage im Feld **FastDL-URL** die Adresse Deines Webspaces ein, zum Beispiel:
 
    ```text
-   sv_downloadurl "https://fastdl.emerald.game"
+   https://fastdl.emerald.game
    ```
 
-   Die Adresse muss auf das Verzeichnis zeigen, in dem die Ordner `materials/`, `models/` usw. liegen.
+   Die Adresse muss mit `http://` oder `https://` beginnen und auf das Verzeichnis zeigen, in dem die Ordner `materials/`, `models/` usw. liegen. Der Config-Editor schreibt sie als `sv_downloadurl` in Deine `server.cfg`.
 
 3. **Download vom Gameserver deaktivieren**\
-   Füge unter der Zeile `// Add custom lines under here` folgende Zeile hinzu:
-
-   ```text
-   sv_allowdownload 0
-   ```
+   Wechsle in den **Expertenmodus** und schalte **Downloads vom Server erlauben** aus. Der Config-Editor schreibt damit `sv_allowdownload 0` in Deine `server.cfg`.
 
    Damit laden die Spieler keine Dateien direkt vom Gameserver herunter. Warum das wichtig ist, erfährst Du unter [Download direkt vom Gameserver](#download-direkt-vom-gameserver).
 
-4. **Datei speichern**\
-   Speichere die Datei.
+4. **Einstellung speichern**\
+   Speichere die Einstellung.
 
 ## Dateien zum Download markieren
 
@@ -157,4 +149,4 @@ Damit die Spieler die Dateien herunterladen, musst Du sie in einer serverseitige
 Über die ConVar `sv_allowdownload` können Spieler Dateien auch direkt vom Gameserver herunterladen. Diese Methode solltest Du nicht verwenden: Sie ist mit rund 64 KB/s sehr langsam.
 
 > [!IMPORTANT]
-> Ist `sv_allowdownload` aktiviert, können Spieler mit manipulierten Clients massenhaft Dateien anfordern und Deinen Server so stark ausbremsen. Lass deshalb `sv_allowdownload 0` in Deiner `server.cfg` stehen und nutze stattdessen FastDL oder den Steam Workshop.
+> Ist `sv_allowdownload` aktiviert, können Spieler mit manipulierten Clients massenhaft Dateien anfordern und Deinen Server so stark ausbremsen. Lass **Downloads vom Server erlauben** im **Config-Editor** deshalb ausgeschaltet und nutze stattdessen FastDL oder den Steam Workshop.

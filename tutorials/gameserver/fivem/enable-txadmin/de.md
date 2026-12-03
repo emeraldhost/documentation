@@ -6,7 +6,7 @@ description: "txAdmin auf einem FiveM Server aktivieren und zum ersten Mal aufru
 tags: []
 date: "2026-08-07"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -130,11 +130,11 @@ Solange noch kein txAdmin-Account existiert, erzeugt txAdmin beim Start eine vie
 Danach ist txAdmin einsatzbereit und führt Dich durch die Einrichtung Deines Servers.
 
 > [!TIP]
-> Verwende beim txAdmin Setup die `server.cfg` aus dem Hauptverzeichnis `/home/container`. Sie ist bereits auf den Port Deines Gameservers eingestellt. Was zu tun ist, wenn Dein Server auf dem falschen Port läuft, liest Du unter [Port einstellen](/tutorials/gameserver/fivem/set-port).
+> Den Port Deines Servers und die Slot-Grenze setzt txAdmin beim Start selbst. Im txAdmin Setup musst Du dafür nichts eintragen. Mehr dazu liest Du unter [Port einstellen](/tutorials/gameserver/fivem/set-port).
 
 ## Was die Verwaltung überschreibt
 
-Einige Zeilen der `server.cfg` im Hauptverzeichnis werden bei **jedem** Serverstart aus dem **Config-Editor** Deiner Verwaltung neu geschrieben:
+Einige Zeilen der `server.cfg` im Hauptverzeichnis werden bei **jedem** Serverstart von der Verwaltung neu geschrieben, mit dem Port Deines Servers und den Werten aus dem **Config-Editor**:
 
 ```text
 endpoint_add_tcp
@@ -146,7 +146,9 @@ sv_maxclients
 ```
 
 > [!WARNING]
-> Nutzt Dein txAdmin-Profil die `server.cfg` aus dem Hauptverzeichnis und bearbeitest Du diese Zeilen von Hand oder im CFG Editor von txAdmin, sind sie beim nächsten Start wieder weg. Pflege sie stattdessen im **Config-Editor** Deiner Verwaltung. Alle übrigen Zeilen Deiner `server.cfg` bleiben unangetastet.
+> Nutzt Dein txAdmin-Profil die `server.cfg` aus dem Hauptverzeichnis und bearbeitest Du diese Zeilen von Hand oder im CFG Editor von txAdmin, sind sie beim nächsten Start wieder weg. Alle übrigen Zeilen Deiner `server.cfg` bleiben unangetastet.
+>
+> Liegt die `server.cfg` Deines txAdmin-Profils an anderer Stelle (z.B. nach einem Recipe), schreibt die Verwaltung dort nichts hinein. Den Port und die Slot-Grenze setzt dann txAdmin, Servername und Lizenzschlüssel änderst Du im **Config-Editor**.
 
 ## Zugang zu txAdmin verloren
 

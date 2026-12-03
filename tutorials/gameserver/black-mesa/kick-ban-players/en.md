@@ -6,7 +6,7 @@ description: "Kick and ban players on a Black Mesa server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["black-mesa"]
 author: "EmeraldHost Team"
@@ -93,25 +93,19 @@ The duration in minutes goes in front of the SteamID, `0` bans permanently. The 
 
 RCON lets you run the same commands from outside the dashboard.
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Open dashboard**\
+   Open the dashboard of your server.
 
-2. **Open server.cfg**\
-   Open the following file via [SFTP](/tutorials/gameserver/establish-sftp-connection). If it does not exist yet, create it:
-
-   ```text
-   /bms/cfg/server.cfg
-   ```
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
 3. **Set a password**\
-   Add the following line and choose a secure password:
+   In the **Security** group, enter a secure password in the **RCON password** field. Spaces, `"` and `;` are not allowed. If you leave the field empty, RCON is turned off.
 
-   ```text
-   rcon_password "your-password"
-   ```
+4. **Restart the server**\
+   Save the setting and restart your server.
 
-4. **Start the server**\
-   Save the file and start your server.
+The **Config Editor** writes the password as `rcon_password` into the file `/bms/cfg/server.cfg`.
 
 > [!NOTE]
 > RCON runs over the same port as the game – there is no separate RCON port. You can find the matching port as the **Game Port** in the dashboard of your server.

@@ -6,7 +6,7 @@ description: "Set up a whitelist on a SCP: Secret Laboratory server"
 tags: []
 date: "2026-08-24"
 visibility: "public"
-updated: "2026-10-02"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -19,7 +19,7 @@ sort: 14
 related: ["gameserver/scp-secret-laboratory/plugins-not-loading", "gameserver/scp-secret-laboratory/set-up-reserved-slots", "gameserver/scp-secret-laboratory/set-up-server-info", "gameserver/scp-secret-laboratory/use-remote-admin"]
 ---
 
-With a whitelist, only players you have explicitly listed can join – ideal for private community servers or events. The whitelist consists of two parts: the `enable_whitelist` option in the `config_gameplay.txt` file and the player list in the `UserIDWhitelist.txt` file. You can find the basics of editing the configuration files in the [Edit configuration files](/tutorials/gameserver/scp-secret-laboratory/edit-config-files) guide.
+With a whitelist, only players you have explicitly listed can join – ideal for private community servers or events. The whitelist consists of two parts: the player list in the `UserIDWhitelist.txt` file and the `enable_whitelist` option in the `config_gameplay.txt` file, which switches the whitelist on. You can find the basics of editing the configuration files in the [Edit configuration files](/tutorials/gameserver/scp-secret-laboratory/edit-config-files) guide.
 
 > [!WARNING]
 > The path to the configuration files contains the game port of your server: `/.config/SCP Secret Laboratory/config/<Port>/`. Replace `<Port>` with the actual game port of your server. You can find the game port in the dashboard under **Overview**.
@@ -49,28 +49,28 @@ With a whitelist, only players you have explicitly listed can join – ideal for
    ```
 
 5. **Add players to the whitelist**\
-   In the same port folder, open the `UserIDWhitelist.txt` file:
+   Open the `UserIDWhitelist.txt` file in the same port folder:
 
    ```text
    /.config/SCP Secret Laboratory/config/<Port>/UserIDWhitelist.txt
    ```
 
-   Add each allowed ID on its own line. Steam players are added in the format `SteamID64@steam`, Discord users in the format `DiscordID@discord`. Lines starting with `#` are comments – handy for noting the names that belong to the IDs:
+   Enter every allowed ID on its own line, including your own. Steam players go in the format `SteamID64@steam`, Discord users in the format `DiscordID@discord`. Lines starting with `#` are comments, handy for noting the names that belong to the IDs:
 
    ```text
-   # Max
+   # Max Mustermann (Steam)
    76561198000000001@steam
-   # Moritz
+   # Max Mustermann (Discord)
    123456789012345678@discord
    ```
 
    You can find your [SteamID64](/tutorials/gameserver/steamid64-find-out) using the linked guide. It is the same ID format you also use when [assigning ranks](/tutorials/gameserver/scp-secret-laboratory/assign-ranks).
 
 6. **Start the server**\
-   Save both files and start your server via the dashboard.
+   Save the files and start your server via the dashboard.
 
 > [!NOTE]
-> Changes to the whitelist only take effect after a server restart – there is no hot-reload.
+> Your server applies later changes to `UserIDWhitelist.txt` after a restart or immediately with the console command `config reload`.
 
 > [!TIP]
-> Add your own ID to `UserIDWhitelist.txt` before enabling the whitelist – otherwise you will lock yourself out of your own server.
+> Add your own ID to the whitelist before enabling the whitelist – otherwise you will lock yourself out of your own server.

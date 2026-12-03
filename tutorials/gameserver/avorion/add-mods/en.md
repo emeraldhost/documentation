@@ -6,6 +6,7 @@ description: "Add mods to an Avorion server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["avorion"]
 author: "EmeraldHost Team"
@@ -47,7 +48,7 @@ Avorion comes with its own mod system. You do not have to upload the mods yourse
    ```
 
    > [!NOTE]
-   > The galaxy folder is named exactly like the galaxy name configured in the **dashboard** (**Galaxy Name**). If the file does not exist yet, start your server once so the folder structure is created, then stop it again.
+   > The galaxy folder is named exactly like the galaxy name configured in the **dashboard** (the **Galaxy** field in the **New galaxy** group). If the file does not exist yet, start your server once so the folder structure is created, then stop it again.
 
 4. **Enter the mods**\
    Add each mod with its Workshop ID inside the `mods` block:

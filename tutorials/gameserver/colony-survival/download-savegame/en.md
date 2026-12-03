@@ -6,6 +6,7 @@ description: "Download a savegame from a Colony Survival server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["colony-survival"]
 author: "EmeraldHost Team"
@@ -23,6 +24,9 @@ You can download the world of your server to your PC at any time – for example
 > [!WARNING]
 > Stop your server before downloading the files. Colony Survival constantly writes to the world database while it is running – otherwise you would download an incomplete or corrupted save.
 
+> [!TIP]
+> Without SFTP, open **Worlds** in the dashboard: there you download the world to your PC with **Download**.
+
 1. **Stop the server**\
    Stop your server via the dashboard.
 
@@ -37,7 +41,7 @@ You can download the world of your server to your PC at any time – for example
    ```
 
 4. **Download the world folder**\
-   Download the complete folder of your world including all files. You can see its name in the **World Name** field in the **dashboard**.
+   Download the complete folder of your world including all files. You can see its name in the **World name** field in the **Config Editor** of the **dashboard**.
 
    | File | Content |
    |------|---------|

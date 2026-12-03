@@ -6,7 +6,7 @@ description: "Join a Left 4 Dead 2 server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["left-4-dead-2"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/left-4-dead-2/add-admin", "gameserver/left-4-dead-2/add-mo
 Left 4 Dead 2 is built around lobbies. The most reliable ways onto your own server are a **direct connection** through the game console or the **Steam favorites**.
 
 > [!IMPORTANT]
-> For players to be able to join directly, the line `sv_allow_lobby_connect_only "0"` has to be set in your `server.cfg`. If it is set to `1`, joining is only possible through a matchmaking lobby and every direct connection fails. How to set it is described below.
+> For players to be able to join directly, the **Lobby connect only** switch in the **Config Editor** has to be turned off (in the `server.cfg`: `sv_allow_lobby_connect_only 0`). Your server is already set up like this after the installation. If the switch is turned on, joining is only possible through a matchmaking lobby and every direct connection fails. How to check it is described below.
 
 ## Find connection details
 
@@ -34,33 +34,22 @@ Left 4 Dead 2 is built around lobbies. The most reliable ways onto your own serv
 
 ## Allow direct connections on the server
 
-You only have to do this once.
+The installation creates the `server.cfg` with the line `sv_allow_lobby_connect_only 0`, so direct connections are allowed from the start. If you changed the setting, this is how you set it back:
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Open the dashboard**\
+   Open the dashboard of your server.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-3. **Open server.cfg**\
-   Open the following file. If it does not exist yet, create it:
-
-   ```text
-   /left4dead2/cfg/server.cfg
-   ```
-
-4. **Enable direct connections**\
-   Add the following line or set it to `0`:
-
-   ```text
-   sv_allow_lobby_connect_only "0"
-   ```
+3. **Enable direct connections**\
+   In the **Players and lobby** section, turn off the **Lobby connect only** switch.
 
    > [!NOTE]
-   > The engine describes the value as follows: if it is set to `1`, players may only join the server from a matchmaking lobby and may not connect directly.
+   > The switch controls the value `sv_allow_lobby_connect_only` in the `server.cfg`. The engine describes it as follows: if it is set to `1`, players may only join the server from a matchmaking lobby and may not connect directly.
 
-5. **Start the server**\
-   Save the file and start your server.
+4. **Restart the server**\
+   Save the setting and restart your server.
 
 ## Enable the developer console in the game
 
@@ -115,4 +104,4 @@ The console is disabled by default in Left 4 Dead 2.
 
 > [!NOTE]
 > **Server does not show up in the public server list?**\
-> Without a valid Steam Game Server Login Token (GSLT) your server may not be listed in the public server list and does not use VAC. You can create a token at [Steam Game Server Accounts](https://steamcommunity.com/dev/managegameservers) using the App ID `550`. Afterwards enter it in the **dashboard** of your server in the **Config Editor** in the **GSL Token** field and restart the server. Every server needs its own token. A direct connection via IP and port works without a token as well.
+> The direct connection via IP and port and the Steam favorites still work. To make it easier for your friends to find the server, you can enter the ID of your Steam group in the **Steam group (ID)** field in the **Players and lobby** section of the **Config Editor**. Members then see the server among their group servers.

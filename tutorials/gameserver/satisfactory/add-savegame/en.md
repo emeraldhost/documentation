@@ -6,6 +6,7 @@ description: "Add a savegame to a Satisfactory server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["satisfactory"]
 author: "EmeraldHost Team"
@@ -96,5 +97,9 @@ Alternatively you can place the file directly into the save folder of your serve
 > **Transferring a single player save**\
 > You can also upload a save from your single player game – it uses the same file format. Work with a copy so your local world stays untouched.
 
+> [!TIP]
+> **Alternatively via the Saves page**\
+> Instead of using SFTP, you can also upload your `.sav` file or a `.zip` file with saves in the dashboard on the **Saves** page via **Upload**. You then pick which save runs in the Server Manager as described above. Learn more in [Manage Worlds and Saves](/tutorials/gameserver/manage-worlds).
+
 > [!IMPORTANT]
-> Do not delete any file starting with `ServerSettings.` inside the `SaveGames` folder. It stores the server name as well as the admin and server password. If it is removed, the server counts as unclaimed again and has to be set up from scratch.
+> Do not delete any file starting with `ServerSettings.` inside the `server` folder. It stores the server name as well as the admin and server password. If it is removed, the server counts as unclaimed again and has to be set up from scratch.

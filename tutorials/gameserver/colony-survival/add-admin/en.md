@@ -6,7 +6,7 @@ description: "Add an admin to a Colony Survival server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["colony-survival"]
 author: "EmeraldHost Team"
@@ -19,10 +19,10 @@ sort: 1
 related: ["gameserver/colony-survival/add-mods", "gameserver/colony-survival/add-savegame", "gameserver/colony-survival/create-backup", "gameserver/colony-survival/download-savegame"]
 ---
 
-Colony Survival manages permissions through **groups**. Every player starts in the group `peasant`; they get admin rights once you assign them a higher group. On a fresh server, however, nobody is allowed to make that assignment in-game yet – which is why you define the first admin through a file.
+Colony Survival manages permissions through **groups**. Every player starts in the group `peasant`; they get admin rights once you assign them a higher group. On a fresh server, however, nobody is allowed to make that assignment in-game yet – which is why you define the first admin directly in a file.
 
 > [!TIP]
-> You need the player's SteamID64 for the file entry. Here you can find a guide on how to find your [SteamID64](/tutorials/gameserver/steamid64-find-out).
+> You need the player's SteamID64 for the entry. Here you can find a guide on how to find your [SteamID64](/tutorials/gameserver/steamid64-find-out).
 
 ## The permission groups
 
@@ -37,6 +37,11 @@ Colony Survival manages permissions through **groups**. Every player starts in t
 
 ## Add the first admin
 
+You add the first admin in the `permissionusers.json` file of your world:
+
+> [!TIP]
+> Instead of using SFTP, you can also edit the file in the dashboard: in the **Config Editor**, switch to **Expert mode**, where it is shown as the file **Player roles** in raw format. Stop your server first in that case too, add your SteamID64 as in step 4 and start the server afterwards.
+
 1. **Stop the server**\
    Stop your server via the dashboard.
 
@@ -44,14 +49,14 @@ Colony Survival manages permissions through **groups**. Every player starts in t
    Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
 
 3. **Open or create the file**\
-   Navigate to the folder of your world and open the file `permissionusers.json` there. `<worldname>` is the folder name of your world – it matches the **World Name** field in the dashboard:
+   Navigate to the folder of your world and open the file `permissionusers.json` there. `<worldname>` is the folder name of your world – it matches the **World name** field in the **Config Editor** of the dashboard:
 
    ```text
    /gamedata/savegames/<worldname>/permissionusers.json
    ```
 
    > [!NOTE]
-   > The file does not exist initially. In that case simply create it.
+   > The server creates the file on the first start of the world. If it is missing anyway, create it.
 
 4. **Enter the SteamID64**\
    Add your SteamID64 together with the group `god`. Important: the SteamID64 is prefixed with `1.` – that prefix marks a Steam player and is mandatory:
@@ -106,7 +111,7 @@ Once you are in the group `god` yourself, you can grant all further permissions 
    Assign the desired group to the player – either by their player name or by their SteamID64:
 
    ```text
-   /setgroup god Sam
+   /setgroup god MaxMustermann
    ```
 
    ```text
@@ -114,13 +119,13 @@ Once you are in the group `god` yourself, you can grant all further permissions 
    ```
 
    > [!NOTE]
-   > If the player name contains spaces, put it in quotation marks: `/setgroup god "The Dragon Whisperer"`
+   > If the player name contains spaces, put it in quotation marks: `/setgroup god "Max Mustermann"`
 
 3. **Revoke permissions**\
    To take the rights back, remove the group again:
 
    ```text
-   /removegroup god Sam
+   /removegroup god MaxMustermann
    ```
 
 ## Command overview

@@ -6,6 +6,7 @@ description: "Change savegame name on an Empyrion server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["empyrion-galactic-survival"]
 author: "EmeraldHost Team"
@@ -27,10 +28,13 @@ You can set which save is loaded by your server.
    Navigate to the **Config Editor**.
 
 3. **Change savegame name**\
-   Enter the desired value in the **Save Game** field and save the setting.
+   In the **Save game** section, enter the desired name in the **Save name** field and save the setting. Up to 20 letters, digits, `_` and `-` are allowed, the default is `NewGame_0`.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.
 
 > [!NOTE]
-> This value determines which savegame folder is loaded. Changing it loads a different save or creates a new one.
+> This value determines which savegame folder in `/Saves/Games/` is loaded. Changing it loads a different save or creates a new one, the old one is kept. For a new save, the **Game mode**, **Scenario** and **Seed** fields in the same section apply.
+
+> [!TIP]
+> You also find your saves in the dashboard under **Worlds**. There you switch the save, create new ones, rename them or upload and download them.

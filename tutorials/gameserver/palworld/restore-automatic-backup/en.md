@@ -6,6 +6,7 @@ description: "Restore an automatic backup on a Palworld server"
 tags: []
 date: "2026-08-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["palworld"]
 author: "EmeraldHost Team"
@@ -74,4 +75,4 @@ Inside `backup/world/` there is one folder per backup, named after the time it w
 > The `DedicatedServerName=` parameter contains the name of the savegame folder in use.
 
 > [!NOTE]
-> The automatic backups are a feature of the Palworld server itself and are controlled by the `bIsUseBackupSaveData` setting in `PalWorldSettings.ini` (see [Edit server config](/tutorials/gameserver/palworld/edit-server-config)). When it is set to `True`, your server creates the backups on its own.
+> The automatic backups are a feature of the Palworld server itself. You turn them on or off in the **Config Editor** with the **Internal world backups** setting (Expert mode, **General** category, `bIsUseBackupSaveData` in the file, see [Edit server config](/tutorials/gameserver/palworld/edit-server-config)). It is on by default, and then your server creates the backups on its own.

@@ -6,7 +6,7 @@ description: "Einem Voyagers of Nera Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["voyagers-of-nera"]
 author: "EmeraldHost Team"
@@ -85,7 +85,7 @@ Dein Server erzeugt beim ersten Start einen eigenen Invite Code. Damit können M
 > Der Invite Code funktioniert nicht, wenn für Deinen Server ein Passwort gesetzt ist. Das ist ein bekannter Fehler des Spiels. Möchtest Du den Invite Code nutzen, lass das Serverpasswort leer und nutze bei gesetztem Passwort stattdessen die Direktverbindung.
 
 1. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server. Alternativ kannst Du den Dateimanager in der Verwaltung nutzen.
+   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server. Alternativ kannst Du den **Datei-Browser** in der Verwaltung nutzen.
 
 2. **Code-Datei öffnen**\
    Öffne folgende Datei:
@@ -108,7 +108,7 @@ Dein Server erzeugt beim ersten Start einen eigenen Invite Code. Damit können M
 > [!NOTE]
 > Ein Voyagers of Nera Server nutzt den **Game Port** und zusätzlich den direkt darauf folgenden Port (Game Port +1) über **UDP**. Der zweite Port wird nicht im Spiel eingetragen, muss auf dem Server aber ebenfalls verfügbar sein.
 >
-> Welcher Game Port für Deinen Server gilt, siehst Du in der **Verwaltung**. Ist der Folgeport dort nicht als Allocation hinterlegt, kannst Du ihn über den Support ergänzen lassen.
+> Welcher Game Port für Deinen Server gilt, siehst Du in der **Verwaltung**. Ist der Folgeport Deinem Server dort nicht zugewiesen, kannst Du ihn über den Support ergänzen lassen.
 
 > [!NOTE]
 > **Kein separater Query Port**\

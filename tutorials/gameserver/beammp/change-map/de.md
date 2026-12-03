@@ -6,6 +6,7 @@ description: "Map auf einem BeamMP Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["beammp"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ related: ["gameserver/beammp/add-mods", "gameserver/beammp/add-savegame", "games
    Navigiere zum **Config-Editor**.
 
 3. **Map auswählen**\
-   Trage im Feld **Map** den gewünschten Wert ein:
+   Trage im Bereich **Karte und Fahrzeuge** im Feld **Karte** den gewünschten Wert ein. Standard ist `/levels/gridmap_v2/info.json`.
 
    | Wert | Map |
    |------|-----|
@@ -42,6 +43,8 @@ related: ["gameserver/beammp/add-mods", "gameserver/beammp/add-savegame", "games
    | `/levels/west_coast_usa/info.json` | West Coast USA |
    | `/levels/driver_training/info.json` | Driver Training |
    | `/levels/derby/info.json` | Derby |
+
+   Der Wert muss immer die Form `/levels/<Name>/info.json` haben, sonst lässt er sich nicht speichern.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

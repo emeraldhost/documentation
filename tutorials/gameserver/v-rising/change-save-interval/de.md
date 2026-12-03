@@ -6,6 +6,7 @@ description: "Speicher-Intervall auf einem V Rising Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -27,12 +28,12 @@ Du kannst einstellen, wie oft und wie viele automatische Speicherungen der Serve
    Navigiere zum **Config-Editor**.
 
 3. **Speicher-Einstellungen anpassen**\
-   Passe die folgenden Felder an:
+   Passe im Bereich **Server und Speichern** die folgenden Felder an:
 
    | Feld | Beschreibung |
    |------|-------------|
-   | **Automatisches Speicherintervall** | Zeit in Sekunden zwischen automatischen Speicherungen |
-   | **Anzahl der automatischen Speicherungen** | Wie viele Speicherstände aufbewahrt werden |
+   | **Automatisch speichern alle** | Zeit in Sekunden zwischen automatischen Speicherungen (Standard: `600`, also 10 Minuten, erlaubt `1` bis `3600`) |
+   | **Aufbewahrte Spielstände** | Wie viele ältere Spielstände der Server aufhebt, bevor er die ältesten löscht (Standard: `50`, erlaubt `0` bis `200`) |
 
 4. **Server neu starten**\
    Speichere die Einstellungen und starte Deinen Server neu.

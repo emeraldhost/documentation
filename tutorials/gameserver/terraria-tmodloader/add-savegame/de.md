@@ -6,6 +6,7 @@ description: "Savegame auf einen Terraria tModLoader Server hochladen"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria-tmodloader"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/terraria-tmodloader/add-admin", "gameserver/terraria-tmodl
 Du kannst Dein lokales Savegame auf Deinen Server übertragen und dort weiterspielen. Das Savegame besteht aus den `.wld` und `.twld` Dateien.
 
 > [!WARNING]
-> Beim Hochladen wird das bestehende Savegame auf dem Server überschrieben. Erstelle vorher ein Backup, falls Du das aktuelle Savegame behalten möchtest.
+> Beim Hochladen wird ein bestehendes Savegame mit demselben Namen auf dem Server überschrieben. Erstelle vorher ein Backup, falls Du das aktuelle Savegame behalten möchtest.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -33,10 +34,13 @@ Du kannst Dein lokales Savegame auf Deinen Server übertragen und dort weiterspi
    Lade Deine `.wld` und `.twld` Dateien in folgendes Verzeichnis auf dem Server hoch:
 
    ```text
-   /.local/share/Terraria/tModLoader/Worlds/
+   /saves/Worlds/
    ```
 
-4. **Server starten**\
+4. **Welt auswählen**\
+   Öffne in der Verwaltung den **Config-Editor** und trage im Bereich **Welt** im Feld **Weltname** den Dateinamen Deiner Welt ohne `.wld` ein. Erlaubt sind bis zu 20 Zeichen aus Buchstaben, Ziffern, `_` und `-`. Heißt Deine Datei anders, benenne die `.wld` und die `.twld` Datei vor dem Hochladen gleich um. Speichere die Einstellung.
+
+5. **Server starten**\
    Starte Deinen Server. Dein Savegame wird nun geladen.
 
 > [!TIP]

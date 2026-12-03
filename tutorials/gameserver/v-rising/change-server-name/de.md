@@ -6,6 +6,7 @@ description: "Server Namen auf einem V Rising Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ related: ["gameserver/v-rising/change-save-interval", "gameserver/v-rising/chang
    Navigiere zum **Config-Editor**.
 
 3. **Server Name eintragen**\
-   Trage den gewünschten Namen im Feld **Server Name** ein.
+   Trage im Bereich **Allgemein** den gewünschten Namen im Feld **Servername** ein (höchstens 64 Zeichen).
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

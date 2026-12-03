@@ -6,6 +6,7 @@ description: "Häufige Probleme auf einem The Bus Server finden und beheben"
 tags: []
 date: "2026-10-05"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-bus"]
 author: "EmeraldHost Team"
@@ -44,7 +45,7 @@ So lädst Du das vollständige Log herunter:
 
 **Symptom:** Dein Server läuft, ist in der öffentlichen Serverliste im Spiel aber nicht zu finden.
 
-**Ursache:** Steht das Feld **Serverliste** im Config-Editor auf `0`, wird Dein Server in der öffentlichen Serverliste ausgeblendet.
+**Ursache:** Ist der Schalter **In der Serverliste** im Config-Editor aus, wird Dein Server in der öffentlichen Serverliste ausgeblendet.
 
 **Lösung:**
 
@@ -55,7 +56,7 @@ So lädst Du das vollständige Log herunter:
    Navigiere zum **Config-Editor**.
 
 3. **Serverliste aktivieren**\
-   Setze das Feld **Serverliste** auf `1`.
+   Schalte **In der Serverliste** ein.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
@@ -70,7 +71,7 @@ So lädst Du das vollständige Log herunter:
 **Ursache:** Typische Gründe sind:
 
 - **Unterschiedliche Versionen**: Server und Spiel laufen nach einem Update auf unterschiedlichen Versionen.
-- **Server-Passwort gesetzt**: Ist im Config-Editor ein **Server Passwort** eingetragen, müssen Spieler es beim Beitreten eingeben.
+- **Server-Passwort gesetzt**: Ist im Config-Editor ein **Server-Passwort** eingetragen, müssen Spieler es beim Beitreten eingeben.
 - **Fehlendes DLC**: Läuft auf Deinem Server eine DLC-Karte wie **Hamburg** (DLC Hamburg City) oder ist ein DLC für das Beitreten vorausgesetzt, müssen alle Spieler dieses DLC besitzen.
 - **Konsole statt PC**: Der Multiplayer von The Bus ist nur auf dem PC verfügbar. Spieler auf PlayStation 5 oder Xbox Series X|S können keinem Server beitreten.
 
@@ -82,11 +83,11 @@ So lädst Du das vollständige Log herunter:
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Auto Update prüfen**\
-   Prüfe, ob das Feld **Auto Update** auf `1` steht. Nur dann wird Dein Server bei jedem Start automatisch aktualisiert.
+3. **Automatische Updates prüfen**\
+   Prüfe, ob der Schalter **Automatische Updates** eingeschaltet ist. Nur dann wird Dein Server bei jedem Start automatisch aktualisiert.
 
 4. **Passwort prüfen**\
-   Prüfe das Feld **Server Passwort**. Gib Spielern das Passwort weiter oder lass das Feld leer, wenn Dein Server ohne Passwort erreichbar sein soll.
+   Prüfe das Feld **Server-Passwort**. Gib Spielern das Passwort weiter oder lass das Feld leer, wenn Dein Server ohne Passwort erreichbar sein soll.
 
 5. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu, damit er auf die aktuelle Version gebracht wird.
@@ -180,7 +181,7 @@ Findest Du die Ursache nicht, starte Deinen Server testweise ohne Mods. Läuft e
    Navigiere zum **Config-Editor**.
 
 3. **Werte ändern**\
-   Ändere die Werte in den Feldern **Server Name**, **Server Passwort**, **Admin Passwort**, **Maximale Spieler** oder **Serverliste**.
+   Ändere die Werte in den Feldern **Servername**, **Server-Passwort**, **Admin-Passwort** und **Maximale Spieler** oder mit dem Schalter **In der Serverliste**.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
@@ -192,7 +193,7 @@ Findest Du die Ursache nicht, starte Deinen Server testweise ohne Mods. Läuft e
 
 **Symptom:** Spieler erreichen Deinen Server nicht über die GUID, die in der Konsole angezeigt wird.
 
-**Ursache:** In Versionen vor Version 1.1 (Juni 2026) wurde beim ersten Start eine falsche Server-GUID angezeigt. Läuft Dein Server noch auf einer älteren Version, z.B. weil **Auto Update** auf `0` steht, kann dieser Fehler auftreten.
+**Ursache:** In Versionen vor Version 1.1 (Juni 2026) wurde beim ersten Start eine falsche Server-GUID angezeigt. Läuft Dein Server noch auf einer älteren Version, z.B. weil der Schalter **Automatische Updates** aus ist, kann dieser Fehler auftreten.
 
 **Lösung:**
 
@@ -202,8 +203,8 @@ Findest Du die Ursache nicht, starte Deinen Server testweise ohne Mods. Läuft e
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Auto Update aktivieren**\
-   Setze das Feld **Auto Update** auf `1`, damit Dein Server auf die aktuelle Version gebracht wird.
+3. **Automatische Updates einschalten**\
+   Schalte **Automatische Updates** ein, damit Dein Server auf die aktuelle Version gebracht wird.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

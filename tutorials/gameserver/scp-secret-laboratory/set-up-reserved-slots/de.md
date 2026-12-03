@@ -6,7 +6,7 @@ description: "Reservierte Slots auf einem SCP: Secret Laboratory Server einricht
 tags: []
 date: "2026-08-24"
 visibility: "public"
-updated: "2026-10-02"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -19,7 +19,7 @@ sort: 10
 related: ["gameserver/scp-secret-laboratory/kick-and-ban-players", "gameserver/scp-secret-laboratory/plugins-not-loading", "gameserver/scp-secret-laboratory/set-up-server-info", "gameserver/scp-secret-laboratory/set-up-whitelist"]
 ---
 
-Mit reservierten Slots kommen Spieler, die Du in eine Liste eingetragen hast – zum Beispiel Dein Team oder Deine Stammspieler – auch dann noch auf den Server, wenn er voll ist. Die Funktion besteht aus zwei Teilen: der Option `use_reserved_slots` in der Datei `config_gameplay.txt` und der Spielerliste in der Datei `UserIDReservedSlots.txt`. Die Grundlagen zum Bearbeiten der Konfigurationsdateien findest Du in der Anleitung [Konfigurationsdateien bearbeiten](/tutorials/gameserver/scp-secret-laboratory/edit-config-files).
+Mit reservierten Slots kommen Spieler, die Du in eine Liste eingetragen hast – zum Beispiel Dein Team oder Deine Stammspieler – auch dann noch auf den Server, wenn er voll ist. Die Funktion besteht aus zwei Teilen: der Spielerliste in der Datei `UserIDReservedSlots.txt` und der Option `use_reserved_slots` in der Datei `config_gameplay.txt`. Die Grundlagen zum Bearbeiten der Konfigurationsdateien findest Du in der Anleitung [Konfigurationsdateien bearbeiten](/tutorials/gameserver/scp-secret-laboratory/edit-config-files).
 
 > [!WARNING]
 > Der Pfad zu den Konfigurationsdateien enthält den Game Port Deines Servers: `/.config/SCP Secret Laboratory/config/<Port>/`. Ersetze `<Port>` durch den tatsächlichen Game Port Deines Servers. Den Game Port findest Du in der Verwaltung unter **Übersicht**.
@@ -29,33 +29,17 @@ Mit reservierten Slots kommen Spieler, die Du in eine Liste eingetragen hast –
 1. **Game Port herausfinden**\
    Öffne die Verwaltung Deines Servers und notiere Dir den Game Port aus der **Übersicht**.
 
-2. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+2. **Server stoppen und per SFTP verbinden**\
+   Stoppe Deinen Server über die Verwaltung und verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
 
-3. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
-
-4. **Reservierte Slots aktivieren**\
-   Öffne folgende Datei – ersetze `<Port>` durch Deinen Game Port:
-
-   ```text
-   /.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt
-   ```
-
-   Suche den Eintrag `use_reserved_slots` und stelle sicher, dass er auf `true` steht – das ist bereits der Standardwert:
-
-   ```text
-   use_reserved_slots: true
-   ```
-
-5. **Spieler in die Liste eintragen**\
-   Öffne im selben Port-Ordner die Datei `UserIDReservedSlots.txt`:
+3. **Spieler eintragen**\
+   Öffne die Datei `UserIDReservedSlots.txt`, ersetze dabei `<Port>` durch Deinen Game Port:
 
    ```text
    /.config/SCP Secret Laboratory/config/<Port>/UserIDReservedSlots.txt
    ```
 
-   Trage jede ID in eine eigene Zeile ein. Steam-Spieler trägst Du im Format `SteamID64@steam` ein, Discord-Nutzer im Format `DiscordID@discord` – dasselbe Format wie beim [Whitelist einrichten](/tutorials/gameserver/scp-secret-laboratory/set-up-whitelist):
+   Trage jede ID in eine eigene Zeile ein, Steam-Spieler im Format `SteamID64@steam` und Discord-Nutzer im Format `DiscordID@discord`, dasselbe Format wie beim [Whitelist einrichten](/tutorials/gameserver/scp-secret-laboratory/set-up-whitelist):
 
    ```text
    76561198000000001@steam
@@ -64,8 +48,18 @@ Mit reservierten Slots kommen Spieler, die Du in eine Liste eingetragen hast –
 
    Deine [SteamID64](/tutorials/gameserver/steamid64-find-out) kannst Du über die verlinkte Anleitung herausfinden.
 
-6. **Server starten**\
-   Speichere beide Dateien und starte Deinen Server über die Verwaltung, damit die Änderungen übernommen werden.
+4. **use_reserved_slots prüfen**\
+   Reservierte Slots wirken nur, wenn `use_reserved_slots` in der Datei `/.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt` auf `true` steht. Das ist bereits der Standardwert. Hast Du den Wert geändert, setze ihn wieder auf `true`:
+
+   ```text
+   use_reserved_slots: true
+   ```
+
+5. **Server starten**\
+   Speichere die Dateien und starte Deinen Server über die Verwaltung.
+
+> [!NOTE]
+> Spätere Änderungen an der `UserIDReservedSlots.txt` übernimmt Dein Server nach einem Neustart oder sofort mit dem Konsolenbefehl `config reload`.
 
 > [!NOTE]
 > Reservierte Slots sind keine Whitelist: Eine [Whitelist](/tutorials/gameserver/scp-secret-laboratory/set-up-whitelist) sperrt den Server für alle, die nicht eingetragen sind. Reservierte Slots lassen dagegen weiterhin jeden beitreten – eingetragene Spieler bekommen lediglich einen Platz freigehalten.

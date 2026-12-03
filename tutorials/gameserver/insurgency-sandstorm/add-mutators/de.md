@@ -6,6 +6,7 @@ description: "Mutatoren auf einem Insurgency: Sandstorm Server hinzufügen"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -29,7 +30,7 @@ Mutatoren sind spezielle Spielregeln, die das Gameplay verändern – zum Beispi
    Navigiere zum **Config-Editor**.
 
 3. **Mutatoren eintragen**\
-   Trage im Feld **Zusätzliche Parameter** den gewünschten Mutator ein:
+   Wechsle in den **Expertenmodus** und trage in der Gruppe **Server und Mods** im Feld **Zusätzliche Startparameter** den gewünschten Mutator ein. Stehen dort schon andere Parameter, ergänzt Du ihn mit einem Leerzeichen dahinter:
 
    ```text
    -Mutators=MutatorName

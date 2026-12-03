@@ -6,6 +6,7 @@ description: "Admin auf einem Counter-Strike Global Offensive Server hinzufügen
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["counter-strike-global-offensive"]
 author: "EmeraldHost Team"
@@ -20,9 +21,9 @@ related: ["gameserver/counter-strike-global-offensive/add-mods", "gameserver/cou
 
 Counter-Strike Global Offensive bringt von Haus aus **kein Adminsystem** mit. Adminrechte im Spiel gibt es ausschließlich über **SourceMod**.
 
-> [!WARNING]
+> [!NOTE]
 > **Voraussetzung**\
-> Metamod:Source und SourceMod müssen auf Deinem Server installiert sein. Wie das geht, steht unter [Mods hinzufügen](/tutorials/gameserver/counter-strike-global-offensive/add-mods).
+> Metamod:Source und SourceMod sind auf Deinem Server bereits bei der Installation dabei. Hast Du sie entfernt oder möchtest Du sie aktualisieren, steht unter [Mods hinzufügen](/tutorials/gameserver/counter-strike-global-offensive/add-mods), wie das geht.
 
 ## SteamID herausfinden
 
@@ -55,7 +56,7 @@ Für die Adminliste benötigst Du die SteamID im Format `STEAM_0:x:xxxxxxx`.
    ```text
    "STEAM_0:1:16"		"bce"			// generic, kick, unban für diese SteamID, keine Immunität
    "STEAM_0:1:12345678"	"99:z"			// alle Rechte, Immunitätsstufe 99
-   "!127.0.0.1"		"5:z"			// alle Rechte für diese IP, Immunitätsstufe 5
+   "!169.254.169.254"	"5:z"			// alle Rechte für diese IP, Immunitätsstufe 5
    ```
 
 4. **Änderungen übernehmen**\

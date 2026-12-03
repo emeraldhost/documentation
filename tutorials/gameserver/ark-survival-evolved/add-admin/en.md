@@ -6,7 +6,7 @@ description: "Add an admin to an ARK Survival Evolved server"
 tags: []
 date: "2025-12-24"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["ark-survival-evolved"]
 author: "EmeraldHost Team"
@@ -33,7 +33,7 @@ With this method you can log in as admin in-game by entering the admin password.
    Navigate to the **Config Editor**.
 
 3. **Set admin password**\
-   Enter a secure password in the **Admin Password** field and save the change.
+   In the **General** section, enter a secure password in the **Admin password** field and save the change. Spaces and the characters `?`, `#`, `"`, `*` and `[` are not allowed.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.
@@ -52,27 +52,20 @@ With this method you can log in as admin in-game by entering the admin password.
 
 With this method you are permanently registered as admin and do not need to enter a password.
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Open dashboard**\
+   Open the dashboard of your server.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor** and switch to the **Players and permissions** area.
 
-3. **Open file**\
-   Create or open the file `AllowedCheaterSteamIDs.txt` in the directory:
+3. **Enter SteamID64**\
+   Enter the player's SteamID64 in the **Admins** list and click **Add**. For more admins, repeat this step, one entry per SteamID64.
 
-   ```text
-   /ShooterGame/Saved/AllowedCheaterSteamIDs.txt
-   ```
-
-4. **Enter SteamID64**\
-   Add your SteamID64 on a new line.
-
-5. **Start the server**\
-   Save the file and start your server.
+4. **Restart the server**\
+   Restart your server for the change to take effect.
 
 > [!NOTE]
-> To add multiple admins, simply add multiple SteamID64s – each on a new line.
+> The **Admins** list is stored in the file `ShooterGame/Saved/AllowedCheaterSteamIDs.txt`. You can also edit this file via [SFTP](/tutorials/gameserver/establish-sftp-connection) while the server is stopped: one SteamID64 per line.
 
 ## Important admin commands
 

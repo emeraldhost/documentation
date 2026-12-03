@@ -6,6 +6,7 @@ description: "Mods und Plugins auf einem Black Mesa Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["black-mesa"]
 author: "EmeraldHost Team"
@@ -157,11 +158,7 @@ Gib die folgenden Befehle in der Serverkonsole ein:
    ```
 
 5. **Map in den Ablauf aufnehmen**\
-   Trage die Map in folgende Datei ein – eine Map pro Zeile, jeweils ohne Dateiendung:
-
-   ```text
-   /bms/cfg/mapcycle.txt
-   ```
+   Öffne in der Verwaltung den **Config-Editor** und trage die Map in der Gruppe **Gameplay und Karten** im Feld **Kartenrotation** ein – ein Kartenname pro Eintrag, jeweils ohne Dateiendung. Der **Config-Editor** speichert die Rotation in der Datei `/bms/cfg/mapcycle.txt`. Soll Dein Server direkt mit dieser Map starten, trage sie zusätzlich im Feld **Startkarte** ein.
 
 6. **Server starten**\
    Starte Deinen Server. Mit `changelevel <Mapname>` in der Serverkonsole wechselst Du direkt auf eine Map.
@@ -176,7 +173,7 @@ Gib die folgenden Befehle in der Serverkonsole ein:
 > Der Steam Workshop von Black Mesa ist **clientseitig**. Abonnierte Inhalte landen nur auf Deinem PC – für den Server musst Du die Dateien manuell nach `/bms/addons/workshop/` beziehungsweise `/bms/maps/` hochladen und in der `addonlist.txt` eintragen.
 
 > [!IMPORTANT]
-> Eigene Maps müssen auch bei Deinen Mitspielern vorliegen, sonst können sie nicht beitreten. Entweder alle Spieler laden die Map selbst herunter (zum Beispiel über den Workshop), oder Du stellst die Dateien über einen eigenen Download-Server (FastDL) bereit.
+> Eigene Maps müssen auch bei Deinen Mitspielern vorliegen, sonst können sie nicht beitreten. Entweder alle Spieler laden die Map selbst herunter (zum Beispiel über den Workshop), oder Du stellst die Dateien über einen eigenen Download-Server (FastDL) bereit. Die Adresse dieses Servers trägst Du im **Config-Editor** im **Expertenmodus** in der Gruppe **Sicherheit** im Feld **FastDL-URL** ein.
 
 ## Koop-Modus mit SourceCoop
 
@@ -195,7 +192,7 @@ Der Mehrspielermodus von Black Mesa ist ein reiner Deathmatch-Modus. Möchtest D
    Lade den Inhalt des Archivs (die Ordner `addons`, `materials` und `models`) per [SFTP](/tutorials/gameserver/establish-sftp-connection) entsprechend der enthaltenen Ordnerstruktur nach `/bms/` hoch. Die Plugindateien landen dabei in `/bms/addons/sourcemod/plugins/`, die Map-Konfigurationen (`.edt`-Dateien) in `/bms/addons/sourcemod/data/srccoop/`.
 
 5. **Startmap eintragen**\
-   Trage die erste Map der gewünschten Kampagne in `/bms/cfg/mapcycle.txt` ein, zum Beispiel `bm_c0a0a`.
+   Trage die erste Map der gewünschten Kampagne im **Config-Editor** in der Gruppe **Gameplay und Karten** im Feld **Startkarte** ein, zum Beispiel `bm_c0a0a`. Diese Map lädt Dein Server beim Start.
 
 6. **Server starten**\
    Starte Deinen Server und prüfe mit `sm plugins list`, ob SourceCoop geladen wurde.

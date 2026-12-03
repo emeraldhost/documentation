@@ -6,6 +6,7 @@ description: "Download a savegame from an Abiotic Factor server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["abiotic-factor"]
 author: "EmeraldHost Team"
@@ -47,11 +48,11 @@ You can download your server's savegame to your PC at any time – for example a
 
 > [!NOTE]
 > **Which folder is the right one?**\
-> If several world folders exist side by side, the active one is the folder loaded through your server's world name – by default `Cascade`. When in doubt the file timestamps help: the most recently modified folder is the active savegame.
+> If several world folders exist side by side, the active one is the folder you entered in the **Config Editor** in the **World** category under **Save name**, by default `Cascade`.
 
 > [!TIP]
 > **Back up the settings as well**\
-> The gameplay and sandbox settings of your world are stored in the `SandboxSettings.ini` file inside the world folder – so it is downloaded together with that folder. The start parameter `-SandboxIniPath=` can place the file somewhere else, for example directly under `/AbioticFactor/Saved/`.
+> The gameplay and sandbox settings of your world are stored in the `SandboxSettings.ini` file inside the world folder – so it is downloaded together with that folder.
 >
 > Your admin list sits outside the world folder and has to be saved separately:
 >

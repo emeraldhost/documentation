@@ -6,6 +6,7 @@ description: "Maximale Spieleranzahl und reservierte Slots auf einem Squad 44 Se
 tags: []
 date: "2026-04-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["squad-44"]
 author: "EmeraldHost Team"
@@ -27,12 +28,12 @@ Du kannst die Anzahl der gleichzeitig erlaubten Spieler sowie die Anzahl der res
    Navigiere zum **Config-Editor**.
 
 3. **Werte anpassen**\
-   Trage die gewünschten Werte in die folgenden Felder ein:
-   - **Maximale Spieler** – die maximale Anzahl gleichzeitiger Spieler.
-   - **Reservierte Slots** – die Anzahl der Slots, die für Admins und Whitelist-Spieler reserviert sind.
+   Trage im Bereich **Allgemein** die gewünschten Werte in die folgenden Felder ein:
+   - **Maximale Spieler**: die maximale Anzahl gleichzeitiger Spieler (`1` bis `100`, Standard `60`).
+   - **Reservierte Plätze**: die Anzahl der Plätze, die für Admins und Spieler mit Reservierung frei bleiben (`0` bis `100`, Standard `0`).
 
 4. **Server neu starten**\
    Speichere die Einstellungen und starte Deinen Server neu.
 
 > [!NOTE]
-> Reservierte Slots sind in der Gesamtanzahl der **Maximalen Spieler** enthalten. Beispiel: 80 maximale Spieler mit 5 reservierten Slots bedeutet, dass 75 reguläre Spieler beitreten können – die restlichen 5 Plätze sind nur für Admins und Whitelist-Spieler verfügbar.
+> Reservierte Slots sind in der Gesamtanzahl der **Maximalen Spieler** enthalten. Beispiel: 80 maximale Spieler mit 5 reservierten Slots bedeutet, dass 75 reguläre Spieler beitreten können, die restlichen 5 Plätze sind nur für Admins und Whitelist-Spieler verfügbar.

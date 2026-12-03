@@ -6,7 +6,7 @@ description: "Kick and ban players on a GTA San Andreas server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["gta-samp"]
 author: "EmeraldHost Team"
@@ -92,22 +92,33 @@ This locks out an IP address even when the player is not currently connected. Wi
 | `/rcon unbanip <IP>` | Lift the ban for an IP address |
 | `/rcon reloadbans` | Reload the ban list |
 
+## Edit the ban list on the Players page
+
+You can also see and edit the banned IP addresses on the **Players** page of your dashboard.
+
+1. **Open the Players page**\
+   Open your server's dashboard and click **Players** in the left sidebar.
+
+2. **Ban an IP address**\
+   Click **Add player** at the top, enter the player's IP address as `/rcon players` shows it in the **Player ID** field and choose the list **Banned IP addresses** under **Where to?**.
+
+3. **Lift a ban**\
+   Open the **Banned IP addresses** list and remove the IP address via the menu (**…**) in its row.
+
+4. **Restart the server**\
+   The changes apply after the next restart of your server.
+
+To learn how the page works in detail, see [Manage players](/tutorials/gameserver/manage-players).
+
 ## Edit the ban list via SFTP
 
-All bans are written to a file in the main directory of your server. Which one it is depends on your server variant:
-
-| Server | File |
-|--------|------|
-| **open.mp** | `bans.json` |
-| **SA-MP** | `samp.ban` |
-
-Among other things the file contains the banned IP address as well as the date, time and the name or reason of the ban.
+All bans are written to the file `samp.ban` in the main directory of your server. Among other things it contains the banned IP address as well as the date, time and the name or reason of the ban.
 
 1. **Connect via SFTP**\
    Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
 
 2. **Edit the file**\
-   Open the ban file in the main directory and remove or add the entries you want.
+   Open the file `samp.ban` in the main directory and remove or add the entries you want.
 
 3. **Reload the list**\
    Afterwards run the following command in the game:
@@ -118,6 +129,3 @@ Among other things the file contains the banned IP address as well as the date, 
 
 > [!WARNING]
 > After editing the ban file manually, `reloadbans` is mandatory. Without that command the running server keeps using the old list and may overwrite your changes again.
-
-> [!NOTE]
-> Whether an existing `samp.ban` is migrated to `bans.json` automatically when switching from SA-MP to open.mp is not documented. Check your ban list after switching and re-add missing entries with `/rcon banip`.

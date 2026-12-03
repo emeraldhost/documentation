@@ -6,6 +6,7 @@ description: "Configure player voting on an Insurgency: Sandstorm server"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -20,6 +21,18 @@ related: ["gameserver/insurgency-sandstorm/change-server-name", "gameserver/insu
 
 Player voting lets your server self-moderate: players can kick problematic players by vote – ideal if you don't want to use fixed admins.
 
+## Turn on voting in the Config Editor
+
+1. **Open dashboard**\
+   Open the dashboard of your server and navigate to the **Config Editor**.
+
+2. **Turn on voting**\
+   In the **Combat and communication** group, turn on the **Voting** switch (default: on) and save the setting. The **Config Editor** stops your server first.
+
+## Set up vote kick in Game.ini
+
+Which votes exist and how the vote kick works is set directly in `Game.ini`. There is no field for this.
+
 1. **Stop the server**\
    Stop your server via the dashboard.
 
@@ -29,12 +42,11 @@ Player voting lets your server self-moderate: players can kick problematic playe
 3. **Open Game.ini**\
    The `Game.ini` file is located in the `Insurgency/Saved/Config/LinuxServer/` directory. Open it.
 
-4. **Enable voting**\
-   Add the following section:
+4. **Allow vote kick**\
+   Add the following line to the `[/Script/Insurgency.TeamInfo]` section. If the section is missing, add it:
 
    ```ini
    [/Script/Insurgency.TeamInfo]
-   bVotingEnabled=True
    TeamVoteIssues=/Script/Insurgency.VoteIssueKick
    ```
 

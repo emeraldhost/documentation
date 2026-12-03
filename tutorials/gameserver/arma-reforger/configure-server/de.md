@@ -19,8 +19,8 @@ related: ["gameserver/arma-reforger/use-rcon", "gameserver/arma-reforger/improve
 ---
 Die Einstellungen Deines Arma Reforger Servers findest Du an zwei Stellen:
 
-- in der Verwaltung Deines Servers im **Config-Editor** – hier legst Du die wichtigsten Werte wie Servername, Passwörter oder das Szenario fest
-- in der Datei `config.json` im Hauptverzeichnis Deines Servers – hier stellst Du alles Weitere ein, z.B. Admins, Mods, Sichtweiten oder den Voice-Chat
+- in der Verwaltung Deines Servers im **Config-Editor** – hier legst Du fast alles fest, z.B. Servername, Passwörter, Szenario, Sichtweiten, Voice-Chat, KI, RCON und die Admin-Liste
+- in der Datei `config.json` im Hauptverzeichnis Deines Servers – hier stellst Du die wenigen Einträge ein, für die es kein Feld im **Config-Editor** gibt, z.B. Mods oder die Szenario-Einstellungen im `missionHeader`
 
 ## Einstellungen im Config-Editor
 
@@ -38,25 +38,47 @@ Die Einstellungen Deines Arma Reforger Servers findest Du an zwei Stellen:
 
 ### Verfügbare Felder
 
-| Feld | Beschreibung |
-|------|-------------|
-| **Servername** | Name Deines Servers im Server-Browser |
-| **Server-Passwort** | Passwort, das Spieler zum Beitreten eingeben müssen. Leer lassen für einen öffentlichen Server. |
-| **Admin-Passwort** | Passwort, mit dem Du Dich im Spiel als Admin anmeldest – siehe [Admin werden](/tutorials/gameserver/arma-reforger/become-admin). Leerzeichen sind nicht erlaubt. |
-| **Maximale Spieler** | Maximale Anzahl an Spielern auf Deinem Server |
-| **Szenario** | Das Szenario, das Dein Server lädt – siehe [Szenario ändern](/tutorials/gameserver/arma-reforger/change-scenario) |
-| **In der Serverliste** | Schalter: eingeschaltet wird Dein Server im Server-Browser angezeigt, ausgeschaltet ist er dort ausgeblendet |
-| **BattlEye** | Schalter: eingeschaltet ist der BattlEye-Anti-Cheat aktiv, ausgeschaltet ist BattlEye deaktiviert. Ohne BattlEye wird Dein Server PlayStation-5-Spielern im Server-Browser nicht angezeigt – siehe [Crossplay](/tutorials/gameserver/arma-reforger/enable-crossplay). |
-| **Nur Ego-Perspektive** | Schalter: eingeschaltet sind alle Spieler auf die Ego-Perspektive (First Person) beschränkt, ausgeschaltet ist die Third-Person-Ansicht erlaubt |
-| **Maximale Server-FPS** (Expertenmodus) | Obergrenze für die Server-FPS (Standard: `120`). Leer lassen für keine Begrenzung. |
-| **FPS ins Log schreiben alle** (Expertenmodus) | Abstand in Sekunden, in dem der Server Leistungswerte wie FPS, Speicherverbrauch, Spieler- und KI-Anzahl ins Log schreibt. `0` schaltet die Ausgabe ab. Siehe [Performance verbessern](/tutorials/gameserver/arma-reforger/improve-performance#performance-messen) und [Server-Log auslesen](/tutorials/gameserver/arma-reforger/read-server-log). |
-| **Automatische Updates** | Schalter: eingeschaltet sind automatische Server-Updates aktiv, ausgeschaltet nicht – siehe [Automatische Updates steuern](/tutorials/gameserver/arma-reforger/control-automatic-updates) |
-| **RCON-Passwort** (Expertenmodus) | Passwort für den Fernzugriff per RCON. Das Passwort muss mindestens 3 Zeichen lang sein, darf keine Leerzeichen enthalten und nicht nur aus Zahlen, + und - bestehen – siehe [RCON verwenden](/tutorials/gameserver/arma-reforger/use-rcon). |
+| Feld | Bereich | Beschreibung |
+|------|---------|-------------|
+| **Servername** | Allgemein | Name Deines Servers im Server-Browser (höchstens 100 Zeichen) |
+| **Server-Passwort** | Allgemein | Passwort, das Spieler zum Beitreten eingeben müssen. Leer lassen für einen öffentlichen Server. Höchstens 64 Zeichen, darf nicht nur aus Zahlen, + und - bestehen. |
+| **Admin-Passwort** | Allgemein | Passwort, mit dem Du Dich im Spiel als Admin anmeldest – siehe [Admin werden](/tutorials/gameserver/arma-reforger/become-admin). Das Passwort muss mindestens 3 und höchstens 64 Zeichen lang sein, darf keine Leerzeichen enthalten und nicht nur aus Zahlen, + und - bestehen. |
+| **Maximale Spieler** | Allgemein | Maximale Anzahl an Spielern auf Deinem Server (`1` bis `128`) |
+| **Szenario** | Allgemein | Das Szenario, das Dein Server lädt – siehe [Szenario ändern](/tutorials/gameserver/arma-reforger/change-scenario). Alle IDs der im Spiel enthaltenen Szenarien stehen nach dem Start in der Konsole. |
+| **In der Serverliste** | Allgemein | Schalter: eingeschaltet wird Dein Server im Server-Browser angezeigt, ausgeschaltet ist er dort ausgeblendet und nur per Direktverbindung erreichbar |
+| **Crossplay** | Allgemein | Schalter: eingeschaltet können auch Spieler auf Xbox und PlayStation 5 beitreten, ausgeschaltet nur PC-Spieler – siehe [Crossplay nutzen](/tutorials/gameserver/arma-reforger/enable-crossplay) |
+| **Mods sind Pflicht** (Expertenmodus) | Allgemein | Schalter: eingeschaltet müssen Spieler alle Mods des Servers laden, um beizutreten. Einzelne Mods können das in der Modliste anders festlegen – siehe [Mods hinzufügen](/tutorials/gameserver/arma-reforger/add-mods). |
+| **Nur Ego-Perspektive** | Gameplay und Sicht | Schalter: eingeschaltet sind alle Spieler auf die Ego-Perspektive (First Person) beschränkt, ausgeschaltet ist die Third-Person-Ansicht erlaubt |
+| **Maximale Sichtweite** | Gameplay und Sicht | Maximale Sichtweite auf dem Server in Metern (`500` bis `10000`) – siehe [Performance verbessern](/tutorials/gameserver/arma-reforger/improve-performance) |
+| **Automatisch speichern alle** | Gameplay und Sicht | Abstand der automatischen Speicherungen in Minuten (`0` bis `60`, `0` schaltet sie ab). Gilt nur, wenn das Szenario Spielstände unterstützt. |
+| **Netzwerk-Sichtweite** (Expertenmodus) | Gameplay und Sicht | Reichweite in Metern, in der der Server Daten über Fahrzeuge und Figuren an die Spieler überträgt (`500` bis `5000`) |
+| **Minimale Grasdistanz** (Expertenmodus) | Gameplay und Sicht | Minimale Grasdistanz in Metern, die den Spielern vorgegeben wird (`0` oder `50` bis `150`). Mit `0` wird keine Distanz vorgegeben. |
+| **Funk zwischen Fraktionen** (Expertenmodus) | Gameplay und Sicht | Voice-Chat – siehe [Voice-Chat einstellen](#voice-chat-einstellen) |
+| **Funkanzeige aus** (Expertenmodus) | Gameplay und Sicht | Voice-Chat – siehe [Voice-Chat einstellen](#voice-chat-einstellen) |
+| **Anzeige für Direktsprache aus** (Expertenmodus) | Gameplay und Sicht | Voice-Chat – siehe [Voice-Chat einstellen](#voice-chat-einstellen) |
+| **BattlEye** | Sicherheit und RCON | Schalter: eingeschaltet ist der BattlEye-Anti-Cheat aktiv, ausgeschaltet ist BattlEye deaktiviert. Ohne BattlEye wird Dein Server PlayStation-5-Spielern im Server-Browser nicht angezeigt – siehe [Crossplay nutzen](/tutorials/gameserver/arma-reforger/enable-crossplay). |
+| **Schnelle Validierung** (Expertenmodus) | Sicherheit und RCON | Schalter: prüft beim Beitreten schnell, ob die Spieldaten der Spieler zum Server passen |
+| **RCON-Passwort** (Expertenmodus) | Sicherheit und RCON | Passwort für den Fernzugriff per RCON. Das Passwort muss mindestens 3 und höchstens 64 Zeichen lang sein, darf keine Leerzeichen enthalten und nicht nur aus Zahlen, + und - bestehen – siehe [RCON verwenden](/tutorials/gameserver/arma-reforger/use-rcon). |
+| **RCON-Rechte** (Expertenmodus) | Sicherheit und RCON | **Nur lesen** oder **Volle Rechte** für RCON-Tools – siehe [RCON verwenden](/tutorials/gameserver/arma-reforger/use-rcon#rcon-berechtigungen-festlegen) |
+| **RCON-Verbindungen** (Expertenmodus) | Sicherheit und RCON | Wie viele RCON-Tools gleichzeitig verbunden sein dürfen (`1` bis `16`) |
+| **KI aus** | Betrieb und Leistung | Schalter: eingeschaltet ist die KI komplett abgeschaltet – siehe [KI deaktivieren oder begrenzen](/tutorials/gameserver/arma-reforger/disable-ai) |
+| **KI-Limit** | Betrieb und Leistung | Maximale Anzahl gleichzeitiger KI-Figuren (`-1` bis `10000`, `-1` = unbegrenzt) |
+| **Warteschlange** (Expertenmodus) | Betrieb und Leistung | Wie viele Spieler warten dürfen, wenn der Server voll ist (`0` bis `50`, `0` schaltet die Warteschlange ab) |
+| **Platz frei halten** (Expertenmodus) | Betrieb und Leistung | Wie viele Sekunden der Platz eines gekickten Spielers reserviert bleibt (`5` bis `300`) |
+| **Spielerdaten speichern alle** (Expertenmodus) | Betrieb und Leistung | Abstand in Sekunden, in dem der Server die Daten der Spieler speichert (`1` bis `3600`) |
+| **Spielerzahl in der Lobby abgleichen** (Expertenmodus) | Betrieb und Leistung | Schalter: gleicht die Spielerliste der Lobby mit dem Server-Browser ab, damit dort die richtige Spielerzahl steht |
+| **Maximale Server-FPS** (Expertenmodus) | Betrieb und Leistung | Obergrenze für die Server-FPS (Standard: `120`). Erlaubt sind `1` bis `1000`. |
+| **FPS ins Log schreiben alle** (Expertenmodus) | Betrieb und Leistung | Abstand in Sekunden, in dem der Server Leistungswerte wie FPS, Speicherverbrauch, Spieler- und KI-Anzahl ins Log schreibt. `0` schaltet die Ausgabe ab. Siehe [Performance verbessern](/tutorials/gameserver/arma-reforger/improve-performance#performance-messen) und [Server-Log auslesen](/tutorials/gameserver/arma-reforger/read-server-log). |
+| **Automatische Updates** | Server | Schalter: eingeschaltet sind automatische Server-Updates aktiv, ausgeschaltet nicht – siehe [Automatische Updates steuern](/tutorials/gameserver/arma-reforger/control-automatic-updates) |
+| **Zusätzliche Startparameter** (Expertenmodus) | Server | Weitere Startparameter für den Server. Nach der Installation steht hier `-loadSessionSave`, damit der Server beim Start den letzten Spielstand lädt. |
+| **RCON-Port** (Expertenmodus) | Server | Port, über den RCON-Tools den Server erreichen. Nur zur Anzeige. |
+| **Query-Port** (Expertenmodus) | Server | Port, über den Server-Browser und Tools Infos wie die Spielerzahl abfragen. Nur zur Anzeige. |
+| **Admins ohne Passwort** | Spieler und Rechte | Spieler, die ohne Admin-Passwort Admin sind. Eingetragen wird die IdentityId oder die SteamID64, höchstens 20 Einträge – siehe [Admin hinzufügen](/tutorials/gameserver/arma-reforger/add-admin). |
 
-Felder mit dem Zusatz (Expertenmodus) siehst Du erst, wenn Du im **Config-Editor** in den **Expertenmodus** wechselst.
+Felder mit dem Zusatz (Expertenmodus) siehst Du erst, wenn Du im **Config-Editor** in den **Expertenmodus** wechselst. Die Liste **Admins ohne Passwort** findest Du links im Eintrag **Spieler und Rechte**.
 
 > [!NOTE]
-> Den RCON-Port und den A2S-Port (Server-Abfrage) legt EmeraldHost für Deinen Server fest. Diese Werte kannst Du nicht ändern.
+> Den RCON-Port und den Query-Port legt EmeraldHost für Deinen Server fest. Im **Expertenmodus** siehst Du sie in den Feldern **RCON-Port** und **Query-Port**, ändern kannst Du sie nicht.
 
 > [!TIP]
 > Wenn Du bei **Maximale Server-FPS** einen niedrigeren Wert einträgst, sparst Du Leistung. Mehr dazu findest Du unter [Performance verbessern](/tutorials/gameserver/arma-reforger/improve-performance).
@@ -75,17 +97,32 @@ Bei **jedem** Serverstart schreibt die Verwaltung Adressen, Ports und einige Wer
 >
 > Servername, Server-Passwort, Admin-Passwort, Szenario, maximale Spieleranzahl und RCON-Passwort änderst Du deshalb in der Verwaltung im **Config-Editor**. Adressen und Ports legt EmeraldHost fest, sie lassen sich nicht ändern.
 
-Alle anderen Einträge überschreibt die Verwaltung beim Start nicht. Dazu gehören auch diese Schalter im **Config-Editor**: Sie schreiben ihren Wert beim Speichern direkt in die `config.json`, und dieser Wert bleibt bei jedem Start erhalten.
+Alle anderen Einträge überschreibt die Verwaltung beim Start nicht. Dazu gehören auch die Einträge, die diese Felder im **Config-Editor** schreiben: Sie schreiben ihren Wert beim Speichern direkt in die `config.json`, und dieser Wert bleibt bei jedem Start erhalten.
 
-| Schalter im Config-Editor | Eintrag in der config.json |
-|---------------------------|----------------------------|
+| Feld im Config-Editor | Eintrag in der config.json |
+|-----------------------|----------------------------|
 | **In der Serverliste** | `game` → `visible` |
 | **Crossplay** | `game` → `crossPlatform` |
+| **Mods sind Pflicht** (Expertenmodus) | `game` → `modsRequiredByDefault` |
+| **Admins ohne Passwort** | `game` → `admins` |
 | **Nur Ego-Perspektive** | `game` → `gameProperties` → `disableThirdPerson` |
+| **Maximale Sichtweite** | `game` → `gameProperties` → `serverMaxViewDistance` |
+| **Automatisch speichern alle** | `game` → `gameProperties` → `persistence` → `autoSaveInterval` |
+| **Netzwerk-Sichtweite** (Expertenmodus) | `game` → `gameProperties` → `networkViewDistance` |
+| **Minimale Grasdistanz** (Expertenmodus) | `game` → `gameProperties` → `serverMinGrassDistance` |
+| **Funk zwischen Fraktionen** (Expertenmodus) | `game` → `gameProperties` → `VONCanTransmitCrossFaction` |
+| **Funkanzeige aus** (Expertenmodus) | `game` → `gameProperties` → `VONDisableUI` |
+| **Anzeige für Direktsprache aus** (Expertenmodus) | `game` → `gameProperties` → `VONDisableDirectSpeechUI` |
 | **BattlEye** | `game` → `gameProperties` → `battlEye` |
 | **Schnelle Validierung** (Expertenmodus) | `game` → `gameProperties` → `fastValidation` |
-
-Den Schalter **Schnelle Validierung** siehst Du erst, wenn Du im **Config-Editor** in den **Expertenmodus** wechselst.
+| **RCON-Rechte** (Expertenmodus) | `rcon` → `permission` |
+| **RCON-Verbindungen** (Expertenmodus) | `rcon` → `maxClients` |
+| **KI aus** | `operating` → `disableAI` |
+| **KI-Limit** | `operating` → `aiLimit` |
+| **Warteschlange** (Expertenmodus) | `operating` → `joinQueue` → `maxSize` |
+| **Platz frei halten** (Expertenmodus) | `operating` → `slotReservationTimeout` |
+| **Spielerdaten speichern alle** (Expertenmodus) | `operating` → `playerSaveTime` |
+| **Spielerzahl in der Lobby abgleichen** (Expertenmodus) | `operating` → `lobbyPlayerSynchronise` |
 
 > [!NOTE]
 > Bohemia Interactive empfiehlt für öffentliche Server, `fastValidation` immer auf `true` zu lassen und die Server-FPS zu begrenzen. Nach der Installation ist der Schalter **Schnelle Validierung** eingeschaltet, lass ihn für öffentliche Server so. Über **Maximale Server-FPS** ist standardmäßig eine Begrenzung von 120 FPS gesetzt, lass das Feld deshalb nicht leer.
@@ -147,42 +184,38 @@ Nach der Installation sieht die `config.json` gekürzt so aus. Die Werte in den 
 
 ### Einträge, die Du per SFTP ändern kannst
 
-Alle Einträge, die nicht in der Liste oben stehen, bleiben beim Serverstart erhalten. Diese kannst Du selbst in der `config.json` anpassen:
+Alle Einträge, die nicht in der Warnung im Abschnitt [Was die Verwaltung in der config.json überschreibt](#was-die-verwaltung-in-der-configjson-uberschreibt) aufgeführt sind, bleiben beim Serverstart erhalten. Hat ein Eintrag ein Feld im **Config-Editor** (siehe die Tabelle dort), stellst Du ihn am besten dort ein. Für diese Einträge gibt es kein Feld, Du passt sie selbst in der `config.json` an:
 
 | Eintrag | Beschreibung |
 |---------|-------------|
-| `game` → `admins` | Liste dauerhafter Admins (SteamID64 oder IdentityId, maximal 20 Einträge) – siehe [Admin hinzufügen](/tutorials/gameserver/arma-reforger/add-admin) |
 | `game` → `mods` | Mods, die Spieler beim Beitreten automatisch herunterladen – siehe [Mods hinzufügen](/tutorials/gameserver/arma-reforger/add-mods) |
-| `game` → `gameProperties` → `serverMaxViewDistance` | Maximale Sichtweite auf dem Server (`500` bis `10000`) – siehe [Performance verbessern](/tutorials/gameserver/arma-reforger/improve-performance) |
-| `game` → `gameProperties` → `serverMinGrassDistance` | Minimale Grasdistanz in Metern, die den Spielern vorgegeben wird (`0` oder `50` bis `150`). Mit `0` wird keine Distanz vorgegeben. |
-| `game` → `gameProperties` → `networkViewDistance` | Maximale Reichweite, in der Objekte über das Netzwerk an die Spieler übertragen werden (`500` bis `5000`) |
-| `game` → `gameProperties` → `VONDisableUI`, `VONDisableDirectSpeechUI`, `VONCanTransmitCrossFaction` | Einstellungen für den Voice-Chat – siehe [Voice-Chat einstellen](#voice-chat-einstellen) |
 | `game` → `gameProperties` → `missionHeader` | Überschreibt Einstellungen des Szenarios – siehe [Szenario-Einstellungen ändern](/tutorials/gameserver/arma-reforger/change-scenario-settings) |
-| `rcon` → `permission`, `blacklist`, `whitelist` | Rechte und erlaubte bzw. gesperrte Befehle für RCON – siehe [RCON verwenden](/tutorials/gameserver/arma-reforger/use-rcon#rcon-berechtigungen-festlegen) |
-| `operating` | Optionaler Bereich für weitere Server-Einstellungen – siehe [Einträge im Bereich operating](#eintrage-im-bereich-operating) |
+| `game` → `gameProperties` → `persistence` → `saveRetention` | Wie viele Speicherstände der Server behält – siehe [Szenario-Einstellungen ändern](/tutorials/gameserver/arma-reforger/change-scenario-settings) |
+| `rcon` → `blacklist`, `whitelist` | Erlaubte bzw. gesperrte Befehle für RCON – siehe [RCON verwenden](/tutorials/gameserver/arma-reforger/use-rcon#rcon-berechtigungen-festlegen) |
+| `operating` → `disableNavmeshStreaming` | Steuert, ob die KI-Navmeshes nach und nach oder komplett geladen werden – siehe [Performance verbessern](/tutorials/gameserver/arma-reforger/improve-performance#navmesh-streaming-deaktivieren-optional) |
+| `operating` → `disableServerShutdown` | Verhindert, dass der Server bei Verbindungsabbrüchen zum Backend herunterfährt – siehe [Häufige Probleme beheben](/tutorials/gameserver/arma-reforger/troubleshoot-server) |
 
 ### Einträge im Bereich operating
 
 Der Bereich `operating` steht nach der Installation als eigener Bereich auf oberster Ebene in der `config.json`, also neben `game` und nicht innerhalb davon. Fehlt er in Deiner Datei, kannst Du ihn genau dort selbst hinzufügen.
 
-| Eintrag | Beschreibung |
-|---------|-------------|
-| `joinQueue` → `maxSize` | Größe der Warteschlange beim Beitreten, wenn der Server voll ist (`0` bis `50`, `0` = deaktiviert). Nach der Installation steht hier `12`. |
-| `playerSaveTime` | Abstand in Sekunden, in dem der Server die Daten der Spieler speichert (Standard `120`) |
-| `slotReservationTimeout` | Wie lange in Sekunden ein Platz für einen gekickten Spieler reserviert bleibt (`5` bis `300`, Standard `60`). Die Reservierung gilt nur für sogenannte Replication Kicks. |
-| `disableAI`, `aiLimit` | KI komplett deaktivieren oder begrenzen – siehe [KI deaktivieren oder begrenzen](/tutorials/gameserver/arma-reforger/disable-ai) |
-| `disableNavmeshStreaming` | Lädt das gesamte Navmesh in den Arbeitsspeicher – siehe [Performance verbessern](/tutorials/gameserver/arma-reforger/improve-performance#navmesh-streaming-deaktivieren-optional) |
-| `disableServerShutdown`, `lobbyPlayerSynchronise` | Verhalten bei Verbindungsabbrüchen zum Backend und Abgleich der Spieleranzahl – siehe [Häufige Probleme beheben](/tutorials/gameserver/arma-reforger/troubleshoot-server) |
+| Eintrag | Feld im Config-Editor | Beschreibung |
+|---------|-----------------------|-------------|
+| `joinQueue` → `maxSize` | **Warteschlange** (Expertenmodus) | Größe der Warteschlange beim Beitreten, wenn der Server voll ist (`0` bis `50`, `0` = deaktiviert). Nach der Installation steht hier `12`. |
+| `playerSaveTime` | **Spielerdaten speichern alle** (Expertenmodus) | Abstand in Sekunden, in dem der Server die Daten der Spieler speichert. Nach der Installation steht hier `120`. |
+| `slotReservationTimeout` | **Platz frei halten** (Expertenmodus) | Wie lange in Sekunden ein Platz für einen gekickten Spieler reserviert bleibt (`5` bis `300`, Standard `60`). Die Reservierung gilt nur für sogenannte Replication Kicks. |
+| `disableAI`, `aiLimit` | **KI aus**, **KI-Limit** | KI komplett deaktivieren oder begrenzen – siehe [KI deaktivieren oder begrenzen](/tutorials/gameserver/arma-reforger/disable-ai) |
+| `lobbyPlayerSynchronise` | **Spielerzahl in der Lobby abgleichen** (Expertenmodus) | Abgleich der Spieleranzahl mit dem Server-Browser. Nach der Installation eingeschaltet. |
+| `disableNavmeshStreaming` | kein Feld | Nach der Installation steht hier `[]`, damit lädt der Server das gesamte Navmesh in den Arbeitsspeicher – siehe [Performance verbessern](/tutorials/gameserver/arma-reforger/improve-performance#navmesh-streaming-deaktivieren-optional) |
+| `disableServerShutdown` | kein Feld | Verhalten bei Verbindungsabbrüchen zum Backend. Nach der Installation steht hier `true` – siehe [Häufige Probleme beheben](/tutorials/gameserver/arma-reforger/troubleshoot-server) |
 
 > [!TIP]
 > **Beispiel**\
-> So sieht ein `operating`-Bereich aus, der eine Warteschlange für bis zu 10 Spieler aktiviert:
+> So sieht ein `operating`-Bereich aus, den Du selbst anlegst, weil er in Deiner Datei fehlt:
 >
 > ```json
 > "operating": {
->   "joinQueue": {
->     "maxSize": 10
->   }
+>   "disableServerShutdown": true
 > }
 > ```
 >
@@ -219,28 +252,22 @@ Der Bereich `operating` steht nach der Installation als eigener Bereich auf ober
 
 ## Voice-Chat einstellen
 
-Den Voice-Chat (VON) passt Du im Bereich `gameProperties` innerhalb von `game` in der `config.json` an:
+Den Voice-Chat (VON) stellst Du im **Config-Editor** im **Expertenmodus** im Bereich **Gameplay und Sicht** ein. Die Felder schreiben die passenden Einträge im Bereich `gameProperties` innerhalb von `game` in der `config.json`:
 
-| Eintrag | Standard | Beschreibung |
-|---------|----------|-------------|
-| `VONDisableUI` | `false` | `true` blendet die Voice-Chat-Anzeige bei allen Spielern aus |
-| `VONDisableDirectSpeechUI` | `false` | `true` blendet die Anzeige für Direktsprache bei allen Spielern aus |
-| `VONCanTransmitCrossFaction` | `false` | `true` = Spieler können auf Funkgeräten anderer Fraktionen senden, `false` = sie können dort nur mithören |
+| Feld im Config-Editor | Eintrag in der config.json | Nach der Installation | Beschreibung |
+|-----------------------|----------------------------|-----------------------|-------------|
+| **Funkanzeige aus** | `VONDisableUI` | ausgeschaltet (`false`) | Eingeschaltet wird die Anzeige für Funk und Sprachchat bei allen Spielern ausgeblendet. Der Sprachchat selbst funktioniert weiter. |
+| **Anzeige für Direktsprache aus** | `VONDisableDirectSpeechUI` | ausgeschaltet (`false`) | Eingeschaltet wird nur die Anzeige für Direktsprache bei allen Spielern ausgeblendet |
+| **Funk zwischen Fraktionen** | `VONCanTransmitCrossFaction` | ausgeschaltet (`false`) | Eingeschaltet können Spieler auf Funkgeräten anderer Fraktionen senden, ausgeschaltet können sie dort nur mithören |
 
-> [!TIP]
-> **Beispiel**
->
-> ```json
-> "game": {
->   "gameProperties": {
->     "VONDisableUI": false,
->     "VONDisableDirectSpeechUI": true,
->     "VONCanTransmitCrossFaction": false
->   }
-> }
-> ```
->
-> Ergänze die Einträge in Deinem bestehenden `gameProperties`-Bereich und lass die übrigen Einträge dort unverändert.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-> [!NOTE]
-> Nach der Installation stehen alle drei Einträge mit `false` in der `config.json`. Fehlt einer davon in Deiner Datei, füge ihn bei Bedarf selbst hinzu. Fehlt er, gilt der Standardwert `false`.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor** und wechsle in den **Expertenmodus**.
+
+3. **Schalter setzen**\
+   Schalte im Bereich **Gameplay und Sicht** die gewünschten Schalter ein oder aus.
+
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.

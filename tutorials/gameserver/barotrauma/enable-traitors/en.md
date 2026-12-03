@@ -6,6 +6,7 @@ description: "Enable traitors on a Barotrauma server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -46,3 +47,7 @@ You can enable the traitor system so that players may be secretly assigned as tr
 
 > [!TIP]
 > Start with a low traitor probability and increase it over time to find the right balance for your group.
+
+> [!NOTE]
+> **Alternative in the Config Editor**\
+> You can also set the traitor probability in the **Config Editor** of your dashboard. Switch to **Expert mode** and, in the **Gameplay and respawn** section, enter a value from `0` (never) to `1` (every round) in the **Traitor probability** field. After installation the value is `0`, so traitors are turned off.

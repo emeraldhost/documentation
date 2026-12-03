@@ -6,7 +6,7 @@ description: "Step-by-step instructions on how to add mods to your Terraria tMod
 tags: []
 date: "2023-10-15"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria-tmodloader"]
 author: "EmeraldHost Team"
@@ -21,43 +21,30 @@ related: ["gameserver/terraria-tmodloader/add-admin", "gameserver/terraria-tmodl
 
 ## Prerequisites
 
-- Access to the server folder (either via an SFTP connection or direct access to the server files)
-  - You can find the SFTP access data in the overview of your game server.
+- An [SFTP connection](/tutorials/gameserver/establish-sftp-connection) to your server, e.g. with FileZilla or WinSCP
 
 ## Steps
 
 1. **Download Mods**\
-   Search for and download the desired mods (`.tmod files`) from the official tModloader website or another trustworthy source.
+   Search for and download the desired mods (`.tmod` files) from the official tModLoader website or another trustworthy source.
 
    > [!WARNING]
-   > Please make sure that the mods are compatible with your current server version. Otherwise your game server may no longer start.
+   > Please make sure that the mods are compatible with the tModLoader version of your server. Otherwise your game server may no longer start. You set the version in the dashboard in the **Config Editor** in **Expert mode** in the **tModLoader version** field (`latest` for the newest or a fixed version like `v2023.06.25.36`).
 
-2. **Upload and Activate**\
-   Establish a connection to the server via SFTP (e.g. via FileZilla or WinSCP).
-   Create a folder called "**mods**" in the Terraria server directory (usually `/home/mods`).
-   Upload the downloaded mods (`.tmod files`) via SFTP to the "**mods**" folder on your server.
-   Create a new file named "**enabled.json**" in the "**mods**" folder on your server.
-   Copy the following text and paste it into the "**enabled.json**" file:
+2. **Upload Mods**\
+   Connect to your server via SFTP and upload the `.tmod` files to the `/mods` folder. If the folder is missing, create it.
 
-      enabled.json Example:
+3. **Enable Mods**\
+   Open the **Config Editor** in the dashboard and add every mod as its own entry in the **Enabled mods** field in the **Mods** section. Enter the internal name of the mod, which is the file name of the `.tmod` file without the extension (e.g. `CalamityMod` for `CalamityMod.tmod`). Save the setting.
 
-      ```text
-      [
-      "ModName",
-      "ModName"
-      ]
-      ```
+   > [!NOTE]
+   > The field writes the list into the file `/mods/enabled.json`. If the file is missing, the **Config Editor** creates it when saving. You do not have to create it yourself.
 
-      Replace all entries with "**ModName**" with your mod file name (Example: If the mod file is called **Calamity** then enter this name under **ModName**.)
-
-      > [!WARNING]
-      > Make sure you add a comma to all but the last dot if you want to add another mod to include it.
-
-3. **Start Server**\
-   Go back to the dashboard and start your Terraria server.
+4. **Start Server**\
+   Start your Terraria server via the dashboard.
    Connect to your server via the Terraria game and check that the mods have been loaded correctly.
 
-4. **Enable Player Mods**\
+5. **Mods for Players**\
    Make sure that all players who want to join your server have the same mods installed and activated so that they can play on the server without any problems.
 
-That's it! With these steps, you should be able to install and use mods on your Terraria: tModloader server.
+That's it! With these steps, you should be able to install and use mods on your Terraria: tModLoader server.

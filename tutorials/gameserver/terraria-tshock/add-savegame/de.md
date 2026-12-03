@@ -6,6 +6,7 @@ description: "Savegame auf einem Terraria tShock Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria-tshock"]
 author: "EmeraldHost Team"
@@ -60,7 +61,7 @@ Du kannst eine bestehende Welt auf Deinen Server übertragen, um dort weiterzusp
    > Bei tShock liegt die Welt nicht in einem Unterordner, sondern direkt im Hauptverzeichnis – dort, wo auch der Ordner `tshock` liegt.
 
 4. **Weltnamen setzen**\
-   Öffne die Verwaltung, navigiere zum **Config-Editor** und trage im Feld **World Name** den Dateinamen Deiner Welt ein – **ohne** die Endung `.wld` (z.B. `Meine_Welt` für `Meine_Welt.wld`).
+   Öffne die Verwaltung, navigiere zum **Config-Editor** und trage im Bereich **Welt und Backups** im Feld **Weltname** den Dateinamen Deiner Welt ein – **ohne** die Endung `.wld` (z.B. `Meine_Welt` für `Meine_Welt.wld`). Erlaubt sind Buchstaben, Ziffern, `_` und `-`.
 
 5. **Server starten**\
    Speichere die Einstellungen und starte Deinen Server. Beim Start wird jetzt Deine hochgeladene Welt geladen.

@@ -6,6 +6,7 @@ description: "Tageszeit-Geschwindigkeit auf einem Palworld Server ändern"
 tags: []
 date: "2026-02-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["palworld"]
 author: "EmeraldHost Team"
@@ -19,6 +20,34 @@ related: ["gameserver/palworld/broadcast-message", "gameserver/palworld/adjust-h
 ---
 
 Du kannst die Geschwindigkeit des Tag-Nacht-Zyklus für Tag und Nacht getrennt anpassen.
+
+## Tag- und Nachtgeschwindigkeit im Config-Editor ändern
+
+1. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Config-Editor**.
+
+2. **Einstellungen finden**\
+   Klicke links unter **Einstellungen** auf die Kategorie **Spielraten**. Dort findest Du die Einstellungen **Tempo am Tag** und **Tempo in der Nacht**. Alternativ suchst Du oben im Suchfeld nach „Tempo“, im **Expertenmodus** auch nach dem Schlüssel `DayTimeSpeedRate`.
+
+3. **Werte ändern**\
+   Trage die gewünschten Werte ein:
+
+   | Einstellung | Erlaubt | Standard |
+   |-------------|---------|----------|
+   | **Tempo am Tag** | `0,1` bis `5` | `1` |
+   | **Tempo in der Nacht** | `0,1` bis `5` | `1` |
+
+   Unten erscheint die Leiste **Ungespeicherte Änderungen**.
+
+4. **Prüfen und speichern**\
+   Klicke auf **Prüfen und speichern**. Läuft Dein Server, öffnet sich der Dialog **Änderungen speichern**.
+
+5. **Speicherart wählen**\
+   Wähle unter **Beim Speichern** entweder **Neu starten** oder **Gestoppt lassen** und bestätige mit **Stoppen, speichern und starten** bzw. **Stoppen und speichern**. **Ohne Neustart** ist hier nicht möglich, weil der Server die `PalWorldSettings.ini` beim Stoppen überschreibt.
+
+Ist Dein Server bereits gestoppt, entfällt der Dialog: Die Änderung wird direkt gespeichert und gilt beim nächsten Start. Mehr dazu findest Du in [So nutzt Du den Config-Editor](/tutorials/gameserver/use-config-editor).
+
+## Tag- und Nachtgeschwindigkeit per SFTP ändern
 
 > [!WARNING]
 > Stelle sicher, dass Dein Server gestoppt ist, bevor Du die Config-Datei bearbeitest. Änderungen an der `PalWorldSettings.ini` werden sonst vom Spiel überschrieben.
@@ -37,7 +66,7 @@ Du kannst die Geschwindigkeit des Tag-Nacht-Zyklus für Tag und Nacht getrennt a
    ```
 
 4. **Geschwindigkeit anpassen**\
-   Suche die Parameter `DayTimeSpeedRate` und `NightTimeSpeedRate`:
+   Alle Einstellungen stehen in einer einzigen Zeile `OptionSettings=(...)`. Suche darin die folgenden Einträge und ändere nur die Werte:
 
    ```text
    DayTimeSpeedRate=1.000000
@@ -45,7 +74,7 @@ Du kannst die Geschwindigkeit des Tag-Nacht-Zyklus für Tag und Nacht getrennt a
    ```
 
 5. **Server starten**\
-   Starte Deinen Server.
+   Speichere die Datei und starte Deinen Server.
 
 **Beispiele:**
 

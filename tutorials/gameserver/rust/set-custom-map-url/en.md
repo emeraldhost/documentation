@@ -6,6 +6,7 @@ description: "Set custom map URL on a Rust server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -21,16 +22,16 @@ related: ["gameserver/rust/install-umod", "gameserver/rust/join-server", "gamese
 A custom map URL lets you use your own map on your server.
 
 > [!NOTE]
-> Lets you use a custom map (.map file) hosted online. Leave empty to use a procedural map.
+> Lets you use a custom map (.map file) hosted online. Enter a direct download link that starts with `http://` or `https://`. The custom map replaces **World size** and **Seed**. Leave the field empty to use the map from the **Map** field again.
 
 1. **Open dashboard**\
    Open the dashboard of your server.
 
 2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
+   Navigate to the **Config Editor** and switch to **Expert mode**. Only there you see the **Custom map (URL)** field.
 
 3. **Set custom map URL**\
-   Enter the desired value in the **Custom Map URL** field and save the setting.
+   In the **World and map** section, enter the link in the **Custom map (URL)** field and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

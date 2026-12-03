@@ -6,6 +6,7 @@ description: "Enable cheats on an Insurgency: Sandstorm server"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -24,7 +25,7 @@ Cheats provide testing and diagnostic commands – for example to give yourself 
    Open the dashboard of your server and navigate to the **Config Editor**.
 
 2. **Enter the parameter**\
-   Enter the following parameter in the **Additional Parameters** field:
+   Switch to **Expert mode** and enter the following parameter in the **Additional start parameters** field in the **Server and mods** group:
 
    ```text
    -EnableCheats

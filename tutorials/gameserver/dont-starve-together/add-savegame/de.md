@@ -6,6 +6,7 @@ description: "Savegame auf einem Don’t Starve Together Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dont-starve-together"]
 author: "EmeraldHost Team"
@@ -23,14 +24,14 @@ Du kannst eine lokal gespielte Welt auf Deinen Server übertragen, um dort mit d
 ## Cluster-Ordner auf dem Server finden
 
 > [!NOTE]
-> Der Name des Cluster-Ordners ist nicht vom Spiel vorgegeben, sondern wird beim Serverstart festgelegt und kann je nach Server unterschiedlich lauten. Suche per [SFTP](/tutorials/gameserver/establish-sftp-connection) oder im Datei-Browser nach der Datei `cluster.ini` – der Ordner, in dem sie liegt, ist Dein Cluster-Ordner.
+> Der Cluster-Ordner liegt auf Deinem Server immer unter `/DoNotStarveTogether/config/server/`. Du erreichst ihn per [SFTP](/tutorials/gameserver/establish-sftp-connection) oder im Datei-Browser, in ihm liegt auch die Datei `cluster.ini`.
 
 Der Cluster-Ordner ist so aufgebaut:
 
 ```text
 <Cluster-Ordner>/
 ├── Master/            # Shard der Oberwelt (enthält den Ordner save)
-├── Caves/             # Shard der Höhlen (nur wenn Höhlen aktiv sind)
+├── Caves/             # Shard der Höhlen (enthält den Ordner save)
 ├── cluster.ini
 ├── cluster_token.txt
 ├── adminlist.txt      # nur vorhanden, wenn angelegt
@@ -70,16 +71,19 @@ Der eigentliche Spielstand liegt in den Ordnern `Master/save/` (Oberwelt) und `C
    Lade den gesamten Inhalt Deines lokalen Ordners `Master\save\` in das jetzt leere Verzeichnis `<Cluster-Ordner>/Master/save/` hoch.
 
 5. **Höhlen übertragen**\
-   Sind auf Deinem Server die Höhlen aktiv, wiederhole die Schritte 3 und 4 für den Ordner `<Cluster-Ordner>/Caves/save/` mit dem Inhalt Deines lokalen Ordners `Caves\save\`.
+   Dein Server startet immer Oberwelt und Höhlen. Wiederhole deshalb die Schritte 3 und 4 für den Ordner `<Cluster-Ordner>/Caves/save/` mit dem Inhalt Deines lokalen Ordners `Caves\save\`.
 
 6. **Server starten**\
    Starte Deinen Server wieder.
 
 > [!WARNING]
-> Übertrage ausschließlich den Inhalt der `save`-Ordner. Ersetzt Du zusätzlich Dateien wie `cluster.ini`, `server.ini` oder `cluster_token.txt`, überschreibst Du die Ports und das Cluster Token Deines Servers und er lässt sich nicht mehr erreichen.
+> Übertrage ausschließlich den Inhalt der `save`-Ordner. Ersetzt Du zusätzlich Dateien wie `cluster.ini`, `server.ini` oder `cluster_token.txt`, überschreibst Du Deine Servereinstellungen und das Cluster Token Deines Servers. Ohne gültiges Token erscheint Dein Server nicht mehr in der Serversuche.
 
 > [!IMPORTANT]
 > Solange im `save`-Ordner ein Spielstand liegt, generiert der Server keine neue Welt. Umgekehrt bedeutet das: Ein Server, der bereits gelaufen ist, hat dort einen Spielstand liegen, der vor dem Hochladen entfernt werden muss.
+
+> [!TIP]
+> Einfacher geht es in der Verwaltung auf der Seite **Welten**: Dort lädst Du Deinen Spielstand als `.zip`- oder `.tar.gz`-Datei hoch, Oberwelt und Höhlen werden dabei immer zusammen ersetzt. Wie das funktioniert, erfährst Du unter [Welten verwalten](/tutorials/gameserver/manage-worlds).
 
 > [!TIP]
 > Erstelle vor dem Hochladen ein [Backup](/tutorials/gameserver/dont-starve-together/create-backup) Deines bisherigen Server-Spielstands, falls Du später zurückwechseln möchtest.

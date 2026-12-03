@@ -6,6 +6,7 @@ description: "Change the game mode settings on an Insurgency: Sandstorm server"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -19,6 +20,9 @@ related: ["gameserver/insurgency-sandstorm/add-mutators", "gameserver/insurgency
 ---
 
 Each game mode in Insurgency: Sandstorm has its own settings – for example round count, round duration, wave size or supply points. These are configured in `Game.ini`.
+
+> [!TIP]
+> You can set the most common values in the **Config Editor** without editing files: the **Rounds and teams** group contains, among others, **Round limit** (`RoundLimit`), **Wins to win the match** (`WinLimit`), **Round time** (`RoundTime`), **Players pick their team** (`bAllowPlayerTeamSelect`) and **Auto balance teams**. These fields set the base value in the `[/Script/Insurgency.INSMultiplayerMode]` section, some game modes ship their own values. You set bots in the **Coop and bots** group.
 
 1. **Stop the server**\
    Stop your server via the dashboard.

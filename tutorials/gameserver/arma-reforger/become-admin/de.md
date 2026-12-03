@@ -6,7 +6,7 @@ description: "Admin auf einem Arma Reforger Server werden"
 tags: []
 date: "2026-02-22"
 visibility: "public"
-updated: "2026-10-02"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-reforger"]
 author: "EmeraldHost Team"
@@ -19,7 +19,7 @@ sort: 2
 related: ["gameserver/arma-reforger/add-mods", "gameserver/arma-reforger/add-savegame", "gameserver/arma-reforger/download-savegame", "gameserver/arma-reforger/kick-ban-players"]
 ---
 
-Es gibt zwei Möglichkeiten, Admin-Rechte auf Deinem Arma Reforger Server zu erhalten: über ein Admin-Passwort oder über Deine Steam64-ID.
+Es gibt zwei Möglichkeiten, Admin-Rechte auf Deinem Arma Reforger Server zu erhalten: über ein Admin-Passwort oder über einen Eintrag in der Admin-Liste mit Deiner Steam64-ID oder IdentityId.
 
 ## Admin-Passwort festlegen
 
@@ -36,35 +36,26 @@ Es gibt zwei Möglichkeiten, Admin-Rechte auf Deinem Arma Reforger Server zu erh
    Speichere die Einstellung und starte Deinen Server neu.
 
 > [!WARNING]
-> Das Admin-Passwort muss mindestens 3 Zeichen lang sein und darf keine Leerzeichen enthalten.
+> Das Admin-Passwort muss mindestens 3 Zeichen lang sein (höchstens 64), darf keine Leerzeichen enthalten und nicht nur aus Zahlen, + und - bestehen.
 
 ## Permanente Admins über Steam64-ID
 
-Alternativ kannst Du Spieler dauerhaft als Admin eintragen, sodass sie sich nicht jedes Mal einloggen müssen.
+Alternativ kannst Du Spieler dauerhaft als Admin eintragen, sodass sie das Admin-Passwort nicht brauchen. Eingetragen wird die SteamID64 oder die IdentityId des Spielers.
 
-1. **Config öffnen**\
-   Öffne die Datei `config.json` und suche den Eintrag `"admins"` im Bereich `"game"`.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Steam64-IDs eintragen**\
-   Trage die Steam64-IDs der gewünschten Admins ein:
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor** und wechsle in den Bereich **Spieler und Rechte**.
 
-    ```json
-    "game": {
-      "admins": [
-        "76561198XXXXXXXXX",
-        "76561198YYYYYYYYY"
-      ]
-    }
-    ```
+3. **Admins eintragen**\
+   Trage in der Liste **Admins ohne Passwort** die SteamID64 oder die IdentityId ein und klicke auf **Hinzufügen**. Für mehrere Admins wiederholst Du diesen Schritt.
 
-    > [!TIP]
-    > Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server nicht startet.
-
-3. **Server neustarten**\
-   Speichere die Änderungen und starte den Server neu.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 > [!TIP]
-> Deine Steam64-ID findest Du z.B. über unsere Anleitung [SteamID64 herausfinden](/tutorials/gameserver/steamid64-find-out).
+> Deine Steam64-ID findest Du z.B. über unsere Anleitung [SteamID64 herausfinden](/tutorials/gameserver/steamid64-find-out). Mehr zur Admin-Liste erfährst Du unter [Admin hinzufügen](/tutorials/gameserver/arma-reforger/add-admin).
 
 ## Ingame als Admin einloggen
 

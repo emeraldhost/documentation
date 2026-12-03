@@ -6,6 +6,7 @@ description: "Savegame auf einem Voyagers of Nera Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["voyagers-of-nera"]
 author: "EmeraldHost Team"
@@ -57,7 +58,7 @@ Diesen Abschnitt brauchst Du nur, wenn Du einen Spielstand von Deinem eigenen PC
    ```
 
    > [!NOTE]
-   > Existiert der Ordner noch nicht, starte den Server einmal, damit die Ordnerstruktur angelegt wird. Stoppe ihn anschließend wieder, bevor Du die Dateien hochlädst.
+   > Den Ordner legt die Verwaltung bereits bei der Installation an. Hat Dein Server noch nie gestartet, liegt darin nur der Ordner `CustomConfig` und es gibt noch keinen Spielstand-Ordner, den Du im nächsten Schritt entfernen müsstest.
 
 4. **Bisherigen Spielstand entfernen**\
    Lösche den vorhandenen Ordner mit der zufälligen Zeichenfolge im Namen. Das ist die Welt, die Dein Server beim ersten Start selbst erzeugt hat.
@@ -79,4 +80,4 @@ Diesen Abschnitt brauchst Du nur, wenn Du einen Spielstand von Deinem eigenen PC
 > Unter `PersistedData` sollte neben `CustomConfig` genau ein Spielstand-Ordner liegen. Bleiben mehrere Welten liegen, ist nicht eindeutig, welche Dein Server lädt.
 
 > [!NOTE]
-> Der Server speichert automatisch. In welchem Abstand das passiert, stellst Du in der **Verwaltung** über den Autosave-Wert ein – die Angabe erfolgt in Sekunden.
+> Der Server speichert automatisch, beim Stoppen dagegen nicht. In welchem Abstand er speichert, stellst Du in der Verwaltung im **Config-Editor** im **Expertenmodus** im Feld **Automatisch speichern alle** ein. Die Angabe erfolgt in Sekunden, von `10` bis `900`, der Standard ist `300`.

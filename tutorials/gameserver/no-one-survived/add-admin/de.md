@@ -6,6 +6,7 @@ description: "Admin auf einem No One Survived Server hinzufügen"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-one-survived"]
 author: "EmeraldHost Team"
@@ -25,38 +26,24 @@ No One Survived kennt **keine Adminliste** und keine Vergabe von Rechten über S
 
 ## Admin-Passwort setzen
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung. Die Einstellung wird nur beim Serverstart eingelesen.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Admin-Passwort eintragen**\
-   Öffne die **Verwaltung** Deines Servers und trage im Feld für das Admin-Passwort Dein gewünschtes Passwort ein.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-   > [!NOTE]
-   > **Alternativ in der Konfigurationsdatei**\
-   > Findest Du in der Verwaltung kein passendes Feld, steht der Wert in folgender Datei:
-   >
-   > ```text
-   > /WRSH/Saved/Config/WindowsServer/Game.ini
-   > ```
-   >
-   > Im Abschnitt `[ServerSetting]` trägst Du ihn so ein:
-   >
-   > ```ini
-   > [ServerSetting]
-   > AdminPassword=MeinAdminPasswort
-   > ```
-   >
-   > Trägst Du den Wert von Hand ein, wird er beim nächsten Serverstart wieder aus dem Feld der Verwaltung überschrieben. Nutze deshalb vorrangig die Verwaltung.
+3. **Admin-Passwort eintragen**\
+   Trage im Bereich **Allgemein** im Feld **Admin-Passwort** Dein gewünschtes Passwort ein. Es darf höchstens 64 Zeichen lang sein und keine Leerzeichen sowie keines der Zeichen `"`, `'`, `` ` ``, `#`, `;` und `\` enthalten.
 
-3. **Server starten**\
-   Speichere die Änderung und starte Deinen Server.
+4. **Server neu starten**\
+   Speichere die Änderung und starte Deinen Server neu. Das Passwort wird nur beim Serverstart eingelesen.
 
 > [!WARNING]
-> Das Admin-Passwort ist **nicht** das Server-Passwort. Das Server-Passwort brauchen alle Spieler zum Beitreten, das Admin-Passwort gibt Adminrechte. Verwende zwei unterschiedliche Passwörter.
+> Die Verwaltung schreibt das Passwort bei jedem Start als `AdminPassword` in den Abschnitt `[ServerSetting]` der Datei `/WRSH/Saved/Config/WindowsServer/Game.ini`. Änderst Du den Eintrag direkt in der Datei, wird er beim nächsten Start überschrieben. Ändere das Passwort deshalb immer im **Config-Editor**.
 
 > [!CAUTION]
 > **Standardpasswort ändern**\
-> Ist in der Verwaltung noch ein voreingestelltes Admin-Passwort hinterlegt, ändere es unbedingt. Ein bekanntes Standardpasswort bedeutet, dass sich jeder Spieler auf Deinem Server Adminrechte verschaffen kann.
+> Nach der Installation ist im Feld **Admin-Passwort** ein voreingestelltes Passwort hinterlegt. Ändere es unbedingt. Ein bekanntes Standardpasswort bedeutet, dass sich jeder Spieler auf Deinem Server Adminrechte verschaffen kann.
 
 ## Admin-Panel im Spiel öffnen
 
@@ -70,7 +57,7 @@ No One Survived kennt **keine Adminliste** und keine Vergabe von Rechten über S
    Gib das Admin-Passwort ein und bestätige die Eingabe.
 
 4. **Adminrechte prüfen**\
-   Öffnet sich das Panel mit den Reitern für Gegenstände, Spielwelt und Blacklist, hat der Server Dich als Admin erkannt. Passiert nichts, wurde das Passwort nicht übernommen – prüfe den Eintrag in der Verwaltung und starte den Server neu.
+   Öffnet sich das Panel mit den Reitern für Gegenstände, Spielwelt und Blacklist, hat der Server Dich als Admin erkannt. Passiert nichts, wurde das Passwort nicht übernommen – prüfe das Feld **Admin-Passwort** im **Config-Editor** und starte den Server neu.
 
 > [!NOTE]
 > **Panel schließen**\

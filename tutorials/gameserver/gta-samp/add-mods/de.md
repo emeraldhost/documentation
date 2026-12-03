@@ -2,11 +2,11 @@
 slug: "mods-hinzufuegen"
 language: "de"
 title: "So fügst Du Mods zu Deinem GTA San Andreas Server hinzu"
-description: "Gamemodes, Filterscripts, Plugins und eigene Modelle auf einem GTA San Andreas Server hinzufügen"
+description: "Gamemodes, Filterscripts und Plugins auf einem GTA San Andreas Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["gta-samp"]
 author: "EmeraldHost Team"
@@ -19,17 +19,16 @@ sort: 3
 related: ["gameserver/gta-samp/add-admin", "gameserver/gta-samp/create-backup", "gameserver/gta-samp/join-server", "gameserver/gta-samp/kick-ban-players"]
 ---
 
-Ein SA-MP- beziehungsweise open.mp-Server hat kein klassisches Mod-System. Erweitert wird er über vier Wege:
+Ein SA-MP-Server hat kein klassisches Mod-System. Erweitert wird er über drei Wege:
 
 | Weg | Was es ist | Zielordner |
 |-----|------------|------------|
 | **Gamemode** | Das Hauptskript, das bestimmt, was auf dem Server passiert (Rollenspiel, Rennen, Freeroam …) | `/gamemodes/` |
 | **Filterscript** | Kleines Zusatzskript, das parallel zum Gamemode läuft | `/filterscripts/` |
 | **Plugin** | Native Erweiterung des Servers, z.B. für MySQL oder den Streamer | `/plugins/` |
-| **Custom Models / Artwork** | Eigene 3D-Modelle und Texturen als `.dff`- und `.txd`-Dateien | `/models/` |
 
 > [!NOTE]
-> Es gibt zwei Server-Varianten mit unterschiedlichen Konfigurationsdateien: **SA-MP** nutzt `server.cfg`, **open.mp** nutzt `config.json`. open.mp liest `server.cfg` weiterhin, empfiehlt aber `config.json`, weil dort mehr Einstellungen verfügbar sind. Welche Datei bei Dir liegt, siehst Du per [SFTP](/tutorials/gameserver/establish-sftp-connection) im Hauptverzeichnis Deines Servers.
+> Auf Deinem Server läuft der SA-MP-Server 0.3.7 mit der Konfigurationsdatei `server.cfg` im Hauptverzeichnis. Gamemode, Filterscripts und Plugins trägst Du am einfachsten in der Verwaltung im **Config-Editor** im Bereich **Gamemodes und Plugins** ein. Der **Config-Editor** schreibt Deine Einträge in die `server.cfg`.
 
 > [!WARNING]
 > Stoppe Deinen Server über die Verwaltung, bevor Du Dateien hochlädst oder die Konfiguration änderst.
@@ -53,34 +52,19 @@ Ein SA-MP- beziehungsweise open.mp-Server hat kein klassisches Mod-System. Erwei
    > Auf den Server gehört immer die kompilierte `.amx`-Datei. Die zugehörige `.pwn`-Datei ist nur der Quelltext und wird vom Server nicht gestartet.
 
 4. **Gamemode eintragen**\
-   Trage den Dateinamen **ohne** die Endung `.amx` in Deiner Konfiguration ein.
-
-   **open.mp – `config.json`:**
-
-   ```json
-   {
-       "pawn": {
-           "main_scripts": ["mein-gamemode 1", "zweiter-gamemode 1"]
-       }
-   }
-   ```
-
-   **SA-MP – `server.cfg`:**
+   Öffne in der Verwaltung den **Config-Editor** und trage im Feld **Gamemode** den Dateinamen **ohne** die Endung `.amx` ein, gefolgt von der Anzahl der Runden, zum Beispiel:
 
    ```text
-   gamemode0 mein-gamemode 1
+   mein-gamemode 1
    ```
 
-   Die Zahl dahinter gibt an, wie viele Runden der Gamemode läuft, bevor der Server zum nächsten Eintrag wechselt. In der `config.json` trennst Du mehrere Gamemodes durch ein Komma – nutzt Du nur einen Gamemode, entfällt der zweite Eintrag samt Komma.
-
-   > [!TIP]
-   > Bearbeitest Du die `config.json`, prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit Dein Server die Konfiguration nicht mehr einlesen kann.
+   Die Zahl dahinter gibt an, wie viele Runden der Gamemode läuft, bevor der Server zum nächsten Eintrag wechselt. Nach der Installation steht hier `grandlarc 1`. In der `server.cfg` steht der Eintrag als `gamemode0 mein-gamemode 1`.
 
 5. **Server starten**\
    Speichere die Änderung und starte Deinen Server.
 
 > [!TIP]
-> Möchtest Du mehrere Gamemodes im Wechsel laufen lassen, trägst Du sie wie im Beispiel als weitere Einträge in `main_scripts` ein beziehungsweise nutzt in der `server.cfg` fortlaufend `gamemode0`, `gamemode1`, `gamemode2` und so weiter.
+> Möchtest Du mehrere Gamemodes im Wechsel laufen lassen, ergänzt Du in der `server.cfg` fortlaufend `gamemode1`, `gamemode2` und so weiter. Das Feld **Gamemode** im **Config-Editor** steht für den Eintrag `gamemode0`.
 
 ## Filterscript installieren
 
@@ -93,25 +77,12 @@ Filterscripts laufen zusätzlich zum Gamemode und lassen sich beliebig kombinier
    /filterscripts/
    ```
 
-2. **Filterscript eintragen**
-
-   **open.mp – `config.json`:**
-
-   ```json
-   {
-       "pawn": {
-           "side_scripts": ["filterscripts/Race_System", "filterscripts/Anticheat"]
-       }
-   }
-   ```
-
-   **SA-MP – `server.cfg`:**
+2. **Filterscript eintragen**\
+   Trage im **Config-Editor** in der Liste **Filterscripts** den Dateinamen ohne `.amx` ein, einen Eintrag pro Filterscript, zum Beispiel `Race_System`. Nach der Installation stehen dort `base`, `gl_actions`, `gl_property` und `gl_realtime`. In der `server.cfg` stehen alle Filterscripts durch Leerzeichen getrennt in einer Zeile:
 
    ```text
-   filterscripts Race_System Anticheat Adminspec
+   filterscripts base Race_System Anticheat
    ```
-
-   In der `config.json` trennst Du mehrere Filterscripts durch ein Komma – nutzt Du nur ein Filterscript, entfällt der zweite Eintrag samt Komma. In der `server.cfg` trennst Du mehrere Filterscripts durch Leerzeichen.
 
 3. **Server starten**\
    Speichere die Änderung und starte Deinen Server.
@@ -129,25 +100,10 @@ Filterscripts laufen zusätzlich zum Gamemode und lassen sich beliebig kombinier
    ```
 
 2. **Include ablegen**\
-   Bringt das Plugin eine Include-Datei mit (z.B. `streamer.inc` oder `sscanf2.inc`), gehört diese in folgendes Verzeichnis, damit Du Deinen Gamemode damit kompilieren kannst:
+   Bringt das Plugin eine Include-Datei mit (z.B. `streamer.inc` oder `sscanf2.inc`), brauchst Du sie, um Deinen Gamemode damit zu kompilieren. Auf dem Server kannst Du sie im Ordner `/include/` ablegen.
 
-   ```text
-   /qawno/include/
-   ```
-
-3. **Plugin eintragen**
-
-   **open.mp – `config.json`:**
-
-   ```json
-   {
-       "pawn": {
-           "legacy_plugins": ["mysql", "streamer"]
-       }
-   }
-   ```
-
-   **SA-MP – `server.cfg`:**
+3. **Plugin eintragen**\
+   Trage im **Config-Editor** in der Liste **Plugins** den Dateinamen **mit** Endung ein, einen Eintrag pro Plugin, zum Beispiel `mysql.so`. In der `server.cfg` steht das so:
 
    ```text
    plugins mysql.so streamer.so
@@ -156,54 +112,9 @@ Filterscripts laufen zusätzlich zum Gamemode und lassen sich beliebig kombinier
 4. **Server starten**\
    Speichere die Änderung und starte Deinen Server.
 
-> [!NOTE]
-> open.mp bringt zusätzlich eigene Komponenten mit, die im Ordner `/components/` liegen. Diese sind nicht mit den klassischen SA-MP-Plugins identisch und werden nicht in `legacy_plugins` eingetragen.
-
 ## Eigene Modelle (Custom Models) einbinden
 
-Mit Custom Models bringst Du eigene Fahrzeuge, Objekte oder Skins auf den Server. Die Spieler laden diese Dateien beim Verbinden automatisch herunter – sie müssen bei sich **nichts** installieren.
-
-1. **Modelle hochladen**\
-   Lade Deine `.dff`- und `.txd`-Dateien per [SFTP](/tutorials/gameserver/establish-sftp-connection) in folgendes Verzeichnis hoch:
-
-   ```text
-   /models/
-   ```
-
-2. **Artwork aktivieren**
-
-   **open.mp – `config.json`:**
-
-   ```json
-   {
-       "artwork": {
-           "enable": true,
-           "models_path": "models"
-       }
-   }
-   ```
-
-   **SA-MP – `server.cfg`:**
-
-   ```text
-   useartwork 1
-   artpath models
-   ```
-
-3. **Modelle im Skript registrieren**\
-   Die Dateien allein reichen nicht. Dein Gamemode muss die Modelle in `OnGameModeInit` über `AddSimpleModel` beziehungsweise `AddCharModel` registrieren. Erst dadurch werden sie an die Spieler ausgeliefert.
-
-4. **Server starten**\
-   Speichere die Änderungen und starte Deinen Server.
-
-> [!WARNING]
-> Custom Models wurden mit SA-MP 0.3.DL R1 eingeführt und funktionieren in älteren Versionen nicht. Zusätzlich muss `useartwork` beziehungsweise `artwork.enable` aktiviert sein, sonst werden die Modelle ignoriert.
-
-> [!NOTE]
-> Die heruntergeladenen Modelle landen bei Deinen Spielern im Cache unter `Dokumente\GTA San Andreas User Files\SAMP\cache` in einem Unterordner pro Server-IP und Port. Bei Anzeigefehlern nach einem Modell-Update hilft es den Spielern, diesen Ordner zu leeren.
-
-> [!TIP]
-> Kommen die Modelle bei Deinen Spielern nicht an, kannst Du sie bei open.mp alternativ von einem externen Webserver ausliefern lassen. Trage dessen HTTP-Adresse in `artwork.cdn` ein – die Dateien werden dann von dort geladen statt vom Server selbst.
+Eigene Fahrzeuge, Objekte oder Skins als `.dff`- und `.txd`-Dateien (Custom Models) gibt es erst ab SA-MP 0.3.DL. Auf Deinem Server läuft SA-MP 0.3.7, das Custom Models nicht unterstützt. Einstellungen wie `useartwork` und `artpath` haben deshalb keine Wirkung.
 
 ## Wo speichern Skripte ihre Daten?
 

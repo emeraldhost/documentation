@@ -6,6 +6,7 @@ description: "Allow or disable team change on a Squad 44 server"
 tags: []
 date: "2026-04-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["squad-44"]
 author: "EmeraldHost Team"
@@ -26,10 +27,10 @@ You can decide whether players are allowed to change teams during a match.
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Adjust Allow Team Change**\
-   Set the **Allow Team Change** field to the desired value:
-   - `true` – team change is enabled
-   - `false` – team change is disabled
+3. **Adjust Allow team changes**\
+   In the **Teams** section, set the **Allow team changes** switch:
+   - On (default): players may switch teams during the game
+   - Off: players stay in their team
 
 4. **Restart the server**\
    Save the setting and restart your server.

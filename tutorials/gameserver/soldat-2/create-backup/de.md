@@ -6,7 +6,7 @@ description: "Backup eines Soldat 2 Servers erstellen"
 tags: []
 date: "2026-07-31"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soldat-2"]
 author: "EmeraldHost Team"
@@ -47,7 +47,7 @@ Möchtest Du nur die wichtigsten Dateien sichern, lade sie Dir per [SFTP](/tutor
 | Datei oder Ordner | Inhalt |
 |-------------------|--------|
 | `autoconfig.ini` | Hauptkonfiguration des Servers |
-| `Levels/` | Deine eigenen Karten |
+| `Levels/Custom/` | Deine eigenen Karten |
 | `Modifiers/Custom/` | Deine eigenen Modifier |
 | `Rules/Custom/` | Deine eigenen Spielmodi und Rundenregeln |
 | `Scripts/Custom/` | Deine eigenen C#-Skripte |

@@ -6,6 +6,7 @@ description: "Gamemode auf einem Empyrion Server ändern"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["empyrion-galactic-survival"]
 author: "EmeraldHost Team"
@@ -26,11 +27,11 @@ Du kannst festlegen, in welchem Spielmodus Dein Server läuft.
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Gamemode ändern**\
-   Trage den gewünschten Wert im Feld **Gamemode** ein und speichere die Einstellung.
+3. **Spielmodus ändern**\
+   Wähle im Bereich **Spielstand** im Feld **Spielmodus** den gewünschten Modus aus, **Überleben** (Standard) oder **Kreativ**, und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.
 
-> [!NOTE]
-> Typische Werte sind `Survival` oder `Creative`.
+> [!IMPORTANT]
+> Der Spielmodus gilt nur für einen neuen Spielstand. Ein bestehender Spielstand behält seinen Modus. Damit der neue Modus wirkt, legst Du einen neuen Spielstand an, zum Beispiel mit einem neuen Namen im Feld **Name des Spielstands**, siehe [Savegame-Namen ändern](/tutorials/gameserver/empyrion-galactic-survival/change-savegame-name).

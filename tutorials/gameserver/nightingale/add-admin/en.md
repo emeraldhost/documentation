@@ -6,6 +6,7 @@ description: "Add an admin to a Nightingale server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["nightingale"]
 author: "EmeraldHost Team"
@@ -29,7 +30,7 @@ Nightingale has **no admin list with Steam or Epic IDs**. Instead there is a sin
    Open the **dashboard** of your server and switch to the **Config Editor**.
 
 2. **Enter the admin password**\
-   Enter the password you want in the **Admin Password** field.
+   Enter the password you want in the **Admin password** field. Spaces and quotation marks (`"`) are not allowed.
 
 3. **Restart the server**\
    Save the change and restart your server so the new password is applied.
@@ -39,7 +40,7 @@ Nightingale has **no admin list with Steam or Epic IDs**. Instead there is a sin
 
 > [!NOTE]
 > **Why not in the configuration file?**\
-> The admin password is stored in `/NWX/Config/ServerSettings.ini` in the line `AdminPassword=`. However, your server rewrites that line from the dashboard field on **every start**. A manual change in the file would be gone again after the next start – so only set the password in the dashboard. The same applies to the server password (`Password=`) and the difficulty (`StartingDifficulty=`).
+> The admin password is stored in `/NWX/Config/ServerSettings.ini` in the line `AdminPassword=`. However, your server rewrites that line from the dashboard field on **every start**. A manual change in the file would be gone again after the next start – so only set the password in the dashboard. The same applies to the server password (`Password=`, **Server password** field) and the difficulty (`StartingDifficulty=`, **Starting map difficulty** field).
 
 ## Enable admin mode in the game
 
@@ -84,6 +85,6 @@ Nightingale has **no admin list with Steam or Epic IDs**. Instead there is a sin
 > **Cheat and debug menu**\
 > Separate from this there is the cheat and debug menu. You do **not** need it for kicking and banning. If you want to use it on your server, three things are required:
 >
-> - Enable it on the server through the **Enable Cheats** variable in the dashboard.
+> - Enable it on the server in the dashboard in the **Config Editor** with the **Cheats** switch. It is on after installation. The change takes effect after a restart.
 > - Additionally start your client with the `-EnableCheats` launch option. Add it in Steam under **Library → Nightingale → Properties → Launch Options**.
 > - Authenticate in the game with the admin password as described above.

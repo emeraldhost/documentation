@@ -6,6 +6,7 @@ description: "Spieler auf einem Soldat 2 Server kicken und bannen"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soldat-2"]
 author: "EmeraldHost Team"
@@ -122,7 +123,7 @@ rcon setteam 2 1
 | `rcon say "<Text>"` | Nachricht an alle senden, z.B. als Verwarnung |
 
 > [!TIP]
-> Möchtest Du Deinen Server dauerhaft nur für bestimmte Personen öffnen, ist ein Spielpasswort der zuverlässigere Weg als einzelne Banns. Das Passwort setzt Du in der **Verwaltung**.
+> Möchtest Du Deinen Server dauerhaft nur für bestimmte Personen öffnen, ist ein Spielpasswort der zuverlässigere Weg als einzelne Banns. Das Passwort setzt Du in der **Verwaltung** im **Config-Editor** im Feld **Server-Passwort**.
 
 > [!NOTE]
 > Die Befehle unterscheiden nicht zwischen Groß- und Kleinschreibung. Mit der `Tab`-Taste blendet Dir die Konsole die verfügbaren Befehle ein.

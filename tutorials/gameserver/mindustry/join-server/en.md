@@ -6,7 +6,7 @@ description: "Join a Mindustry server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["mindustry"]
 author: "EmeraldHost Team"
@@ -77,7 +77,7 @@ Mindustry offers a real direct connection in its join menu: you enter the **IP a
 ## Server is not found
 
 > [!WARNING]
-> Your server can only be reached once it actually hosts a map. As long as no map is loaded, it does not accept connections. Check in the **console** of your dashboard whether a map is running and start one otherwise:
+> Your server can only be reached once it actually hosts a map. On startup it automatically loads the save from the **World slot** field in the **Config Editor** or, if there is none, the map from the **Map** field. If you ended the game with `stop`, it no longer accepts connections. Check in the **console** of your dashboard whether a map is running and start one otherwise:
 >
 > ```text
 > host <mapname>

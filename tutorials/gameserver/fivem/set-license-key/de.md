@@ -6,6 +6,7 @@ description: "FiveM Lizenz Key auf einem FiveM Server hinterlegen"
 tags: []
 date: "2026-04-09"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 1
 related: ["gameserver/fivem/join-server", "gameserver/fivem/kick-ban-players", "gameserver/fivem/set-port", "gameserver/fivem/set-steam-web-api-key"]
 ---
 
-Um Deinen FiveM Server korrekt starten zu können, musst Du einen **Lizenz Key** im Config-Editor hinterlegen. Ohne diesen Key wird Dein Server nicht starten.
+Um Deinen FiveM Server korrekt starten zu können, musst Du einen Lizenz Key von Cfx.re im **Config-Editor** im Feld **Lizenzschlüssel** hinterlegen. Ohne gültigen Key wird Dein Server nicht starten.
 
 ## Lizenz Key erstellen
 
@@ -42,11 +43,14 @@ Um Deinen FiveM Server korrekt starten zu können, musst Du einen **Lizenz Key**
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Lizenz Key eintragen**\
+3. **Lizenzschlüssel eintragen**\
    Trage den generierten Key im Feld **Lizenzschlüssel** ein.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
+
+> [!NOTE]
+> Ist **txAdmin** eingeschaltet, schreibt das Feld **Lizenzschlüssel** den Key als `sv_licenseKey` in die `server.cfg` Deines txAdmin-Profils. Das Feld erscheint dann erst, wenn Du die Einrichtung in txAdmin abgeschlossen hast, siehe [txAdmin aktivieren](/tutorials/gameserver/fivem/enable-txadmin).
 
 > [!WARNING]
 > Teile Deinen Lizenz Key niemals mit anderen Personen. Jeder Server benötigt einen eigenen, einzigartigen Key.

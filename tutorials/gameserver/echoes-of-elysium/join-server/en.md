@@ -6,6 +6,7 @@ description: "Join an Echoes of Elysium server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["echoes-of-elysium"]
 author: "EmeraldHost Team"
@@ -63,7 +64,7 @@ There are two ways onto your server: through the in-game server browser or direc
    Select **Join** in the main menu. You now see the list of available servers.
 
 3. **Search for your server**\
-   Look for the name of your server in the list. This is the name you set in the **dashboard** in the **Config Editor**.
+   Look for the name of your server in the list. This is the name you set in the **dashboard** in the **Config Editor** in the **Server name** field.
 
 4. **Join the server**\
    Select your server and click on **Start Game**.

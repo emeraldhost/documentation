@@ -6,6 +6,7 @@ description: "Maximale Spieleranzahl auf einem FOUNDRY Server ändern"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["foundry"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ related: ["gameserver/foundry/change-autosave", "gameserver/foundry/change-serve
    Navigiere zum **Config-Editor**.
 
 3. **Spieleranzahl anpassen**\
-   Trage die gewünschte Anzahl im Feld **Maximale Spieler** ein.
+   Trage die gewünschte Anzahl im Feld **Maximale Spieler** ein. Erlaubt sind Werte von `1` bis `64`, Standard ist `40`.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

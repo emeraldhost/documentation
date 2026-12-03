@@ -6,6 +6,7 @@ description: "Savegame auf einen 7 Days to Die Server hochladen"
 tags: []
 date: "2026-03-18"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["7-days-to-die"]
 author: "EmeraldHost Team"
@@ -49,14 +50,16 @@ Dort befinden sich zwei wichtige Ordner:
    ```
 
 4. **Spielstand hochladen**\
-   Lade den Ordner Deines Spielstands aus `Saves/` in folgendes Verzeichnis auf dem Server hoch:
+   In `Saves/` liegt pro Welt ein Ordner, darin Deine Spielstände. Lade den Ordner Deiner Welt samt Spielstand in folgendes Verzeichnis auf dem Server hoch:
 
    ```text
-   /Saves/
+   /.local/share/7DaysToDie/Saves/
    ```
 
-5. **serverconfig.xml anpassen**\
-   Öffne die Datei `serverconfig.xml` und passe die folgenden Werte an:
+5. **Welt und Spielstand eintragen**\
+   Öffne in der Verwaltung den **Config-Editor** und klicke links unter **Einstellungen** auf die Kategorie **Welt**. Trage im Feld **Welt** den Namen Deines Welt-Ordners und im Feld **Name des Spielstands** den Namen Deines Spielstand-Ordners ein. Beim Spielstand sind nur Buchstaben, Zahlen, Leerzeichen, `_`, `.` und `-` erlaubt. Klicke dann auf **Prüfen und speichern**.
+
+   Alternativ öffnest Du per SFTP die Datei `serverconfig.xml` und passt die folgenden Werte an:
 
    ```xml
    <property name="GameWorld" value="DeinWeltName"/>
@@ -66,7 +69,7 @@ Dort befinden sich zwei wichtige Ordner:
    Ersetze `DeinWeltName` mit dem Namen Deines Welt-Ordners und `DeinSpielstandName` mit dem Namen Deines Spielstand-Ordners.
 
 6. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+   Starte Deinen Server.
 
 > [!WARNING]
-> Die Ordnernamen müssen exakt mit den Werten in der `serverconfig.xml` übereinstimmen.
+> Die Ordnernamen müssen exakt mit den Werten **Welt** und **Name des Spielstands** übereinstimmen (in der `serverconfig.xml`: `GameWorld` und `GameName`).

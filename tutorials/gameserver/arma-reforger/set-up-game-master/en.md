@@ -51,34 +51,21 @@ The following rules apply on a Game Master server:
 - The role cannot be transferred while that player is connected.
 
 > [!WARNING]
-> If no Game Master is present, the first player to join gets the Game Master role – even if you are listed as admin. As a listed admin, however, you always have access to the Game Master interface yourself. To prevent strangers from taking the role, join your server first or protect it with a **Server Password** in the **Config Editor** while you are not online.
+> If no Game Master is present, the first player to join gets the Game Master role – even if you are listed as admin. As a listed admin, however, you always have access to the Game Master interface yourself. To prevent strangers from taking the role, join your server first or protect it with a **Server password** in the **Config Editor** while you are not online.
 
 ### Add yourself as admin
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Open dashboard**\
+   Open the dashboard of your server.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor** and switch to the **Players and permissions** area.
 
 3. **Enter SteamID64**\
-   Open the file `config.json` and enter your SteamID64 in the `"game"` section under `"admins"`:
+   Enter your SteamID64 or your IdentityId in the **Admins without password** list and click **Add**. The list can contain a maximum of 20 entries.
 
-   ```json
-   "game": {
-     "admins": [
-       "76561198000000001"
-     ]
-   }
-   ```
-
-   The list can contain a maximum of 20 entries.
-
-   > [!TIP]
-   > Check the file with a JSON formatter like [JSONLint](https://jsonlint.com/) after editing – a single missing or extra comma is enough to prevent the server from starting.
-
-4. **Start the server**\
-   Save the file and start your server.
+4. **Restart the server**\
+   Save the setting and restart your server.
 
 > [!TIP]
 > You can learn how to find your SteamID64 in the guide [Find Out SteamID64](/tutorials/gameserver/steamid64-find-out). For more details on admins, see [Add Admin](/tutorials/gameserver/arma-reforger/add-admin) and [Become Admin](/tutorials/gameserver/arma-reforger/become-admin).
@@ -91,7 +78,7 @@ You can also log in as server admin in-game. To do this, set an **Admin password
 #login YourAdminPassword
 ```
 
-Players listed as admin in `config.json` can also log in with `#login` without a password. You can find more commands in the guide [Become Admin](/tutorials/gameserver/arma-reforger/become-admin).
+Players in the **Admins without password** list can also log in with `#login` without a password. You can find more commands in the guide [Become Admin](/tutorials/gameserver/arma-reforger/become-admin).
 
 ## Budgets
 
@@ -110,11 +97,11 @@ Once a budget reaches 100 %, the Game Master cannot place anything more of that 
 > The **Clear Destroyed Entities** function in the Game Master toolbar removes all killed soldiers and destroyed vehicles. This frees up budget they may still occupy.
 
 > [!NOTE]
-> In addition, you can limit the number of AI units on your server globally with the `aiLimit` entry in the `"operating"` section of `config.json`. Once this limit is reached, no system can spawn any more AI units – this also applies to units the Game Master wants to place. You can learn how in the guide [Disable or Limit AI](/tutorials/gameserver/arma-reforger/disable-ai).
+> In addition, you can limit the number of AI units on your server globally with the **AI limit** field in the **Config Editor**. Once this limit is reached, no system can spawn any more AI units – this also applies to units the Game Master wants to place. You can learn how in the guide [Disable or Limit AI](/tutorials/gameserver/arma-reforger/disable-ai).
 
 ## Save Game Master sessions
 
-If the scenario supports saving, the server automatically creates saves. By default, it creates a save every 10 minutes (`autoSaveInterval`) and keeps the last 10 (`saveRetention`). You can adjust both values in the optional `"persistence"` section under `"gameProperties"` in `config.json` as described in the guide [Change Scenario Settings](/tutorials/gameserver/arma-reforger/change-scenario-settings).
+If the scenario supports saving, the server automatically creates saves. You set how often in the **Config Editor** in the **Gameplay and view** area with the **Auto save every** field (entry `autoSaveInterval`, every 5 minutes after the installation). By default, the server keeps the last 10 saves (`saveRetention`). You adjust this value in the `"persistence"` section under `"gameProperties"` in `config.json` as described in the guide [Change Scenario Settings](/tutorials/gameserver/arma-reforger/change-scenario-settings).
 
 > [!TIP]
 > You can learn how to back up a save or upload one to the server in the guides [Download Savegame](/tutorials/gameserver/arma-reforger/download-savegame) and [Add Savegame](/tutorials/gameserver/arma-reforger/add-savegame). Also create a [backup](/tutorials/gameserver/arma-reforger/create-backup) before making major changes.

@@ -6,6 +6,7 @@ description: "Admin auf einem Abiotic Factor Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["abiotic-factor"]
 author: "EmeraldHost Team"
@@ -41,14 +42,6 @@ Admins legst Du auf einem Abiotic Factor Server über die Datei `Admin.ini` fest
    /AbioticFactor/Saved/SaveGames/Server/Admin.ini
    ```
 
-   > [!NOTE]
-   > **Abweichender Pfad möglich**\
-   > Der Pfad der Datei lässt sich über den Startparameter `-AdminIniPath=` verlegen – der Wert wird relativ zum Ordner `Saved` angegeben. Findest Du die Datei nicht am oben genannten Ort, schau zusätzlich hier nach:
-   >
-   > ```text
-   > /AbioticFactor/Saved/Config/WindowsServer/Admin.ini
-   > ```
-
 4. **SteamID64 eintragen**\
    Trage die SteamID64 unter dem Abschnitt `[Moderators]` ein. Pro Admin schreibst Du eine eigene Zeile:
 
@@ -66,13 +59,10 @@ Admins legst Du auf einem Abiotic Factor Server über die Datei `Admin.ini` fest
 
 ## Alternative über ein Admin-Passwort
 
-Abiotic Factor unterstützt zusätzlich den Startparameter `-AdminPassword=<Passwort>`. Ist er gesetzt, kann sich ein Spieler im Spiel durch Eingabe dieses Passworts selbst Adminrechte geben – ganz ohne Eintrag in der `Admin.ini`.
+Abiotic Factor kennt zusätzlich den Startparameter `-AdminPassword=<Passwort>`, mit dem sich ein Spieler im Spiel durch Eingabe eines Passworts selbst Adminrechte geben kann.
 
 > [!NOTE]
-> Ob Deine Verwaltung ein Feld für das Admin-Passwort oder für zusätzliche Startparameter anbietet, siehst Du im **Config-Editor**. Das Admin-Passwort ist unabhängig vom Server-Passwort – es sind zwei verschiedene Passwörter.
-
-> [!WARNING]
-> Jeder, der das Admin-Passwort kennt, kann sich damit Adminrechte auf Deinem Server verschaffen. Gib es nur an Personen weiter, denen Du vertraust, und verwende ein anderes Passwort als das Server-Passwort.
+> Auf Deinem Server wird dieser Startparameter nicht gesetzt, und der **Config-Editor** bietet kein Feld für ein Admin-Passwort. Das **Server-Passwort** im **Config-Editor** ist nur das Beitrittspasswort und gibt keine Adminrechte. Admins trägst Du deshalb immer über die `Admin.ini` ein, wie oben beschrieben.
 
 ## Admin-Menü im Spiel öffnen
 
@@ -93,4 +83,4 @@ Abiotic Factor unterstützt zusätzlich den Startparameter `-AdminPassword=<Pass
 
 > [!WARNING]
 > **Keine Chat- oder Konsolenbefehle**\
-> Für Abiotic Factor sind **keine** Admin-Befehle im Chat und keine Serverkonsole dokumentiert, über die Du Adminrechte vergeben könntest. Häufig kursierende Befehle wie `#SetAdmin` oder Konfigurationswerte wie `AdminSteamIDs` tauchen in der offiziellen Dokumentation nicht auf – Admins vergibst Du über die `Admin.ini` oder das Admin-Passwort.
+> Für Abiotic Factor sind **keine** Admin-Befehle im Chat und keine Serverkonsole dokumentiert, über die Du Adminrechte vergeben könntest. Häufig kursierende Befehle wie `#SetAdmin` oder Konfigurationswerte wie `AdminSteamIDs` tauchen in der offiziellen Dokumentation nicht auf – Admins vergibst Du über die `Admin.ini`.

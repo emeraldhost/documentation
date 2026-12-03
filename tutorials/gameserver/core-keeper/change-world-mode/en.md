@@ -6,6 +6,7 @@ description: "Change world mode on a Core Keeper server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -24,13 +25,16 @@ related: ["gameserver/core-keeper/change-server-name", "gameserver/core-keeper/c
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Enter world mode**\
-   Enter the desired value in the **World Mode** field:
+3. **Set world mode**\
+   Set the **Hard mode** switch in the **World** section:
 
-   | Value | Description |
+   | Switch | Description |
    |-------|-------------|
-   | `0` | Normal mode |
-   | `1` | Hard mode |
+   | Off (default) | Normal mode |
+   | On | Hard mode with stronger enemies |
 
 4. **Restart the server**\
    Save the setting and restart your server.
+
+> [!NOTE]
+> The mode only applies to a new world. An existing world keeps its mode. For a new world, enter a new [world index](/tutorials/gameserver/core-keeper/change-world-index).

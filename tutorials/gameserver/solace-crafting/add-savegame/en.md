@@ -6,7 +6,7 @@ description: "Add a savegame to a Solace Crafting server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["solace-crafting"]
 author: "EmeraldHost Team"
@@ -19,7 +19,10 @@ sort: 1
 related: ["gameserver/solace-crafting/create-backup", "gameserver/solace-crafting/download-savegame", "gameserver/solace-crafting/join-server"]
 ---
 
-In Solace Crafting a world is always a **complete folder** – the folder name is also the world name. Which world your server loads is defined in the configuration file `servercfg.dat` under `worldSaveToUse`.
+In Solace Crafting a world is always a **complete folder** – the folder name is also the world name. You choose which world your server loads in the dashboard in the **Config Editor** in the **Save** field (the value `worldSaveToUse` in the configuration file `servercfg.dat`).
+
+> [!TIP]
+> The easiest way to upload a world is the **Worlds** page of your dashboard: pack the world folder as a `.zip` or `.tar.gz` file and upload it there with **Upload**. There you also choose which world the server loads. To learn more, see [Manage worlds](/tutorials/gameserver/manage-worlds). Below you read how to upload the world via SFTP.
 
 > [!NOTE]
 > By default the dedicated server uses the world folder `MultiplayerWorld`. If no world with that name exists, the server automatically creates a new world with the default settings on startup.
@@ -64,26 +67,13 @@ Your worlds are stored on your PC under:
    ```
 
    > [!NOTE]
-   > The folder `.config` starts with a dot and is therefore hidden. Enable the display of hidden files in your SFTP client if you cannot see it. If the directory does not exist yet, start your server once so the folder structure is created, then stop it again.
+   > The folder `.config` starts with a dot and is therefore hidden. Enable the display of hidden files in your SFTP client if you cannot see it. If the `Worlds` folder does not exist yet, start your server once so it is created, then stop it again.
 
 4. **Upload the world folder**\
    Upload the complete world folder including all its files into this directory.
 
-5. **Enter the world in the configuration**\
-   Open the following file:
-
-   ```text
-   /.config/unity3d/Big Kitty Games/Solace Crafting/servercfg.dat
-   ```
-
-   Set `worldSaveToUse` to the name of the world folder you uploaded:
-
-   ```json
-   "worldSaveToUse": "MyWorld",
-   ```
-
-   > [!TIP]
-   > Check the file with a JSON formatter like [JSONLint](https://jsonlint.com/) after editing – a single missing or extra comma is enough to make the configuration unreadable for the server.
+5. **Enter the world in the Config Editor**\
+   Open the **Config Editor** in the dashboard and enter the name of the world folder you uploaded in the **Save** field in the **General** section, e.g. `MyWorld`. The **Config Editor** writes the name into `servercfg.dat` as `worldSaveToUse`.
 
    > [!TIP]
    > **Alternative**\
@@ -93,7 +83,7 @@ Your worlds are stored on your PC under:
    Save all changes and start your server. Your uploaded world is now loaded on startup.
 
 > [!IMPORTANT]
-> The folder name and the value of `worldSaveToUse` have to match exactly, including upper and lower case. If the name does not match, the server creates a new, empty world instead.
+> The folder name and the entry in the **Save** field have to match exactly, including upper and lower case. If the name does not match, the server creates a new, empty world instead.
 
 > [!WARNING]
 > If a folder with the same name already exists in the target directory, the current save is overwritten. Download it beforehand if you want to keep it: [Download savegame](/tutorials/gameserver/solace-crafting/download-savegame).

@@ -6,6 +6,7 @@ description: "Mods auf einem Arma 3 Server installieren"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-3"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 3
 related: ["gameserver/arma-3/add-admin", "gameserver/arma-3/add-savegame", "gameserver/arma-3/create-backup", "gameserver/arma-3/download-savegame"]
 ---
 
-Mods liegen bei Arma 3 als Ordner im Hauptverzeichnis Deines Servers und beginnen immer mit einem `@` – zum Beispiel `@cba_a3`. Geladen werden sie über zwei Startparameter, die Du in der Verwaltung über die entsprechenden Felder setzt.
+Mods liegen bei Arma 3 als Ordner im Hauptverzeichnis Deines Servers und beginnen immer mit einem `@` – zum Beispiel `@cba_a3`. Geladen werden sie über zwei Startparameter, die Du in der Verwaltung im **Config-Editor** im Bereich **Sicherheit und Mods** über die Felder **Zusätzliche Mods** (`-mod=`) und **Nur serverseitige Mods** (`-serverMod=`) setzt. Das Feld **Nur serverseitige Mods** siehst Du erst, wenn Du in den **Expertenmodus** wechselst.
 
 | Parameter | Bedeutung |
 |-----------|-----------|
@@ -33,6 +34,8 @@ Mehrere Mods trennst Du in beiden Fällen durch ein Semikolon:
 
 > [!IMPORTANT]
 > Dein Server läuft unter Linux, und Linux unterscheidet zwischen Groß- und Kleinschreibung. Benenne deshalb jeden Mod-Ordner **komplett in Kleinbuchstaben** um und entferne Leerzeichen sowie Sonderzeichen – Unterstriche sind erlaubt. Aus `@Operation TREBUCHET` wird also `@operation_trebuchet`. Das gilt auch für die `.pbo`-Dateien in den Unterordnern `addons`. Ordnernamen, die mit einer Zahl beginnen, funktionieren ebenfalls nicht zuverlässig.
+>
+> Mods, die Dein Server selbst aus dem Steam Workshop herunterlädt, schreibt er automatisch klein. Für Mod-Ordner, die Du selbst hochlädst, kannst Du im **Expertenmodus** den Schalter **Mod-Dateien kleinschreiben** einschalten. Dann benennt der Server die eingetragenen Ordner beim Start in Kleinbuchstaben um.
 
 ## Methode 1: Modliste aus dem Launcher exportieren
 
@@ -58,14 +61,14 @@ Bei dieser Methode lädt Dein Server die Mods selbst aus dem Steam Workshop heru
    ```
 
 6. **Modliste eintragen**\
-   Öffne den **Config-Editor** in Deiner Verwaltung und trage den Dateinamen im Feld für die Modliste-Datei ein. Standardmäßig steht dort bereits `modlist.html`.
+   Öffne den **Config-Editor** in Deiner Verwaltung und trage den Dateinamen im Feld **Modliste aus dem Launcher** ein. Standardmäßig steht dort bereits `modlist.html`.
 
 7. **Server starten**\
    Starte Deinen Server. Beim Start werden die Mods aus der Liste heruntergeladen – je nach Umfang kann das einige Minuten dauern.
 
 > [!NOTE]
-> **Steam-Konto erforderlich**\
-> Für den automatischen Download aus dem Workshop benötigt Dein Server die Zugangsdaten eines Steam-Kontos, das Arma 3 besitzt. Anonyme Downloads sind für Workshop-Inhalte nicht möglich. Die Zugangsdaten hinterlegst Du im **Config-Editor** Deiner Verwaltung.
+> **Kein eigenes Steam-Konto nötig**\
+> Den Download aus dem Workshop übernimmt Dein Server selbst. Du musst dafür keine Steam-Zugangsdaten hinterlegen. Die `.bikey`-Dateien der Workshop-Mods kopiert der Server beim Start automatisch in den Ordner `/keys`.
 
 ## Methode 2: Workshop-IDs direkt eintragen
 
@@ -78,19 +81,19 @@ Statt einer Modliste kannst Du Mods auch einzeln über ihre Workshop-ID angeben.
    Stoppe Deinen Server über die Verwaltung.
 
 3. **IDs eintragen**\
-   Trage die IDs im **Config-Editor** im Feld für die Mods ein – jeweils mit vorangestelltem `@` und durch Semikolon getrennt:
+   Trage die IDs im **Config-Editor** im Feld **Zusätzliche Mods** ein – jeweils mit vorangestelltem `@` und durch Semikolon getrennt:
 
    ```text
    @450814997;@463939057;
    ```
 
-   Server-Mods trägst Du stattdessen in das Feld für die Server-Mods ein.
+   Server-Mods trägst Du stattdessen im **Expertenmodus** in das Feld **Nur serverseitige Mods** ein.
 
 4. **Server starten**\
    Starte Deinen Server. Die Mods werden beim Start heruntergeladen.
 
 > [!NOTE]
-> Ob Dein Server Mods allein anhand der Workshop-ID herunterlädt, hängt von seiner Konfiguration ab. Werden die zugehörigen Mod-Ordner beim Start nicht angelegt, nutze stattdessen Methode 1 oder lade die Mods nach Methode 3 manuell hoch.
+> Dein Server lädt Mods allein anhand der Workshop-ID herunter und legt dafür im Hauptverzeichnis jeweils einen Ordner `@<Workshop-ID>` an. Das vorangestellte `@` ist optional, statt der ID kannst Du auch den kompletten Link zur Workshop-Seite eintragen.
 
 ## Methode 3: Mods manuell hochladen
 
@@ -129,7 +132,7 @@ Diese Methode brauchst Du für Mods, die nicht aus dem Workshop stammen.
    Öffne den Unterordner `keys` (bzw. `key`) des Mods und lade die enthaltene `.bikey`-Datei in den Ordner `/keys` Deines Servers hoch.
 
 8. **Mod aktivieren**\
-   Trage den Ordnernamen im **Config-Editor** im Feld für die Mods ein – mehrere durch Semikolon getrennt:
+   Trage den Ordnernamen im **Config-Editor** im Feld **Zusätzliche Mods** ein – mehrere durch Semikolon getrennt:
 
    ```text
    @cba_a3;@operation_trebuchet
@@ -140,23 +143,19 @@ Diese Methode brauchst Du für Mods, die nicht aus dem Workshop stammen.
 
 ## Signaturen prüfen
 
-Damit nur Spieler mit unveränderten Mod-Dateien auf Deinen Server kommen, prüft Arma 3 die Signaturen der Mods. Dafür muss die `.bikey` jedes Mods im Ordner `/keys` liegen. Die Prüfung ist bei Arma 3 standardmäßig aktiv – kontrolliere im Zweifel, ob der Wert in Deiner `server.cfg` gesetzt ist.
+Damit nur Spieler mit unveränderten Mod-Dateien auf Deinen Server kommen, prüft Arma 3 die Signaturen der Mods. Dafür muss die `.bikey` jedes Mods im Ordner `/keys` liegen. Nach der Installation ist die Prüfung aktiv. Ein- und ausschalten kannst Du sie im **Config-Editor**:
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
 
-2. **server.cfg öffnen**\
-   Öffne per [SFTP](/tutorials/gameserver/establish-sftp-connection) die Datei `/server.cfg`.
+2. **Config-Editor öffnen**\
+   Navigiere in der Verwaltung zum **Config-Editor**.
 
 3. **Signaturprüfung aktivieren**\
-   Trage folgenden Wert ein:
-
-   ```text
-   verifySignatures = 2;
-   ```
+   Stelle im Bereich **Sicherheit und Mods** das Feld **Mod-Signaturen prüfen** auf **An**. Das entspricht dem Eintrag `verifySignatures = 2;` in der `server.cfg`.
 
 4. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+   Speichere die Einstellung und starte Deinen Server.
 
 > [!NOTE]
 > Bei aktiver Signaturprüfung müssen Server-Mods aus `-serverMod=` von den Spielern nicht installiert werden. Mods ohne `.bikey`-Datei lassen sich ausschließlich als Server-Mod laden.
@@ -169,4 +168,4 @@ Damit nur Spieler mit unveränderten Mod-Dateien auf Deinen Server kommen, prüf
 | Mod wird nicht geladen | Prüfe, ob der Ordner direkt im Hauptverzeichnis liegt und mit `@` beginnt |
 | Spieler werden beim Beitritt abgewiesen | Alle Client-Mods müssen bei den Spielern in derselben Version aktiv sein |
 | Signatur-Fehler | Prüfe, ob für jeden Mod die passende `.bikey`-Datei im Ordner `/keys` liegt |
-| Mods fehlen nach dem Start | Prüfe, ob ein Steam-Konto mit Arma-3-Lizenz im Config-Editor hinterlegt ist |
+| Mods fehlen nach dem Start | Prüfe in der **Konsole**, ob der Download aus dem Workshop fehlgeschlagen ist, und ob die Workshop-IDs bzw. der Dateiname im Feld **Modliste aus dem Launcher** stimmen |

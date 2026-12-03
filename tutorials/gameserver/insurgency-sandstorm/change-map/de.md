@@ -6,6 +6,7 @@ description: "Standardkarte (Map) auf einem Insurgency: Sandstorm Server ändern
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ Die Map legt fest, welche Karte beim Start des Servers geladen wird (z.B. `Minis
    Navigiere zum **Config-Editor**.
 
 3. **Map ändern**\
-   Trage im Feld **Map** den Namen der gewünschten Karte ein und speichere die Einstellung.
+   Trage in der Gruppe **Allgemein** im Feld **Startkarte** den Namen der gewünschten Karte ein und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

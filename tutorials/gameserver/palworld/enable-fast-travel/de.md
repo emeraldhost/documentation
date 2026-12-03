@@ -6,6 +6,7 @@ description: "Fast Travel auf einem Palworld Server aktivieren oder deaktivieren
 tags: []
 date: "2026-02-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["palworld"]
 author: "EmeraldHost Team"
@@ -18,7 +19,28 @@ sort: 9
 related: ["gameserver/palworld/download-savegame", "gameserver/palworld/edit-server-config", "gameserver/palworld/enable-hardcore-mode", "gameserver/palworld/enable-pvp"]
 ---
 
-Du kannst einstellen, ob Spieler die Schnellreise-Funktion nutzen können.
+Du kannst einstellen, ob Spieler die Schnellreise-Funktion nutzen können. Im Dashboard heißt die Einstellung **Schnellreise**.
+
+## Fast Travel im Config-Editor einstellen
+
+1. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Config-Editor**.
+
+2. **Einstellung finden**\
+   Klicke links unter **Einstellungen** auf die Kategorie **Gameplay**. Dort findest Du die Einstellung **Schnellreise**. Alternativ suchst Du oben im Suchfeld nach „Schnellreise“, im **Expertenmodus** auch nach dem Schlüssel `bEnableFastTravel`.
+
+3. **Wert ändern**\
+   Schalte **Schnellreise** ein oder aus. Standard ist an. Unten erscheint die Leiste **Ungespeicherte Änderungen**.
+
+4. **Prüfen und speichern**\
+   Klicke auf **Prüfen und speichern**. Läuft Dein Server, öffnet sich der Dialog **Änderungen speichern**.
+
+5. **Speicherart wählen**\
+   Wähle unter **Beim Speichern** entweder **Neu starten** oder **Gestoppt lassen** und bestätige mit **Stoppen, speichern und starten** bzw. **Stoppen und speichern**. **Ohne Neustart** ist hier nicht möglich, weil der Server die `PalWorldSettings.ini` beim Stoppen überschreibt.
+
+Ist Dein Server bereits gestoppt, entfällt der Dialog: Die Änderung wird direkt gespeichert und gilt beim nächsten Start. Mehr dazu findest Du in [So nutzt Du den Config-Editor](/tutorials/gameserver/use-config-editor).
+
+## Fast Travel per SFTP einstellen
 
 > [!WARNING]
 > Stelle sicher, dass Dein Server gestoppt ist, bevor Du die Config-Datei bearbeitest. Änderungen an der `PalWorldSettings.ini` werden sonst vom Spiel überschrieben.
@@ -37,14 +59,14 @@ Du kannst einstellen, ob Spieler die Schnellreise-Funktion nutzen können.
    ```
 
 4. **Fast Travel einstellen**\
-   Suche den Parameter `bEnableFastTravel` und setze den gewünschten Wert:
+   Alle Einstellungen stehen in einer einzigen Zeile `OptionSettings=(...)`. Suche darin den folgenden Eintrag und ändere nur den Wert:
 
    ```text
    bEnableFastTravel=True
    ```
 
 5. **Server starten**\
-   Starte Deinen Server.
+   Speichere die Datei und starte Deinen Server.
 
 | Wert | Beschreibung |
 |------|-------------|

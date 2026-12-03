@@ -6,7 +6,7 @@ description: "Einem Counter-Strike Global Offensive Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["counter-strike-global-offensive"]
 author: "EmeraldHost Team"
@@ -118,9 +118,9 @@ Die Konsole ist in Counter-Strike Global Offensive standardmäßig deaktiviert. 
 ## Steam Account Token (GSLT)
 
 > [!NOTE]
-> In der **Verwaltung** Deines Servers findest Du das Pflichtfeld **Steam Account Token**. Dahinter steckt der Steam Game Server Login Token (GSLT), den der Server beim Start über `sv_setsteamaccount` an Steam übergibt. Der Token ist genau 32 Zeichen lang und besteht aus Buchstaben und Ziffern.
+> In der **Verwaltung** Deines Servers findest Du im **Config-Editor** im Bereich **Sicherheit** das Feld **Steam-Server-Token**. Ohne Token erscheint Dein Server nicht in der öffentlichen Serverliste. Dahinter steckt der Steam Game Server Login Token (GSLT), den der Server beim Start über `sv_setsteamaccount` an Steam übergibt. Der Token ist genau 32 Zeichen lang und besteht aus Buchstaben und Ziffern.
 >
-> Einen Token erstellst Du unter [Steam Game Server Accounts](https://steamcommunity.com/dev/managegameservers) mit der App-ID `730`. Trage ihn anschließend in der Verwaltung ein und starte Deinen Server neu.
+> Einen Token erstellst Du unter [Steam Game Server Accounts](https://steamcommunity.com/dev/managegameservers) mit der App-ID `4465480`, der App-ID der klassischen CS:GO-Version. Trage ihn anschließend im Feld **Steam-Server-Token** ein und starte Deinen Server neu.
 
 > [!WARNING]
 > Jeder gleichzeitig laufende Server benötigt einen **eigenen** Token. Denselben Token auf mehreren Servern zu verwenden, ist nicht zulässig.

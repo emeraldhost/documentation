@@ -6,6 +6,7 @@ description: "Map auf einem Garry's Mod Server ändern, Workshop-Maps einbinden 
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -31,7 +32,7 @@ Mit welcher Map Dein Server startet, legst Du im Config-Editor Deines Servers fe
    Navigiere zum **Config-Editor**.
 
 3. **Map eintragen**\
-   Trage im Feld **Map** den Namen der Map ein, zum Beispiel `gm_construct`. Der Server startet damit mit dem Parameter:
+   Trage im Feld **Startkarte** den Namen der Map ein, zum Beispiel `gm_construct`. Der Server startet damit mit dem Parameter:
 
    ```text
    +map gm_construct
@@ -60,20 +61,20 @@ Ohne Neustart wechselst Du die Map direkt über die Konsole.
    Ersetze `<map>` durch den Namen der Map, zum Beispiel `changelevel gm_construct`.
 
 > [!NOTE]
-> Der Wechsel per `changelevel` gilt nur bis zum nächsten Neustart. Danach startet der Server wieder mit der Map aus dem Feld **Map**. Gibt es die angegebene Map auf dem Server nicht, schlägt der Befehl fehl und der Server bleibt auf der aktuellen Map.
+> Der Wechsel per `changelevel` gilt nur bis zum nächsten Neustart. Danach startet der Server wieder mit der Map aus dem Feld **Startkarte**. Gibt es die angegebene Map auf dem Server nicht, schlägt der Befehl fehl und der Server bleibt auf der aktuellen Map.
 
 ## Map aus dem Steam Workshop nutzen
 
 Workshop-Maps lädt der Server über Deine Workshop Collection herunter. Eine Workshop-Map, die nicht in der Collection ist, lädt der Server nicht herunter und verteilt sie auch nicht an die Spieler.
 
 1. **Map zur Collection hinzufügen**\
-   Füge die Map im [Steam Workshop für Garry's Mod](https://steamcommunity.com/app/4000/workshop/) zu der Collection hinzu, deren ID im Feld **Workshop ID** eingetragen ist. Wie Du eine Collection einrichtest, erfährst Du unter [Mods hinzufügen](/tutorials/gameserver/garrys-mod/add-mods).
+   Füge die Map im [Steam Workshop für Garry's Mod](https://steamcommunity.com/app/4000/workshop/) zu der Collection hinzu, deren ID im Feld **Workshop-Kollektion** eingetragen ist. Wie Du eine Collection einrichtest, erfährst Du unter [Mods hinzufügen](/tutorials/gameserver/garrys-mod/add-mods).
 
 2. **Map-Namen herausfinden**\
    Ermittle den `.bsp`-Namen der Map (siehe [nächster Abschnitt](#bsp-namen-einer-workshop-map-herausfinden)).
 
 3. **Map eintragen**\
-   Trage den `.bsp`-Namen im **Config-Editor** im Feld **Map** ein.
+   Trage den `.bsp`-Namen im **Config-Editor** im Feld **Startkarte** ein.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu. Der Server lädt die Collection beim Start herunter und startet anschließend mit der Map.
@@ -96,7 +97,7 @@ Der Titel im Steam Workshop weicht oft vom eigentlichen Map-Namen ab. Den genaue
    ```
 
 3. **Map-Datei suchen**\
-   Im entpackten Ordner findest Du die Map im Unterordner `maps/`. Der Dateiname ohne die Endung `.bsp` ist der Name, den Du im Feld **Map** oder bei `changelevel` angibst.
+   Im entpackten Ordner findest Du die Map im Unterordner `maps/`. Der Dateiname ohne die Endung `.bsp` ist der Name, den Du im Feld **Startkarte** oder bei `changelevel` angibst.
 
 > [!WARNING]
 > Der Server läuft unter Linux und Dateinamen sind dort **groß- und kleinschreibungsabhängig**. Übernimm den Map-Namen deshalb exakt so, wie er in der Datei steht.
@@ -121,7 +122,7 @@ Maps, die nicht aus dem Workshop stammen, lädst Du als `.bsp`-Datei auf den Ser
    Beispiel: `/garrysmod/maps/gm_beispielmap.bsp`
 
 4. **Map eintragen**\
-   Trage den Dateinamen ohne `.bsp` im **Config-Editor** im Feld **Map** ein, im Beispiel also `gm_beispielmap`.
+   Trage den Dateinamen ohne `.bsp` im **Config-Editor** im Feld **Startkarte** ein, im Beispiel also `gm_beispielmap`.
 
 5. **Server starten**\
    Speichere die Einstellung und starte Deinen Server.
@@ -140,4 +141,4 @@ Viele Gamemodes sind auf bestimmte Maps ausgelegt. Am Präfix des Map-Namens erk
 | `ttt_` | Trouble in Terrorist Town |
 | `ph_` | Prop Hunt |
 
-Die Präfixe sind eine Konvention und keine feste Regel. Ein Gamemode startet zwar auch auf einer unpassenden Map, dort fehlen ihm aber zum Beispiel Spawn-Punkte oder Waffen-Platzierungen. Die Standard-Map `gm_flatgrass` eignet sich nur für Sandbox. Wenn Du den [Gamemode änderst](/tutorials/gameserver/garrys-mod/change-gamemode), passe deshalb auch das Feld **Map** an.
+Die Präfixe sind eine Konvention und keine feste Regel. Ein Gamemode startet zwar auch auf einer unpassenden Map, dort fehlen ihm aber zum Beispiel Spawn-Punkte oder Waffen-Platzierungen. Die Standard-Map `gm_flatgrass` eignet sich nur für Sandbox. Wenn Du den [Gamemode änderst](/tutorials/gameserver/garrys-mod/change-gamemode), passe deshalb auch das Feld **Startkarte** an.

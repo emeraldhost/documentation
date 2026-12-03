@@ -6,6 +6,7 @@ description: "Savegame von einem Project Zomboid Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["project-zomboid"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/project-zomboid/change-server-name", "gameserver/project-z
 Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – zum Beispiel als zusätzliche Sicherung, zum Archivieren oder um es auf einen anderen Server zu übertragen.
 
 > [!WARNING]
-> Stoppe Deinen Server, bevor Du die Dateien herunterlädst. Während der Server läuft, speichert er regelmäßig – Du würdest sonst einen unvollständigen oder beschädigten Spielstand herunterladen.
+> Stoppe Deinen Server, bevor Du die Dateien herunterlädst. Der Server schreibt den Spielstand beim Beenden und, wenn im **Config-Editor** unter **Automatisch speichern alle** ein Wert eingestellt ist, zusätzlich in diesem Abstand. Lädst Du bei laufendem Server herunter, erhältst Du einen veralteten, unvollständigen oder beschädigten Spielstand.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -33,7 +34,7 @@ Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – 
    Wechsle in folgendes Verzeichnis:
 
    ```text
-   /Zomboid/Saves/Multiplayer/
+   /.cache/Saves/Multiplayer/
    ```
 
 4. **Dateien herunterladen**\
@@ -44,7 +45,10 @@ Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – 
 
 > [!TIP]
 > **Den richtigen Ordner finden**\
-> Im Verzeichnis `Multiplayer/` liegt für jeden Spielstand ein eigener Ordner. Liegen dort mehrere Ordner, erkennst Du den aktuell genutzten Spielstand am neuesten Änderungsdatum.
+> Im Verzeichnis `Multiplayer/` liegt für jeden Spielstand ein eigener Ordner. Dein Server nutzt den Ordner, der so heißt wie sein Spielstand, standardmäßig `ProjectZomboid`. Den Namen siehst Du in der Verwaltung im **Config-Editor** im **Expertenmodus** im Feld **Name des Spielstands**.
+
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung unter **Welten**: Dort lädst Du die Welt über **Herunterladen** auf Deinen PC.
 
 > [!TIP]
 > **Spielstand wieder einspielen**\

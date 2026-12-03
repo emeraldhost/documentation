@@ -6,6 +6,7 @@ description: "Savegame auf einen Soulmask Server hochladen"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -48,6 +49,8 @@ Ersetze `<SteamID>` durch Deine Steam-ID und `<InviteCode>` durch den Einladungs
    /WS/Saved/Worlds/Dedicated/Level01_Main/
    ```
 
+   `Level01_Main` ist der Ordner der Map **Cloud Mist Forest**. Hast Du im **Config-Editor** im Feld **Karte** die Map **Shifting Sands** gewählt, lade die Datei stattdessen in den Ordner `DLC_Level01_Main` hoch.
+
 > [!WARNING]
 > Bestehende Dateien im Zielverzeichnis werden überschrieben. Erstelle vorher ein Backup, falls Du die aktuelle Welt behalten möchtest.
 
@@ -63,3 +66,6 @@ Ersetze `<SteamID>` durch Deine Steam-ID und `<InviteCode>` durch den Einladungs
 
 > [!TIP]
 > Falls Deine Einstellungsdatei `GameXishu_2.json` heißt, benenne sie vor dem Hochladen in `GameXishu.json` um.
+
+> [!TIP]
+> Ohne SFTP geht es auf der Seite **Welten** Deiner Verwaltung: Über **Welt hochladen** lädst Du eine Welt als `.zip`- oder `.tar.gz`-Archiv hoch, sie wird auf dem Server automatisch entpackt.

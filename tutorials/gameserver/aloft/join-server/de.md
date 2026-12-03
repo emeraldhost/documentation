@@ -6,7 +6,7 @@ description: "Schritt-für-Schritt-Anleitung, wie Du Deinem Aloft-Server sowohl 
 tags: []
 date: "2025-10-09"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["aloft"]
 author: "EmeraldHost Team"
@@ -59,19 +59,19 @@ Du kannst Deinem Aloft-Server über den Raum-Code oder die öffentliche Server L
 ## Öffentliche Server Liste Variante
 
 > [!NOTE]
-> Wenn Du Deinen Server nicht findest, stelle sicher, dass die Server-Region mit der Region in der Server Liste übereinstimmt.
+> Wenn Du Deinen Server nicht findest, stelle sicher, dass in der Server Liste die Region ausgewählt ist, in der Dein Server steht.
 
 1. **Dashboard öffnen**\
    Öffne Dein Dashboard und wähle Deinen Aloft Server aus.
 
 2. **Config-Editor öffnen**\
-   Gehe zum **Config-Editor**.
+   Klicke in der linken Seitenleiste auf **Config-Editor**.
 
 3. **Server Liste finden**\
-   Scrolle nach unten zu „Server Liste“.
+   Klicke links unter **Einstellungen** auf die Kategorie **Allgemein**. Dort findest Du die Einstellung **In der Serverliste**.
 
 4. **Wert setzen**\
-   Setze den Wert auf `true`.
+   Schalte **In der Serverliste** ein (Standard: an). Hast Du die Einstellung geändert, klicke auf **Prüfen und speichern** und starte Deinen Server neu.
 
 5. **Aloft starten**\
    Starte Aloft.

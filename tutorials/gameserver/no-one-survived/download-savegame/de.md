@@ -6,6 +6,7 @@ description: "Savegame von einem No One Survived Server herunterladen"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-one-survived"]
 author: "EmeraldHost Team"
@@ -41,7 +42,7 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 
    > [!NOTE]
    > **Welcher Spielstand ist der aktive?**\
-   > Welcher Spielstand aktuell geladen wird, siehst Du am Savegame-Namen in der **Verwaltung**. Der Server verwendet die Dateien, deren Name vor dem ersten Unterstrich genau diesem Eintrag entspricht.
+   > Welcher Spielstand aktuell geladen wird, siehst Du in der Verwaltung im **Config-Editor** im Feld **Spielstand** oder auf der Seite **Spielstände** am Status **Aktiv**. Der Server verwendet die Dateien, deren Name vor dem ersten Unterstrich genau diesem Eintrag entspricht.
 
 5. **Automatische Sicherungen herunterladen (optional)**\
    Möchtest Du zusätzlich die Zwischenstände des Servers sichern, wechsle in folgendes Verzeichnis und lade die dortigen Dateien ebenfalls herunter:
@@ -59,6 +60,10 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 
 7. **Server starten**\
    Starte Deinen Server wieder.
+
+> [!TIP]
+> **Herunterladen über die Seite Spielstände**\
+> Alternativ lädst Du einen Spielstand in der Verwaltung auf der Seite **Spielstände** über das Menü (**…**) seiner Zeile herunter, siehe [Welten und Spielstände verwalten](/tutorials/gameserver/manage-worlds).
 
 > [!TIP]
 > **Spielstand wieder einspielen**\

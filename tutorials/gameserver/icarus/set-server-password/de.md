@@ -6,6 +6,7 @@ description: "Server Passwort auf einem Icarus Server setzen"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["icarus"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ Du kannst Deinen Server mit einem Passwort schützen, sodass nur Spieler mit dem
    Navigiere zum **Config-Editor**.
 
 3. **Passwort setzen**\
-   Trage das gewünschte Passwort im Feld **Server Passwort** ein und speichere die Einstellung.
+   Trage das gewünschte Passwort im Feld **Server-Passwort** ein und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

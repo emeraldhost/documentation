@@ -6,6 +6,7 @@ description: "Join an Operation Harsh Doorstop server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["operation-harsh-doorstop"]
 author: "EmeraldHost Team"
@@ -23,7 +24,7 @@ You can either find your server in the in-game server browser or add it to Steam
 ## Find connection details
 
 > [!IMPORTANT]
-> The IP address and the ports of your server can be found in the **dashboard**. There are no fixed default values – the ports are assigned to your server and may differ from those of other servers.
+> The IP address and the ports of your server can be found in the **dashboard**. There are no fixed default values – the ports are assigned to your server and may differ from those of other servers. You find the **Query Port** and the **RCON port** in the **Config Editor** in **Expert mode** in the **Query port** and **RCON port** fields (**Server and RCON** section).
 
 ## Via the in-game server browser
 
@@ -95,7 +96,7 @@ If your server does not show up in the server browser, add it directly in Steam.
 >
 > - Is the server actually running according to the dashboard?
 > - Did you enter the **Query Port**? Try the **Game Port** as an alternative.
-> - If the dashboard only shows one port, ask support which port is the Query Port.
+> - You find the Query Port in the **Config Editor** in **Expert mode** in the **Query port** field.
 > - Did you refresh the list in Steam after adding the server? Without a refresh the entry stays empty.
 
 > [!NOTE]

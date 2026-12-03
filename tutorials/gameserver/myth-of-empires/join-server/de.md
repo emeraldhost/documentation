@@ -6,6 +6,7 @@ description: "Einem Myth of Empires Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["myth-of-empires"]
 author: "EmeraldHost Team"
@@ -41,13 +42,13 @@ Deinem Myth of Empires Server trittst Du über den Serverbrowser im Spiel bei. D
    Gib den Namen Deines Servers in das Suchfeld ein. Die Liste wird auf passende Treffer eingegrenzt.
 
    > [!TIP]
-   > Den Namen Deines Servers findest Du in der **Verwaltung**. Suche notfalls nur nach einem markanten Teil des Namens.
+   > Den Namen Deines Servers findest Du in der **Verwaltung** im **Config-Editor** im Feld **Servername**. Suche notfalls nur nach einem markanten Teil des Namens.
 
 5. **Verbinden**\
    Klicke Deinen Server an und bestätige den Beitritt.
 
 6. **Passwort eingeben**\
-   Hast Du für Deinen Server ein Passwort gesetzt, wirst Du beim Beitreten danach gefragt. Trage es ein und bestätige.
+   Hast Du für Deinen Server ein Passwort gesetzt, wirst Du beim Beitreten danach gefragt. Trage es ein und bestätige. Ein Passwort setzt Du im **Config-Editor** im Bereich **Server** im Feld **Weitere Spielparameter**, zum Beispiel mit `-PrivateServerPassword=DeinPasswort`.
 
 7. **Charakter erstellen**\
    Beim ersten Beitritt legst Du Deinen Charakter an. Danach wird Dein Fortschritt auf dem Server gespeichert.

@@ -6,7 +6,7 @@ description: "Einem Craftopia Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["craftopia"]
 author: "EmeraldHost Team"
@@ -62,7 +62,7 @@ Craftopia hat **keinen Serverbrowser und keine Serverliste**. Du verbindest Dich
 
 ## Passwortgeschützter Server
 
-Ist für Deinen Server ein Passwort gesetzt, fragt Craftopia es beim Verbinden ab.
+Ist für Deinen Server ein Passwort gesetzt, fragt Craftopia es beim Verbinden ab. Das Passwort legst Du in der Verwaltung im **Config-Editor** fest: Schalte **Passwort verlangen** ein und trage das Passwort im Feld **Server-Passwort** ein.
 
 > [!WARNING]
 > Das Serverpasswort von Craftopia ist **eine reine Zahl mit maximal acht Stellen**. Buchstaben oder Sonderzeichen sind nicht möglich – ein Passwort wie `12345678` ist gültig, `MeinPasswort` nicht.

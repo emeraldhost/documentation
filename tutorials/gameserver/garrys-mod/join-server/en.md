@@ -6,7 +6,7 @@ description: "Join a Garry's Mod server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/garrys-mod/add-admin", "gameserver/garrys-mod/add-mods", "
 ## Find connection details
 
 > [!NOTE]
-> You can find the **IP address** and the **port** of your server in the **dashboard**. Garry's Mod uses the same port for gameplay and for server queries – there is no separate query port you would have to enter. By default this is port `27015`.
+> You can find the **IP address** and the **port** of your server in the **dashboard**. Garry's Mod uses the same port for gameplay and for server queries, there is no separate query port you would have to enter.
 
 ## Via the in-game Legacy Browser
 
@@ -92,4 +92,4 @@ related: ["gameserver/garrys-mod/add-admin", "gameserver/garrys-mod/add-mods", "
 
 > [!NOTE]
 > **Server not showing up in the public server list?**\
-> Since May 2020, Garry's Mod servers without a Steam Game Server Login Token (GSLT) receive a severe penalty in the server list ranking. You can create a token at [Steam Game Server Accounts](https://steamcommunity.com/dev/managegameservers) using app ID `4000`. Then enter it in the **dashboard** of your server in the **Config Editor** in the **Steam Account Token** field and restart the server. The server then starts with the parameter `+sv_setsteamaccount <Token>`. Every server needs its own token. A step-by-step guide is available under [Set GSL Token](/tutorials/gameserver/garrys-mod/set-gsl-token). Connecting directly via IP and port works without a token as well.
+> Since May 2020, Garry's Mod servers without a Steam Game Server Login Token (GSLT) receive a severe penalty in the server list ranking. You can create a token at [Steam Game Server Accounts](https://steamcommunity.com/dev/managegameservers) using app ID `4000`. Then enter it in the **dashboard** of your server in the **Config Editor** in the **Steam game server token** field and restart the server. The server then starts with the parameter `+sv_setsteamaccount <Token>`. Every server needs its own token. A step-by-step guide is available under [Set GSL Token](/tutorials/gameserver/garrys-mod/set-gsl-token). Connecting directly via IP and port works without a token as well.

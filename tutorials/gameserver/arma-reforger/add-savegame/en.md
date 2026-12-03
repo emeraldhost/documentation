@@ -6,7 +6,7 @@ description: "Upload a savegame to an Arma Reforger server"
 tags: []
 date: "2026-04-11"
 visibility: "public"
-updated: "2026-10-02"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-reforger"]
 author: "EmeraldHost Team"
@@ -42,8 +42,11 @@ You can transfer a savegame to your server to continue an existing game state.
    > [!NOTE]
    > The `.save` folder starts with a dot and is therefore hidden. If you cannot see it in your SFTP client, enable the display of hidden files there.
 
-> [!WARNING]
-> Uploading files will overwrite any existing savegame on the server.
+   > [!WARNING]
+   > Uploading files will overwrite any existing savegame on the server.
 
 4. **Start the server**\
    Start your server. Your savegame will now be loaded.
+
+> [!NOTE]
+> The `-loadSessionSave` start parameter makes the server load the last save on start. After the installation, it is set in the **Config Editor** in **Expert mode** in the **Server** area in the **Additional start parameters** field. If you remove it there, the scenario starts without a save.

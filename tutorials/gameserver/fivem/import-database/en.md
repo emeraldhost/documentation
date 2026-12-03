@@ -6,6 +6,7 @@ description: "Import an SQL file into your FiveM server database using phpMyAdmi
 tags: []
 date: "2026-08-07"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -45,7 +46,7 @@ If your database already holds data, export it before importing.
 > A [backup](/tutorials/gameserver/create-backup) from the dashboard covers the files of your server. Your database has to be backed up separately through phpMyAdmin.
 
 1. **Open phpMyAdmin**\
-   In the dashboard, go to **Databases** and click the **external icon** next to your database, then log in.
+   In the dashboard, go to **Databases** and click the **phpMyAdmin** button in the row of your database, then log in with the **Username** and **Password** from the table.
 
 2. **Select the database**\
    Click your database in the left sidebar.

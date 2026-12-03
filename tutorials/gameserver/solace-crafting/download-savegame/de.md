@@ -6,6 +6,7 @@ description: "Savegame von einem Solace Crafting Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["solace-crafting"]
 author: "EmeraldHost Team"
@@ -19,6 +20,9 @@ related: ["gameserver/solace-crafting/add-savegame", "gameserver/solace-crafting
 ---
 
 Du kannst die Welt Deines Servers jederzeit auf Deinen PC herunterladen – zum Beispiel als zusätzliche Sicherung, zum Archivieren oder um sie auf einen anderen Server zu übertragen.
+
+> [!TIP]
+> Ohne SFTP geht es auf der Seite **Welten** Deiner Verwaltung: Dort lädst Du jede Welt mit einem Klick herunter. Mehr dazu erfährst Du unter [Welten verwalten](/tutorials/gameserver/manage-worlds).
 
 > [!WARNING]
 > Stoppe Deinen Server, bevor Du die Dateien herunterlädst. Während der Server läuft, speichert er regelmäßig – Du würdest sonst einen unvollständigen oder beschädigten Spielstand herunterladen.
@@ -47,7 +51,7 @@ Du kannst die Welt Deines Servers jederzeit auf Deinen PC herunterladen – zum 
 
 > [!TIP]
 > **Die richtige Welt finden**\
-> Welche Welt Dein Server aktuell lädt, steht in der Datei `servercfg.dat` beim Wert `worldSaveToUse`. Der dort eingetragene Name entspricht dem Ordnernamen im Verzeichnis `Worlds`. Ohne Änderung ist das der Ordner `MultiplayerWorld`.
+> Welche Welt Dein Server aktuell lädt, siehst Du in der Verwaltung im **Config-Editor** im Feld **Spielstand** (in der Datei `servercfg.dat` der Wert `worldSaveToUse`). Der dort eingetragene Name entspricht dem Ordnernamen im Verzeichnis `Worlds`. Ohne Änderung ist das der Ordner `MultiplayerWorld`.
 
 > [!TIP]
 > **Konfiguration mitsichern**\

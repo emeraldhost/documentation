@@ -6,6 +6,7 @@ description: "Add a savegame to a PixARK server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["pixark"]
 author: "EmeraldHost Team"
@@ -30,7 +31,7 @@ A foreign save only loads if it matches the configuration of your server:
 | Requirement | Explanation |
 |-------------|-------------|
 | Same map | The save has to come from the same map your server starts. If your server starts a different map, the save will not be loaded. |
-| Same world name | PixARK stores the world under the world name defined at server start. If the save comes from a provider that used a different world name, your server will not find it and generates a new world instead. |
+| Same world name | PixARK stores the world in the folder `ShooterGame/Saved/CubeServers/<map>/<world name>/`. You set the world name your server loads on start in the dashboard in the **Config Editor** in the **World name** field (default: `World`). If the save comes from a provider that used a different world name, enter that name there. Otherwise your server will not find the save and generates a new world instead. |
 
 > [!WARNING]
 > If your server starts with a freshly generated world instead of your save after uploading, one of these two requirements is not met. In that case do not keep playing – stop the server right away, otherwise you overwrite the uploaded save.
@@ -72,3 +73,7 @@ A foreign save only loads if it matches the configuration of your server:
 
 > [!NOTE]
 > Once the server runs with the new save and everything works, you can delete the renamed `Saved_old` folder. Download it to your PC beforehand if you want to keep it.
+
+> [!TIP]
+> **Transfer a single world only**\
+> You manage single worlds in the dashboard under **Worlds**. There you upload a world folder as a `.zip` or `.tar.gz` archive and set which world your server loads on start. The server is stopped for this.

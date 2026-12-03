@@ -6,6 +6,7 @@ description: "Admin auf einem Barotrauma Server hinzufügen und entfernen"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -35,7 +36,7 @@ Du kannst Admins über die Datei `clientpermissions.xml` verwalten.
    Öffne die Datei `clientpermissions.xml` unter:
 
    ```text
-   /config/clientpermissions.xml
+   /Data/clientpermissions.xml
    ```
 
 4. **Admin hinzufügen**\

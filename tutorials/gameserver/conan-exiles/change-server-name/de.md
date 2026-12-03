@@ -6,6 +6,7 @@ description: "Server Namen auf einem Conan Exiles Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["conan-exiles"]
 author: "EmeraldHost Team"
@@ -24,8 +25,11 @@ related: ["gameserver/conan-exiles/change-max-players", "gameserver/conan-exiles
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Server Name eintragen**\
-   Trage den gewünschten Namen im Feld **Server Name** ein.
+3. **Servername eintragen**\
+   Trage den gewünschten Namen im Feld **Servername** ein. Er darf bis zu 64 Zeichen lang sein, Anführungszeichen (`"`) sind nicht erlaubt.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
+
+> [!NOTE]
+> Der Servername wird bei jedem Start an den Server übergeben und überschreibt den Eintrag `ServerName` in der `Engine.ini`. Ändere ihn deshalb immer im **Config-Editor** und nicht direkt in der Datei.

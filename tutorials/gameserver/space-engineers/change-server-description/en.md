@@ -6,6 +6,7 @@ description: "Change the server description on a Space Engineers server"
 tags: []
 date: "2026-07-08"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ The server description is shown to players in the server list in addition to the
    Navigate to the **Config Editor**.
 
 3. **Change server description**\
-   Enter the desired text in the **Server Description** field and save the setting.
+   In the **General** section, enter the desired text in the **Server description** field (at most 200 characters, the field must not be empty) and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

@@ -6,6 +6,7 @@ description: "Savegame auf einem Arma 3 Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-3"]
 author: "EmeraldHost Team"
@@ -46,7 +47,7 @@ Der Spielstand ist dabei immer eine einzelne Datei mit der Endung `.vars.Arma3Pr
 
 ## Profilnamen Deines Servers ermitteln
 
-Dein Server speichert unter dem Profilnamen, den er beim Start verwendet. Diesen Namen brauchst Du, damit die hochgeladene Datei auch geladen wird.
+Dein Server speichert unter dem Profilnamen, den er beim Start verwendet. Diesen Namen brauchst Du, damit die hochgeladene Datei auch geladen wird. Dein Server startet immer mit dem Profilnamen `server`.
 
 1. **Per SFTP verbinden**\
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
@@ -55,14 +56,14 @@ Dein Server speichert unter dem Profilnamen, den er beim Start verwendet. Diesen
    Wechsle in folgendes Verzeichnis:
 
    ```text
-   /serverprofile/home/
+   /.local/share/Arma 3 - Other Profiles/
    ```
 
-3. **Profilnamen ablesen**\
-   Der Ordner, der hier liegt, trägt den Profilnamen Deines Servers. Darin findest Du die zugehörige Datei:
+3. **Profilordner prüfen**\
+   Der Ordner `server`, der hier liegt, ist das Profil Deines Servers. Darin findest Du die zugehörige Datei:
 
    ```text
-   /serverprofile/home/<Profilname>/<Profilname>.vars.Arma3Profile
+   /.local/share/Arma 3 - Other Profiles/server/server.vars.Arma3Profile
    ```
 
    > [!NOTE]
@@ -74,7 +75,7 @@ Dein Server speichert unter dem Profilnamen, den er beim Start verwendet. Diesen
    Stoppe Deinen Server über die Verwaltung. Solange der Server läuft, schreibt er selbst in die Profildatei.
 
 2. **Datei umbenennen**\
-   Benenne Deine lokale Datei auf den Profilnamen Deines Servers um. Heißt der Profilordner `server`, muss die Datei `server.vars.Arma3Profile` heißen.
+   Benenne Deine lokale Datei auf den Profilnamen Deines Servers um. Die Datei muss `server.vars.Arma3Profile` heißen.
 
 3. **Per SFTP verbinden**\
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
@@ -83,7 +84,7 @@ Dein Server speichert unter dem Profilnamen, den er beim Start verwendet. Diesen
    Lade die Datei in den Profilordner hoch und überschreibe die vorhandene Datei:
 
    ```text
-   /serverprofile/home/<Profilname>/
+   /.local/share/Arma 3 - Other Profiles/server/
    ```
 
 5. **Mission bereitstellen**\
@@ -101,7 +102,7 @@ Dein Server speichert unter dem Profilnamen, den er beim Start verwendet. Diesen
 
 ## Spielstand zurücksetzen
 
-Möchtest Du komplett neu anfangen, löschst Du die Datei `<Profilname>.vars.Arma3Profile` bei gestopptem Server. Einen anderen Weg, den Fortschritt einer persistenten Mission zurückzusetzen, gibt es nicht.
+Möchtest Du komplett neu anfangen, löschst Du die Datei `server.vars.Arma3Profile` bei gestopptem Server. Einen anderen Weg, den Fortschritt einer persistenten Mission zurückzusetzen, gibt es nicht.
 
 > [!IMPORTANT]
 > Lade Dir die Datei vor dem Löschen herunter – siehe [Savegame herunterladen](/tutorials/gameserver/arma-3/download-savegame). Einmal gelöscht, lässt sich der Fortschritt nicht wiederherstellen.

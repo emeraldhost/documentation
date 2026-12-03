@@ -6,6 +6,7 @@ description: "Savegame von einem Avorion Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["avorion"]
 author: "EmeraldHost Team"
@@ -34,7 +35,7 @@ Du kannst die Galaxie Deines Servers jederzeit auf Deinen PC herunterladen – z
 
    > [!NOTE]
    > **Welche Galaxie ist die richtige?**\
-   > Den Namen Deiner aktuellen Galaxie findest Du in der **Verwaltung** im **Config-Editor** im Feld für den Galaxie-Namen (**Galaxy Name**). Der Ordner heißt exakt so.
+   > Den Namen Deiner aktuellen Galaxie findest Du in der **Verwaltung** im **Config-Editor** in der Gruppe **Neue Galaxie** im Feld **Galaxie**. Der Ordner heißt exakt so.
 
 4. **Ordner herunterladen**\
    Lade den **kompletten** Galaxie-Ordner mit allen enthaltenen Dateien und Unterordnern auf Deinen PC herunter.

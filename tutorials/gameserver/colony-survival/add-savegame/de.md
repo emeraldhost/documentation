@@ -6,6 +6,7 @@ description: "Savegame auf einem Colony Survival Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["colony-survival"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ Ein Spielstand in Colony Survival ist **ein kompletter Ordner**, keine einzelne 
 ```
 
 > [!IMPORTANT]
-> Der Ordnername muss exakt mit dem Wert übereinstimmen, den Du in der **Verwaltung** im Feld **World Name** einträgst – inklusive Groß- und Kleinschreibung. Findet der Server keinen passenden Ordner, erstellt er stattdessen eine neue, leere Welt.
+> Der Ordnername muss exakt mit dem Wert übereinstimmen, den Du in der **Verwaltung** im **Config-Editor** im Feld **Weltname** einträgst – inklusive Groß- und Kleinschreibung. Findet der Server keinen passenden Ordner, erstellt er stattdessen eine neue, leere Welt.
 
 ## Dateien eines Spielstands
 
@@ -42,6 +43,9 @@ Ein Spielstand in Colony Survival ist **ein kompletter Ordner**, keine einzelne 
 > Stammt die Welt aus einer älteren Spielversion, kann sie statt `world.sqlite3` noch einen Ordner `regions/` und eine Datei `settings_readonly.json` enthalten. Lade in diesem Fall ebenfalls den kompletten Ordner hoch – der Server wandelt die Welt beim Laden um. Sehr alte Welten (aus der Zeit vor Version 0.9) lassen sich nicht mehr laden.
 
 ## Savegame hochladen
+
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung unter **Welten**: Über **Hochladen** lädst Du Deinen Weltordner als ZIP- oder tar.gz-Archiv hoch. Dort legst Du auch fest, welche Welt Dein Server beim Start lädt, und passt so das Feld **Weltname** nicht von Hand an.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung. Solange der Server läuft, schreibt er laufend in die Datenbank und sperrt das Savegame-Verzeichnis.
@@ -68,14 +72,14 @@ Ein Spielstand in Colony Survival ist **ein kompletter Ordner**, keine einzelne 
    > [!WARNING]
    > Existiert bereits ein Ordner mit demselben Namen, lösche ihn vorher oder benenne Deinen hochgeladenen Ordner um. Vermische niemals die Dateien zweier Welten in einem Ordner.
 
-6. **World Name eintragen**\
-   Öffne die **Verwaltung**, wechsle zum **Config-Editor** und trage im Feld **World Name** exakt den Ordnernamen aus Schritt 5 ein.
+6. **Weltname eintragen**\
+   Öffne die **Verwaltung**, wechsle zum **Config-Editor** und trage im Feld **Weltname** exakt den Ordnernamen aus Schritt 5 ein.
 
 7. **Server starten**\
    Starte Deinen Server. Beim Start wird jetzt Deine hochgeladene Welt geladen.
 
 > [!TIP]
-> Prüfe nach dem Start die Konsole in der Verwaltung. Lädt der Server die gewünschte Welt, taucht ihr Name dort auf. Erstellt er stattdessen eine neue Welt, stimmt der Ordnername nicht mit dem Feld **World Name** überein.
+> Prüfe nach dem Start die Konsole in der Verwaltung. Lädt der Server die gewünschte Welt, taucht ihr Name dort auf. Erstellt er stattdessen eine neue Welt, stimmt der Ordnername nicht mit dem Feld **Weltname** überein.
 
 ## Welt von einem anderen Server übernehmen
 

@@ -6,6 +6,7 @@ description: "Kick and ban players on an Arma 3 server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-3"]
 author: "EmeraldHost Team"
@@ -75,37 +76,31 @@ There are two ways to remove players: directly in the game through the chat cons
 With RCON you manage players from your PC without being in the game. In Arma 3, RCON runs exclusively through BattlEye.
 
 > [!IMPORTANT]
-> RCON only works while BattlEye is active on your server. If the `server.cfg` contains `BattlEye = 0;`, RCON cannot be used.
+> RCON only works while BattlEye is active on your server. After the installation, BattlEye is turned on.
 
 1. **Stop the server**\
    Stop your server via the dashboard.
 
-2. **Enable BattlEye**\
-   Open the file `/server.cfg` via [SFTP](/tutorials/gameserver/establish-sftp-connection) and make sure it contains the following value:
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor** in the dashboard.
 
-   ```text
-   BattlEye = 1;
-   ```
+3. **Check BattlEye**\
+   Make sure the **BattlEye** switch in the **Security and mods** section is turned on.
 
-3. **Determine the port**\
-   RCON runs through the BattlEye port of your server – that is the **Game Port + 4**. The ports assigned to your server are shown in the **dashboard**. If that port is not available to you, assign an additional port to your server there and use it instead.
+4. **Set the RCON password**\
+   Switch to **Expert mode** and enter a password in the **RCON password** field in the **Server** section. Only letters and numbers are allowed. If the field stays empty, RCON is turned off.
 
-4. **Create the BattlEye configuration**\
-   Change into the `battleye` folder of your server via SFTP and create the file `beserver_x64.cfg` there – or open it if it already exists. Enter the following two lines:
+5. **Read the RCON port**\
+   The **RCON port** field below shows the port RCON tools use to reach your server. It is assigned automatically and cannot be changed.
 
-   ```text
-   RConPassword yourRconPassword
-   RConPort yourRconPort
-   ```
+6. **Start the server**\
+   Save the settings and start your server.
 
-   > [!NOTE]
-   > BattlEye creates the folder automatically the first time the server starts with BattlEye enabled, by default inside the server profile directory – so under `/serverprofile/battleye`. If you cannot find it, start your server once with `BattlEye = 1;` and stop it again afterwards. If your server starts with the 32-bit binary, the file is called `beserver.cfg` instead of `beserver_x64.cfg`.
-
-5. **Start the server**\
-   Save the changes and start your server.
-
-6. **Connect via RCON**\
+7. **Connect via RCON**\
    Connect using an RCON tool such as [BattleWarden](https://battlewarden.net/) and enter the IP address of your server, the RCON port and the RCON password.
+
+> [!NOTE]
+> The dashboard writes the RCON password and the RCON port into the files `beserver.cfg` and `beserver_x64.cfg` in the `battleye/launch` folder on every start. If you change these entries directly in the files, it has no effect.
 
 ## RCON commands
 

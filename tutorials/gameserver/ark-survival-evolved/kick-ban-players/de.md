@@ -6,6 +6,7 @@ description: "Spieler auf einem ARK Survival Evolved Server kicken und bannen"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["ark-survival-evolved"]
 author: "EmeraldHost Team"
@@ -36,24 +37,27 @@ Du kannst Spieler per Konsolenbefehl kicken und bannen.
    Drücke die `Tab`-Taste, um die Konsole zu öffnen.
 
 3. **Spieler anzeigen**\
-   Gib den Befehl `ListPlayers` ein, um alle verbundenen Spieler und deren SteamID64 anzuzeigen.
+   Gib den Befehl `cheat ListPlayers` ein, um alle verbundenen Spieler und deren SteamID64 anzuzeigen.
 
 4. **Spieler kicken oder bannen**\
    Verwende einen der folgenden Befehle:
 
    ```text
-   KickPlayer <SteamID64>
+   cheat KickPlayer <SteamID64>
    ```
 
    ```text
-   BanPlayer <SteamID64>
+   cheat BanPlayer <SteamID64>
    ```
 
 ## Befehle im Überblick
 
 | Befehl | Beschreibung |
 |--------|-------------|
-| `ListPlayers` | Alle verbundenen Spieler anzeigen |
-| `KickPlayer <SteamID64>` | Spieler vom Server kicken |
-| `BanPlayer <SteamID64>` | Spieler dauerhaft bannen |
-| `UnbanPlayer <SteamID64>` | Ban eines Spielers aufheben |
+| `cheat ListPlayers` | Alle verbundenen Spieler anzeigen |
+| `cheat KickPlayer <SteamID64>` | Spieler vom Server kicken |
+| `cheat BanPlayer <SteamID64>` | Spieler dauerhaft bannen |
+| `cheat UnbanPlayer <SteamID64>` | Ban eines Spielers aufheben |
+
+> [!TIP]
+> Die Befehle kannst Du auch in der Verwaltung Deines Servers in der **Konsole** eingeben, dort ohne `cheat` davor, z.B. `BanPlayer <SteamID64>`.

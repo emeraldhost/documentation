@@ -6,6 +6,7 @@ description: "Set up administrators on a FiveM server"
 tags: []
 date: "2026-08-07"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -28,7 +29,7 @@ A FiveM server has two permission systems that work independently of each other:
 
 ## Option 1: Create an admin in txAdmin
 
-txAdmin is already included in FXServer. To start it, the **txAdmin** field in the **Config Editor** of your server dashboard has to be set to `1`.
+txAdmin is already included in FXServer. To start it, the **txAdmin** switch in the **Server and txAdmin** group of the **Config Editor** in your server dashboard has to be on.
 
 The first admin (the **Master admin**) is created during the initial txAdmin setup and is linked to a Cfx.re account – the procedure is described under [Enable txAdmin](/tutorials/gameserver/fivem/enable-txadmin). Every additional admin is created afterwards in the **Admin Manager**.
 
@@ -148,9 +149,12 @@ There are two ways to get a player's identifier:
 > If your server runs with txAdmin, you enter commands such as `status` in the **Live Console** of the txAdmin web interface. Without txAdmin you use the console in your server dashboard.
 
 > [!NOTE]
-> The `steam:` identifier is only returned if a **Steam Web API Key** is set. You can find the field for it in the **Config Editor** of your server dashboard.
+> The `steam:` identifier is only returned if a Steam Web API key is set. Without txAdmin you enter it in the **Steam Web API key** field in the **Config Editor** of your server dashboard, with txAdmin in the `server.cfg` of your txAdmin profile, see [Set the Steam Web API Key](/tutorials/gameserver/fivem/set-steam-web-api-key).
 
 ### Adding an admin to the server.cfg
+
+> [!TIP]
+> Without txAdmin you can do this without editing a file: in the dashboard, add a player to the **Admins** list on the **Players** page via **Add player**. The dashboard then writes the matching `add_principal identifier.… group.admin` line into the `server.cfg` in the main directory. You can enter identifiers of the types `license`, `discord` and `xbl` there, Steam identifiers are not supported. The change takes effect after a restart. More on this in [Manage Players](/tutorials/gameserver/manage-players).
 
 1. **Stop the server**\
    Stop your server via the dashboard.
@@ -172,6 +176,8 @@ There are two ways to get a player's identifier:
 
    The first line allows the group `group.admin` to use every command, the second one takes the `quit` command (shutting down the server) back out. The third line makes a specific player a member of the group.
 
+   The preinstalled `server.cfg` in the main directory already contains the two `add_ace` lines, together with the example line `add_principal identifier.fivem:1 group.admin`. There you only add your own `add_principal` line.
+
    > [!NOTE]
    > The identifier is always prefixed with `identifier.`. In the Cfx.re documentation a complete entry looks like this, for example: `add_principal identifier.steam:110000112345678 group.admin`. The same works with `identifier.discord:...`, `identifier.fivem:...` and `identifier.license:...`.
 
@@ -190,7 +196,7 @@ There are two ways to get a player's identifier:
 > You can also edit the `server.cfg` directly via the **CFG Editor** in the txAdmin web interface. This requires the `server.cfg.editor` permission.
 
 > [!NOTE]
-> On startup the dashboard rewrites some lines of the `server.cfg` – among them `endpoint_add_tcp`, `endpoint_add_udp`, `sv_hostname`, `set sv_licenseKey`, `set steam_webApiKey` and `sv_maxclients`. Your `add_ace` and `add_principal` lines are not affected and stay as they are.
+> On startup the dashboard rewrites some lines of the `server.cfg` in the main directory – among them `endpoint_add_tcp`, `endpoint_add_udp`, `sv_hostname`, `set sv_licenseKey`, `set steam_webApiKey` and `sv_maxclients`. Your `add_ace` and `add_principal` lines are not affected and stay as they are.
 
 > [!TIP]
 > If your admin list gets longer, you can move it into a separate file (e.g. `permissions.cfg`) and load it from the `server.cfg` with `exec permissions.cfg`. The path is relative to the server data directory.

@@ -6,6 +6,7 @@ description: "Kick and ban players on a Terraria tModLoader server"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria-tmodloader"]
 author: "EmeraldHost Team"
@@ -49,10 +50,13 @@ There is no console command to unban players. You must edit the ban list manuall
    Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
 
 3. **Edit banlist.txt**\
-   Open the file `banlist.txt` and remove the line with the player's name.
+   Open the file `banlist.txt`. Every ban consists of two lines: `//<name>` and below it the IP address of the player. Remove both lines.
 
 4. **Start the server**\
    Start your server.
+
+> [!TIP]
+> You can also find banned players in the dashboard on the **Players** page in the **Banned IP addresses** list. There you remove a ban while your server is stopped. The change applies from the next start, see [Manage players](/tutorials/gameserver/manage-players).
 
 ## All commands
 

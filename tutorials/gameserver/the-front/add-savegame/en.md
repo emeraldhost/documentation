@@ -6,6 +6,7 @@ description: "Add a savegame to a The Front server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-front"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 2
 related: ["gameserver/the-front/add-admin", "gameserver/the-front/create-backup", "gameserver/the-front/download-savegame", "gameserver/the-front/join-server"]
 ---
 
-The Front does **not** use a world name in its configuration. A save is always the complete folder `GameStates` – not a single file. You upload that folder with all of its contents to the location where your server expects its save.
+On The Front, a save is always the complete folder `GameStates` – not a single file. You upload that folder with all of its contents to the location where your server expects its save.
 
 > [!NOTE]
 > **Where does the save come from?**\
@@ -39,16 +40,14 @@ The Front does **not** use a world name in its configuration. A save is always t
    Navigate to the following directory:
 
    ```text
-   /TheFrontManager/<ConfigName>/Saved/
+   /TheFrontManager/<Save>/Saved/
    ```
 
    > [!NOTE]
-   > **Which config name?**\
-   > The folder carries the config name of your server – the same name that appears in the configuration file `ServerConfig_<ConfigName>.ini`. Open the folder `/TheFrontManager/` – usually there is exactly one subfolder in there, and that is yours.
+   > **Which folder?**\
+   > The folder carries the name shown in the dashboard in the **Config Editor** under **Gameplay** in the **Save** field (default: `new`).
    >
    > If the folder does not exist yet, start the server once so the structure is created, then stop it again.
-   >
-   > If there is no `TheFrontManager` directory at all, your server runs without a dedicated user directory. The save is then located under `/ProjectWar/Saved/`.
 
 4. **Remove the old save**\
    Rename the existing `GameStates` folder (for example to `GameStates_old`) or delete it.
@@ -63,10 +62,10 @@ The Front does **not** use a world name in its configuration. A save is always t
    Start your server. Your uploaded save is now loaded on startup.
 
 > [!CAUTION]
-> **Do not change the config name**\
-> The config name of your server determines both the folder your save lives in and the name of the configuration file. If you change that name, your server looks in a different folder – and generates a completely new, empty world there. Your old save stays on the disk but is no longer loaded.
+> **Do not change the "Save" field by accident**\
+> The **Save** field in the **Config Editor** determines the folder your save lives in. If you change the name, your server looks in a different folder – and generates a completely new, empty world there. Your old save stays on the disk but is no longer loaded.
 >
-> The name must not contain spaces or special characters.
+> Up to 20 characters from letters, digits and `_` are allowed.
 
 > [!WARNING]
 > Always upload the complete `GameStates` folder. Besides the world it also holds the player, construction and guild data (`Worlds/`, `Players/`, `Accounts/`, `ConstructData.sav`, `GuildData.sav`). If you mix files from different saves, world and player data no longer match.

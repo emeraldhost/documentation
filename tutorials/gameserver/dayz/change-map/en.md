@@ -6,7 +6,7 @@ description: "Change the map on a DayZ server, e.g. to Sakhal or the new Nasdara
 tags: []
 date: "2026-04-08"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -33,47 +33,27 @@ You can switch between the four official maps:
 > [!WARNING]
 > You don't need to buy a DLC for your server. Your players, however, need the matching DLC: for servers running Sakhal, Bohemia Interactive requires DayZ Frostline, and for Livonia the Livonia DLC. For Nasdara, players will most likely need DayZ Badlands as well – Bohemia has not officially confirmed this yet.
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Open dashboard**\
+   Open the dashboard of your server.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-3. **Open serverDZ.cfg**\
-   Open the file `serverDZ.cfg` in the root directory of your server.
+3. **Set the map**\
+   Choose the desired map in the **Map** field in the **World and time** section. The **Config Editor** writes your choice as `template` into the `class Missions` section of the `serverDZ.cfg` file:
 
-4. **Set the map**\
-   Find the `class Missions` section and change the `template` value:
-
-   ```text
-   class Missions
-   {
-       class Mission1
-       {
-           template="dayzOffline.chernarusplus";
-       };
-   };
-   ```
-
-   | Value | Map |
+   | Choice in the Map field | Value in the serverDZ.cfg |
    |-------|-----|
-   | `dayzOffline.chernarusplus` | Chernarus (default) |
-   | `dayzOffline.enoch` | Livonia (DLC) |
-   | `dayzOffline.sakhal` | Sakhal (DayZ Frostline DLC) |
-   | `dayzOffline.nasdara` | Nasdara (DayZ Badlands DLC) |
+   | **Chernarus** (default) | `dayzOffline.chernarusplus` |
+   | **Livonia (DLC)** | `dayzOffline.enoch` |
+   | **Sakhal (DLC Frostline)** | `dayzOffline.sakhal` |
+   | **Nasdara (DLC Badlands)** | `dayzOffline.nasdara` |
 
-   > [!TIP]
-   > **Example for Nasdara**
-   >
-   > ```text
-   > template="dayzOffline.nasdara";
-   > ```
-
-5. **Start the server**\
-   Save the file and start your server.
+4. **Restart the server**\
+   Save the setting and restart your server.
 
 > [!IMPORTANT]
-> Nasdara is only available from version 1.30. If the **Auto Update** field in the **Config Editor** in the dashboard is set to `1`, your server updates automatically on start. Check whether the `dayzOffline.nasdara` folder exists in the `/mpmissions/` folder. If it is missing, your server is not up to date yet.
+> Nasdara is only available from version 1.30. If the **Automatic updates** switch in the **Server and logs** section of the **Config Editor** in the dashboard is on, your server updates automatically on start. Check whether the `dayzOffline.nasdara` folder exists in the `/mpmissions/` folder. If it is missing, your server is not up to date yet.
 
 > [!NOTE]
 > On first startup with a new map, a new world is automatically generated. Your previous progress on the old map is preserved.

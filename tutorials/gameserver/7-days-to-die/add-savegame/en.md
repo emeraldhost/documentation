@@ -6,6 +6,7 @@ description: "Upload a savegame to a 7 Days to Die server"
 tags: []
 date: "2026-03-18"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["7-days-to-die"]
 author: "EmeraldHost Team"
@@ -49,14 +50,16 @@ There are two important folders:
    ```
 
 4. **Upload save data**\
-   Upload the folder of your save from `Saves/` to the following directory on the server:
+   `Saves/` contains one folder per world with your saves inside. Upload the folder of your world including the save to the following directory on the server:
 
    ```text
-   /Saves/
+   /.local/share/7DaysToDie/Saves/
    ```
 
-5. **Edit serverconfig.xml**\
-   Open the file `serverconfig.xml` and adjust the following values:
+5. **Enter world and save**\
+   In the dashboard, open the **Config Editor** and click the **World** category on the left under **Settings**. Enter the name of your world folder in the **World** field and the name of your save folder in the **Save name** field. For the save name, only letters, digits, spaces, `_`, `.` and `-` are allowed. Then click **Review and save**.
+
+   Alternatively, open the file `serverconfig.xml` via SFTP and adjust the following values:
 
    ```xml
    <property name="GameWorld" value="YourWorldName"/>
@@ -66,7 +69,7 @@ There are two important folders:
    Replace `YourWorldName` with the name of your world folder and `YourSaveName` with the name of your save folder.
 
 6. **Start the server**\
-   Save the file and start your server.
+   Start your server.
 
 > [!WARNING]
-> The folder names must exactly match the values in `serverconfig.xml`.
+> The folder names must exactly match the **World** and **Save name** values (in `serverconfig.xml`: `GameWorld` and `GameName`).

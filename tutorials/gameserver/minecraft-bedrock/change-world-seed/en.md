@@ -6,7 +6,7 @@ description: "Step-by-step instructions on how to change the world seed on your 
 tags: []
 date: "2025-06-27"
 visibility: "public"
-updated: "2026-07-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-bedrock"]
 author: "EmeraldHost Team"
@@ -19,34 +19,28 @@ sort: 5
 related: ["gameserver/minecraft-bedrock/change-view-distance", "gameserver/minecraft-bedrock/change-world-border", "gameserver/minecraft-bedrock/create-backup", "gameserver/minecraft-bedrock/delete-world"]
 ---
 
-The world seed determines how the world is generated. It only affects **newly generated worlds** – so you have to delete your existing world first.
+The world seed determines how the world is generated. It only affects **newly generated worlds** – your existing world keeps its seed. For the new seed to take effect, the server therefore needs a new world.
 
-> [!CAUTION]
-> Your current world will be lost permanently. Create a [backup](/tutorials/gameserver/minecraft-bedrock/create-backup) beforehand if you still need it later.
+1. **Open the dashboard**\
+   Open the dashboard of your Minecraft Bedrock Edition server.
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-2. **Open the file browser**\
-   Open the file browser or connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+3. **Enter the seed**\
+   In the **World** group, enter the desired seed in the **Seed** field, for example `1111132940`. The Config Editor writes it as `level-seed` to the `server.properties` file.
 
-3. **Set the seed**\
-   Open the file `server.properties`, find the entry `level-seed=` and enter the desired seed:
-
-   ```text
-   level-seed=1111132940
-   ```
-
-   Then save the file.
-
-4. **Delete the old world**\
-   Go to the `worlds` folder and delete the `Bedrock level` folder there. Without this step the server simply keeps loading your old world and the new seed has no effect.
+4. **Set a new world**\
+   Enter a new name in the **World name** field of the same group. On the next start the server creates a new world with your seed under this name, your old world is kept in the `worlds` folder.
 
    > [!NOTE]
-   > If you set a custom world name under `level-name` in the `server.properties`, the folder is named accordingly.
+   > If you want to keep the current world name, delete your old world instead as described in [Delete world](/tutorials/gameserver/minecraft-bedrock/delete-world). Without one of these two steps the server simply keeps loading your old world and the new seed has no effect.
 
-5. **Start the server**\
-   Start your server. The world is now generated using your new seed.
+5. **Save and restart**\
+   Click **Review and save** and choose **Restart**. The world is now generated using your new seed.
+
+> [!CAUTION]
+> If you delete your old world, it is lost permanently. Create a [backup](/tutorials/gameserver/minecraft-bedrock/create-backup) beforehand if you still need it later.
 
 > [!TIP]
-> You can find out the seed of an existing world by entering the command `/seed` in the game. If you leave `level-seed=` empty, the server generates a random seed.
+> You can find out the seed of an existing world by entering the command `/seed` in the game. If you leave the **Seed** field empty, the server generates a random seed.

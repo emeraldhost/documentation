@@ -6,6 +6,7 @@ description: "Join a Myth of Empires server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["myth-of-empires"]
 author: "EmeraldHost Team"
@@ -41,13 +42,13 @@ You join your Myth of Empires server through the in-game server browser. There y
    Type the name of your server into the search field. The list is filtered down to matching results.
 
    > [!TIP]
-   > You can find the name of your server in the **dashboard**. If needed, search for a distinctive part of the name only.
+   > You can find the name of your server in the **dashboard** in the **Config Editor** in the **Server name** field. If needed, search for a distinctive part of the name only.
 
 5. **Connect**\
    Click your server and confirm to join.
 
 6. **Enter the password**\
-   If you set a password for your server, you are prompted for it when joining. Enter it and confirm.
+   If you set a password for your server, you are prompted for it when joining. Enter it and confirm. You set a password in the **Config Editor** in the **Server** section in the **More game parameters** field, for example with `-PrivateServerPassword=YourPassword`.
 
 7. **Create your character**\
    The first time you join you create your character. From then on your progress is stored on the server.

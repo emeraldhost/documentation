@@ -6,6 +6,7 @@ description: "Trouble in Terrorist Town (TTT) auf einem Garry's Mod Server einri
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ TTT-Maps erkennst Du am Präfix `ttt_` im Namen. Die Standard-Map Deines Servers
    Suche im [Steam Workshop für Garry's Mod](https://steamcommunity.com/app/4000/workshop/) nach `ttt_`, um TTT-Maps zu finden. Eine sehr verbreitete Map ist zum Beispiel [ttt_minecraft_b5](https://steamcommunity.com/sharedfiles/filedetails/?id=159321088) mit der ID `159321088`.
 
 2. **Map zur Collection hinzufügen**\
-   Füge die Map der Workshop Collection Deines Servers hinzu. Wie Du eine Collection erstellst und im Feld **Workshop ID** einträgst, erfährst Du in der Anleitung [Mods hinzufügen](/tutorials/gameserver/garrys-mod/add-mods).
+   Füge die Map der Workshop Collection Deines Servers hinzu. Wie Du eine Collection erstellst und im Feld **Workshop-Kollektion** einträgst, erfährst Du in der Anleitung [Mods hinzufügen](/tutorials/gameserver/garrys-mod/add-mods).
 
    > [!NOTE]
    > Liegt die aktuelle Map in der Collection Deines Servers, laden Spieler sie beim Beitreten automatisch herunter. Eine Workshop-Map, die nicht in der Collection ist, ist weder auf dem Server vorhanden noch wird sie an die Spieler verteilt.
@@ -44,17 +45,17 @@ TTT-Maps erkennst Du am Präfix `ttt_` im Namen. Die Standard-Map Deines Servers
    Navigiere zum **Config-Editor**.
 
 3. **Gamemode eintragen**\
-   Trage im Feld **Gamemode** folgenden Wert ein:
+   Trage im Feld **Spielmodus** folgenden Wert ein:
 
    ```text
    terrortown
    ```
 
    > [!WARNING]
-   > Der Gamemode heißt im Spiel „Trouble in Terrorist Town“, sein Ordnername ist aber `terrortown`. Im Feld **Gamemode** funktioniert nur der Ordnername.
+   > Der Gamemode heißt im Spiel „Trouble in Terrorist Town“, sein Ordnername ist aber `terrortown`. Im Feld **Spielmodus** funktioniert nur der Ordnername.
 
 4. **Map eintragen**\
-   Trage im Feld **Map** den Namen Deiner TTT-Map ein, zum Beispiel:
+   Trage im Feld **Startkarte** den Namen Deiner TTT-Map ein, zum Beispiel:
 
    ```text
    ttt_minecraft_b5
@@ -159,7 +160,7 @@ TTT wechselt die Map selbstständig. Am Ende jeder Runde prüft der Gamemode, ob
 Welche Map als Nächstes geladen wird, bestimmt die Map-Rotation des Servers. Eine eingebaute Map-Abstimmung hat TTT nicht. Möchtest Du selbst festlegen, welche Maps zur Auswahl stehen, und Deine Spieler über die nächste Map abstimmen lassen, nutzt Du ein Addon wie [MapVote](#map-abstimmung-mit-mapvote-einrichten).
 
 > [!NOTE]
-> Nach einem Neustart startet Dein Server immer wieder mit der Map aus dem Feld **Map** im **Config-Editor**.
+> Nach einem Neustart startet Dein Server immer wieder mit der Map aus dem Feld **Startkarte** im **Config-Editor**.
 
 ## Map-Abstimmung mit MapVote einrichten
 

@@ -6,6 +6,7 @@ description: "Add a savegame to an Arma 3 server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-3"]
 author: "EmeraldHost Team"
@@ -46,7 +47,7 @@ The savegame is always a single file ending in `.vars.Arma3Profile`, named after
 
 ## Find the profile name of your server
 
-Your server saves under the profile name it uses on startup. You need that name so your uploaded file actually gets loaded.
+Your server saves under the profile name it uses on startup. You need that name so your uploaded file actually gets loaded. Your server always starts with the profile name `server`.
 
 1. **Connect via SFTP**\
    Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
@@ -55,14 +56,14 @@ Your server saves under the profile name it uses on startup. You need that name 
    Change to the following directory:
 
    ```text
-   /serverprofile/home/
+   /.local/share/Arma 3 - Other Profiles/
    ```
 
-3. **Read the profile name**\
-   The folder in there carries the profile name of your server. Inside it you find the matching file:
+3. **Check the profile folder**\
+   The `server` folder in there is the profile of your server. Inside it you find the matching file:
 
    ```text
-   /serverprofile/home/<profileName>/<profileName>.vars.Arma3Profile
+   /.local/share/Arma 3 - Other Profiles/server/server.vars.Arma3Profile
    ```
 
    > [!NOTE]
@@ -74,7 +75,7 @@ Your server saves under the profile name it uses on startup. You need that name 
    Stop your server via the dashboard. While the server is running it writes to the profile file itself.
 
 2. **Rename the file**\
-   Rename your local file to the profile name of your server. If the profile folder is called `server`, the file has to be named `server.vars.Arma3Profile`.
+   Rename your local file to the profile name of your server. The file has to be named `server.vars.Arma3Profile`.
 
 3. **Connect via SFTP**\
    Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
@@ -83,7 +84,7 @@ Your server saves under the profile name it uses on startup. You need that name 
    Upload the file into the profile folder and overwrite the existing file:
 
    ```text
-   /serverprofile/home/<profileName>/
+   /.local/share/Arma 3 - Other Profiles/server/
    ```
 
 5. **Provide the mission**\
@@ -101,7 +102,7 @@ Your server saves under the profile name it uses on startup. You need that name 
 
 ## Reset the savegame
 
-If you want to start over completely, delete the file `<profileName>.vars.Arma3Profile` while the server is stopped. There is no other way to reset the progress of a persistent mission.
+If you want to start over completely, delete the file `server.vars.Arma3Profile` while the server is stopped. There is no other way to reset the progress of a persistent mission.
 
 > [!IMPORTANT]
 > Download the file before deleting it – see [Download Savegame](/tutorials/gameserver/arma-3/download-savegame). Once deleted, the progress cannot be restored.

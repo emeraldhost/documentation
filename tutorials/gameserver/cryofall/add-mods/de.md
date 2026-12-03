@@ -6,6 +6,7 @@ description: "Mods auf einem CryoFall Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["cryofall"]
 author: "EmeraldHost Team"
@@ -104,7 +105,7 @@ Mods sind in CryoFall einzelne **`.mpk`-Dateien**. Du lädst sie in den Ordner `
 
 > [!WARNING]
 > **Client-Mods nicht sperren**\
-> In der Datei `/Data/SettingsServer.xml` steuert der Wert `no_client_mods`, ob Spieler mit eigenen Mods beitreten dürfen. Auf einem gemoddeten Server muss er auf `0` stehen:
+> Ob Spieler mit eigenen Mods beitreten dürfen, steuert in der Verwaltung im **Config-Editor** der Schalter **Client-Mods verbieten**. Auf einem gemoddeten Server muss er ausgeschaltet sein. In der Datei `/Data/SettingsServer.xml` steht er als `no_client_mods` mit dem Wert `0`:
 >
 > ```xml
 > <no_client_mods>0</no_client_mods>

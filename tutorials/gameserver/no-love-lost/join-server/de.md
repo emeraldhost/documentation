@@ -6,6 +6,7 @@ description: "Einem No Love Lost Server beitreten"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-love-lost"]
 author: "EmeraldHost Team"
@@ -41,7 +42,7 @@ Beide Ports werden Dir beim Anlegen des Servers automatisch zugewiesen und unter
    Starte Deinen Server in der **Verwaltung** und warte, bis er vollständig hochgefahren ist. Erst danach ist er erreichbar.
 
 2. **Servernamen prüfen**\
-   Sieh in der Verwaltung nach, welcher **Servername** für Deinen Server hinterlegt ist. Genau unter diesem Namen erscheint er im Spiel.
+   Sieh in der Verwaltung im **Config-Editor** in der Gruppe **Allgemein** nach, welcher Name im Feld **Servername** eingetragen ist. Genau unter diesem Namen erscheint er im Spiel.
 
 3. **No Love Lost starten**\
    Starte No Love Lost über Steam auf Deinem PC.

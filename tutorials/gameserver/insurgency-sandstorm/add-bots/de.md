@@ -6,6 +6,7 @@ description: "Bots auf einem Insurgency: Sandstorm Server hinzufügen"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -18,9 +19,34 @@ sort: 3
 related: ["gameserver/insurgency-sandstorm/add-admins", "gameserver/insurgency-sandstorm/add-mods", "gameserver/insurgency-sandstorm/add-mutators", "gameserver/insurgency-sandstorm/additional-parameters"]
 ---
 
-Bots (KI-Gegner und -Mitspieler) eignen sich, um Koop-Modi wie Checkpoint zu füllen oder die Schwierigkeit anzupassen. Die Bot-Einstellungen werden in der Datei `Game.ini` festgelegt.
+Bots (KI-Gegner und -Mitspieler) eignen sich, um Koop-Modi wie Checkpoint zu füllen oder die Schwierigkeit anzupassen. Die wichtigsten Bot-Einstellungen stellst Du im **Config-Editor** ein, er schreibt sie in die Datei `Game.ini`.
 
-## Bots konfigurieren
+## Bots im Config-Editor einstellen
+
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
+
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor** und öffne die Gruppe **Koop und Bots**.
+
+3. **Werte anpassen**\
+   Passe die gewünschten Felder an:
+
+   | Feld | Standard | Beschreibung |
+   |------|----------|--------------|
+   | **Stärke der KI** | `0,5` | Wie gut die KI-Gegner im Koop zielen und reagieren, von `0` (leicht) bis `1` (schwer) |
+   | **Verbündete Bots** | `4` | Wie viele KI-Mitspieler im Koop auf Deiner Seite kämpfen, wenn Plätze frei sind |
+   | **Mindestens Gegner** | `6` | Wie viele KI-Gegner im Koop mindestens gleichzeitig unterwegs sind |
+   | **Höchstens Gegner** | `12` | Wie viele KI-Gegner im Koop höchstens gleichzeitig unterwegs sind. Mehr Gegner brauchen mehr Leistung. |
+   | **Bots im Versus** | aus | Füllt auch in Versus-Modi freie Plätze mit Bots auf |
+   | **Start mit Fahrzeugen** (Expertenmodus) | an | Im Koop starten die Spieler auf Karten, die das unterstützen, mit einer Fahrzeugfahrt ins Einsatzgebiet |
+
+4. **Speichern**\
+   Speichere die Einstellungen. Der **Config-Editor** stoppt Deinen Server dafür vorher, weil der Server die `Game.ini` beim Beenden selbst neu schreibt.
+
+## Bot-Anzahl im Versus (Game.ini)
+
+Für die Anzahl der Bots pro Team in Versus-Modi gibt es kein eigenes Feld. Diesen Wert trägst Du direkt in die `Game.ini` ein.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -31,41 +57,17 @@ Bots (KI-Gegner und -Mitspieler) eignen sich, um Koop-Modi wie Checkpoint zu fü
 3. **Game.ini öffnen**\
    Die Datei `Game.ini` befindet sich im Verzeichnis `Insurgency/Saved/Config/LinuxServer/`. Öffne sie.
 
-4. **Koop-Einstellungen eintragen**\
-   Füge folgenden Abschnitt hinzu und passe die Werte an:
-
-   ```ini
-   [/Script/Insurgency.INSCoopMode]
-   bUseVehicleInsertion=True
-   MinimumEnemies=5
-   MaximumEnemies=40
-   bBots=True
-   FriendlyBotQuota=8
-   ```
-
-   | Einstellung | Standard | Beschreibung |
-   |-------------|----------|--------------|
-   | `bUseVehicleInsertion` | `True` | Legt fest, ob Bots per Fahrzeug einrücken |
-   | `MinimumEnemies` | `5` | Minimale Anzahl gegnerischer Bots |
-   | `MaximumEnemies` | `40` | Maximale Anzahl gegnerischer Bots |
-   | `bBots` | `True` | Aktiviert KI-Bots im Koop-Modus |
-   | `FriendlyBotQuota` | `8` | Anzahl freundlicher Bots in Koop-Modi |
-
-5. **Versus-Einstellungen eintragen (optional)**\
-   Für Versus-Spielmodi ergänzt Du zusätzlich:
+4. **Bot-Anzahl eintragen**\
+   Ergänze im Abschnitt `[/Script/Insurgency.INSMultiplayerMode]` den Wert `BotQuota`. Fehlt der Abschnitt, füge ihn hinzu:
 
    ```ini
    [/Script/Insurgency.INSMultiplayerMode]
-   bBots=True
    BotQuota=5
    ```
 
-   | Einstellung | Standard | Beschreibung |
-   |-------------|----------|--------------|
-   | `bBots` | `True` | Aktiviert Bots in Versus-Szenarien |
-   | `BotQuota` | `5` | Füllt jedes Team bis zu diesem Wert mit Bots auf |
+   `BotQuota` füllt jedes Team bis zu diesem Wert mit Bots auf. Das wirkt nur, wenn im **Config-Editor** der Schalter **Bots im Versus** eingeschaltet ist.
 
-6. **Server starten**\
+5. **Server starten**\
    Speichere die Datei und starte Deinen Server.
 
 > [!WARNING]

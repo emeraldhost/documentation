@@ -6,6 +6,7 @@ description: "Schwierigkeit auf einem Enshrouded Server anpassen"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["enshrouded"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 7
 related: ["gameserver/enshrouded/add-admin", "gameserver/enshrouded/add-savegame", "gameserver/enshrouded/change-server-password", "gameserver/enshrouded/control-automatic-updates"]
 ---
 
-Enshrouded bietet fünf vordefinierte Schwierigkeitsgrade sowie die Möglichkeit, über den **Custom**-Modus jede einzelne Spieleinstellung individuell zu konfigurieren.
+Enshrouded bietet vier vordefinierte Schwierigkeitsgrade sowie die Möglichkeit, über **Benutzerdefiniert** jede einzelne Spieleinstellung individuell festzulegen. Beides stellst Du in der Verwaltung im **Config-Editor** ein.
 
 ## Voreinstellung wählen
 
@@ -29,92 +30,88 @@ Enshrouded bietet fünf vordefinierte Schwierigkeitsgrade sowie die Möglichkeit
    Navigiere zum **Config-Editor**.
 
 3. **Schwierigkeit auswählen**\
-   Trage im Feld **Game Settings Preset** den gewünschten Wert ein:
+   Wähle in der Kategorie **Allgemein** im Feld **Schwierigkeit** den gewünschten Wert:
 
-   | Wert | Beschreibung |
-   |------|-------------|
-   | `Default` | Ausgewogenes Standard-Erlebnis |
-   | `Relaxed` | Weniger Gegner, mehr Ressourcen |
-   | `Hard` | Mehr und stärkere Gegner |
-   | `Survival` | Zusätzliche Survival-Mechaniken (Hunger, härtere Strafen) |
-   | `Custom` | Alle Werte frei konfigurierbar (siehe unten) |
+   | Auswahl | Wert in der Datei | Beschreibung |
+   |------|------|-------------|
+   | **Standard** | `Default` | Ausgewogenes Standard-Erlebnis |
+   | **Entspannt** | `Relaxed` | Weniger Gegner, mehr Ressourcen |
+   | **Schwer** | `Hard` | Mehr und stärkere Gegner |
+   | **Überleben** | `Survival` | Zusätzliche Survival-Mechaniken (Hunger, härtere Strafen) |
+   | **Benutzerdefiniert** | `Custom` | Alle Werte frei einstellbar (siehe unten) |
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
 
-## Custom-Modus konfigurieren
+> [!NOTE]
+> Die Verwaltung schreibt die gewählte Schwierigkeit bei jedem Start als `gameSettingsPreset` in die `enshrouded_server.json`. Änderst Du `gameSettingsPreset` direkt in der Datei, wird der Wert beim nächsten Start überschrieben.
 
-Wenn Du `Game Settings Preset` auf `Custom` setzt, kannst Du alle Werte einzeln über die Datei `enshrouded_server.json` anpassen.
+## Benutzerdefinierte Werte einstellen
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+Die einzelnen Spieleinstellungen wirken nur mit der Schwierigkeit **Benutzerdefiniert**. Solange eine andere Schwierigkeit gewählt ist, sind die Felder im Config-Editor gesperrt.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+1. **Benutzerdefiniert wählen**\
+   Stelle im **Config-Editor** in der Kategorie **Allgemein** das Feld **Schwierigkeit** auf **Benutzerdefiniert**.
 
-3. **enshrouded_server.json öffnen**\
-   Öffne die Datei `enshrouded_server.json` im Hauptverzeichnis und passe die Werte im Abschnitt `gameSettings` an.
+2. **Werte anpassen**\
+   Passe die Werte in den Kategorien **Spieler**, **Welt** und **Gegner** an (siehe Tabellen unten).
 
-4. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+3. **Speichern**\
+   Speichere Deine Änderungen. Enshrouded schreibt die `enshrouded_server.json` beim Beenden selbst neu, deshalb stoppt der Config-Editor einen laufenden Server zum Speichern.
 
-> [!WARNING]
-> Änderungen in der `enshrouded_server.json` werden überschrieben, wenn der Server beim Speichern läuft. Stoppe den Server immer vor dem Bearbeiten.
+Die Werte stehen in der `enshrouded_server.json` im Abschnitt `gameSettings`. Bearbeitest Du die Datei lieber per [SFTP](/tutorials/gameserver/establish-sftp-connection), stoppe Deinen Server vorher, sonst überschreibt er Deine Änderungen beim Beenden. Zeiten stehen in der Datei in Nanosekunden, im Config-Editor in Minuten.
 
-### Spieler-Einstellungen
+### Spieler
 
-| Parameter | Bereich | Beschreibung |
-|-----------|---------|-------------|
-| `playerHealthFactor` | `0.25` – `4.0` | Multiplikator für Spieler-Leben |
-| `playerManaFactor` | `0.25` – `4.0` | Multiplikator für Mana |
-| `playerStaminaFactor` | `0.25` – `4.0` | Multiplikator für Ausdauer |
-| `playerBodyHeatFactor` | `0.5` – `2.0` | Multiplikator für Körperwärme |
-| `enableDurability` | `true` / `false` | Ausrüstung kann kaputtgehen |
-| `enableStarvingDebuff` | `true` / `false` | Verhungern-Debuff bei Hunger |
-| `foodBuffDurationFactor` | Float | Dauer von Essens-Buffs |
-| `fromHungerToStarving` | Nanosekunden | Zeit bis Hunger zu Verhungern wird |
+| Feld im Config-Editor | Schlüssel | Bereich | Standard |
+|-----------|---------|-------------|-------------|
+| **Lebenspunkte** | `playerHealthFactor` | `0.25` – `4` | `1` |
+| **Mana** | `playerManaFactor` | `0.25` – `4` | `1` |
+| **Ausdauer** | `playerStaminaFactor` | `0.25` – `4` | `1` |
+| **Körperwärme** | `playerBodyHeatFactor` | `0.5` – `2` | `1` |
+| **Tauchzeit** | `playerDivingTimeFactor` | `0.5` – `2` | `1` |
+| **Haltbarkeit von Waffen** | `enableDurability` | ein / aus | ein |
+| **Hunger kostet Leben** | `enableStarvingDebuff` | ein / aus | aus |
+| **Dauer von Essens-Boni** | `foodBuffDurationFactor` | `0.5` – `2` | `1` |
+| **Zeit bis zum Verhungern** | `fromHungerToStarving` | `5` – `20` Minuten | `10` Minuten |
+| **Grabstein beim Tod** | `tombstoneMode` | **Materialien aus dem Rucksack**, **Alles**, **Kein Grabstein** | **Materialien aus dem Rucksack** |
+| **Turbulenzen beim Gleiten** | `enableGliderTurbulences` | ein / aus | ein |
+| **Erfahrung aus Kämpfen** | `experienceCombatFactor` | `0.25` – `2` | `1` |
+| **Erfahrung aus Abbau** | `experienceMiningFactor` | `0` – `2` | `1` |
+| **Erfahrung aus Erkundung und Quests** | `experienceExplorationQuestsFactor` | `0.25` – `2` | `1` |
+| **Kosten für Fähigkeiten** (Expertenmodus) | `perkCostFactor` | `0.25` – `2` | `1` |
+| **Rückerstattung beim Zurücksetzen** (Expertenmodus) | `perkUpgradeRecyclingFactor` | `0` – `1` | `0.5` |
 
-### Welt- und Gegner-Einstellungen
+### Welt
 
-| Parameter | Bereich | Beschreibung |
-|-----------|---------|-------------|
-| `shroudTimeFactor` | Float | Aufenthaltsdauer im Shroud |
-| `weatherFrequency` | Float | Häufigkeit von Wetterwechseln |
-| `dayTimeDuration` | Nanosekunden | Länge des Tages |
-| `nightTimeDuration` | Nanosekunden | Länge der Nacht |
-| `enemyHealthFactor` | Float | Leben der Gegner |
-| `enemyDamageFactor` | Float | Schaden der Gegner |
-| `enemyStaminaFactor` | Float | Ausdauer der Gegner |
-| `enemyPerceptionRangeFactor` | Float | Wahrnehmungsreichweite der Gegner |
-| `bossHealthFactor` | Float | Leben von Bossen |
-| `bossDamageFactor` | Float | Schaden von Bossen |
-| `randomSpawnerAmount` | Float | Menge spawnender Gegner |
-| `aggroPoolAmount` | Float | Aggro-Pool der Gegner |
-| `threatBonus` | Float | Globales Bedrohungslevel |
-| `pacifyAllEnemies` | `true` / `false` | Gegner greifen nur bei Angriff an |
+| Feld im Config-Editor | Schlüssel | Bereich | Standard |
+|-----------|---------|-------------|-------------|
+| **Zeit im Nebel** | `shroudTimeFactor` | `0.5` – `2` | `1` |
+| **Wetter** | `weatherFrequency` | **Aus**, **Selten**, **Normal**, **Häufig** | **Normal** |
+| **Angeln** | `fishingDifficulty` | **Sehr leicht** bis **Sehr schwer** | **Normal** |
+| **Abbautempo** | `miningDamageFactor` | `0.5` – `2` | `1` |
+| **Pflanzenwachstum** | `plantGrowthSpeedFactor` | `0.25` – `2` | `1` |
+| **Rohstoffmenge** | `resourceDropStackAmountFactor` | `0.25` – `2` | `1` |
+| **Tempo der Werkstätten** | `factoryProductionSpeedFactor` | `0.25` – `2` | `1` |
+| **Länge des Tages** | `dayTimeDuration` | `2` – `60` Minuten | `30` Minuten |
+| **Länge der Nacht** | `nightTimeDuration` | `2` – `60` Minuten | `12` Minuten |
+| **Flüche im Nebel** | `curseModifier` | **Selten**, **Normal**, **Häufig** | **Normal** |
+| **Flammenstufe für Altäre im Nebel** | `flameLevelFogRemoval` | `0` – `20` | `11` |
 
-### Ressourcen und Fortschritt
+### Gegner
 
-| Parameter | Bereich | Beschreibung |
-|-----------|---------|-------------|
-| `miningDamageFactor` | Float | Abbau-Effektivität |
-| `plantGrowthSpeedFactor` | Float | Wachstum von Pflanzen |
-| `resourceDropStackAmountFactor` | Float | Menge gesammelter Ressourcen |
-| `factoryProductionSpeedFactor` | Float | Produktionsgeschwindigkeit von Fabriken |
-| `experienceCombatFactor` | Float | XP-Multiplikator für Kampf |
-| `experienceMiningFactor` | Float | XP-Multiplikator für Abbau |
-| `experienceExplorationQuestsFactor` | Float | XP-Multiplikator für Quests |
-| `perkCostFactor` | Float | Ressourcenkosten für Perks |
-| `perkUpgradeRecyclingFactor` | `0.0` – `1.0` | Rückgabe beim Recyceln von Perks |
+| Feld im Config-Editor | Schlüssel | Bereich | Standard |
+|-----------|---------|-------------|-------------|
+| **Anzahl der Gegner** | `randomSpawnerAmount` | **Wenige**, **Normal**, **Automatisch**, **Viele**, **Extrem** | **Normal** |
+| **Gleichzeitige Angreifer** | `aggroPoolAmount` | **Wenige**, **Normal**, **Viele**, **Extrem** | **Normal** |
+| **Schaden der Gegner** | `enemyDamageFactor` | `0.25` – `5` | `1` |
+| **Leben der Gegner** | `enemyHealthFactor` | `0.25` – `4` | `1` |
+| **Ausdauer der Gegner** | `enemyStaminaFactor` | `0.5` – `2` | `1` |
+| **Wahrnehmung der Gegner** | `enemyPerceptionRangeFactor` | `0.5` – `2` | `1` |
+| **Schaden der Bosse** | `bossDamageFactor` | `0.2` – `5` | `1` |
+| **Leben der Bosse** | `bossHealthFactor` | `0.2` – `5` | `1` |
+| **Angriffshäufigkeit** | `threatBonus` | `0.25` – `4` | `1` |
+| **Friedliche Gegner** | `pacifyAllEnemies` | ein / aus | aus |
+| **Zähmen bei Schreck** | `tamingStartleRepercussion` | **Fortschritt bleibt**, **Etwas Fortschritt geht verloren**, **Aller Fortschritt geht verloren** | **Etwas Fortschritt geht verloren** |
 
-### Sonstiges
-
-| Parameter | Werte | Beschreibung |
-|-----------|-------|-------------|
-| `tombstoneMode` | `AddBackpackMaterials` u.a. | Verhalten beim Tod |
-| `enableGliderTurbulences` | `true` / `false` | Turbulenzen beim Gleiten |
-| `tamingStartleRepercussion` | String | Strafe beim Erschrecken gezähmter Kreaturen |
-| `curseModifier` | Float | Intensität von Fluch-Effekten |
-
-> [!TIP]
-> Prüfe die JSON-Datei nach dem Bearbeiten auf Syntax-Fehler, bevor Du den Server startest – ein einzelnes fehlendes Komma kann dazu führen, dass der Server Deine Einstellungen verwirft.
+Felder mit dem Zusatz (Expertenmodus) siehst Du erst, wenn Du im **Config-Editor** in den **Expertenmodus** wechselst.

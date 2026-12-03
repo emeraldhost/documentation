@@ -6,6 +6,7 @@ description: "Add an admin to a Quake Live server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["quake-live"]
 author: "EmeraldHost Team"
@@ -45,6 +46,9 @@ Quake Live manages admin rights, moderator rights and bans together in a single 
    ```text
    /baseq3/access.txt
    ```
+
+   > [!TIP]
+   > Instead of using SFTP, you can also edit the file in the **Config Editor**: switch to **Expert mode** and open the **access.txt (admins)** file.
 
 4. **Enter the SteamID64**\
    Add one entry per line, consisting of the SteamID64 and the permission level, separated by a `|`:
@@ -103,16 +107,16 @@ You can also grant rights without stopping the server. To do so, use the **conso
 
 ## Security note on remote administration
 
-The bundled `server.cfg` enables the ZeroMQ remote console (`zmq_rcon_enable "1"`) and ships with the placeholder password `ADMINPASSWORD`.
+Quake Live comes with a ZeroMQ remote console. It uses its own port, not the Game Port. EmeraldHost assigns this port automatically: you see it in the **Config Editor** in **Expert mode** as **RCON port** and cannot change it. You do not need to create a port allocation for it.
 
 > [!IMPORTANT]
-> Administer your server through the console in the dashboard. If you do not use the remote console, set the following value in `/baseq3/server.cfg`:
+> Administer your server through the **Console** in the dashboard. You do not need the remote console for any of the steps in this guide. If you do not use it, set the following value in `/baseq3/server.cfg`:
 >
 > ```text
 > set zmq_rcon_enable "0"
 > ```
 >
-> If you do want to use it, always set your own long password via `zmq_rcon_password` and create the port configured in `zmq_rcon_port` as an additional port allocation in the dashboard beforehand. The remote console binds to its own **TCP** port, not to the Game Port.
+> If you want to use it, set your own long password there with `zmq_rcon_password`.
 
 > [!TIP]
 > To learn how to remove players from your server as an admin, see [Kick & Ban Players](/tutorials/gameserver/quake-live/kick-ban-players).

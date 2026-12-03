@@ -6,6 +6,7 @@ description: "Download a savegame from a The Forest server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-forest"]
 author: "EmeraldHost Team"
@@ -19,6 +20,21 @@ related: ["gameserver/the-forest/add-savegame", "gameserver/the-forest/create-ba
 ---
 
 You can download your server's savegame to your PC at any time – for example as an additional backup or to move it to another server.
+
+## Download the save in the dashboard
+
+1. **Open Worlds**\
+   Open your server's dashboard and click **Worlds** in the left sidebar.
+
+2. **Choose Download**\
+   In the menu (**…**) of the slot you want, choose **Download**. The slot with the status **Active** is the one your server loads.
+
+3. **Download the archive**\
+   Click **Create archive** and then **Download**. If your server is running, the dialog shows you whether the dashboard stops it briefly for a complete copy or whether the archive holds the state of the last save.
+
+You can find more about the **Worlds** page under [Manage Worlds](/tutorials/gameserver/manage-worlds).
+
+## Download the save via SFTP
 
 > [!WARNING]
 > Stop your server before downloading the files. The Forest saves automatically at regular intervals – if you download while it does, the savegame can be incomplete.
@@ -44,7 +60,7 @@ You can download your server's savegame to your PC at any time – for example a
 
 > [!NOTE]
 > **Which slot is the right one?**\
-> The slot your server uses is defined in the file `/TheForestDedicatedServer_Data/forest/config/config.cfg` in the `slot` value. If it says `slot 1`, then `Slot1` is your current savegame.
+> You can see the slot your server uses in the **Config Editor** in the **Save and world** category in the **Save slot** field. If it says **Slot 1**, then `Slot1` is your current savegame.
 
 > [!WARNING]
 > A savegame is always the complete `Slot#` folder. Always download it in full – individual files from it do not make a usable savegame.

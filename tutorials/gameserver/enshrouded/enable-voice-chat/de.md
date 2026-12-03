@@ -6,7 +6,7 @@ description: "Voice Chat auf einem Enshrouded Server aktivieren"
 tags: []
 date: "2026-08-13"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["enshrouded"]
 author: "EmeraldHost Team"
@@ -19,60 +19,36 @@ sort: 13
 related: ["gameserver/enshrouded/download-savegame", "gameserver/enshrouded/enable-text-chat", "gameserver/enshrouded/join-server", "gameserver/enshrouded/kick-ban-players"]
 ---
 
-Enshrouded bringt einen eigenen Sprach-Chat mit. Auf einem Server ist er standardmäßig **ausgeschaltet** und wird über die Datei `enshrouded_server.json` aktiviert. Zusätzlich legst Du dort fest, ob sich Spieler nur in der Nähe oder serverweit hören.
+Enshrouded bringt einen eigenen Sprach-Chat mit. Auf Deinem Server ist er nach der Installation **ausgeschaltet**. Du schaltest ihn in der Verwaltung im **Config-Editor** ein und legst dort auch fest, ob sich Spieler nur in der Nähe oder serverweit hören.
 
 ## Voice Chat aktivieren
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-3. **enshrouded_server.json öffnen**\
-   Öffne die Datei `enshrouded_server.json` im Hauptverzeichnis.
+3. **Voice Chat einschalten**\
+   Schalte in der Kategorie **Allgemein** den Schalter **Sprachchat** ein. Danach erscheint das Feld **Sprachchat-Modus**, in dem Du den gewünschten Modus wählst.
 
-4. **Voice Chat einschalten**\
-   Setze den Schlüssel `enableVoiceChat` auf `true` und wähle bei `voiceChatMode` den gewünschten Modus. Beide Schlüssel stehen auf der **obersten Ebene** der Datei – also direkt neben `name` und `gameSettingsPreset` und **nicht** im Abschnitt `gameSettings`:
-
-   ```json
-   {
-       "name": "Enshrouded Server",
-       "saveDirectory": "./savegame",
-       "logDirectory": "./logs",
-       "voiceChatMode": "Proximity",
-       "enableVoiceChat": true,
-       "enableTextChat": false,
-       "gameSettingsPreset": "Default"
-   }
-   ```
-
-   Der Ausschnitt zeigt nur einen Teil der Datei – dazwischen und darunter stehen weitere Schlüssel wie `userGroups` und `gameSettings`. Ändere nur die Zeilen `enableVoiceChat` und `voiceChatMode` und lass den Rest unberührt.
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Speichern**\
+   Speichere die Einstellungen. Enshrouded schreibt die `enshrouded_server.json` beim Beenden selbst neu, deshalb stoppt der Config-Editor einen laufenden Server zum Speichern. Nach dem nächsten Start ist der Voice Chat aktiv.
 
 ## Voice-Chat-Modi
 
-| Wert | Beschreibung |
-|------|-------------|
-| `Proximity` | Nur Spieler in Deiner Nähe hören Dich (Standard) |
-| `Global` | Alle Spieler auf dem Server hören Dich |
+| Auswahl **Sprachchat-Modus** | Wert in der Datei | Beschreibung |
+|------|------|-------------|
+| **In der Nähe** | `Proximity` | Nur Spieler in Deiner Nähe hören Dich (Standard) |
+| **Global** | `Global` | Alle Spieler auf dem Server hören Dich |
+
+Die Einstellungen stehen als `enableVoiceChat` und `voiceChatMode` auf der obersten Ebene der Datei `enshrouded_server.json`. Die Verwaltung überschreibt bei jedem Start nur `name`, `slotCount`, `queryPort` und `gameSettingsPreset`. Deine Voice-Chat-Einstellungen bleiben also dauerhaft erhalten.
 
 > [!WARNING]
-> Änderungen in der `enshrouded_server.json` werden überschrieben, wenn der Server beim Speichern läuft. Stoppe den Server immer vor dem Bearbeiten.
-
-> [!NOTE]
-> Die Schlüssel `enableVoiceChat` und `voiceChatMode` gibt es seit Update 5 „Pact of the Flame“ (Version 0.8.0.0) vom 28. Januar 2025. Fehlen sie in Deiner Datei, ergänze sie einfach selbst auf der obersten Ebene.
-
-> [!TIP]
-> Die Verwaltung überschreibt bei jedem Start nur `name`, `slotCount`, `queryPort` und `gameSettingsPreset`. Deine Voice-Chat-Einstellungen bleiben also dauerhaft erhalten.
+> Bearbeitest Du die `enshrouded_server.json` lieber per [SFTP](/tutorials/gameserver/establish-sftp-connection), stoppe Deinen Server vorher. Ein laufender Server überschreibt Deine Änderungen beim Beenden. Prüfe die Datei danach mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein einzelnes fehlendes Komma kann dazu führen, dass der Server Deine Einstellungen verwirft.
 
 ## Im Spiel
 
 Ist der Voice Chat aktiv, können Spieler ihr Mikrofon stummschalten, zwischen Push-to-Talk und offenem Mikrofon wählen und die Eingangslautstärke anpassen. Über die Seite **Social** im Menü lassen sich außerdem einzelne Mitspieler leiser stellen oder stummschalten.
 
-> [!TIP]
-> Prüfe die JSON-Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) auf Syntax-Fehler, bevor Du den Server startest – ein einzelnes fehlendes Komma kann dazu führen, dass der Server Deine Einstellungen verwirft.
-
-Da Du für diese Änderung ohnehin die `enshrouded_server.json` öffnest, kannst Du im selben Zug auch Dein [Server Passwort ändern](/tutorials/gameserver/enshrouded/change-server-password) oder den [Text-Chat aktivieren](/tutorials/gameserver/enshrouded/enable-text-chat).
+Im selben Zug kannst Du im **Config-Editor** auch Dein [Server Passwort ändern](/tutorials/gameserver/enshrouded/change-server-password) oder den [Text-Chat aktivieren](/tutorials/gameserver/enshrouded/enable-text-chat).

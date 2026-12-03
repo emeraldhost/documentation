@@ -6,6 +6,7 @@ description: "Kick and ban players on a FiveM server"
 tags: []
 date: "2026-08-07"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/fivem/import-database", "gameserver/fivem/join-server", "g
 You have two ways to moderate your FiveM server: the **txAdmin web interface** and the **server console**. In txAdmin you can kick, warn and ban players with a few clicks and revoke bans later on. Via the console you can only kick players – FXServer does not ship with a built-in ban command.
 
 > [!NOTE]
-> Whether txAdmin runs is controlled by the **txAdmin** field in your dashboard (`1` = enabled, `0` = disabled). On server start, txAdmin prints the address of its web interface to the console. How to set up txAdmin is explained under [Enable txAdmin](/tutorials/gameserver/fivem/enable-txadmin).
+> Whether txAdmin runs is controlled by the **txAdmin** switch in the **Server and txAdmin** group of the **Config Editor** in your dashboard. On server start, txAdmin prints the address of its web interface to the console. How to set up txAdmin is explained under [Enable txAdmin](/tutorials/gameserver/fivem/enable-txadmin).
 
 ## Find a player in txAdmin
 
@@ -107,7 +108,7 @@ You have two ways to moderate your FiveM server: the **txAdmin web interface** a
 ## Kick a player via the server console
 
 > [!NOTE]
-> Which console you need depends on the **txAdmin** field: if it is set to `1`, txAdmin controls the actual server process – enter your commands in the **Live Console**, which you find in the left sidebar of txAdmin. If it is set to `0`, your server starts directly with `+exec server.cfg` and you use the console in your dashboard.
+> Which console you need depends on the **txAdmin** switch in the **Config Editor**: if it is on, txAdmin controls the actual server process – enter your commands in the **Live Console**, which you find in the left sidebar of txAdmin. If it is off, your server starts directly with the `server.cfg` in the main directory and you use the console in your dashboard.
 
 > [!WARNING]
 > Commands have to be entered in the console **without** a leading slash.

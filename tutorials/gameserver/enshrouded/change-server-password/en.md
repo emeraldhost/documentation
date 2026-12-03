@@ -6,7 +6,7 @@ description: "Change the server password on an Enshrouded server"
 tags: []
 date: "2026-05-29"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["enshrouded"]
 author: "EmeraldHost Team"
@@ -19,84 +19,60 @@ sort: 4
 related: ["gameserver/enshrouded/add-savegame", "gameserver/enshrouded/adjust-difficulty", "gameserver/enshrouded/control-automatic-updates", "gameserver/enshrouded/create-backup"]
 ---
 
-In Enshrouded, passwords are managed via **user groups** in the `enshrouded_server.json` file. Each group has its own password and its own permissions. Players receive the permissions of the group whose password they enter.
+Enshrouded has no single server password. Passwords are tied to **roles**: each role has its own password and its own permissions. Players receive the permissions of the role whose password they enter. You change the passwords in the dashboard in the **Config Editor**.
 
 ## Change the password
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Open the Config Editor**\
+   Open your server's dashboard and navigate to the **Config Editor**.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+2. **Open the roles**\
+   Choose the category **Roles and passwords**. Under **Roles** you see all roles of your server.
 
-3. **Open enshrouded_server.json**\
-   Open the file `enshrouded_server.json` in the main directory and find the `userGroups` section.
+3. **Adjust the password**\
+   Enter your new password in the **Password** field of the desired role. The password may be at most 64 characters long, and each role needs a different password.
 
-4. **Adjust the password**\
-   Enter your new password in the `password` field of the desired group:
+4. **Save**\
+   Save your changes. Enshrouded rewrites `enshrouded_server.json` itself when it shuts down, so the Config Editor stops a running server to save.
 
-   ```json
-   "userGroups": [
-       {
-           "name": "Admin",
-           "password": "YOUR_ADMIN_PASSWORD",
-           "canKickBan": true,
-           "canAccessInventories": true,
-           "canEditWorld": true,
-           "canEditBase": true,
-           "canExtendBase": true,
-           "reservedSlots": 0
-       },
-       {
-           "name": "Friend",
-           "password": "YOUR_FRIEND_PASSWORD",
-           "canKickBan": false,
-           "canAccessInventories": true,
-           "canEditWorld": true,
-           "canEditBase": true,
-           "canExtendBase": false,
-           "reservedSlots": 0
-       },
-       {
-           "name": "Guest",
-           "password": "YOUR_GUEST_PASSWORD",
-           "canKickBan": false,
-           "canAccessInventories": false,
-           "canEditWorld": true,
-           "canEditBase": false,
-           "canExtendBase": false,
-           "reservedSlots": 0
-       },
-       {
-           "name": "Visitor",
-           "password": "YOUR_VISITOR_PASSWORD",
-           "canKickBan": false,
-           "canAccessInventories": false,
-           "canEditWorld": false,
-           "canEditBase": false,
-           "canExtendBase": false,
-           "reservedSlots": 0
-       }
-   ]
-   ```
+> [!IMPORTANT]
+> After the installation the roles contain placeholders such as `AdminXXXXXXXX` or `FriendXXXXXXXX`. Replace them with your own passwords before you share your server.
 
-   > [!TIP]
-   > Check the file with a JSON formatter like [JSONLint](https://jsonlint.com/) after editing – a single missing or extra comma is enough to make the server discard your new passwords.
+## Roles after the installation
 
-5. **Start the server**\
-   Save the file and start your server.
-
-## User groups
-
-| Group | Permissions |
+| Role | Permissions |
 |-------|-------------|
-| `Admin` | Full rights: kick/ban, inventories, edit and extend world and base |
-| `Friend` | Edit inventories, world and base – but cannot extend the base or kick/ban |
+| `Admin` | Full rights: kick/ban, open chests, edit the world and bases, extend bases |
+| `Friend` | Open chests, edit the world and bases – but cannot extend bases or kick/ban |
 | `Guest` | Can only edit the world |
 | `Visitor` | No editing rights – can only join and look around |
 
+To learn how to change a role's permissions or create your own roles, see [Add Admin](/tutorials/gameserver/enshrouded/add-admin).
+
+## Change the password via SFTP
+
+The roles are stored in the `userGroups` section of the `enshrouded_server.json` file in the main directory. Each role has a `password` field there:
+
+```json
+"userGroups": [
+    {
+        "name": "Admin",
+        "password": "YOUR_ADMIN_PASSWORD",
+        "canKickBan": true,
+        "canAccessInventories": true,
+        "canEditWorld": true,
+        "canEditBase": true,
+        "canExtendBase": true,
+        "reservedSlots": 0
+    }
+]
+```
+
 > [!WARNING]
-> Changes to `enshrouded_server.json` are overwritten if the server is running when you save. Always stop the server before editing.
+> Stop your server before editing the file via [SFTP](/tutorials/gameserver/establish-sftp-connection). A running server overwrites your changes when it shuts down.
 
 > [!TIP]
-> To make a group accessible without a password, leave the `password` field empty (`""`). Players can then join that group without a password.
+> Check the file with a JSON formatter like [JSONLint](https://jsonlint.com/) after editing – a single missing or extra comma is enough to make the server discard your new passwords.
+
+> [!TIP]
+> To make a role accessible without a password, leave the **Password** field empty. Players can then join that role without a password. Never do this for a role with admin permissions.

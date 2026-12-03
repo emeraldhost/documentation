@@ -6,7 +6,7 @@ description: "Savegame auf einem Valheim Server hinzufügen"
 tags: []
 date: "2024-01-12"
 visibility: "public"
-updated: "2026-09-24"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -20,6 +20,9 @@ related: ["gameserver/valheim/install-bepinex", "gameserver/valheim/add-mods", "
 ---
 
 Du kannst einen lokalen Spielstand auf Deinen Server übertragen, um mit einer bestehenden Welt weiterzuspielen.
+
+> [!TIP]
+> Am einfachsten lädst Du Deine Welt auf der Seite **Welten** Deiner Verwaltung hoch: Packe den Weltordner als `.zip` oder `.tar.gz` und lade ihn dort über **Hochladen** hoch. Die Verwaltung entpackt die Welt an die richtige Stelle. Mehr dazu erfährst Du unter [Welten verwalten](/tutorials/gameserver/manage-worlds). Weiter unten liest Du, wie Du die Welt per SFTP hochlädst.
 
 ## Lokales Savegame finden
 
@@ -62,7 +65,7 @@ Du kannst einen lokalen Spielstand auf Deinen Server übertragen, um mit einer b
    > Lade den Ordner direkt in `worlds_local` hoch und nicht in einen weiteren Unterordner, denn der Server sucht Welten nur eine Ordnerebene tief. Benenne keine Dateien im Ordner um und mische keine Dateien aus verschiedenen Ständen. Findet der Server keinen vollständigen Satz an Dateien, kann er die Welt nicht laden und löscht die unvollständigen Dateien beim Start.
 
 5. **Welt-Namen setzen**\
-   Öffne die Verwaltung, navigiere zum **Config-Editor** und trage im Feld **Welt Name** exakt den Namen Deines Weltordners ein, im Beispiel also `MeineWelt`. Das Feld erlaubt höchstens 20 Zeichen.
+   Öffne die Verwaltung, navigiere zum **Config-Editor** und trage im Feld **Weltname** exakt den Namen Deines Weltordners ein, im Beispiel also `MeineWelt`. Das Feld erlaubt höchstens 20 Zeichen.
 
 6. **Server starten**\
    Speichere die Einstellungen und starte Deinen Server.
@@ -71,7 +74,7 @@ Du kannst einen lokalen Spielstand auf Deinen Server übertragen, um mit einer b
 > Falls der Ordner `worlds_local` nicht existiert, starte den Server einmal, damit die Ordnerstruktur automatisch erstellt wird. Stoppe den Server anschließend wieder, bevor Du die Dateien hochlädst.
 
 > [!TIP]
-> Lädt der Server statt Deiner Welt eine neue, leere Welt, hat er Deine Welt nicht gefunden, zum Beispiel wegen eines Tippfehlers im Feld **Welt Name** oder weil der Ordner nicht direkt in `worlds_local` liegt. Der Server hat dann unter dem eingetragenen Namen eine neue Welt angelegt. Stoppe den Server, lösche den neu angelegten Ordner und behebe den Fehler.
+> Lädt der Server statt Deiner Welt eine neue, leere Welt, hat er Deine Welt nicht gefunden, zum Beispiel wegen eines Tippfehlers im Feld **Weltname** oder weil der Ordner nicht direkt in `worlds_local` liegt. Der Server hat dann unter dem eingetragenen Namen eine neue Welt angelegt. Stoppe den Server, lösche den neu angelegten Ordner und behebe den Fehler.
 
 > [!TIP]
 > Erstelle vor dem Hochladen ein [Backup](/tutorials/gameserver/valheim/create-backup) Deines bisherigen Server-Savegames, falls Du später zurückwechseln möchtest.
@@ -81,7 +84,7 @@ Du kannst einen lokalen Spielstand auf Deinen Server übertragen, um mit einer b
 Welten, die seit Valheim 1.0 noch nicht geöffnet wurden, sowie Sicherungen aus der Zeit davor bestehen aus den zwei Dateien `<WeltName>.fwl` und `<WeltName>.db`. Auch solche Welten kannst Du auf Deinen Server übertragen. Gehe dabei wie oben beschrieben vor, mit folgenden Unterschieden:
 
 - Lade statt eines Ordners die beiden Dateien `<WeltName>.fwl` und `<WeltName>.db` direkt in das Verzeichnis `worlds_local` hoch. Beide Dateien müssen aus demselben Stand stammen.
-- Trage im Feld **Welt Name** den Namen der Dateien ohne Dateiendung ein, zum Beispiel `MeineWelt` für `MeineWelt.fwl` und `MeineWelt.db`.
+- Trage im Feld **Weltname** den Namen der Dateien ohne Dateiendung ein, zum Beispiel `MeineWelt` für `MeineWelt.fwl` und `MeineWelt.db`.
 
 Sobald der Server die Welt zum ersten Mal speichert, wandelt er sie automatisch in einen Weltordner im neuen Format um. Die ursprünglichen Dateien benennt er dabei in `<WeltName>_backup_<Zeitstempel>.fwl` und `.db` um, damit Dir der alte Stand als Sicherung erhalten bleibt.
 

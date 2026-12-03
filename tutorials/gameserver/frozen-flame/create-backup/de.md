@@ -6,7 +6,7 @@ description: "Backup eines Frozen Flame Servers erstellen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["frozen-flame"]
 author: "EmeraldHost Team"
@@ -26,7 +26,7 @@ Ein regelmäßiges Backup Deines Frozen Flame Servers schützt Dich vor Datenver
 - Vor Updates der Server-Version
 - Vor größeren Änderungen an der Konfiguration
 - Vor dem Hochladen eines anderen Spielstands
-- Vor dem Wechsel des Spielmodus zwischen Cataclysm und Campaign
+- Vor dem Wechsel des Spielmodus zwischen Cataclysm und Kampagne
 - Bevor Du Spielerprofile mit `Admin_RemoveProfile` entfernst
 - In regelmäßigen Abständen, damit Du jederzeit einen sicheren Stand hast
 

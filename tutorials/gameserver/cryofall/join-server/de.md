@@ -6,7 +6,7 @@ description: "Einem CryoFall Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["cryofall"]
 author: "EmeraldHost Team"
@@ -60,7 +60,7 @@ Das ist der zuverlässigste Weg – er funktioniert auch dann, wenn Dein Server 
 In der öffentlichen Serverliste taucht Dein Server nur auf, wenn er als öffentlicher Server eingetragen ist.
 
 1. **Serverliste aktivieren**\
-   Stelle in der **Verwaltung** Deines Servers die Einstellung **Serverliste** auf aktiviert und starte den Server neu.
+   Schalte in der **Verwaltung** Deines Servers im **Config-Editor** **In der Serverliste** ein und starte den Server neu. Nach der Installation ist der Schalter bereits eingeschaltet.
 
 2. **Server suchen**\
    Wähle im Hauptmenü **SERVERS** und anschließend **Community servers list**. Suche dort nach dem Namen Deines Servers.

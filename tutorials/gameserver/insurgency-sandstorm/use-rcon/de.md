@@ -6,6 +6,7 @@ description: "RCON auf einem Insurgency: Sandstorm Server verwenden"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -25,10 +26,10 @@ related: ["gameserver/insurgency-sandstorm/set-map-cycle", "gameserver/insurgenc
 RCON ist auf Deinem Server **bereits aktiviert** – Du musst nichts in der Konfiguration einrichten. Du benötigst lediglich das RCON-Passwort und den RCON-Port:
 
 - **RCON-Passwort**\
-  Das Passwort findest und änderst Du in der Verwaltung im Feld **RCON Passwort**.
+  Das Passwort findest und änderst Du in der Verwaltung im **Config-Editor** im **Expertenmodus** in der Gruppe **Server und Mods** im Feld **RCON-Passwort**. Leerzeichen und die Zeichen `"`, `\`, Komma und `)` sind nicht erlaubt.
 
 - **RCON-Port**\
-  Den RCON-Port findest Du in der Verwaltung in der **Port-Übersicht**.
+  Den RCON-Port findest Du in der Verwaltung unter **Netzwerk** und im **Config-Editor** im **Expertenmodus** im Feld **RCON-Port**. Den Port legt EmeraldHost fest, er lässt sich nicht ändern.
 
 > [!WARNING]
 > Behandle das RCON-Passwort wie ein Admin-Passwort und teile es nur mit vertrauenswürdigen Personen. Ändere das Standard-Passwort vor dem ersten Einsatz.

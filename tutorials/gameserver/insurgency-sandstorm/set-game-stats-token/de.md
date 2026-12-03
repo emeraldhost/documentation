@@ -6,6 +6,7 @@ description: "Game Stats Token auf einem Insurgency: Sandstorm Server setzen"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -23,7 +24,7 @@ Der Game Stats Token wird benötigt, damit Dein Server in der Serverliste angeze
 ## Token generieren
 
 1. **Game Stats Seite öffnen**\
-   Öffne [https://gamestats.sandstorm.game/\x{FDD0}0\x{FDD1} und melde Dich an.
+   Öffne [https://gamestats.sandstorm.game/](https://gamestats.sandstorm.game/) und melde Dich an.
 
 2. **Token erstellen**\
    Erstelle einen neuen Token für Deinen Server und kopiere ihn.
@@ -37,7 +38,7 @@ Der Game Stats Token wird benötigt, damit Dein Server in der Serverliste angeze
    Navigiere zum **Config-Editor**.
 
 3. **Token eintragen**\
-   Füge den Token im Feld **Game Stats Token** ein und speichere die Einstellung.
+   Füge den Token in der Gruppe **Server und Mods** im Feld **GameStats-Token** ein und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

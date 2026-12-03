@@ -6,6 +6,7 @@ description: "Savegame von einem Arma 3 Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-3"]
 author: "EmeraldHost Team"
@@ -34,17 +35,17 @@ Läuft auf Deinem Server eine persistente Mission wie Antistasi, Vindicta, KP Li
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
 
 3. **Profilverzeichnis öffnen**\
-   Wechsle in folgendes Verzeichnis. Der Ordner darin trägt den Profilnamen Deines Servers:
+   Wechsle in folgendes Verzeichnis. Der Ordner `server` darin ist das Profil Deines Servers:
 
    ```text
-   /serverprofile/home/
+   /.local/share/Arma 3 - Other Profiles/
    ```
 
 4. **Datei herunterladen**\
    Lade aus dem Profilordner die Datei mit der Endung `.vars.Arma3Profile` auf Deinen PC herunter:
 
    ```text
-   /serverprofile/home/<Profilname>/<Profilname>.vars.Arma3Profile
+   /.local/share/Arma 3 - Other Profiles/server/server.vars.Arma3Profile
    ```
 
 5. **Server starten**\

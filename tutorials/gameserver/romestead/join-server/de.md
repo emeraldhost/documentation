@@ -6,7 +6,7 @@ description: "Einem Romestead Server beitreten"
 tags: []
 date: "2026-07-31"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -76,4 +76,4 @@ Kommst Du nicht auf Deinen Server, arbeite die folgenden Punkte ab:
    Achte auf Groß- und Kleinschreibung sowie auf Leerzeichen am Anfang oder Ende.
 
 4. **Wurde das Passwort gerade geändert?**\
-   Nach einer Änderung des Serverpassworts musst Du den Server über die Verwaltung neu starten, damit das neue Passwort gilt.
+   Das Passwort legst Du in der Verwaltung im **Config-Editor** im Feld **Server-Passwort** fest. Nach einer Änderung musst Du den Server neu starten, damit das neue Passwort gilt.

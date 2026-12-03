@@ -6,6 +6,7 @@ description: "Spieler auf einem Colony Survival Server bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["colony-survival"]
 author: "EmeraldHost Team"
@@ -36,7 +37,7 @@ Störende Spieler sperrst Du in Colony Survival über die **Blacklist** Deines S
    Gib den folgenden Befehl ein – wahlweise mit dem Spielernamen oder mit der SteamID64:
 
    ```text
-   /blacklist add Sam
+   /blacklist add MaxMustermann
    ```
 
    ```text

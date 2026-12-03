@@ -6,6 +6,7 @@ description: "Szenario auf einem Insurgency: Sandstorm Server ändern"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -27,13 +28,13 @@ Das Szenario legt den Spielmodus und die Fraktion für die gewählte [Map](/tuto
    Navigiere zum **Config-Editor**.
 
 3. **Szenario ändern**\
-   Trage im Feld **Szenario Name** das gewünschte Szenario ein und speichere die Einstellung.
+   Trage in der Gruppe **Allgemein** im Feld **Szenario** das gewünschte Szenario ein und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.
 
 > [!NOTE]
-> Das Szenario muss zur gewählten Map passen. Wird kein Szenario gesetzt, wechselt der Server standardmäßig durch alle verfügbaren Versus (PvP)-Szenarien. Eine vollständige Liste findest Du unten.
+> Das Szenario muss zur gewählten Map im Feld **Startkarte** passen. Das Feld **Szenario** ist ein Pflichtfeld und darf nicht leer bleiben. Eine vollständige Liste findest Du unten.
 
 ## Aufbau eines Szenario-Namens
 

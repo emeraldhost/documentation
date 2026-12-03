@@ -6,6 +6,7 @@ description: "Server Passwort auf einem Insurgency: Sandstorm Server setzen"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ Du kannst Deinen Server mit einem Passwort schützen, sodass nur Spieler mit dem
    Navigiere zum **Config-Editor**.
 
 3. **Passwort setzen**\
-   Trage im Feld **Server Passwort** das gewünschte Passwort ein und speichere die Einstellung.
+   Trage in der Gruppe **Allgemein** im Feld **Server-Passwort** das gewünschte Passwort ein und speichere die Einstellung. Leerzeichen und die Zeichen `"`, `\`, `?` und `#` sind nicht erlaubt.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

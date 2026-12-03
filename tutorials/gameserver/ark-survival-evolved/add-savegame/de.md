@@ -6,6 +6,7 @@ description: "Savegame auf einen ARK Survival Evolved Server hochladen"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["ark-survival-evolved"]
 author: "EmeraldHost Team"
@@ -51,3 +52,6 @@ Die ARK-Savegames findest Du auf Deinem PC unter:
 
 4. **Server starten**\
    Starte Deinen Server. Dein Savegame wird nun geladen.
+
+> [!NOTE]
+> Pro Karte gibt es einen Spielstand. Der Server lädt die Datei, die zur Karte passt, die Du im **Config-Editor** im Feld **Karte** gewählt hast, z.B. `TheIsland.ark` für The Island. Spieler- und Stammesdaten (`.arkprofile` und `.arktribe`) gelten für alle Karten.

@@ -6,6 +6,7 @@ description: "Einem Smalland Survive the Wilds Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["smalland-survive-the-wilds"]
 author: "EmeraldHost Team"
@@ -68,11 +69,11 @@ Smalland Survive the Wilds hat **keine Direktverbindung über die IP-Adresse**. 
 > - Ist der Server gerade erst gestartet? Es dauert einen Moment, bis er im Browser erscheint.
 > - Suchst Du wirklich nach dem **Servernamen** und nicht nach dem Weltnamen?
 > - Passen die Filter im Serverbrowser, etwa **Public**, **Crossplay** oder **Favorites**?
-> - Ist die Einstellung für einen privaten Server aktiv? Dann erscheint Dein Server **gar nicht** in der Liste.
+> - Ist im **Config-Editor** der Schalter **Privater Server** eingeschaltet? Dann erscheint Dein Server **gar nicht** in der Liste.
 
 > [!CAUTION]
 > **Privater Server**\
-> Aktivierst Du in der Verwaltung die Option für einen privaten Server, wird Dein Server im Serverbrowser komplett ausgeblendet. Da Smalland keine Direktverbindung über die IP-Adresse kennt, können Deine Mitspieler ihn dann nicht mehr auswählen. Möchtest Du Deinen Server nur vor Fremden schützen, setze stattdessen ein **Serverpasswort**.
+> Schaltest Du in der Verwaltung im **Config-Editor** den Schalter **Privater Server** ein, wird Dein Server im Serverbrowser komplett ausgeblendet. Da Smalland keine Direktverbindung über die IP-Adresse kennt, können Deine Mitspieler ihn dann nicht mehr auswählen. Möchtest Du Deinen Server nur vor Fremden schützen, setze stattdessen ein **Serverpasswort**.
 
 ## Welche Ports nutzt Smalland Survive the Wilds?
 

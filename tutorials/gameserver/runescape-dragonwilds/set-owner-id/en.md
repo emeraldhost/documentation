@@ -6,6 +6,7 @@ description: "Set the Owner ID on a RuneScape Dragonwilds server"
 tags: []
 date: "2026-04-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["runescape-dragonwilds"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 8
 related: ["gameserver/runescape-dragonwilds/set-admin-password", "gameserver/runescape-dragonwilds/join-server", "gameserver/runescape-dragonwilds/kick-ban-players", "gameserver/runescape-dragonwilds/set-server-password"]
 ---
 
-The Owner ID is your Epic Games ID and is required for your server to start.
+The Owner ID is your Epic Games ID. It registers you as the owner of your server.
 
 > [!TIP]
 > Here you can find a guide on how to find your [Epic Games ID](/tutorials/gameserver/epicgamesid-find-out). You can also find your ID directly in-game under **Settings** at the bottom under **My Player ID**.
@@ -32,10 +33,7 @@ The Owner ID is your Epic Games ID and is required for your server to start.
    Navigate to the **Config Editor**.
 
 3. **Enter Owner ID**\
-   Enter your Player ID in the **Owner ID** field.
+   In the **General** section, enter your Player ID in the **Owner ID (player ID)** field. It consists of 32 letters and digits.
 
 4. **Start the server**\
    Save the setting and start your server.
-
-> [!IMPORTANT]
-> The server will **not start** until an Owner ID is set.

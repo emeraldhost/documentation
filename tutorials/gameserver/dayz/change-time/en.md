@@ -6,6 +6,7 @@ description: "Change the time on a DayZ server"
 tags: []
 date: "2026-04-08"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -26,15 +27,15 @@ You can adjust the speed of in-game time and the brightness of nights via the da
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Adjust time multiplier**\
-   Enter the desired value in the **Time Multiplier** field (range: `0` - `24`).
+3. **Adjust time acceleration**\
+   Enter the desired value in the **Time acceleration** field in the **World and time** section (range: `0` - `24`).
 
    > [!TIP]
    > **Example**\
    > A value of `12` means that a full 24-hour day in the game runs **12 times faster**, taking only 2 hours of real time.
 
 4. **Set darker nights (optional)**\
-   Enable the **Darker Nights** option to get more realistic and darker nights. Players will then need a light source to orient themselves.
+   Turn on the **Darker nights** switch to get more realistic and darker nights. Players will then need a light source to orient themselves.
 
 5. **Restart the server**\
    Save the settings and restart your server.

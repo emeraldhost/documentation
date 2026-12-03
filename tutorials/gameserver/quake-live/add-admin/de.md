@@ -6,6 +6,7 @@ description: "Admin auf einem Quake Live Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["quake-live"]
 author: "EmeraldHost Team"
@@ -45,6 +46,9 @@ Quake Live verwaltet Adminrechte, Moderatorenrechte und Banns gemeinsam in einer
    ```text
    /baseq3/access.txt
    ```
+
+   > [!TIP]
+   > Statt per SFTP kannst Du die Datei auch im **Config-Editor** bearbeiten: Wechsle in den **Expertenmodus** und öffne die Datei **access.txt (Admins)**.
 
 4. **SteamID64 eintragen**\
    Trage pro Zeile einen Eintrag ein, bestehend aus der SteamID64 und der Rechtestufe, getrennt durch ein `|`:
@@ -103,16 +107,16 @@ Du kannst Rechte auch vergeben, ohne den Server zu stoppen. Dafür nutzt Du die 
 
 ## Sicherheitshinweis zur Fernwartung
 
-Die mitgelieferte `server.cfg` aktiviert die ZeroMQ-Fernkonsole (`zmq_rcon_enable "1"`) und enthält dabei das Platzhalter-Passwort `ADMINPASSWORD`.
+Quake Live bringt eine ZeroMQ-Fernkonsole mit. Sie nutzt einen eigenen Port, nicht den Game Port. Diesen Port vergibt EmeraldHost automatisch: Du siehst ihn im **Config-Editor** im **Expertenmodus** als **RCON-Port** und kannst ihn nicht ändern. Eine eigene Portfreigabe musst Du dafür nicht anlegen.
 
 > [!IMPORTANT]
-> Verwalte Deinen Server über die Konsole in der Verwaltung. Nutzt Du die Fernkonsole nicht, setze in `/baseq3/server.cfg` folgenden Wert:
+> Verwalte Deinen Server über die **Konsole** in der Verwaltung. Für alle Schritte in dieser Anleitung brauchst Du die Fernkonsole nicht. Nutzt Du sie nicht, setze in `/baseq3/server.cfg` folgenden Wert:
 >
 > ```text
 > set zmq_rcon_enable "0"
 > ```
 >
-> Möchtest Du sie nutzen, vergib zwingend ein eigenes, langes Passwort über `zmq_rcon_password` und lege den in `zmq_rcon_port` eingetragenen Port zuvor als zusätzliche Portfreigabe in der Verwaltung an. Die Fernkonsole bindet auf einen eigenen **TCP**-Port, nicht auf den Game Port.
+> Möchtest Du sie nutzen, vergib dort über `zmq_rcon_password` ein eigenes, langes Passwort.
 
 > [!TIP]
 > Wie Du Spieler als Admin vom Server entfernst, erfährst Du unter [Spieler kicken & bannen](/tutorials/gameserver/quake-live/kick-ban-players).

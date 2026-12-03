@@ -6,7 +6,7 @@ description: "Einem VEIN Server beitreten"
 tags: []
 date: "2026-04-09"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["vein"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/vein/create-backup", "gameserver/vein/download-savegame", 
 ## Verbindungsdaten finden
 
 > [!WARNING]
-> Für die Verbindung benötigst Du die **IP-Adresse** und den **Query Port** Deines Servers. Den Query Port findest Du im **Config-Editor** Deines Servers in der Verwaltung. Verwende **nicht** den Game Port, sondern den Query Port!
+> Für die Verbindung benötigst Du die **IP-Adresse** und den **Query Port** Deines Servers. Den Query Port findest Du in der Verwaltung Deines Servers auf der Seite **Netzwerk** im Bereich **Spiel-Ports**. Im **Config-Editor** steht er im **Expertenmodus** im Feld **Query-Port**, ändern kannst Du ihn nicht. Verwende **nicht** den Game Port, sondern den Query Port!
 
 ## Über den Steam-Server-Browser
 

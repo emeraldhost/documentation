@@ -6,7 +6,7 @@ description: "Install resources on a FiveM server and start them in the server.c
 tags: []
 date: "2026-08-07"
 visibility: "public"
-updated: "2026-11-04"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -111,7 +111,7 @@ Categories can also be nested. A category name never becomes part of the resourc
    Save the file and start your server via the dashboard.
 
 > [!NOTE]
-> On every server start, the dashboard rewrites the lines `endpoint_add_tcp`, `endpoint_add_udp`, `sv_hostname`, `set sv_licenseKey`, `set steam_webApiKey` and `sv_maxclients` in the `server.cfg`. Your `ensure` lines and all other custom entries are kept.
+> On every server start, the dashboard rewrites the lines `endpoint_add_tcp`, `endpoint_add_udp`, `sv_hostname`, `set sv_licenseKey`, `set steam_webApiKey` and `sv_maxclients` in the `server.cfg` in the main directory. Your `ensure` lines and all other custom entries are kept.
 
 ## ensure, start and stop compared
 

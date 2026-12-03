@@ -6,6 +6,7 @@ description: "Add an admin to a Minecraft PocketMine Edition server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-pocketmine"]
 author: "EmeraldHost Team"
@@ -22,6 +23,9 @@ In PocketMine-MP admin rights are called **operator rights** (short: "OP"). They
 
 > [!NOTE]
 > All operators are stored in the `ops.txt` file in the main folder of your server, one line per player. PocketMine-MP saves the names there in lower case automatically; when checking permissions, capitalisation does not matter.
+
+> [!TIP]
+> Without commands, use the **Players** page of your dashboard: in the **Operators** list you add players or remove them again, even if they are not online right now. The change applies immediately.
 
 ## Add an admin via the console
 

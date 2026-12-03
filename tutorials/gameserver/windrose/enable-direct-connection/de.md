@@ -6,7 +6,7 @@ description: "Direktverbindung (UseDirectConnection) auf einem Windrose Server a
 tags: []
 date: "2026-05-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["windrose"]
 author: "EmeraldHost Team"
@@ -19,33 +19,26 @@ sort: 2
 related: ["gameserver/windrose/create-backup", "gameserver/windrose/download-savegame", "gameserver/windrose/join-server", "gameserver/windrose/set-invite-code"]
 ---
 
-Mit der Option `UseDirectConnection` können sich Spieler direkt über die IP-Adresse und den Port mit Deinem Server verbinden, ohne den Invite Code zu verwenden.
+Mit der Option `UseDirectConnection` können sich Spieler direkt über die IP-Adresse und den Port mit Deinem Server verbinden, ohne den Invite Code zu verwenden. In der Verwaltung schaltest Du sie über den Schalter **Direktverbindung** ein.
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor** und wechsle in den **Expertenmodus**. Erst dort siehst Du den Schalter **Direktverbindung**.
 
-3. **ServerDescription.json öffnen**\
-   Öffne die Datei `ServerDescription.json` unter:
+3. **Direktverbindung einschalten**\
+   Schalte im Bereich **Verbindung** den Schalter **Direktverbindung** ein und speichere die Einstellung. Der **Config-Editor** schreibt den Wert als `UseDirectConnection` in die Datei `/R5/ServerDescription.json`.
 
-   ```text
-   /R5/ServerDescription.json
-   ```
-
-4. **UseDirectConnection anpassen**\
-   Setze `UseDirectConnection` auf `true` und passe die folgenden Felder an:
-   - `DirectConnectionServerAddress` – die Host-IP Deines Servers
-   - `DirectConnectionServerPort` – der Standard Game Port Deines Servers (wird von uns bereits standardmäßig gesetzt)
-   - `DirectConnectionProxyAddress` – bleibt auf `0.0.0.0`
+4. **Server-Adresse eintragen**\
+   Stoppe den Server, verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) und trage die IP-Adresse Deines Servers in der Datei `/R5/ServerDescription.json` im Eintrag `DirectConnectionServerAddress` ein:
 
    ```text
-   "UseDirectConnection": true,
-   "DirectConnectionServerAddress": "DEINE_HOST_IP",
-   "DirectConnectionServerPort": DEIN_GAME_PORT,
-   "DirectConnectionProxyAddress": "0.0.0.0"
+   "DirectConnectionServerAddress": "169.254.169.254",
    ```
+
+   > [!NOTE]
+   > `DirectConnectionServerPort` und `DirectConnectionProxyAddress` musst Du nicht anpassen. Die Verwaltung setzt bei jedem Start den Game Port Deines Servers als `DirectConnectionServerPort` und `0.0.0.0` als `DirectConnectionProxyAddress`. Änderungen an diesen Einträgen werden überschrieben.
 
 5. **Server starten**\
    Speichere die Datei und starte Deinen Server.

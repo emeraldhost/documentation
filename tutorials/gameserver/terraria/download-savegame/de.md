@@ -6,6 +6,7 @@ description: "Savegame von einem Terraria Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria"]
 author: "EmeraldHost Team"
@@ -19,6 +20,21 @@ related: ["gameserver/terraria/add-savegame", "gameserver/terraria/create-backup
 ---
 
 Du kannst die Welt Deines Servers jederzeit auf Deinen PC herunterladen – zum Beispiel als zusätzliche Sicherung, zum Archivieren oder um sie auf einen anderen Server zu übertragen.
+
+## Welt in der Verwaltung herunterladen
+
+1. **Welten öffnen**\
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Welten**.
+
+2. **Herunterladen wählen**\
+   Wähle im Menü (**…**) der gewünschten Welt **Herunterladen**. Die Welt mit dem Status **Aktiv** ist die, die Dein Server lädt.
+
+3. **Herunterladen**\
+   Folge den Schritten im Dialog. Läuft Dein Server, zeigt Dir der Dialog, ob die Verwaltung ihn für eine vollständige Kopie kurz stoppt oder ob im Download der Stand der letzten Speicherung steckt.
+
+Mehr zur Seite **Welten** erfährst Du unter [Welten verwalten](/tutorials/gameserver/manage-worlds).
+
+## Welt per SFTP herunterladen
 
 > [!WARNING]
 > Stoppe Deinen Server, bevor Du die Datei herunterlädst. Während der Server läuft, speichert er in regelmäßigen Abständen – Du würdest sonst eine unvollständige oder beschädigte Welt herunterladen.
@@ -44,7 +60,7 @@ Du kannst die Welt Deines Servers jederzeit auf Deinen PC herunterladen – zum 
 
 > [!TIP]
 > **Welche Datei ist die richtige?**\
-> Welche Welt geladen wird, erkennst Du am Feld **World Name** im **Config-Editor** der Verwaltung. Steht dort z.B. `MeineWelt`, benötigst Du die Datei `MeineWelt.wld`.
+> Welche Welt geladen wird, erkennst Du am Feld **Weltname** in der Kategorie **Welt** im **Config-Editor** der Verwaltung. Steht dort z.B. `MeineWelt`, benötigst Du die Datei `MeineWelt.wld`.
 
 > [!NOTE]
 > **Sicherungsdateien**\

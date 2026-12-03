@@ -6,6 +6,7 @@ description: "Add a savegame to a SCUM server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scum"]
 author: "EmeraldHost Team"
@@ -34,6 +35,9 @@ A save consists of three files that always belong together:
 | `SCUM.db-shm` | Shared memory file of the write-ahead log |
 
 ## Upload the savegame
+
+> [!TIP]
+> Without SFTP, open **Worlds** in the dashboard: there you upload your save as a `.zip` file with **Upload**. `SCUM.db` and its two companion files are always taken over together, see [Manage Worlds](/tutorials/gameserver/manage-worlds).
 
 1. **Stop the server**\
    Stop your server via the dashboard. While the server is running it constantly writes to the database.

@@ -6,6 +6,7 @@ description: "Change server name on an Insurgency: Sandstorm server"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ You can change the display name of your server that is shown in the server list.
    Navigate to the **Config Editor**.
 
 3. **Change server name**\
-   Enter the desired name in the **Server Name** field and save the setting.
+   In the **General** group, enter the desired name in the **Server name** field and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

@@ -6,7 +6,7 @@ description: "Admin auf einem Core Keeper Server hinzufügen und entfernen"
 tags: []
 date: "2026-04-10"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -36,7 +36,7 @@ Du kannst Admins über die Datei `Admins.json` verwalten.
    Öffne die Datei `Admins.json` unter:
 
    ```text
-   /.config/unity3d/Pugstorm/CoreKeeper/DedicatedServer/Admins.json
+   /.config/unity3d/Pugstorm/Core Keeper/DedicatedServer/Admins.json
    ```
 
 4. **Admin hinzufügen**\

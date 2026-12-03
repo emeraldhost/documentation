@@ -6,7 +6,7 @@ description: "Ingame Skripte auf einem Space Engineers Server erlauben"
 tags: []
 date: "2026-07-08"
 visibility: "public"
-updated: "2026-09-27"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -28,13 +28,13 @@ Mit dieser Einstellung erlaubst Du das Ausführen von Ingame-Skripten – den C#
    Navigiere zum **Config-Editor**.
 
 3. **Ingame Skripte aktivieren**\
-   Setze die Einstellung **Ingame Skripte** auf `true`, um sie zu erlauben, oder auf `false`, um sie zu verbieten.
+   Wechsle im Config-Editor in den **Expertenmodus**. Schalte im Bereich **Server** den Schalter **Skripte im Spiel** ein, um sie zu erlauben, oder aus, um sie zu verbieten.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu, damit die Änderung übernommen wird.
 
 > [!NOTE]
-> Steht **Ingame Skripte** auf `true`, schaltet der Server beim Laden der Welt automatisch den [Experimental Modus](/tutorials/gameserver/space-engineers/enable-experimental-mode) ein – auch wenn er in der Verwaltung auf `false` steht. Du musst ihn also nicht zusätzlich aktivieren. Solange Ingame Skripte erlaubt sind, kannst Du ihn aber auch nicht abschalten.
+> Ist **Skripte im Spiel** eingeschaltet, schaltet der Server beim Laden der Welt automatisch den [Experimental Modus](/tutorials/gameserver/space-engineers/enable-experimental-mode) ein – auch wenn der Schalter **Experimenteller Modus** im Config-Editor aus ist. Du musst ihn also nicht zusätzlich aktivieren. Solange Ingame Skripte erlaubt sind, kannst Du ihn aber auch nicht abschalten.
 
 > [!WARNING]
 > Ingame Skripte sind **keine Mods**: Sie werden nicht in die Mod-Liste eingetragen (siehe [Mods hinzufügen](/tutorials/gameserver/space-engineers/add-mods)), sondern im Spiel direkt in einen Programmierbaren Block eingefügt.

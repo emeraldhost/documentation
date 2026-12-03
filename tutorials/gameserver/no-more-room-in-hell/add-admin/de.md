@@ -6,6 +6,7 @@ description: "Admin auf einem No More Room in Hell Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-more-room-in-hell"]
 author: "EmeraldHost Team"
@@ -135,25 +136,16 @@ Möchtest Du keine Plugins installieren, bleibt Dir die **Serverkonsole** in der
 
 Zusätzlich lässt sich RCON aktivieren, um dieselben Befehle von außerhalb auszuführen:
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Servers, navigiere zum **Config-Editor** und wechsle in den **Expertenmodus**.
 
-2. **server.cfg öffnen**\
-   Öffne per [SFTP](/tutorials/gameserver/establish-sftp-connection) folgende Datei:
+2. **Passwort setzen**\
+   Trage im Bereich **Server und Downloads** im Feld **RCON-Passwort** ein sicheres Passwort ein. Leerzeichen und Anführungszeichen (`"`) sind nicht erlaubt. Bleibt das Feld leer, ist RCON aus.
 
-   ```text
-   /nmrih/cfg/server.cfg
-   ```
+3. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
-3. **Passwort setzen**\
-   Trage folgende Zeile ein und wähle ein sicheres Passwort:
-
-   ```text
-   rcon_password "dein-passwort"
-   ```
-
-4. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+Das Feld schreibt die Zeile `rcon_password` in die Datei `/nmrih/cfg/server.cfg`.
 
 > [!IMPORTANT]
 > RCON läuft bei No More Room in Hell über TCP auf derselben Portnummer wie das Spiel. Die offizielle Dokumentation rät ausdrücklich davon ab, diesen TCP-Port ins Internet freizugeben – das kann zu Sicherheitsproblemen und Denial-of-Service-Angriffen führen. Nutze im Zweifel die eingebaute Konsole in der **Verwaltung**. Wer Dein RCON-Passwort kennt, hat die volle Kontrolle über Deinen Server.

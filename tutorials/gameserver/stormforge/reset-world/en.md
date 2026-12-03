@@ -6,6 +6,7 @@ description: "Start over with a new world on your Stormforge server by renaming 
 tags: []
 date: "2026-11-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["stormforge"]
 author: "EmeraldHost Team"
@@ -29,7 +30,7 @@ You get a new world by renaming or deleting the folder of the current world. If 
    Stop your server via the dashboard.
 
 2. **Set world name and seed (optional)**\
-   If the new world should have a specific name, navigate to the **Config Editor** in the dashboard, enter it in the field **Weltname** (world name, at most 64 characters) and save. A specific seed is also set now: [Change World Seed](/tutorials/gameserver/stormforge/change-world-seed). Both values are used when a new world is generated.
+   If the new world should have a specific name, navigate to the **Config Editor** in the dashboard, enter it in the **World name** field in the **World** section (at most 64 characters) and save. A specific seed is also entered now, in the **Seed** field: [Change World Seed](/tutorials/gameserver/stormforge/change-world-seed). Both values are used when a new world is generated.
 
 3. **Look up the ID of the current world**\
    Open the file `/settings.json` in the main directory of your server, via [SFTP](/tutorials/gameserver/establish-sftp-connection) or in the [File Manager](/tutorials/gameserver/use-file-browser). The value of `worldPrefabID` is the ID of the world your server currently loads:
@@ -51,6 +52,10 @@ You get a new world by renaming or deleting the folder of the current world. If 
 
 5. **Start the server**\
    Start your server. It generates a new world on startup.
+
+> [!TIP]
+> **Without SFTP**\
+> In the dashboard under **Worlds**, you reset the active world via **Reset**. This deletes the active world, so download it first if you want to keep it. The server then creates a new world with its own ID on its next start.
 
 > [!TIP]
 > **Switching back to the old world**\

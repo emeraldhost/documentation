@@ -6,6 +6,7 @@ description: "Download a savegame from a Longvinter server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["longvinter"]
 author: "EmeraldHost Team"
@@ -47,11 +48,13 @@ You can download your server's save to your PC at any time – for example as an
 
 > [!TIP]
 > **Back up the configuration as well**\
-> If you also want to save your server settings and admins, download the following file in addition:
+> If you also want to save your server settings, download the following file in addition:
 >
 > ```text
 > /Longvinter/Saved/Config/LinuxServer/Game.ini
 > ```
+>
+> If the file is missing or empty after the stop, download the `Game.ini.backup` from the same folder instead: the `Game.ini` is restored from it on the next start. The dashboard rewrites the server name, password, admins and the other values from the **Config Editor** into the file on every start – so note them down in the **Config Editor**.
 
 > [!WARNING]
 > Longvinter saves can grow to several gigabytes. Use an SFTP client such as FileZilla or WinSCP for the download – large transfers are more likely to break off in the browser file manager.

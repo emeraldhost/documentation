@@ -6,7 +6,7 @@ description: "Welt-Grenze (Worldborder) auf einem Minecraft Java Edition Server 
 tags: []
 date: "2026-05-15"
 visibility: "public"
-updated: "2026-08-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -86,3 +86,10 @@ Beispiel – Mittelpunkt auf Koordinaten `100, -200` setzen:
 
 > [!TIP]
 > Die Welt-Grenze wird automatisch gespeichert und bleibt auch nach einem Server-Neustart erhalten. Sie wird pro Welt gesetzt – in Paper/Spigot-Mehrwelt-Setups hat jede Welt ihre eigene Grenze.
+
+## Weltgrenze im Config-Editor
+
+Zusätzlich gibt es im **Config-Editor** Deiner Verwaltung im Bereich **Welt** die Einstellung **Weltgrenze**. Du siehst sie erst, wenn Du in den **Expertenmodus** wechselst. Sie steht als `max-world-size` in der `server.properties` und legt den **Radius** in Blöcken fest, gemessen ab der Weltmitte (`1` bis `29999984`, Standard `29999984`). Weiter als diese Grenze kann die Welt-Grenze per Befehl nicht wachsen.
+
+> [!NOTE]
+> Die `server.properties` liest Dein Server nur beim Start. Läuft er, stoppt der Config-Editor ihn zum Speichern. Mehr dazu findest Du in [Config-Editor nutzen](/tutorials/gameserver/use-config-editor).

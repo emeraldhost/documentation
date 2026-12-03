@@ -6,6 +6,7 @@ description: "Savegame von einem The Front Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-front"]
 author: "EmeraldHost Team"
@@ -33,18 +34,12 @@ Der Spielstand eines The Front Servers ist keine einzelne Datei, sondern der kom
    Wechsle in folgendes Verzeichnis:
 
    ```text
-   /TheFrontManager/<Konfigurationsname>/Saved/
+   /TheFrontManager/<Spielstand>/Saved/
    ```
 
    > [!NOTE]
-   > **Welcher Konfigurationsname?**\
-   > Der Ordner trägt den Konfigurationsnamen Deines Servers – denselben Namen, der auch in der Konfigurationsdatei `ServerConfig_<Konfigurationsname>.ini` steckt. Öffne einfach den Ordner `/TheFrontManager/` – in der Regel liegt dort genau ein Unterordner, und das ist Deiner.
-   >
-   > Findest Du den Ordner `TheFrontManager` nicht, arbeitet Dein Server ohne eigenes Benutzerverzeichnis. Der Spielstand liegt dann hier:
-   >
-   > ```text
-   > /ProjectWar/Saved/
-   > ```
+   > **Welcher Ordner?**\
+   > Der Ordner trägt den Namen, der in der Verwaltung im **Config-Editor** im Bereich **Gameplay** im Feld **Spielstand** steht (Standard: `new`).
 
 4. **GameStates herunterladen**\
    Lade den kompletten Ordner `GameStates` mit allen Unterordnern und Dateien auf Deinen PC herunter.
@@ -70,12 +65,8 @@ Der Spielstand eines The Front Servers ist keine einzelne Datei, sondern der kom
 > | `GuildData.sav` | Die Gilden auf Deinem Server |
 
 > [!TIP]
-> **Konfiguration mitsichern**\
-> Möchtest Du auch Deine Servereinstellungen sichern, lade zusätzlich die Konfigurationsdatei herunter:
->
-> ```text
-> /TheFrontManager/ServerConfig_<Konfigurationsname>.ini
-> ```
+> **Servereinstellungen**\
+> Deine Servereinstellungen liegen nicht in einer Datei auf dem Server. Die Verwaltung übergibt sie bei jedem Start aus dem **Config-Editor** als Startparameter. Notiere sie Dir bei Bedarf dort.
 
 > [!TIP]
 > **Spielstand wieder einspielen**\

@@ -6,6 +6,7 @@ description: "Voreingestellte Spieleinstellungen auf einem V Rising Server ände
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -18,10 +19,9 @@ sort: 14
 related: ["gameserver/v-rising/install-bepinex", "gameserver/v-rising/add-savegame", "gameserver/v-rising/change-save-interval", "gameserver/v-rising/change-server-description"]
 ---
 
-Du kannst die voreingestellten Spieleinstellungen über die Verwaltung anpassen. Diese bestimmen den Spielmodus und die Schwierigkeit Deines Servers.
+Die Spielregeln Deines V Rising Servers legst Du in der Verwaltung im **Config-Editor** fest. Du hast zwei Möglichkeiten: Du wählst eine fertige Voreinstellung von V Rising oder Du stellst die Spielregeln selbst ein.
 
-> [!NOTE]
-> Einige Einstellungen gelten möglicherweise nicht mehr, nachdem die Speicherdatei zum ersten Mal erstellt wurde. Lasse das Feld leer, wenn Du einen hochgeladenen Einzelspieler-Speicher oder eine benutzerdefinierte `ServerGameSettings.json` im Verzeichnis `~/save-data/Settings/` verwendest.
+## Voreinstellung wählen
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -29,30 +29,47 @@ Du kannst die voreingestellten Spieleinstellungen über die Verwaltung anpassen.
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Spieleinstellungen auswählen**\
-   Trage im Feld **Voreingestellte Spieleinstellungen** den gewünschten Wert ein:
+3. **Voreinstellung auswählen**\
+   Wähle im Bereich **Allgemein** im Feld **Voreinstellung der Spielregeln** die gewünschte Voreinstellung aus:
 
-   | Wert | Beschreibung |
-   |------|-------------|
-   | `StandardPvE` | Standard PvE |
-   | `StandardPvE_Easy` | Standard PvE (Leicht) |
-   | `StandardPvE_Hard` | Standard PvE (Schwer) |
-   | `StandardPVP` | Standard PvP |
-   | `StandardPvP_Easy` | Standard PvP (Leicht) |
-   | `StandardPvP_Hard` | Standard PvP (Schwer) |
-   | `Level30PvE` | PvE bis Level 30 |
-   | `Level30PvP` | PvP bis Level 30 |
-   | `Level50PvE` | PvE bis Level 50 |
-   | `Level50PvP` | PvP bis Level 50 |
-   | `Level70PvE` | PvE bis Level 70 |
-   | `Level70PvP` | PvP bis Level 70 |
-   | `SoloPvP` | Solo PvP |
-   | `DuoPvP` | Duo PvP |
-   | `HardcorePvP` | Hardcore PvP |
-   | `Custom` | Benutzerdefiniert |
+   | Auswahl | Wert in der Datei |
+   |---------|-------------------|
+   | **Keine (eigene Spielregeln)** | leer (Standard) |
+   | **Standard PvP** | `StandardPVP` |
+   | **Standard PvP leicht** | `StandardPvP_Easy` |
+   | **Standard PvP schwer** | `StandardPvP_Hard` |
+   | **Standard PvE** | `StandardPvE` |
+   | **Standard PvE leicht** | `StandardPvE_Easy` |
+   | **Standard PvE schwer** | `StandardPvE_Hard` |
+   | **Duo PvP** | `DuoPvP` |
+   | **Solo PvP** | `SoloPvP` |
+   | **Hardcore PvP** | `HardcorePvP` |
+   | **Stufe 30 PvP** | `Level30PvP` |
+   | **Stufe 30 PvE** | `Level30PvE` |
+   | **Stufe 50 PvP** | `Level50PvP` |
+   | **Stufe 50 PvE** | `Level50PvE` |
+   | **Stufe 70 PvP** | `Level70PvP` |
+   | **Stufe 70 PvE** | `Level70PvE` |
+   | **Benutzerdefiniert** | `Custom` |
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
 
+> [!NOTE]
+> Einige Einstellungen gelten möglicherweise nicht mehr, nachdem die Speicherdatei zum ersten Mal erstellt wurde.
+
+## Eigene Spielregeln einstellen
+
+Solange eine Voreinstellung gewählt ist, gelten deren Spielregeln. Deine eigenen Spielregeln gelten nur, wenn im Feld **Voreinstellung der Spielregeln** die Auswahl **Keine (eigene Spielregeln)** steht. Das gilt auch, wenn Du eine eigene `ServerGameSettings.json` im Ordner `save-data/Settings` verwendest.
+
+1. **Voreinstellung abschalten**\
+   Wähle im **Config-Editor** im Bereich **Allgemein** im Feld **Voreinstellung der Spielregeln** die Auswahl **Keine (eigene Spielregeln)**.
+
+2. **Spielregeln anpassen**\
+   Passe die gewünschten Werte in den Bereichen **Spielregeln**, **PvP und Belagerung**, **Burgen**, **Raten und Kosten**, **Welt und Zeit**, **Werte von Vampiren und Gegnern** und **PvP-Zeitfenster** an. Der **Config-Editor** schreibt sie in die Datei `save-data/Settings/ServerGameSettings.json`.
+
+3. **Server neu starten**\
+   Speichere die Einstellungen und starte Deinen Server neu.
+
 > [!TIP]
-> Wähle `Custom`, wenn Du Deine eigenen Einstellungen über die `ServerGameSettings.json` im Verzeichnis `~/save-data/Settings/` verwenden möchtest.
+> Verschachtelte Einstellungen, die der **Config-Editor** nicht als eigene Felder anbietet, passt Du direkt in der Datei `save-data/Settings/ServerGameSettings.json` an. Stoppe Deinen Server vorher.

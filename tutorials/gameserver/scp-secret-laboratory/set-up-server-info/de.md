@@ -6,7 +6,7 @@ description: "Server-Info über Pastebin auf einem SCP: Secret Laboratory Server
 tags: []
 date: "2026-08-24"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -19,10 +19,7 @@ sort: 13
 related: ["gameserver/scp-secret-laboratory/plugins-not-loading", "gameserver/scp-secret-laboratory/set-up-reserved-slots", "gameserver/scp-secret-laboratory/set-up-whitelist", "gameserver/scp-secret-laboratory/use-remote-admin"]
 ---
 
-Die Server-Info ist die Beschreibung Deines Servers, die Spieler im Spiel einsehen können – zum Beispiel Deine Regeln, Kontaktmöglichkeiten oder Besonderheiten Deines Servers. Der Text selbst liegt dabei nicht auf dem Server, sondern in einem Dokument auf [pastebin.com](https://pastebin.com/). In der Datei `config_gameplay.txt` hinterlegst Du lediglich die ID dieses Dokuments über den Schlüssel `serverinfo_pastebin_id`.
-
-> [!WARNING]
-> Der Pfad zur Konfigurationsdatei enthält den Game Port Deines Servers: `/.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt`. Ersetze `<Port>` durch den tatsächlichen Game Port Deines Servers. Den findest Du in der Verwaltung unter **Übersicht**.
+Die Server-Info ist die Beschreibung Deines Servers, die Spieler im Spiel einsehen können – zum Beispiel Deine Regeln, Kontaktmöglichkeiten oder Besonderheiten Deines Servers. Der Text selbst liegt dabei nicht auf dem Server, sondern in einem Dokument auf [pastebin.com](https://pastebin.com/). Auf Deinem Server hinterlegst Du lediglich die ID dieses Dokuments: in der Verwaltung im **Config-Editor** im Feld **Serverinfo (Pastebin-ID)**. Das Feld schreibt den Schlüssel `serverinfo_pastebin_id` in die Datei `config_gameplay.txt`.
 
 ## Pastebin-Dokument anlegen
 
@@ -43,36 +40,17 @@ Die Server-Info ist die Beschreibung Deines Servers, die Spieler im Spiel einseh
 
 ## Pastebin-ID in der Konfiguration hinterlegen
 
-1. **Game Port herausfinden**\
-   Öffne die Verwaltung Deines Servers und notiere Dir den Game Port aus der **Übersicht**.
+1. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Servers und navigiere zum **Config-Editor**.
 
-2. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+2. **Pastebin-ID eintragen**\
+   Trage im Bereich **Allgemein** im Feld **Serverinfo (Pastebin-ID)** Deine Pastebin-ID ein, also nur den Teil nach `pastebin.com/`. Erlaubt sind bis zu 32 Buchstaben und Ziffern.
 
-3. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
-
-4. **Konfigurationsdatei öffnen**\
-   Öffne folgende Datei – ersetze `<Port>` durch Deinen Game Port:
-
-   ```text
-   /.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt
-   ```
-
-5. **Pastebin-ID eintragen**\
-   Suche die Zeile mit dem Schlüssel `serverinfo_pastebin_id` und trage Deine Pastebin-ID als Wert ein – fehlt der Schlüssel, füge ihn als neue Zeile hinzu:
-
-   ```text
-   serverinfo_pastebin_id: 7wV681fT
-   ```
-
-   Ersetze `7wV681fT` durch Deine eigene Pastebin-ID.
-
-6. **Server starten**\
-   Speichere die Datei und starte Deinen Server über die Verwaltung.
+3. **Speichern und neu starten**\
+   Klicke auf **Prüfen und speichern** und wähle **Neu starten**.
 
 > [!NOTE]
-> `7wV681fT` ist der Standardwert des Schlüssels und verweist auf die offizielle Beispiel-Vorlage von Northwood. Solange Du den Wert nicht änderst, zeigt Dein Server diese Vorlage als Server-Info an. Wie Du Konfigurationsdateien generell bearbeitest, zeigt Dir die Anleitung [Konfigurationsdateien bearbeiten](/tutorials/gameserver/scp-secret-laboratory/edit-config-files).
+> `7wV681fT` ist der Standardwert des Feldes und verweist auf die offizielle Beispiel-Vorlage von Northwood. Solange Du den Wert nicht änderst, zeigt Dein Server diese Vorlage als Server-Info an. Alternativ änderst Du den Schlüssel `serverinfo_pastebin_id` per SFTP direkt in der `config_gameplay.txt`, siehe [Konfigurationsdateien bearbeiten](/tutorials/gameserver/scp-secret-laboratory/edit-config-files).
 
 ## Formatierung mit Rich-Text-Tags
 

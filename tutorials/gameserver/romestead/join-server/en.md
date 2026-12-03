@@ -6,7 +6,7 @@ description: "Join a Romestead server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -76,4 +76,4 @@ If you cannot get onto your server, work through the following points:
    Watch out for upper and lower case as well as spaces at the beginning or end.
 
 4. **Was the password just changed?**\
-   After changing the server password you have to restart the server via the dashboard for the new password to apply.
+   You set the password in the dashboard in the **Config Editor** in the **Server password** field. After a change you have to restart the server for the new password to apply.

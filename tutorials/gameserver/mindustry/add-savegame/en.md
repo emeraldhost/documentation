@@ -6,6 +6,7 @@ description: "Add a savegame to a Mindustry server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["mindustry"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/mindustry/add-admin", "gameserver/mindustry/add-mods", "ga
 In Mindustry a save is a single file with the extension `.msav`. Your server reads it from the folder `/config/saves/`.
 
 > [!NOTE]
-> There is **no world name field** in any configuration. The so-called slot is simply the file name without the `.msav` extension. So the file `myworld.msav` is loaded with the command `load myworld`.
+> The so-called slot is simply the file name without the `.msav` extension. So the file `myworld.msav` is loaded with the command `load myworld`. To make your server load it on every start, enter the slot in the **Config Editor** in the **World slot** field, see [Load a save automatically on startup](#load-a-save-automatically-on-startup).
 
 ## Upload the savegame
 
@@ -45,7 +46,7 @@ In Mindustry a save is a single file with the extension `.msav`. Your server rea
    Upload your `.msav` file directly into this folder. Do not create subfolders – the server only reads files that sit directly in the folder.
 
    > [!TIP]
-   > Use a short file name without spaces, for example `myworld.msav`. You will later use that name without the extension as the slot.
+   > Use a short file name made up of letters, numbers, `_` and `-` only, for example `myworld.msav`. You will later use that name without the extension as the slot. The **World slot** field in the **Config Editor** does not accept other characters.
 
 5. **Start the server**\
    Start your server via the dashboard.
@@ -79,17 +80,25 @@ In Mindustry a save is a single file with the extension `.msav`. Your server rea
 
 ## Load a save automatically on startup
 
-To make your server load the same save on its own after a restart, store a startup command in the **console**:
+To make your server load the same save on its own after a restart, enter the slot in the **Config Editor**:
 
-```text
-config startCommands load myworld
-```
+1. **Open the dashboard**\
+   Open the dashboard of your server.
 
-> [!WARNING]
-> Do **not** put the command in quotation marks. Mindustry stores everything after the setting name literally – quotation marks would be saved along with it and the startup command would fail on the next start.
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
+
+3. **Enter the slot**\
+   Enter the name of your save without the `.msav` extension in the **World slot** field, for example `myworld`.
+
+4. **Restart the server**\
+   Save the setting and restart your server.
 
 > [!NOTE]
-> Separate multiple startup commands with a comma, for example `config startCommands load myworld,pause off`. The setting is saved immediately and applies from the next server start onwards.
+> If a file for the entered slot exists in `/config/saves/`, your server loads this save on every start. If the field is empty or the file is missing, it starts the map from the **Map** field as a new game instead.
+
+> [!IMPORTANT]
+> Your server does not save the running game when it stops. Save your progress in the **console** with `save myworld` before a restart, otherwise the server loads the last saved state on the next start.
 
 ## Find your local savegame
 
@@ -145,3 +154,6 @@ Maps are not saves but a separate file type – they live in a different folder,
 
 > [!WARNING]
 > Starting a map with `host` begins a new game. Your previous progress is only kept if you saved it beforehand with `save <slot>`.
+
+> [!NOTE]
+> In the **Map** field in the **Config Editor** you can only choose the included maps. You therefore start a custom map via the console. To make your server continue this game after a restart, save it with `save <slot>` and enter the slot in the **World slot** field as described in [Load a save automatically on startup](#load-a-save-automatically-on-startup).

@@ -6,7 +6,7 @@ description: "Einem PixARK Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["pixark"]
 author: "EmeraldHost Team"
@@ -24,7 +24,7 @@ Deinen eigenen PixARK Server erreichst Du am zuverlässigsten, indem Du ihn zuer
 ## Verbindungsdaten finden
 
 > [!IMPORTANT]
-> Für die Verbindung benötigst Du die **IP-Adresse** und den **Query Port** Deines Servers. Beides findest Du in der **Verwaltung** Deines Servers. Die Ports werden Dir dort zugewiesen – nimm immer die Werte aus der Verwaltung und keine Standardwerte aus dem Internet.
+> Für die Verbindung benötigst Du die **IP-Adresse** und den **Query Port** Deines Servers. Beides findest Du in der **Verwaltung** Deines Servers, den Query Port im **Config-Editor** im **Expertenmodus** im Feld **Query-Port** (Bereich **Server**). Dort stehen auch **RCON-Port** und **Cube-Port**. Die Ports werden Dir dort zugewiesen – nimm immer die Werte aus der Verwaltung und keine Standardwerte aus dem Internet.
 
 ## Server in Steam als Favorit hinterlegen
 

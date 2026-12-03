@@ -6,6 +6,7 @@ description: "Spieler auf einem Minecraft PocketMine Edition Server kicken und b
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-pocketmine"]
 author: "EmeraldHost Team"
@@ -25,6 +26,9 @@ Spieler entfernst Du über Befehle – entweder in der Konsole Deines Servers od
 
 > [!NOTE]
 > Reagiert der Server in der Konsole nicht auf einen Befehl, probiere ihn zusätzlich mit einem führenden `/`.
+
+> [!TIP]
+> Ohne Befehle geht es auf der Seite **Spieler** Deiner Verwaltung: Über **Spieler kicken** trennst Du einen Spieler vom Server, in den Listen **Gebannt** und **Gebannte IP-Adressen** fügst Du Banns hinzu oder hebst sie wieder auf. Die Änderungen wirken sofort, ein Neustart ist nicht nötig.
 
 ## Spieler kicken
 
@@ -147,4 +151,4 @@ Möchtest Du Deinen Server nur für bestimmte Spieler öffnen, statt einzelne Sp
 | `/whitelist reload` | Lädt die Whitelist neu ein |
 
 > [!NOTE]
-> Die freigeschalteten Spieler stehen in der Datei `white-list.txt` im Hauptordner Deines Servers. Ob die Whitelist aktiv ist, steuert zusätzlich der Eintrag `white-list` in der Datei `server.properties`.
+> Die freigeschalteten Spieler stehen in der Datei `white-list.txt` im Hauptordner Deines Servers. Ob die Whitelist aktiv ist, steuert zusätzlich der Eintrag `white-list` in der Datei `server.properties`. In der Verwaltung schaltest Du sie im **Config-Editor** mit dem Schalter **Whitelist** im Bereich **Allgemein** ein oder aus (Standard: aus), die Einträge pflegst Du auf der Seite **Spieler** in der Liste **Whitelist**.

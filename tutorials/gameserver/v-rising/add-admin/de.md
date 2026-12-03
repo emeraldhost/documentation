@@ -6,7 +6,7 @@ description: "Schritt-für-Schritt-Anleitung, wie Du Admins auf Deinem V Rising-
 tags: []
 date: "2025-11-04"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -19,23 +19,45 @@ sort: 1
 related: ["gameserver/v-rising/add-mods", "gameserver/v-rising/download-savegame", "gameserver/v-rising/install-bepinex", "gameserver/v-rising/add-savegame"]
 ---
 
-> [!NOTE]
-> Wenn Du mehrere Admins hinzufügen möchtest, füge einfach **mehrere Steam64IDs** ein - jede in einer **neuen Zeile**.
+Die Admins Deines V Rising Servers stehen in der Datei `adminlist.txt` im Ordner `save-data/Settings`, eine SteamID64 pro Zeile. Am einfachsten bearbeitest Du die Liste im **Config-Editor**.
 
 > [!TIP]
-> Hier findest Du eine Anleitung, wie Du Deine [Steam64ID](/tutorials/gameserver/steamid64-find-out) herausfindest.
+> Hier findest Du eine Anleitung, wie Du Deine [SteamID64](/tutorials/gameserver/steamid64-find-out) herausfindest.
 
-1. **Dashboard öffnen**\
-   Öffne Dein Dashboard und wähle Deinen V Rising Server aus.
+## Admin im Config-Editor eintragen
 
-2. **Ordner öffnen**\
-   Navigiere zum Ordner `save-data/Settings`.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines V Rising Servers.
 
-3. **Datei öffnen**\
-   Öffne die Datei `adminlist.txt`.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-4. **Steam64ID eintragen**\
-   Füge Deine Steam64ID in einer neuen Zeile ein.
+3. **SteamID64 eintragen**\
+   Trage im Bereich **Spielerlisten** in der Liste **Admins** die SteamID64 des Spielers ein. Für mehrere Admins trägst Du jede SteamID64 als eigenen Eintrag ein.
 
-5. **Server neustarten**\
-   Speichere die Datei und Starte Deinen Server neu, damit die Änderungen übernommen werden.
+4. **Server neu starten**\
+   Speichere die Änderung und starte Deinen Server neu, damit sie übernommen wird.
+
+> [!NOTE]
+> Zeigt Dir der **Config-Editor** statt der Liste einen Hinweis auf die Spielerseite, pflegst Du die Admins in der Verwaltung unter **Spieler**.
+
+## Admin über die Datei eintragen
+
+1. **Datei öffnen**\
+   Öffne in der Verwaltung den **Datei-Browser** oder verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server und öffne die Datei `save-data/Settings/adminlist.txt`.
+
+2. **SteamID64 eintragen**\
+   Füge die SteamID64 in einer neuen Zeile ein. Für mehrere Admins schreibst Du jede SteamID64 in eine eigene Zeile.
+
+3. **Server neu starten**\
+   Speichere die Datei und starte Deinen Server neu, damit die Änderung übernommen wird.
+
+## Im Spiel als Admin anmelden
+
+Der Eintrag in der Adminliste schaltet die Admin-Befehle noch nicht frei. Öffne im Spiel die Konsole und melde Dich mit diesem Befehl als Admin an:
+
+```text
+adminauth
+```
+
+Danach kannst Du Admin-Befehle wie `kick` oder `banuser` nutzen, siehe [Spieler kicken und bannen](/tutorials/gameserver/v-rising/kick-ban-players).

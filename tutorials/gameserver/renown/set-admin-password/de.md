@@ -6,6 +6,7 @@ description: "Admin Passwort auf einem Renown Server setzen"
 tags: []
 date: "2026-05-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["renown"]
 author: "EmeraldHost Team"
@@ -26,8 +27,8 @@ Mit dem Admin Passwort kannst Du Dich im Spiel als Admin anmelden und Admin-Befe
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Admin Passwort setzen**\
-   Trage das gewünschte Passwort im Feld **Admin Passwort** ein und speichere die Einstellung.
+3. **Admin-Passwort setzen**\
+   Trage das gewünschte Passwort im Feld **Admin-Passwort** ein und speichere die Einstellung. Das Feld darf nicht leer sein. Erlaubt sind höchstens 64 Zeichen ohne Leerzeichen und ohne die Zeichen `"`, `'`, `` ` ``, `#`, `;` und `\`.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

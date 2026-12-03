@@ -6,7 +6,7 @@ description: "Change the branch on a Valheim server"
 tags: []
 date: "2026-02-25"
 visibility: "public"
-updated: "2026-09-24"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -52,13 +52,22 @@ The `default_pre1_0` branch lets you keep playing your world on the last version
    Navigate to the **Config Editor**.
 
 3. **Enter branch**\
-   Enter the desired branch in the **Steam Beta Branch** field.
+   Switch to **Expert mode** and enter the desired branch in the **Steam beta branch** field in the **Server** section (at most 30 characters). Save the setting.
 
    > [!TIP]
    > To return to the default branch, leave the field empty.
 
-4. **Reinstall the server**\
-   Click the **three-dot menu** of your server (next to the **Update** button) and select **Reinstall**.
+4. **Check automatic updates**\
+   In the **Server** section, check that **Automatic updates** is turned on (default). Only then does your server download the version of the entered branch on start.
+
+5. **Back up your world**\
+   As a precaution, create a [backup](/tutorials/gameserver/valheim/create-backup) first or download your world ([Download savegame](/tutorials/gameserver/valheim/download-savegame)).
+
+6. **Restart the server**\
+   Restart your server. On start, it downloads the version of the new branch. If the last start was less than five minutes ago, it skips the update; in that case, restart it again a few minutes later.
 
 > [!WARNING]
-> Hidden branches (e.g. `public-test`) cannot be selected.
+> The **Config Editor** has no field for a beta password. You therefore cannot use branches that are protected by a password.
+
+> [!IMPORTANT]
+> Your players have to select the same branch in Steam, otherwise they cannot join your server.

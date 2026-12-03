@@ -6,7 +6,7 @@ description: "Einem Left 4 Dead Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["left-4-dead"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/left-4-dead/add-admin", "gameserver/left-4-dead/add-mods",
 Left 4 Dead ist auf Lobbys ausgelegt. Auf einen eigenen Server kommst Du am zuverlässigsten über die **Direktverbindung** mit der Spielkonsole oder über die **Steam-Favoriten**.
 
 > [!IMPORTANT]
-> Damit Spieler direkt beitreten können, muss in der `server.cfg` die Zeile `sv_allow_lobby_connect_only "0"` gesetzt sein. Der Standardwert ist `1` – dann ist der Beitritt ausschließlich über eine Matchmaking-Lobby möglich und jede Direktverbindung schlägt fehl. Wie Du das einträgst, steht weiter unten.
+> Damit Spieler direkt beitreten können, musst Du im **Config-Editor** den Schalter **Nur über die Lobby beitreten** ausschalten (in der `server.cfg`: `sv_allow_lobby_connect_only 0`). Standardmäßig ist er eingeschaltet – dann ist der Beitritt ausschließlich über eine Matchmaking-Lobby möglich und jede Direktverbindung schlägt fehl. Wie Du das einstellst, steht weiter unten.
 
 ## Verbindungsdaten finden
 
@@ -36,31 +36,20 @@ Left 4 Dead ist auf Lobbys ausgelegt. Auf einen eigenen Server kommst Du am zuve
 
 Diesen Schritt musst Du nur einmal erledigen.
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-3. **server.cfg öffnen**\
-   Öffne folgende Datei. Existiert sie noch nicht, lege sie an:
-
-   ```text
-   /left4dead/cfg/server.cfg
-   ```
-
-4. **Direktverbindung freigeben**\
-   Trage folgende Zeile ein beziehungsweise setze sie auf `0`:
-
-   ```text
-   sv_allow_lobby_connect_only "0"
-   ```
+3. **Direktverbindung freigeben**\
+   Schalte im Bereich **Spieler und Lobby** den Schalter **Nur über die Lobby beitreten** aus. Beim Speichern schreibt der **Config-Editor** den Wert in die Datei `/left4dead/cfg/server.cfg` und legt sie an, falls sie noch nicht existiert.
 
    > [!NOTE]
-   > Die Engine beschreibt den Wert so: Steht er auf `1`, dürfen Spieler dem Server nur aus einer Matchmaking-Lobby heraus beitreten und sich nicht direkt verbinden.
+   > Der Schalter steuert den Wert `sv_allow_lobby_connect_only`. Die Engine beschreibt ihn so: Steht er auf `1`, dürfen Spieler dem Server nur aus einer Matchmaking-Lobby heraus beitreten und sich nicht direkt verbinden.
 
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 ## Entwicklerkonsole im Spiel aktivieren
 

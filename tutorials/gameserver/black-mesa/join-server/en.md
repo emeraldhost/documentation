@@ -6,7 +6,7 @@ description: "Join a Black Mesa server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["black-mesa"]
 author: "EmeraldHost Team"
@@ -94,11 +94,11 @@ Storing your server in Steam lets you find it again at any time.
    Search for your server name in the search field, or switch to the **Favorites** tab if you stored the server in Steam beforehand.
 
 > [!WARNING]
-> For your server to appear in the public list it has to be running and reachable – and depending on the configuration it needs a valid login token (see below). A direct connection through the console works regardless.
+> For your server to appear in the public list it has to be running and reachable. A direct connection through the console works regardless.
 
 > [!NOTE]
 > **Server does not show up in the public server list?**\
-> Without a valid Steam Game Server Login Token (GSLT) a Source server may not be listed in the public server list. You can create a token at [Steam Game Server Accounts](https://steamcommunity.com/dev/managegameservers) using the App ID of Black Mesa. Afterwards enter the token in the **dashboard** of your server in the **GSL Token** field and restart the server. Every server needs its own token. A direct connection via IP and Game Port works without a token as well.
+> Many players filter the server list by region. In the **Config Editor**, the **Region** field in the **General** group sets the region your server shows up under (default: **World**). The name in the list is set in the **Server name** field. A direct connection via IP and Game Port always works.
 
 > [!TIP]
 > To learn how to give yourself admin rights on your server, see [Add Admin](/tutorials/gameserver/black-mesa/add-admin).

@@ -6,6 +6,7 @@ description: "Change server name on a Barotrauma server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ related: ["gameserver/barotrauma/change-max-players", "gameserver/barotrauma/cha
    Navigate to the **Config Editor**.
 
 3. **Enter server name**\
-   Enter the desired name in the **Server Name** field.
+   Enter the desired name in the **Server name** field. The name can be at most 60 characters long.
 
 4. **Restart the server**\
    Save the setting and restart your server.

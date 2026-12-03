@@ -6,6 +6,7 @@ description: "Adjust the difficulty on an Enshrouded server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["enshrouded"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 3
 related: ["gameserver/enshrouded/add-admin", "gameserver/enshrouded/add-savegame", "gameserver/enshrouded/change-server-password", "gameserver/enshrouded/control-automatic-updates"]
 ---
 
-Enshrouded offers five predefined difficulty presets as well as a **Custom** mode that lets you configure every individual game setting.
+Enshrouded offers four predefined difficulty presets as well as **Custom**, which lets you set every individual game setting yourself. You set both in the dashboard in the **Config Editor**.
 
 ## Choose a preset
 
@@ -29,92 +30,88 @@ Enshrouded offers five predefined difficulty presets as well as a **Custom** mod
    Navigate to the **Config Editor**.
 
 3. **Select difficulty**\
-   Enter the desired value in the **Game Settings Preset** field:
+   In the **General** category, choose the desired value in the **Difficulty** field:
 
-   | Value | Description |
-   |-------|-------------|
-   | `Default` | Balanced standard experience |
-   | `Relaxed` | Fewer enemies, more resources |
-   | `Hard` | More and tougher enemies |
-   | `Survival` | Additional survival mechanics (hunger, harsher penalties) |
-   | `Custom` | All values freely configurable (see below) |
+   | Option | Value in the file | Description |
+   |-------|-------|-------------|
+   | **Default** | `Default` | Balanced standard experience |
+   | **Relaxed** | `Relaxed` | Fewer enemies, more resources |
+   | **Hard** | `Hard` | More and tougher enemies |
+   | **Survival** | `Survival` | Additional survival mechanics (hunger, harsher penalties) |
+   | **Custom** | `Custom` | All values freely adjustable (see below) |
 
 4. **Restart the server**\
    Save the setting and restart your server.
 
-## Configure custom mode
+> [!NOTE]
+> On every start the dashboard writes the selected difficulty into `enshrouded_server.json` as `gameSettingsPreset`. If you change `gameSettingsPreset` directly in the file, the value is overwritten on the next start.
 
-If you set `Game Settings Preset` to `Custom`, you can adjust every value individually via the `enshrouded_server.json` file.
+## Set custom values
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+The individual game settings only take effect with the difficulty **Custom**. As long as another difficulty is selected, the fields in the Config Editor are locked.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+1. **Choose Custom**\
+   In the **Config Editor**, set the **Difficulty** field in the **General** category to **Custom**.
 
-3. **Open enshrouded_server.json**\
-   Open the file `enshrouded_server.json` in the root directory and adjust the values under the `gameSettings` section.
+2. **Adjust the values**\
+   Adjust the values in the **Player**, **World** and **Enemies** categories (see the tables below).
 
-4. **Start the server**\
-   Save the file and start your server.
+3. **Save**\
+   Save your changes. Enshrouded rewrites `enshrouded_server.json` itself when it shuts down, so the Config Editor stops a running server to save.
 
-> [!WARNING]
-> Changes in `enshrouded_server.json` will be overwritten if the server is running when saving. Always stop the server before editing.
+The values are stored in the `gameSettings` section of `enshrouded_server.json`. If you prefer to edit the file via [SFTP](/tutorials/gameserver/establish-sftp-connection), stop your server first, otherwise it overwrites your changes when it shuts down. Times are stored in nanoseconds in the file and shown in minutes in the Config Editor.
 
-### Player settings
+### Player
 
-| Parameter | Range | Description |
-|-----------|-------|-------------|
-| `playerHealthFactor` | `0.25` – `4.0` | Player health multiplier |
-| `playerManaFactor` | `0.25` – `4.0` | Mana multiplier |
-| `playerStaminaFactor` | `0.25` – `4.0` | Stamina multiplier |
-| `playerBodyHeatFactor` | `0.5` – `2.0` | Body heat multiplier |
-| `enableDurability` | `true` / `false` | Equipment can break |
-| `enableStarvingDebuff` | `true` / `false` | Starvation debuff when hungry |
-| `foodBuffDurationFactor` | Float | Duration of food buffs |
-| `fromHungerToStarving` | Nanoseconds | Time before hunger becomes starvation |
+| Field in the Config Editor | Key | Range | Default |
+|-----------|---------|-------------|-------------|
+| **Health** | `playerHealthFactor` | `0.25` – `4` | `1` |
+| **Mana** | `playerManaFactor` | `0.25` – `4` | `1` |
+| **Stamina** | `playerStaminaFactor` | `0.25` – `4` | `1` |
+| **Body heat** | `playerBodyHeatFactor` | `0.5` – `2` | `1` |
+| **Diving time** | `playerDivingTimeFactor` | `0.5` – `2` | `1` |
+| **Weapon durability** | `enableDurability` | on / off | on |
+| **Starving costs health** | `enableStarvingDebuff` | on / off | off |
+| **Food buff duration** | `foodBuffDurationFactor` | `0.5` – `2` | `1` |
+| **Time until starving** | `fromHungerToStarving` | `5` – `20` minutes | `10` minutes |
+| **Tombstone on death** | `tombstoneMode` | **Backpack materials**, **Everything**, **No tombstone** | **Backpack materials** |
+| **Glider turbulence** | `enableGliderTurbulences` | on / off | on |
+| **Combat experience** | `experienceCombatFactor` | `0.25` – `2` | `1` |
+| **Mining experience** | `experienceMiningFactor` | `0` – `2` | `1` |
+| **Exploration and quest experience** | `experienceExplorationQuestsFactor` | `0.25` – `2` | `1` |
+| **Skill cost** (Expert mode) | `perkCostFactor` | `0.25` – `2` | `1` |
+| **Refund on reset** (Expert mode) | `perkUpgradeRecyclingFactor` | `0` – `1` | `0.5` |
 
-### World and enemy settings
+### World
 
-| Parameter | Range | Description |
-|-----------|-------|-------------|
-| `shroudTimeFactor` | Float | Time players can stay in the Shroud |
-| `weatherFrequency` | Float | Frequency of weather changes |
-| `dayTimeDuration` | Nanoseconds | Length of day |
-| `nightTimeDuration` | Nanoseconds | Length of night |
-| `enemyHealthFactor` | Float | Enemy health |
-| `enemyDamageFactor` | Float | Enemy damage |
-| `enemyStaminaFactor` | Float | Enemy stamina |
-| `enemyPerceptionRangeFactor` | Float | Enemy perception range |
-| `bossHealthFactor` | Float | Boss health |
-| `bossDamageFactor` | Float | Boss damage |
-| `randomSpawnerAmount` | Float | Number of spawning enemies |
-| `aggroPoolAmount` | Float | Enemy aggro pool |
-| `threatBonus` | Float | Global threat level |
-| `pacifyAllEnemies` | `true` / `false` | Enemies only attack when provoked |
+| Field in the Config Editor | Key | Range | Default |
+|-----------|---------|-------------|-------------|
+| **Time in the Shroud** | `shroudTimeFactor` | `0.5` – `2` | `1` |
+| **Weather** | `weatherFrequency` | **Off**, **Rare**, **Normal**, **Often** | **Normal** |
+| **Fishing** | `fishingDifficulty` | **Very easy** to **Very hard** | **Normal** |
+| **Mining speed** | `miningDamageFactor` | `0.5` – `2` | `1` |
+| **Plant growth** | `plantGrowthSpeedFactor` | `0.25` – `2` | `1` |
+| **Resource yield** | `resourceDropStackAmountFactor` | `0.25` – `2` | `1` |
+| **Workshop speed** | `factoryProductionSpeedFactor` | `0.25` – `2` | `1` |
+| **Day length** | `dayTimeDuration` | `2` – `60` minutes | `30` minutes |
+| **Night length** | `nightTimeDuration` | `2` – `60` minutes | `12` minutes |
+| **Curses in the Shroud** | `curseModifier` | **Rare**, **Normal**, **Often** | **Normal** |
+| **Flame level for altars in the Shroud** | `flameLevelFogRemoval` | `0` – `20` | `11` |
 
-### Resources and progression
+### Enemies
 
-| Parameter | Range | Description |
-|-----------|-------|-------------|
-| `miningDamageFactor` | Float | Mining effectiveness |
-| `plantGrowthSpeedFactor` | Float | Plant growth rate |
-| `resourceDropStackAmountFactor` | Float | Amount of gathered resources |
-| `factoryProductionSpeedFactor` | Float | Factory production speed |
-| `experienceCombatFactor` | Float | XP multiplier for combat |
-| `experienceMiningFactor` | Float | XP multiplier for mining |
-| `experienceExplorationQuestsFactor` | Float | XP multiplier for quests |
-| `perkCostFactor` | Float | Resource cost for perks |
-| `perkUpgradeRecyclingFactor` | `0.0` – `1.0` | Return when recycling perks |
+| Field in the Config Editor | Key | Range | Default |
+|-----------|---------|-------------|-------------|
+| **Enemy amount** | `randomSpawnerAmount` | **Few**, **Normal**, **Automatic**, **Many**, **Extreme** | **Normal** |
+| **Simultaneous attackers** | `aggroPoolAmount` | **Few**, **Normal**, **Many**, **Extreme** | **Normal** |
+| **Enemy damage** | `enemyDamageFactor` | `0.25` – `5` | `1` |
+| **Enemy health** | `enemyHealthFactor` | `0.25` – `4` | `1` |
+| **Enemy stamina** | `enemyStaminaFactor` | `0.5` – `2` | `1` |
+| **Enemy perception** | `enemyPerceptionRangeFactor` | `0.5` – `2` | `1` |
+| **Boss damage** | `bossDamageFactor` | `0.2` – `5` | `1` |
+| **Boss health** | `bossHealthFactor` | `0.2` – `5` | `1` |
+| **Attack frequency** | `threatBonus` | `0.25` – `4` | `1` |
+| **Passive enemies** | `pacifyAllEnemies` | on / off | off |
+| **Taming when startled** | `tamingStartleRepercussion` | **Keep progress**, **Lose some progress**, **Lose all progress** | **Lose some progress** |
 
-### Miscellaneous
-
-| Parameter | Values | Description |
-|-----------|--------|-------------|
-| `tombstoneMode` | `AddBackpackMaterials` etc. | Death behavior |
-| `enableGliderTurbulences` | `true` / `false` | Turbulences while gliding |
-| `tamingStartleRepercussion` | String | Penalty for startling tamed creatures |
-| `curseModifier` | Float | Intensity of curse effects |
-
-> [!TIP]
-> Validate your JSON file for syntax errors before starting the server – a single missing comma can cause the server to discard your settings.
+Fields marked (Expert mode) only appear once you switch to **Expert mode** in the **Config Editor**.

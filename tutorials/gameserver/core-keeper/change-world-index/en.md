@@ -6,6 +6,7 @@ description: "Change world index on a Core Keeper server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ The world index determines which world is loaded. It must match the number of yo
    Navigate to the **Config Editor**.
 
 3. **Enter world index**\
-   Enter the desired number in the **World Index** field.
+   Enter the desired number (`0` to `99`) in the **World index** field in the **World** section.
 
 4. **Restart the server**\
    Save the setting and restart your server.
@@ -35,3 +36,6 @@ The world index determines which world is loaded. It must match the number of yo
 > [!TIP]
 > **Example**\
 > If your world file is named `3.world.gzip`, the world index must be `3`.
+
+> [!NOTE]
+> If there is no world for a number yet, the server starts a new world. The previous world is kept and can be loaded again later with its number.

@@ -6,7 +6,7 @@ description: "Join a Don’t Starve Together server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dont-starve-together"]
 author: "EmeraldHost Team"
@@ -24,7 +24,7 @@ There are two ways to join your server: through the in-game server browser or th
 ## Find connection details
 
 > [!WARNING]
-> For a direct connection you need the **IP address** and the **Game Port** of your server. You can find both in the dashboard of your server. The ports `master_server_port` and `authentication_port` from the `[STEAM]` section of the `server.ini` file are internal Steam ports and are **not** used to connect.
+> For a direct connection you need the **IP address** and the **Game Port** of your server. You can find both in the dashboard of your server. Other ports, such as the internal connection between the overworld and the caves, are **not** used to connect.
 
 ## Via the in-game server browser
 
@@ -35,13 +35,13 @@ There are two ways to join your server: through the in-game server browser or th
    Click **Browse Games** in the main menu.
 
 3. **Search for your server**\
-   Enter the exact name of your server in the search field. This is the value set as `cluster_name` in the `cluster.ini` file.
+   Enter the exact name of your server in the search field. This is the value of the **Server name** field in the **Config Editor** of the dashboard.
 
 4. **Join the server**\
-   Select your server from the list and join. If a server password is set, you will be asked for it afterwards.
+   Select your server from the list and join. If a **Server password** is set in the **Config Editor**, you will be asked for it afterwards.
 
 > [!NOTE]
-> After a start it can take up to 10 minutes for your server to appear in the server browser. Being listed also requires a valid cluster token in the `cluster_token.txt` file. You can create your token in your [Klei account](https://accounts.klei.com/account/game/servers?game=DontStarveTogether).
+> After a start it can take up to 10 minutes for your server to appear in the server browser. Being listed also requires a valid cluster token. You create your token in your [Klei account](https://accounts.klei.com/account/game/servers?game=DontStarveTogether) and enter it in the dashboard in the **Config Editor** in the **Server** section in the **Cluster token** field. It is stored in the `cluster_token.txt` file.
 
 ## Connect directly via the console
 

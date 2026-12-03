@@ -6,6 +6,7 @@ description: "GSL Token (Steam Game Server Login Token) auf einem Garry's Mod Se
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -62,7 +63,7 @@ Damit Du einen Token erstellen kannst, muss Dein Steam-Konto folgende Bedingunge
    Navigiere zum **Config-Editor**.
 
 3. **Token eintragen**\
-   Füge den Token im Feld **Steam Account Token** ein. Das Feld erwartet genau 32 Zeichen aus Buchstaben und Ziffern. Der Server startet damit mit dem Parameter:
+   Füge den Token im Feld **Steam-Gameserver-Token** ein. Das Feld erwartet genau 32 Zeichen aus Buchstaben und Ziffern. Der Server startet damit mit dem Parameter:
 
    ```text
    +sv_setsteamaccount BEISPIELTOKEN0000000000000000000
@@ -77,7 +78,7 @@ Damit Du einen Token erstellen kannst, muss Dein Steam-Konto folgende Bedingunge
    Öffne in der Verwaltung Deines Servers die Konsole und beobachte den Start.
 
 2. **Start kontrollieren**\
-   Ein ungültiger oder abgelaufener Token verhindert, dass der Server startet. Startet Dein Server nicht, prüfe den Token im Feld **Steam Account Token** auf Tippfehler und Leerzeichen und vergleiche ihn mit dem Token in der Liste unter [Steam Game Server Accounts](https://steamcommunity.com/dev/managegameservers).
+   Ein ungültiger oder abgelaufener Token verhindert, dass der Server startet. Startet Dein Server nicht, prüfe den Token im Feld **Steam-Gameserver-Token** auf Tippfehler und Leerzeichen und vergleiche ihn mit dem Token in der Liste unter [Steam Game Server Accounts](https://steamcommunity.com/dev/managegameservers).
 
 ## Token erneuern
 
@@ -87,7 +88,7 @@ Ist Dein Token in falsche Hände geraten oder funktioniert er nicht mehr, erstel
    Öffne erneut [https://steamcommunity.com/dev/managegameservers](https://steamcommunity.com/dev/managegameservers) und wähle beim betroffenen Token **Regenerate token**. Der alte Token wird damit ungültig.
 
 2. **Neuen Token eintragen**\
-   Trage den neuen Token wie oben beschrieben im Feld **Steam Account Token** ein, speichere die Einstellung und starte Deinen Server neu.
+   Trage den neuen Token wie oben beschrieben im Feld **Steam-Gameserver-Token** ein, speichere die Einstellung und starte Deinen Server neu.
 
 > [!NOTE]
 > Änderst Du das Passwort Deines Steam-Kontos oder wird es zurückgesetzt, werden alle Deine bisherigen Tokens ungültig. Tokens, mit denen sich lange Zeit kein Server anmeldet, laufen außerdem ab. Generiere in beiden Fällen einen neuen Token und trage ihn erneut in der Verwaltung ein.

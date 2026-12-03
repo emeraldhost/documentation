@@ -6,7 +6,7 @@ description: "Kick and ban players on a Palworld server"
 tags: []
 date: "2026-02-28"
 visibility: "public"
-updated: "2026-07-16"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["palworld"]
 author: "EmeraldHost Team"
@@ -23,6 +23,9 @@ As an admin you can kick or permanently ban players using commands.
 
 > [!NOTE]
 > You need admin rights to use these commands. See [Add Admin](/tutorials/gameserver/palworld/add-admin).
+
+> [!TIP]
+> Without commands, use the **Players** page in your server's dashboard: there you kick and ban players who are currently online and maintain the **Banned players** list. You can find more in [Manage players](/tutorials/gameserver/manage-players). The commands below also work in the dashboard console, where you enter them without `/`, e.g. `ShowPlayers`.
 
 ## Show player list
 

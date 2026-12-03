@@ -6,6 +6,7 @@ description: "Add an admin to a Citadel Forged with Fire server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["citadel-forged-with-fire"]
 author: "EmeraldHost Team"
@@ -18,10 +19,13 @@ sort: 1
 related: ["gameserver/citadel-forged-with-fire/add-savegame", "gameserver/citadel-forged-with-fire/create-backup", "gameserver/citadel-forged-with-fire/download-savegame", "gameserver/citadel-forged-with-fire/join-server"]
 ---
 
-Citadel Forged with Fire does **not** work with an admin list of SteamIDs but with an **admin password**: whoever logs in with that password in the game has admin rights. So you do not have to collect any IDs – you simply share the password with the people who should get admin rights.
+Citadel Forged with Fire offers two ways to admin rights:
+
+- **Admin password**: whoever logs in with this password in the game has admin rights. You simply share the password with the people who should get admin rights.
+- **Admin list**: players whose SteamID64 is on the **Admins** list are admins without needing the password.
 
 > [!IMPORTANT]
-> Out of the box every server uses the default password `citadel123`. Make sure to change it before your server is publicly reachable – otherwise anyone who knows this widely known password can grant themselves admin rights.
+> After the installation, the placeholder `BitteAendereMich` is set as the admin password. Make sure to change it before your server is publicly reachable – otherwise anyone who knows the placeholder can grant themselves admin rights.
 
 ## Set the admin password
 
@@ -29,14 +33,33 @@ Citadel Forged with Fire does **not** work with an admin list of SteamIDs but wi
    Open the **dashboard** of your server and switch to the **Config Editor**.
 
 2. **Enter the password**\
-   Enter your desired password in the field for the **admin password**.
+   In the **Server** section, enter your desired password in the **Admin password** field. Spaces and the characters `"` and `\` are not allowed, and the field must not be empty.
 
 3. **Restart the server**\
-   Save the change and restart your server so the new password is applied.
+   Click **Review and save** and choose **Restart** so the new password is applied.
 
 > [!CAUTION]
-> **Set the password in the dashboard**\
-> The admin password is stored in `Game.ini` in the section `[/script/citadel.socialmanager]` under the value `Password=`. If your dashboard offers a field for it, your server can rewrite that value from the dashboard on startup – a change made directly in the file or in the game via `/admin_update <new password>` would then be overwritten again after the next restart. Therefore always set the admin password in the **dashboard** first and only use the file if there is no field for it there.
+> **Only set the password in the dashboard**\
+> The admin password is stored in `Game.ini` in the section `[/script/citadel.socialmanager]` under the value `Password=`. The dashboard rewrites this value from the **Admin password** field on every server start. A change made directly in the file or in the game via `/admin_update <new password>` is therefore overwritten again after the next restart.
+
+## Add players to the admin list
+
+1. **Open the Config Editor**\
+   Open the dashboard of your server, switch to the **Config Editor** and there to the **Players and permissions** section.
+
+2. **Add the player**\
+   In the **Player lists** group, enter the player's [SteamID64](/tutorials/gameserver/steamid64-find-out) in the **Admins** list and click **Add**. The list only accepts the SteamID64: 17 digits, starting with `7656119`.
+
+3. **Restart the server**\
+   Restart your server. Changes to the player lists apply after the next restart.
+
+The dashboard writes the entries as `AdminSteamIDs=` to the `[/script/citadel.socialmanager]` section of `Game.ini`.
+
+> [!TIP]
+> The same group also holds the **Whitelist** list: as soon as someone is listed there, only these players may join. Add yourself as well in that case.
+
+> [!WARNING]
+> As soon as at least one player is on the **Admins** list, the game turns off the login via admin password. Then only use the list.
 
 > [!WARNING]
 > Anyone who knows the admin password has full admin rights on your server – including commands to kick, ban and delete characters. Only share it with people you trust, and use a different password than the join password of your server.
@@ -79,7 +102,7 @@ As an alternative to the in-game chat you can run admin commands through the bui
 
 > [!CAUTION]
 > **Allocate an additional port**\
-> The Remote Console needs its **own port**. Allocate an additional port for it in the **dashboard**. Without an allocated port the interface is not reachable from the outside.
+> The Remote Console needs its **own port** that is neither the game port nor the query port. You can see which ports are assigned to your server under **Additional Ports** in the **Overview** of the dashboard. Without an allocated port the interface is not reachable from the outside.
 
 1. **Stop the server**\
    Stop your server via the dashboard.
@@ -91,11 +114,11 @@ As an alternative to the in-game chat you can run admin commands through the bui
    Open the following file:
 
    ```text
-   /Config/Game.ini
+   /Citadel/Saved/Config/WindowsServer/Game.ini
    ```
 
 4. **Add the section**\
-   Add the following section and set the additional port from your dashboard as `WebServerPort`:
+   Add the following section and set the free additional port from your dashboard as `WebServerPort`:
 
    ```ini
    [/script/citadel.remoteconsole]
@@ -121,11 +144,11 @@ As an alternative to the in-game chat you can run admin commands through the bui
 
 > [!NOTE]
 > **The configuration file looks cleaned up**\
-> On startup your server removes sections from the `.ini` that you have not modified. That is normal and not an error – your own entries are kept.
+> Your server rewrites `Game.ini` when it stops and leaves out lines whose value matches the game's default. That is normal and not an error – your own entries are kept.
 
 > [!NOTE]
 > **Where is the configuration?**\
-> The folder `/Config/` and the path `/Citadel/Saved/Config/LinuxServer/` point to the same files. You can use either way.
+> The configuration files of your server are located in the folder `/Citadel/Saved/Config/WindowsServer/`. You change most settings of `Game.ini`, such as the server name, maximum players and game rates, more conveniently in the dashboard in the **Config Editor**.
 
 > [!TIP]
 > To learn which commands are available to you as an admin and how to remove players, see [Kick & Ban Players](/tutorials/gameserver/citadel-forged-with-fire/kick-ban-players).

@@ -6,6 +6,7 @@ description: "Change the map of a No One Survived server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-one-survived"]
 author: "EmeraldHost Team"
@@ -61,7 +62,7 @@ No One Survived ships with two maps. Which one your server loads is controlled b
    ```
 
 5. **Set a new save name**\
-   Enter a new save name in the **dashboard** so a separate world gets created for the new map. Your previous savegame stays intact under its old name.
+   Enter a new save name in the dashboard in the **Config Editor** in the **Server** section in the **Save** field so a separate world gets created for the new map. Letters without accents, digits and `-` are allowed. Your previous savegame stays intact under its old name.
 
    > [!NOTE]
    > **Why a separate name?**\
@@ -72,7 +73,7 @@ No One Survived ships with two maps. Which one your server loads is controlled b
 
 > [!TIP]
 > **Switching back**\
-> To switch back to the previous map, set `OpenMap` back and enter the matching save name in the dashboard again.
+> To switch back to the previous map, set `OpenMap` back and enter the matching save name in the **Save** field in the **Config Editor** again.
 
 > [!WARNING]
 > **Mind the memory**\
@@ -80,4 +81,4 @@ No One Survived ships with two maps. Which one your server loads is controlled b
 
 > [!NOTE]
 > **No field in the dashboard**\
-> The map selection is not controlled through the dashboard, only through `Game.ini`. Because of that this value is not overwritten on server start and stays in place.
+> There is no field for the map selection in the **Config Editor**, you set it only in `Game.ini`. `OpenMap` is not one of the entries the dashboard writes on every start, so it stays in place.

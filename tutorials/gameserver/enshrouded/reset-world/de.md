@@ -6,6 +6,7 @@ description: "Welt eines Enshrouded Servers zurücksetzen"
 tags: []
 date: "2026-08-13"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["enshrouded"]
 author: "EmeraldHost Team"
@@ -18,30 +19,43 @@ sort: 14
 related: ["gameserver/enshrouded/join-server", "gameserver/enshrouded/kick-ban-players", "gameserver/enshrouded/performance-problems-on-enshrouded-servers", "gameserver/enshrouded/read-server-log"]
 ---
 
-Enshrouded hat keinen Knopf zum Zurücksetzen. Eine frische Welt bekommst Du, indem Du den Spielstand im Speicherordner löschst – beim nächsten Start legt der Server automatisch eine neue Welt an.
+Eine frische Welt bekommst Du in der Verwaltung auf der Seite **Welten** mit **Zurücksetzen**. Die Verwaltung löscht dabei Deine Welt, und beim nächsten Start legt der Server automatisch eine neue an.
 
 > [!IMPORTANT]
-> Beim Zurücksetzen ist Deine bisherige Welt unwiederbringlich weg: alle Basen und Gebäude, jede Veränderung am Terrain, sämtliche Truhen samt Inhalt und der komplette Fortschritt in der Welt. Es gibt keine Rückgängig-Funktion. Erstelle deshalb **zuerst** ein Backup – ohne Sicherung kommst Du an Deinen alten Stand nie wieder heran.
+> Beim Zurücksetzen ist Deine bisherige Welt unwiederbringlich weg: alle Basen und Gebäude, jede Veränderung am Terrain, sämtliche Truhen samt Inhalt und der komplette Fortschritt in der Welt. Auch die automatischen Sicherungen der Welt werden gelöscht. Erstelle deshalb **zuerst** ein Backup – ohne Sicherung kommst Du an Deinen alten Stand nie wieder heran.
 
 ## Welt zurücksetzen
 
-1. **Backup erstellen**\
-   Sichere Deine aktuelle Welt, bevor Du irgendetwas löschst: [Backup erstellen](/tutorials/gameserver/enshrouded/create-backup). Zusätzlich kannst Du den Spielstand auf Deinen PC herunterladen: [Savegame herunterladen](/tutorials/gameserver/enshrouded/download-savegame).
+1. **Welten öffnen**\
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Welten**.
 
-2. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung. Ein laufender Server schreibt die Welt etwa alle fünf Minuten erneut auf die Festplatte – lösche die Dateien deshalb niemals im laufenden Betrieb.
+2. **Zurücksetzen wählen**\
+   Klicke in der Karte Deiner Welt auf **Zurücksetzen**. Es öffnet sich der Dialog **Welt zurücksetzen**.
 
-3. **Per SFTP verbinden**\
+3. **Backup erstellen**\
+   Lass **Vorher Backup erstellen** eingeschaltet, damit die Verwaltung Deinen ganzen Server sichert, bevor sie die Welt löscht. Zusätzlich kannst Du den Spielstand vorher auf Deinen PC herunterladen: [Savegame herunterladen](/tutorials/gameserver/enshrouded/download-savegame).
+
+4. **Bestätigen**\
+   Wähle, ob der Server danach wieder starten soll, und bestätige. Läuft Dein Server, stoppt die Verwaltung ihn dafür kurz. Beim nächsten Start erzeugt er eine neue Welt. Sobald in der Konsole `[Session] 'HostOnline' (up)!` erscheint, kannst Du beitreten.
+
+Mehr zur Seite **Welten** erfährst Du unter [Welten verwalten](/tutorials/gameserver/manage-worlds).
+
+## Welt per SFTP zurücksetzen
+
+1. **Server stoppen**\
+   Stoppe Deinen Server über die Verwaltung. Ein laufender Server schreibt die Welt regelmäßig erneut auf die Festplatte – lösche die Dateien deshalb niemals im laufenden Betrieb.
+
+2. **Per SFTP verbinden**\
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
 
-4. **Spielstand löschen**\
-   Wechsle in den Ordner `savegame` und lösche alle Dateien darin. Zu einer Welt gehören dort mehrere Dateien: die Weltdatei `3ad85aea`, ihre automatischen Rollkopien `3ad85aea-1` bis `3ad85aea-9`, die Dateien mit dem Zusatz `_info` (Name und Metadaten der Welt) sowie die Dateien mit dem Zusatz `-index` (welche Kopie gerade aktiv ist). Welche davon vorhanden sind, hängt vom Alter Deiner Welt ab – lösche deshalb einfach den kompletten Inhalt des Ordners. Den Ordner `savegame` selbst kannst Du stehen lassen.
+3. **Spielstand löschen**\
+   Wechsle in den Ordner `savegame` und lösche die Weltdatei `world0.ksd`. Lösche außerdem im Unterordner `backup` die automatischen Sicherungen `world0.ksd.backup-0` bis `world0.ksd.backup-9`. Den Ordner `savegame` selbst kannst Du stehen lassen.
 
-5. **Server starten**\
-   Starte Deinen Server über die Verwaltung. Beim Hochfahren erzeugt er eine neue Welt. Sobald in der Konsole `[Session] 'HostOnline' (up)!` erscheint, kannst Du beitreten.
+4. **Server starten**\
+   Starte Deinen Server über die Verwaltung. Beim Hochfahren erzeugt er eine neue Welt.
 
 > [!WARNING]
-> Lösche wirklich nur den Inhalt des Ordners `savegame`. Die Datei `enshrouded_server.json` liegt im Hauptverzeichnis und enthält Deine komplette Serverkonfiguration – löschst Du sie, sind auch Deine Usergruppen und Passwörter weg.
+> Lösche wirklich nur die Dateien der Welt. Die Datei `enshrouded_server.json` liegt im Hauptverzeichnis und enthält Deine komplette Serverkonfiguration – löschst Du sie, sind auch Deine Rollen und Passwörter weg.
 
 ## Was weg ist und was bleibt
 
@@ -49,7 +63,7 @@ Enshrouded hat keinen Knopf zum Zurücksetzen. Eine frische Welt bekommst Du, in
 |-----|--------|
 | Basen und Gebäude | Dein Charakter mit Level, Fähigkeiten und Rucksack |
 | Veränderungen am Terrain | Die Serverkonfiguration aus der `enshrouded_server.json` |
-| Truhen und ihr Inhalt | Usergruppen und Passwörter |
+| Truhen und ihr Inhalt | Rollen und Passwörter |
 | Der gesamte Fortschritt in der Welt | Deine zuvor erstellten Backups |
 
 > [!NOTE]
@@ -60,4 +74,4 @@ Enshrouded hat keinen Knopf zum Zurücksetzen. Eine frische Welt bekommst Du, in
 
 > [!TIP]
 > **Alte Welt zurückholen**\
-> Hast Du vor dem Löschen ein Backup erstellt, stellst Du es über die Verwaltung wieder her: [Backup erstellen](/tutorials/gameserver/enshrouded/create-backup). Hast Du den Spielstand stattdessen auf Deinen PC heruntergeladen, lädst Du ihn per SFTP wieder hoch: [Savegame hinzufügen](/tutorials/gameserver/enshrouded/add-savegame).
+> Hast Du vor dem Zurücksetzen ein Backup erstellt, stellst Du es über die Verwaltung wieder her: [Backup erstellen](/tutorials/gameserver/enshrouded/create-backup). Hast Du den Spielstand stattdessen auf Deinen PC heruntergeladen, lädst Du ihn wieder hoch: [Savegame hinzufügen](/tutorials/gameserver/enshrouded/add-savegame).

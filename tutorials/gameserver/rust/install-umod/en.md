@@ -6,6 +6,7 @@ description: "Install uMod (formerly Oxide) on a Rust server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -18,16 +19,10 @@ sort: 9
 related: ["gameserver/rust/change-world-size", "gameserver/rust/create-backup", "gameserver/rust/join-server", "gameserver/rust/set-custom-map-url"]
 ---
 
-uMod (formerly Oxide) is the most widely used modding framework for Rust and provides access to thousands of plugins. On EmeraldHost you can enable uMod directly via the dashboard.
+uMod (formerly Oxide) is the most widely used modding framework for Rust and provides access to thousands of plugins. On EmeraldHost you can enable uMod directly via the dashboard. Your server then downloads uMod on every start and keeps it up to date.
 
 > [!WARNING]
-> uMod does not work on the `staging` branch. If uMod is enabled anyway, client connections will fail with the following error:
->
-> ```text
-> Disconnected: Connection Attempt Failed
-> ```
->
-> Switch the branch before installation as described below.
+> uMod only runs on the normal version of Rust, not on a Steam beta branch such as `staging`. If a beta branch is entered, your server starts without uMod and points this out in the console. If you need plugins on a beta branch, choose **Carbon** as the **Mod framework** instead.
 
 1. **Open dashboard**\
    Open the dashboard of your server.
@@ -36,19 +31,16 @@ uMod (formerly Oxide) is the most widely used modding framework for Rust and pro
    Navigate to the **Config Editor**.
 
 3. **Enable uMod**\
-   Set the **uMod** field to enabled.
+   In the **General** section, select **uMod (Oxide)** in the **Mod framework** field.
 
-4. **Switch branch**\
-   Change the **Branch** field from `staging` to `workcart` and save the settings.
+   > [!NOTE]
+   > If the **Mod framework** is set to **Follow the uMod switch**, the **uMod (Oxide)** switch decides whether uMod is loaded. In that case you can also simply turn on this switch.
 
-5. **Reinstall the server**\
-   Click the three dots in the top right and select **Reinstall**. Confirm the action so the server is set up again with the new branch and uMod.
+4. **Check the branch**\
+   Switch to **Expert mode** and check in the **Server and performance** section that the **Steam beta branch** field is empty. Then save the settings.
 
-   > [!WARNING]
-   > Reinstalling resets all server files. Create a [backup](/tutorials/gameserver/rust/create-backup) beforehand if you want to keep your current save.
-
-6. **Start the server**\
-   Start your server. uMod will be loaded automatically.
+5. **Restart the server**\
+   Restart your server. uMod is installed and loaded automatically on start.
 
 ## Adding plugins
 
@@ -59,4 +51,4 @@ You can find plugins here, among others:
 - [uMod plugin list](https://umod.org/plugins)
 
 > [!TIP]
-> After every Rust update, check whether your plugins are still compatible. Many plugins need to be updated after major game updates.
+> After every Rust update, check whether your plugins are still compatible. Many plugins need to be updated after major game updates. Create a [backup](/tutorials/gameserver/rust/create-backup) before major changes.

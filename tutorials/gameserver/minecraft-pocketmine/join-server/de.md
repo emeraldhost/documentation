@@ -6,7 +6,7 @@ description: "Einem Minecraft PocketMine Edition Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-pocketmine"]
 author: "EmeraldHost Team"
@@ -66,7 +66,7 @@ PocketMine-MP ist eine Serversoftware für Minecraft Bedrock Edition. Du verbind
 ## Anmeldung mit Microsoft-Konto
 
 > [!NOTE]
-> PocketMine-MP prüft standardmäßig die Xbox-Authentifizierung Deiner Spieler. Jeder Spieler muss also in seinem Minecraft Client mit einem Microsoft- beziehungsweise Xbox-Konto angemeldet sein. Gesteuert wird das über den Eintrag `xbox-auth` in der Datei `server.properties` im Hauptordner Deines Servers.
+> PocketMine-MP prüft standardmäßig die Xbox-Authentifizierung Deiner Spieler. Jeder Spieler muss also in seinem Minecraft Client mit einem Microsoft- beziehungsweise Xbox-Konto angemeldet sein. Gesteuert wird das in der Verwaltung im **Config-Editor** über den Schalter **Xbox-Anmeldung prüfen** im Bereich **Allgemein** (Standard: an). Er schreibt den Eintrag `xbox-auth` in die Datei `server.properties`.
 
 ## Beitritt von Konsolen
 

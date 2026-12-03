@@ -6,7 +6,7 @@ description: "Savegame auf einen Palworld Server hochladen"
 tags: []
 date: "2026-02-27"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["palworld"]
 author: "EmeraldHost Team"
@@ -50,7 +50,9 @@ Innerhalb dieses Ordners befindet sich ein Unterordner mit Deiner Steam-ID und d
    ```
 
 4. **Ordnername eintragen**\
-   Öffne die Datei `GameUserSettings.ini` unter:
+   Öffne in der Verwaltung den **Config-Editor**, klicke links unter **Einstellungen** auf die Kategorie **Welt und Basen** und trage im Feld **Aktive Welt** den Namen Deines hochgeladenen Savegame-Ordners ein. Der Name besteht aus 32 Zeichen (Ziffern `0` bis `9` und Buchstaben `A` bis `F`). Klicke dann auf **Prüfen und speichern**.
+
+   Alternativ öffnest Du per SFTP die Datei `GameUserSettings.ini` unter:
 
    ```text
    /Pal/Saved/Config/LinuxServer/GameUserSettings.ini
@@ -64,6 +66,9 @@ Innerhalb dieses Ordners befindet sich ein Unterordner mit Deiner Steam-ID und d
 
 5. **Server starten**\
    Starte Deinen Server. Dein Savegame wird nun geladen.
+
+> [!IMPORTANT]
+> Liegt in Deinem Savegame-Ordner eine Datei `WorldOption.sav`, hat sie Vorrang vor den Welteinstellungen Deines Servers, also auch vor den Werten im **Config-Editor**. Lösche sie vor dem Start, wenn Deine Servereinstellungen gelten sollen. Der Host-Charakter einer Koop-Welt wird auf dem Server neu angelegt.
 
 > [!TIP]
 > Den Namen des Savegame-Ordners findest Du im Verzeichnis `/Pal/Saved/SaveGames/0/`. Es ist die lange Zeichenkette, die als Ordnername dient.

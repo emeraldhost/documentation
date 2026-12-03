@@ -6,6 +6,7 @@ description: "Spieler auf einem Operation Harsh Doorstop Server kicken und banne
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["operation-harsh-doorstop"]
 author: "EmeraldHost Team"
@@ -113,11 +114,11 @@ Gebannte Spieler stehen in der Datei `Bans.cfg`. Ein Bann wird aufgehoben, indem
 > Du kannst Dir den Neustart sparen: Lösche die Zeile in der `Bans.cfg` und sende anschließend per RCON den Befehl `RELOADSERVERCONFIG`. Der Server liest `Bans.cfg`, `Admins.cfg` und die übrigen Konfigurationsdateien dann direkt neu von der Festplatte ein.
 
 > [!NOTE]
-> Auch die `Bans.cfg` wird nicht mitgeliefert. Sie entsteht, sobald der erste Bann ausgesprochen wird – Du kannst sie aber auch selbst im Ordner `LinuxServer` anlegen und SteamID64s im Format `76561198012345678:0` eintragen.
+> Die `Bans.cfg` wird bei der Installation nicht angelegt. Sie entsteht, sobald der erste Bann ausgesprochen wird – Du kannst sie aber auch selbst im Ordner `LinuxServer` anlegen und SteamID64s im Format `76561198012345678:0` eintragen.
 
 ## Befehle per RCON senden
 
 Statt in der Ingame-Konsole kannst Du dieselben Befehle auch über einen externen RCON-Client senden – dann ohne das Präfix `admin`, also zum Beispiel `status`, `kick`, `kickid`, `ban` und `banid`.
 
 > [!IMPORTANT]
-> RCON-Port und RCON-Passwort Deines Servers findest Du in der **Verwaltung**. Gib beides niemals an Spieler weiter – wer den Zugang hat, kann Deinen Server vollständig fernsteuern.
+> RCON-Port und RCON-Passwort Deines Servers findest Du in der **Verwaltung** im **Config-Editor** im **Expertenmodus** in den Feldern **RCON-Port** und **RCON-Passwort**. Das RCON-Passwort kannst Du dort auch ändern. Gib beides niemals an Spieler weiter – wer den Zugang hat, kann Deinen Server vollständig fernsteuern.

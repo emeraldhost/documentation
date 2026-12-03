@@ -6,7 +6,7 @@ description: "Kick and ban players on a Left 4 Dead server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["left-4-dead"]
 author: "EmeraldHost Team"
@@ -96,25 +96,17 @@ The duration in minutes goes in front of the SteamID, `0` bans permanently. The 
 
 RCON lets you run the same commands from outside the dashboard.
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Open the Config Editor**\
+   Open the dashboard of your server and navigate to the **Config Editor**.
 
-2. **Open server.cfg**\
-   Open the following file via [SFTP](/tutorials/gameserver/establish-sftp-connection):
-
-   ```text
-   /left4dead/cfg/server.cfg
-   ```
+2. **Switch to expert mode**\
+   Switch to **Expert mode** in the **Config Editor**. Only there you see the field for the RCON password.
 
 3. **Set a password**\
-   Add the following line and choose a secure password:
+   In the **Server** section, enter a secure password in the **RCON password** field. Spaces and quotation marks are not allowed. If you leave the field empty, RCON is turned off.
 
-   ```text
-   rcon_password "your-password"
-   ```
-
-4. **Start the server**\
-   Save the file and start your server.
+4. **Restart the server**\
+   Save the setting and restart your server.
 
 > [!NOTE]
 > RCON runs over the same port as the game – there is no separate RCON port.

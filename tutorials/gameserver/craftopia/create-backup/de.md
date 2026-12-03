@@ -6,7 +6,7 @@ description: "Backup eines Craftopia Servers erstellen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["craftopia"]
 author: "EmeraldHost Team"
@@ -44,7 +44,7 @@ Den genauen Ablauf zum Erstellen, Verwalten und Wiederherstellen eines Backups f
 
 > [!NOTE]
 > **Automatisches Speichern**\
-> Wie oft Dein Server speichert, steuerst Du in der Datei `/ServerSetting.ini` im Abschnitt `[Save]`: `autoSaveSec` legt den Abstand in Sekunden fest (Standard `300`, also alle fünf Minuten), `autoSavePerHour` steuert zusätzlich das stündliche Speichern. Diese Automatik ersetzt jedoch kein Backup – sie überschreibt immer denselben Spielstand.
+> Wie oft Dein Server speichert, stellst Du in der Verwaltung im **Config-Editor** ein: **Automatisch speichern alle** legt den Abstand in Sekunden fest (Standard `300`, also alle fünf Minuten, `-1` schaltet es ab), **Stündlich speichern** steuert zusätzlich das stündliche Speichern. In der Datei `/ServerSetting.ini` stehen diese Werte im Abschnitt `[Save]` als `autoSaveSec` und `autoSavePerHour`. Diese Automatik ersetzt jedoch kein Backup – sie überschreibt immer denselben Spielstand.
 
 > [!NOTE]
 > Seit EmeraldHost 2.0 kannst Du automatische Backups und Neustarts selbst in der Verwaltung unter **Geplante Aufgaben** einrichten, siehe [Geplante Aufgaben einrichten](/tutorials/gameserver/set-up-scheduled-tasks).

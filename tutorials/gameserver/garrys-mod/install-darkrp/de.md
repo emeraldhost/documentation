@@ -6,6 +6,7 @@ description: "DarkRP auf einem Garry's Mod Server installieren und anpassen"
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ DarkRP ist ein Roleplay-Gamemode für Garry's Mod. Für einen DarkRP-Server ben�
 Der einfachste Weg ist die offizielle Workshop-Version von DarkRP. Der Server lädt sie beim Start automatisch herunter und hält sie aktuell.
 
 1. **DarkRP zur Collection hinzufügen**\
-   Füge [DarkRP](https://steamcommunity.com/sharedfiles/filedetails/?id=248302805) (Workshop-ID `248302805`) zu der Workshop Collection hinzu, die Dein Server lädt. Wie Du eine Collection erstellst und im Feld **Workshop ID** einträgst, erfährst Du unter [Mods hinzufügen](/tutorials/gameserver/garrys-mod/add-mods).
+   Füge [DarkRP](https://steamcommunity.com/sharedfiles/filedetails/?id=248302805) (Workshop-ID `248302805`) zu der Workshop Collection hinzu, die Dein Server lädt. Wie Du eine Collection erstellst und im Feld **Workshop-Kollektion** einträgst, erfährst Du unter [Mods hinzufügen](/tutorials/gameserver/garrys-mod/add-mods).
 
 2. **Map zur Collection hinzufügen**\
    Füge außerdem eine DarkRP-Map zu Deiner Collection hinzu, zum Beispiel [rp_downtown_v4c_v2](https://steamcommunity.com/sharedfiles/filedetails/?id=110286060) (Workshop-ID `110286060`).
@@ -103,14 +104,14 @@ Das Addon darkrpmodification ist der Ort für alle Deine Anpassungen. Ohne DarkR
    Navigiere zum **Config-Editor**.
 
 3. **Gamemode eintragen**\
-   Trage im Feld **Gamemode** folgenden Wert ein:
+   Trage im Feld **Spielmodus** folgenden Wert ein:
 
    ```text
    darkrp
    ```
 
 4. **Map eintragen**\
-   Trage im Feld **Map** den Namen einer DarkRP-Map ein, zum Beispiel:
+   Trage im Feld **Startkarte** den Namen einer DarkRP-Map ein, zum Beispiel:
 
    ```text
    rp_downtown_v4c_v2

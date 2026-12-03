@@ -6,6 +6,7 @@ description: "Savegame auf einem Satisfactory Server hinzufügen"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["satisfactory"]
 author: "EmeraldHost Team"
@@ -96,5 +97,9 @@ Alternativ kannst Du die Datei direkt in den Spielstandsordner Deines Servers le
 > **Einzelspieler-Spielstand übertragen**\
 > Du kannst auch einen Spielstand aus Deinem Einzelspieler-Spiel hochladen – es ist dasselbe Dateiformat. Arbeite dabei mit einer Kopie, damit Deine lokale Welt unangetastet bleibt.
 
+> [!TIP]
+> **Alternativ über die Seite Spielstände**\
+> Statt per SFTP kannst Du Deine `.sav`-Datei oder eine `.zip`-Datei mit Spielständen auch in der Verwaltung auf der Seite **Spielstände** über **Hochladen** hochladen. Welcher Spielstand läuft, wählst Du danach wie oben beschrieben im Server Manager. Mehr dazu unter [Welten und Spielstände verwalten](/tutorials/gameserver/manage-worlds).
+
 > [!IMPORTANT]
-> Lösche im Ordner `SaveGames` keine Datei, die mit `ServerSettings.` beginnt. Darin stehen Servername sowie Admin- und Server-Passwort Deines Servers. Wird sie entfernt, gilt der Server wieder als nicht beansprucht und muss neu eingerichtet werden.
+> Lösche im Ordner `server` keine Datei, die mit `ServerSettings.` beginnt. Darin stehen Servername sowie Admin- und Server-Passwort Deines Servers. Wird sie entfernt, gilt der Server wieder als nicht beansprucht und muss neu eingerichtet werden.

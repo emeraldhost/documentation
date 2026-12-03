@@ -6,7 +6,7 @@ description: "Set up the server info via Pastebin on an SCP: Secret Laboratory s
 tags: []
 date: "2026-08-24"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -19,10 +19,7 @@ sort: 13
 related: ["gameserver/scp-secret-laboratory/plugins-not-loading", "gameserver/scp-secret-laboratory/set-up-reserved-slots", "gameserver/scp-secret-laboratory/set-up-whitelist", "gameserver/scp-secret-laboratory/use-remote-admin"]
 ---
 
-The server info is the description of your server that players can view in-game – for example your rules, contact options or special features of your server. The text itself is not stored on the server, but in a document on [pastebin.com](https://pastebin.com/). In the `config_gameplay.txt` file you only store the ID of that document using the `serverinfo_pastebin_id` key.
-
-> [!WARNING]
-> The path to the configuration file contains the Game Port of your server: `/.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt`. Replace `<Port>` with the actual Game Port of your server. You can find it in the dashboard under **Overview**.
+The server info is the description of your server that players can view in-game – for example your rules, contact options or special features of your server. The text itself is not stored on the server, but in a document on [pastebin.com](https://pastebin.com/). On your server you only store the ID of that document: in the dashboard in the **Config Editor** in the **Server info (Pastebin ID)** field. The field writes the `serverinfo_pastebin_id` key to the `config_gameplay.txt` file.
 
 ## Create the Pastebin document
 
@@ -43,36 +40,17 @@ The server info is the description of your server that players can view in-game 
 
 ## Store the Pastebin ID in the configuration
 
-1. **Find out the Game Port**\
-   Open the dashboard of your server and note the Game Port shown under **Overview**.
+1. **Open the Config Editor**\
+   Open the dashboard of your server and navigate to the **Config Editor**.
 
-2. **Stop the server**\
-   Stop your server via the dashboard.
+2. **Enter the Pastebin ID**\
+   In the **General** section, enter your Pastebin ID in the **Server info (Pastebin ID)** field, i.e. only the part after `pastebin.com/`. Up to 32 letters and digits are allowed.
 
-3. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
-
-4. **Open the configuration file**\
-   Open the following file – replace `<Port>` with your Game Port:
-
-   ```text
-   /.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt
-   ```
-
-5. **Enter the Pastebin ID**\
-   Find the line with the `serverinfo_pastebin_id` key and enter your Pastebin ID as its value – if the key is missing, add it as a new line:
-
-   ```text
-   serverinfo_pastebin_id: 7wV681fT
-   ```
-
-   Replace `7wV681fT` with your own Pastebin ID.
-
-6. **Start the server**\
-   Save the file and start your server via the dashboard.
+3. **Save and restart**\
+   Click **Review and save** and choose **Restart**.
 
 > [!NOTE]
-> `7wV681fT` is the default value of the key and points to Northwood's official example template. As long as you do not change the value, your server shows this template as its server info. The guide [Edit config files](/tutorials/gameserver/scp-secret-laboratory/edit-config-files) explains how to edit configuration files in general.
+> `7wV681fT` is the default value of the field and points to Northwood's official example template. As long as you do not change the value, your server shows this template as its server info. Alternatively, you can change the `serverinfo_pastebin_id` key directly in `config_gameplay.txt` via SFTP, see [Edit config files](/tutorials/gameserver/scp-secret-laboratory/edit-config-files).
 
 ## Formatting with rich text tags
 

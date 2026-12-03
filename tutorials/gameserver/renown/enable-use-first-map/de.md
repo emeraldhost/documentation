@@ -6,6 +6,7 @@ description: "Use First Map auf einem Renown Server aktivieren oder deaktivieren
 tags: []
 date: "2026-05-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["renown"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 11
 related: ["gameserver/renown/create-backup", "gameserver/renown/enable-first-person-only", "gameserver/renown/join-server", "gameserver/renown/set-admin-password"]
 ---
 
-Wenn aktiviert, lädt Dein Server beim Start immer die erste Map aus der [Map Rotation](/tutorials/gameserver/renown/change-map-rotation), anstatt sie zufällig oder anhand des letzten Spielzustands zu wählen.
+Wenn aktiviert, startet Dein Server immer mit der ersten Map der [Kartenrotation](/tutorials/gameserver/renown/change-map-rotation) statt mit einer beliebigen anderen.
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -26,10 +27,10 @@ Wenn aktiviert, lädt Dein Server beim Start immer die erste Map aus der [Map Ro
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Use First Map anpassen**\
-   Setze das Feld **Use First Map** auf den gewünschten Wert:
-   - `True` – Use First Map ist aktiviert
-   - `False` – Use First Map ist deaktiviert
+3. **Mit der ersten Karte starten anpassen**\
+   Stelle in der Gruppe **Karten und Spielstand** den Schalter **Mit der ersten Karte starten** wie gewünscht ein:
+   - eingeschaltet – der Server startet mit der ersten Map der Rotation (Standard)
+   - ausgeschaltet – der Server startet nicht zwingend mit der ersten Map
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

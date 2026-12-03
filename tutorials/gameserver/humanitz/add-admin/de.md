@@ -6,6 +6,7 @@ description: "Admin auf einem HumanitZ Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["humanitz"]
 author: "EmeraldHost Team"
@@ -18,43 +19,27 @@ sort: 1
 related: ["gameserver/humanitz/add-savegame", "gameserver/humanitz/create-backup", "gameserver/humanitz/download-savegame", "gameserver/humanitz/join-server"]
 ---
 
-HumanitZ arbeitet mit einem **Admin-Passwort**: Du hinterlegst es in der Konfigurationsdatei Deines Servers, und wer es im Spiel per Chat-Befehl eingibt, erhält Adminrechte. Eine funktionierende Admin-Liste mit SteamIDs gibt es derzeit nicht.
+HumanitZ arbeitet mit einem **Admin-Passwort**: Du legst es in der Verwaltung im **Config-Editor** fest, und wer es im Spiel per Chat-Befehl eingibt, erhält Adminrechte. Eine funktionierende Admin-Liste mit SteamIDs gibt es derzeit nicht.
 
 > [!WARNING]
 > Jeder, der das Admin-Passwort kennt, hat volle Adminrechte auf Deinem Server. Gib es nur an Personen weiter, denen Du vertraust, und verwende ein anderes Passwort als das Server- und das RCON-Passwort.
 
-> [!NOTE]
-> **Projektordner**\
-> Alle Pfade in dieser Anleitung beginnen mit dem Projektordner `HumanitZServer`. Läuft Dein Server noch auf einer älteren Version vor HumanitZ 1.0, heißt dieser Ordner stattdessen `TSSGame`. Prüfe per SFTP, welcher der beiden Ordner bei Dir vorhanden ist, und passe die Pfade entsprechend an.
-
 ## Admin-Passwort setzen
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung. Die Konfigurationsdatei wird nur beim Serverstart eingelesen.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-3. **Konfigurationsdatei öffnen**\
-   Öffne folgende Datei:
+3. **Passwort eintragen**\
+   Trage im Bereich **Allgemein** im Feld **Admin-Passwort** Dein gewünschtes Passwort ein. Leerzeichen und die Zeichen `"` und `\` sind nicht erlaubt.
 
-   ```text
-   /HumanitZServer/GameServerSettings.ini
-   ```
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
-4. **Passwort eintragen**\
-   Trage im Abschnitt `[Host Settings]` Dein gewünschtes Admin-Passwort ein:
-
-   ```ini
-   [Host Settings]
-   AdminPass="DeinAdminPasswort"
-   ```
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
-
-> [!NOTE]
-> Bietet die Verwaltung Deines Servers ein eigenes Feld für das Admin-Passwort an, nutze bevorzugt dieses Feld – Werte aus der Verwaltung können beim Start in die Konfigurationsdatei zurückgeschrieben werden.
+> [!IMPORTANT]
+> Bei jedem Serverstart schreibt die Verwaltung den Wert aus dem Feld **Admin-Passwort** als `AdminPass` in die Datei `/HumanitZServer/GameServerSettings.ini`. Änderst Du `AdminPass` direkt in der Datei, wird Dein Eintrag beim nächsten Start überschrieben. Ändere das Passwort deshalb immer im **Config-Editor**.
 
 ## Adminrechte im Spiel freischalten
 
@@ -90,7 +75,7 @@ HumanitZ arbeitet mit einem **Admin-Passwort**: Du hinterlegst es in der Konfigu
 | `/Shutdown <Sekunden>` | Fährt den Server nach der angegebenen Zeit herunter |
 
 > [!WARNING]
-> `/Shutdown` beendet den Serverprozess. Ob Dein Server danach automatisch wieder startet, hängt von den Einstellungen in der Verwaltung ab – starte ihn im Zweifel dort manuell neu.
+> `/Shutdown` beendet den Serverprozess. Prüfe danach in der Verwaltung, ob Dein Server läuft, und starte ihn bei Bedarf dort neu.
 
 ## AdminList.txt
 
@@ -101,7 +86,7 @@ Im Projektordner kann zusätzlich eine Datei `AdminList.txt` mit einer SteamID64
 ```
 
 > [!IMPORTANT]
-> Laut der offiziellen Dokumentation hat diese Datei **derzeit keine Funktion** – sie ist dort ausdrücklich als nicht funktionierend gekennzeichnet. Vergib Adminrechte deshalb ausschließlich über `AdminPass` und `/AdminAccess`.
+> Laut der offiziellen Dokumentation hat diese Datei **derzeit keine Funktion** – sie ist dort ausdrücklich als nicht funktionierend gekennzeichnet. Vergib Adminrechte deshalb ausschließlich über das **Admin-Passwort** und `/AdminAccess`.
 
 > [!TIP]
 > Hier findest Du eine Anleitung, wie Du eine [SteamID64](/tutorials/gameserver/steamid64-find-out) herausfindest. Die IDs der Spieler, die bereits auf Deinem Server waren, findest Du außerdem in der Datei `/HumanitZServer/PlayerIDMapped.txt`, in der die ID dem Spielernamen zugeordnet wird.

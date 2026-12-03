@@ -6,7 +6,7 @@ description: "Spieler auf einem Valheim Server kicken und bannen"
 tags: []
 date: "2026-04-11"
 visibility: "public"
-updated: "2026-09-24"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -19,11 +19,11 @@ sort: 14
 related: ["gameserver/valheim/enable-crossplay", "gameserver/valheim/enable-server-list", "gameserver/valheim/join-server", "gameserver/valheim/set-server-password"]
 ---
 
-Du kannst Spieler per Ingame-Konsole kicken und bannen oder die Banliste manuell per SFTP bearbeiten.
+Du kannst Spieler per Ingame-Konsole kicken und bannen. Die Bannliste bearbeitest Du außerdem auf der Seite **Spieler** Deiner Verwaltung oder per SFTP.
 
 ## Spieler per Konsole kicken und bannen
 
-Öffne die Konsole mit `F5` und gib folgende Befehle ein. Die Befehle funktionieren nur, wenn Du in der `adminlist.txt` eingetragen bist – siehe [Admin hinzufügen](/tutorials/gameserver/valheim/add-admin).
+Öffne die Konsole mit `F5` und gib folgende Befehle ein. Die Befehle funktionieren nur, wenn Du als Admin eingetragen bist – siehe [Admin hinzufügen](/tutorials/gameserver/valheim/add-admin).
 
 ### Spieler kicken
 
@@ -47,11 +47,27 @@ Der Spieler wird dauerhaft vom Server ausgeschlossen. Ist er gerade online, trä
 unban <ID>
 ```
 
-Gib den Eintrag genau so ein, wie er in der Banliste steht. Mit dem Befehl `banned` lässt Du Dir alle gebannten Einträge anzeigen.
+Gib den Eintrag genau so ein, wie er in der Bannliste steht. Mit dem Befehl `banned` lässt Du Dir alle gebannten Einträge anzeigen.
+
+## Bannliste auf der Seite Spieler bearbeiten
+
+1. **Seite Spieler öffnen**\
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Spieler**.
+
+2. **Spieler bannen**\
+   Klicke oben auf **Spieler hinzufügen**, trage im Feld **Spieler-ID** die SteamID64, den Steam-Profil-Link oder die ID aus der Spielerliste ein und wähle unter **Wohin?** die Liste **Gebannte Spieler**.
+
+3. **Spieler entbannen**\
+   Öffne die Liste **Gebannte Spieler** und entferne den Spieler über das Menü (**…**) in seiner Zeile.
+
+4. **Server neu starten**\
+   Valheim liest die Liste nur beim Start. Starte Deinen Server neu, damit die Änderung gilt.
+
+Wie die Seite im Detail funktioniert, erfährst Du unter [Spieler verwalten](/tutorials/gameserver/manage-players).
 
 ## Banliste manuell bearbeiten
 
-Du kannst die Banliste und die Erlaubtliste auch direkt per SFTP bearbeiten:
+Du kannst die Bannliste und die Whitelist auch direkt per SFTP bearbeiten:
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -63,10 +79,10 @@ Du kannst die Banliste und die Erlaubtliste auch direkt per SFTP bearbeiten:
    Öffne die Dateien unter `/.config/unity3d/IronGate/Valheim/`:
 
    - `bannedlist.txt` – Gebannte Spieler (eine Spieler-ID pro Zeile)
-   - `permittedlist.txt` – Erlaubte Spieler (eine Spieler-ID pro Zeile), siehe [Whitelist aktivieren](/tutorials/gameserver/valheim/enable-whitelist)
+   - `permittedlist.txt` – Whitelist (eine Spieler-ID pro Zeile), siehe [Whitelist aktivieren](/tutorials/gameserver/valheim/enable-whitelist)
 
 4. **Spieler-ID hinzufügen oder entfernen**\
-   Füge die Spieler-ID des Spielers in eine neue Zeile ein oder entferne sie. Willst Du einen Spieler entbannen, entferne alle Zeilen, die zu ihm gehören – ein Steam-Spieler kann in mehreren Schreibweisen eingetragen sein. Übernimm die ID genau so, wie sie in der Spielerliste (`F2`) oder im Server-Log steht, inklusive Präfix sowie Groß- und Kleinschreibung, z.B. `V_76561198012345678`. Für Steam-Spieler funktionieren auch die ältere Form `Steam_76561198012345678` und die reine SteamID64. Crossplay-Spieler (z.B. von Xbox, PlayStation 5 oder Nintendo Switch 2) haben keine SteamID64, für sie brauchst Du immer die ID aus der Spielerliste oder dem Server-Log.
+   Füge die Spieler-ID des Spielers in eine neue Zeile ein oder entferne sie. Willst Du einen Spieler entbannen, entferne alle Zeilen, die zu ihm gehören – ein Steam-Spieler kann in mehreren Schreibweisen eingetragen sein. Übernimm die ID genau so, wie sie in der Spielerliste (`F2`) oder im Server-Log steht, inklusive Präfix sowie Groß- und Kleinschreibung, z.B. `Steam_76561198012345678`. Für Steam-Spieler funktioniert auch die reine SteamID64 ohne Präfix. Crossplay-Spieler (z.B. von Xbox, PlayStation 5 oder Nintendo Switch 2) haben keine SteamID64, für sie brauchst Du immer die ID aus der Spielerliste oder dem Server-Log.
 
 5. **Server starten**\
    Starte Deinen Server.

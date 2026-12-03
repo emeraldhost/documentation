@@ -6,6 +6,7 @@ description: "Change server description on a Rust server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -20,6 +21,9 @@ related: ["gameserver/rust/change-max-players", "gameserver/rust/change-seed", "
 
 The server description is shown when players click on your server in the server browser.
 
+> [!TIP]
+> Use `\n` to add a line break to the description.
+
 1. **Open dashboard**\
    Open the dashboard of your server.
 
@@ -27,7 +31,7 @@ The server description is shown when players click on your server in the server 
    Navigate to the **Config Editor**.
 
 3. **Change server description**\
-   Enter the desired value in the **Server Description** field and save the setting.
+   In the **General** section, enter the desired text in the **Server description** field and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

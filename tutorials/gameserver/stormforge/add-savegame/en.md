@@ -6,6 +6,7 @@ description: "Upload a Stormforge world to your server via SFTP and use worldPre
 tags: []
 date: "2026-11-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["stormforge"]
 author: "EmeraldHost Team"
@@ -73,6 +74,10 @@ A Stormforge server stores each world in its own folder under `/saves/Worlds/`. 
 > [!TIP]
 > **Switching between worlds**\
 > Several world folders can lie side by side in `/saves/Worlds/`. Only the world whose ID is set in `worldPrefabID` is loaded. To switch worlds, stop the server, enter the ID of the other world and start it again.
+
+> [!TIP]
+> **Without SFTP**\
+> In the dashboard under **Worlds**, you upload the world folder as a ZIP or tar.gz archive via **Upload** and also choose there which world your server loads. Pack the whole folder with the ID as its name into the archive and do not rename it.
 
 > [!NOTE]
 > **World from the local game**\

@@ -6,6 +6,7 @@ description: "Kick and ban players on a Minecraft PocketMine Edition server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-pocketmine"]
 author: "EmeraldHost Team"
@@ -25,6 +26,9 @@ You remove players with commands – either in the console of your server or in 
 
 > [!NOTE]
 > If the server does not react to a command in the console, try it with a leading `/` as well.
+
+> [!TIP]
+> Without commands, use the **Players** page of your dashboard: via **Kick player** you disconnect a player from the server, and in the **Banned** and **Banned IP addresses** lists you add bans or lift them again. The changes apply immediately, no restart is needed.
 
 ## Kick a player
 
@@ -147,4 +151,4 @@ If you want to open your server only to specific players instead of banning indi
 | `/whitelist reload` | Reloads the whitelist |
 
 > [!NOTE]
-> The allowed players are stored in the `white-list.txt` file in the main folder of your server. Whether the whitelist is active is additionally controlled by the `white-list` entry in the `server.properties` file.
+> The allowed players are stored in the `white-list.txt` file in the main folder of your server. Whether the whitelist is active is additionally controlled by the `white-list` entry in the `server.properties` file. In the dashboard you turn it on or off in the **Config Editor** with the **Whitelist** switch in the **General** section (default: off), and you manage the entries on the **Players** page in the **Whitelist** list.

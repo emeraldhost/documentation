@@ -6,6 +6,7 @@ description: "Content Bundle auf einem Core Keeper Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -24,20 +25,20 @@ Mit Content Bundles kannst Du zusätzliche Inhalte auf Deinem Server aktivieren.
    Öffne die Verwaltung Deines Servers.
 
 2. **Config-Editor öffnen**\
-   Navigiere zum **Config-Editor**.
+   Navigiere zum **Config-Editor** und wechsle in den **Expertenmodus**. Erst dort siehst Du das Feld **Inhaltspakete**.
 
-3. **Content Bundle eintragen**\
-   Trage im Feld **Content Bundle** den gewünschten Bundle-Namen ein. Für mehrere Bundles trenne die Namen mit Kommas ohne Leerzeichen.
+3. **Inhaltspakete eintragen**\
+   Trage im Feld **Inhaltspakete** im Bereich **Welt** den gewünschten Bundle-Namen ein. Für mehrere Bundles trenne die Namen mit Leerzeichen. Erlaubt sind nur Buchstaben, Zahlen und Leerzeichen.
 
    > [!TIP]
    > **Beispiel**
    >
    > ```text
-   > GiantCicadaBossDungeon,NatureBiomeCicadas,GuaranteedOases
+   > GiantCicadaBossDungeon NatureBiomeCicadas GuaranteedOases
    > ```
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
 
 > [!NOTE]
-> Wenn das Feld leer gelassen wird, lädt der Server das Standard-Bundle.
+> Die Inhaltspakete gelten nur für neue Welten. Eine bestehende Welt bekommt die Inhalte nicht nachträglich. Möchtest Du die Pakete nutzen, starte eine neue Welt über eine neue [Weltnummer](/tutorials/gameserver/core-keeper/change-world-index). Bleibt das Feld leer, aktiviert der Server keine zusätzlichen Inhalte.

@@ -6,7 +6,7 @@ description: "Backup eines Solace Crafting Servers erstellen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["solace-crafting"]
 author: "EmeraldHost Team"
@@ -26,7 +26,7 @@ Ein regelmäßiges Backup Deines Solace Crafting Servers schützt Dich vor Daten
 - Vor Updates der Server-Version
 - Vor größeren Änderungen an der `servercfg.dat`
 - Vor dem Hochladen einer anderen Welt
-- Vor dem Wechsel der Welt über den Wert `worldSaveToUse`
+- Vor dem Wechsel der Welt über das Feld **Spielstand** im **Config-Editor**
 - In regelmäßigen Abständen, damit Du jederzeit einen sicheren Stand hast
 
 ## Backup erstellen
@@ -43,7 +43,7 @@ Den genauen Ablauf zum Erstellen, Verwalten und Wiederherstellen eines Backups f
 > Stoppe Deinen Server, bevor Du ein Backup erstellst oder wiederherstellst. Solace Crafting speichert im laufenden Betrieb automatisch – eine Sicherung während des Betriebs kann einen unvollständigen Spielstand enthalten.
 
 > [!IMPORTANT]
-> Trägst Du bei `worldSaveToUse` einen Namen ein, zu dem kein Weltordner existiert, legt der Server beim Start eine neue Welt an. Dein bisheriger Fortschritt ist dann zwar nicht gelöscht, wird aber nicht mehr geladen. Ein aktuelles Backup ist in so einem Fall der schnellste Weg zurück.
+> Trägst Du im Feld **Spielstand** (in der Datei `worldSaveToUse`) einen Namen ein, zu dem kein Weltordner existiert, legt der Server beim Start eine neue Welt an. Dein bisheriger Fortschritt ist dann zwar nicht gelöscht, wird aber nicht mehr geladen. Ein aktuelles Backup ist in so einem Fall der schnellste Weg zurück.
 
 > [!NOTE]
 > Seit EmeraldHost 2.0 kannst Du automatische Backups und Neustarts selbst in der Verwaltung unter **Geplante Aufgaben** einrichten, siehe [Geplante Aufgaben einrichten](/tutorials/gameserver/set-up-scheduled-tasks).

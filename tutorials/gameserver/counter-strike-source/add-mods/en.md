@@ -6,7 +6,7 @@ description: "Add mods and plugins to a Counter-Strike Source server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["counter-strike-source"]
 author: "EmeraldHost Team"
@@ -107,7 +107,7 @@ Plugins on a Counter-Strike Source server run through **Metamod:Source** and **S
    ```
 
 4. **Start the server**\
-   Start your server. Use `changelevel <map name>` in the server console to switch to the new map.
+   Start your server. Use `changelevel <map name>` in the server console to switch to the new map. If the server should always start with this map or play it in the rotation, enter it in the dashboard in the **Config Editor** under **Start map** or **Map rotation**.
 
 > [!WARNING]
 > Custom maps only exist on the server. Your players need the map as well, otherwise they cannot join. Set up FastDL so it is downloaded automatically.
@@ -123,18 +123,16 @@ With FastDL your players automatically download custom maps and additional files
    Compress the files on the web space in the `.bz2` format. `de_example.bsp` becomes `de_example.bsp.bz2`.
 
 3. **Add the download address**\
-   Open the following file via [SFTP](/tutorials/gameserver/establish-sftp-connection) and add the address of your FastDL folder:
+   Open the **Config Editor** in the dashboard, switch to **Expert mode** and enter the address of your FastDL folder in the **FastDL URL** field, for example:
 
    ```text
-   /cstrike/cfg/server.cfg
+   https://emerald.game/fastdl/
    ```
 
-   ```text
-   sv_downloadurl "https://emerald.game/fastdl/"
-   ```
+   The Config Editor writes the address as `sv_downloadurl` into the file `/cstrike/cfg/server.cfg`. Also make sure the **Downloads from the server** switch (also in expert mode) is on.
 
-4. **Start the server**\
-   Save the file and restart your server.
+4. **Restart the server**\
+   Save the setting and restart your server.
 
 > [!NOTE]
 > The files have to exist on the server **and** on the web space. The server loads the map itself from `/cstrike/maps/`, your players fetch it through the FastDL address.

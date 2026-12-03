@@ -6,6 +6,7 @@ description: "Add an admin to an Arma 3 server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-3"]
 author: "EmeraldHost Team"
@@ -18,49 +19,36 @@ sort: 1
 related: ["gameserver/arma-3/add-mods", "gameserver/arma-3/add-savegame", "gameserver/arma-3/create-backup", "gameserver/arma-3/download-savegame"]
 ---
 
-Arma 3 offers two ways to grant admin rights: an **admin password** that lets any player who knows it log in, and a **fixed admin list** of SteamID64s that works without a password at all. Both are configured in the `server.cfg` of your server.
+Arma 3 offers two ways to grant admin rights: an **admin password** that lets any player who knows it log in, and a **fixed admin list** of SteamID64s that works without a password at all. You set both in the dashboard of your server in the **Config Editor**. The values are stored in the `server.cfg` of your server.
 
 > [!TIP]
 > Here you can find a guide on how to find your [SteamID64](/tutorials/gameserver/steamid64-find-out).
 
-## Edit the server.cfg
+## Set up admins in the Config Editor
 
 1. **Stop the server**\
    Stop your server via the dashboard. The `server.cfg` is only read on server start.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor** in the dashboard.
 
-3. **Open the server.cfg**\
-   Open the following file in the main directory of your server:
-
-   ```text
-   /server.cfg
-   ```
-
-4. **Set the admin password**\
-   Enter an admin password. Every player who knows this password can log in as admin in the game:
-
-   ```text
-   passwordAdmin = "yourAdminPassword";
-   ```
+3. **Set the admin password**\
+   In the **General** section, enter a password in the **Admin password** field. Every player who knows this password can log in as admin in the game.
 
    > [!WARNING]
-   > Never use the same password for `passwordAdmin` as for the server password (`password`). Otherwise every player who joins your server automatically gets admin rights as well.
+   > Never use the same password for the **Admin password** as for the **Server password**. Otherwise every player who joins your server automatically gets admin rights as well.
 
-5. **Add fixed admins**\
-   In addition you can grant players permanent admin rights. Add their SteamID64 to the `admins[]` list – separate multiple IDs with a comma:
-
-   ```text
-   admins[] = {"76561198012345678", "76561198087654321"};
-   ```
+4. **Add fixed admins**\
+   In addition you can grant players permanent admin rights. Switch to the **Players and permissions** area, enter the player's SteamID64 in the **Admins without password** list and click **Add**. For more admins, repeat this step.
 
    These players can later log in as admin without a password.
 
-6. **Start the server**\
-   Save the file and start your server.
+5. **Start the server**\
+   Save the settings and start your server.
 
 ## Structure of the entries
+
+In the `server.cfg` the entries look like this:
 
 ```text
 passwordAdmin = "yourAdminPassword";
@@ -68,14 +56,14 @@ admins[] = {"76561198012345678", "76561198087654321"};
 serverCommandPassword = "yourCommandPassword";
 ```
 
-| Entry | Meaning |
-|-------|---------|
-| `passwordAdmin` | Password used for the admin login in the game |
-| `admins[]` | List of SteamID64s that may log in as admin without a password |
-| `serverCommandPassword` | Separate password for server-side commands issued through `serverCommand`, independent of the admin password |
+| Entry | Field in the Config Editor | Meaning |
+|-------|----------------------------|---------|
+| `passwordAdmin` | **Admin password** | Password used for the admin login in the game |
+| `admins[]` | **Admins without password** | List of SteamID64s that may log in as admin without a password |
+| `serverCommandPassword` | **Server command password** (Expert mode) | Separate password for server-side commands issued through `serverCommand`, independent of the admin password. Only needed when your mission asks for it. |
 
 > [!NOTE]
-> The `admins[]` list only takes the **SteamID64** – a 17-digit number starting with `7656`. Each additional ID is separated by a comma, and every ID is wrapped in quotation marks.
+> The `admins[]` list only takes the **SteamID64** – a 17-digit number starting with `7656`. If you edit the `server.cfg` yourself via [SFTP](/tutorials/gameserver/establish-sftp-connection), separate each additional ID with a comma and wrap every ID in quotation marks.
 
 ## Log in as admin
 

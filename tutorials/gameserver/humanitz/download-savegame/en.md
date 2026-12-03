@@ -6,6 +6,7 @@ description: "Download a savegame from a HumanitZ server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["humanitz"]
 author: "EmeraldHost Team"
@@ -24,8 +25,7 @@ You can download your server's savegame to your PC at any time – for example a
 > Stop your server before downloading the files. HumanitZ saves automatically while running – if you download during that, the savegame can be incomplete.
 
 > [!NOTE]
-> **Project folder**\
-> All paths in this guide start with the project folder `HumanitZServer`. If your server still runs a version older than HumanitZ 1.0, that folder is called `TSSGame` instead. Check via SFTP which of the two folders exists on your server and adjust the paths accordingly.
+> When you stop the server via the dashboard, it saves the world first via RCON. For this the **RCON** switch in the **Config Editor** in **Expert mode** must be on (default). If RCON is off, the server stops without saving and the progress since the last automatic save is lost.
 
 1. **Stop the server**\
    Stop your server via the dashboard.
@@ -58,7 +58,7 @@ You can download your server's savegame to your PC at any time – for example a
 
 > [!NOTE]
 > **Which name is the right one?**\
-> The name of your savegame file is defined by the `SaveName` value in the `[Host Settings]` section of the file `/HumanitZServer/GameServerSettings.ini`. If it says `SaveName="DedicatedSaveMP"`, then `Save_DedicatedSaveMP.sav` is your current savegame.
+> You can see the name of your savegame file in the **Config Editor** of your dashboard in the **Server** section in the **Save name** field (the `SaveName` value in the file `/HumanitZServer/GameServerSettings.ini`). If it says `DedicatedSaveMP`, then `Save_DedicatedSaveMP.sav` is your current savegame.
 
 > [!TIP]
 > **Back up the configuration as well**\

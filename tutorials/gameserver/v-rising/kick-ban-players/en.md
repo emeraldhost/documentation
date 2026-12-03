@@ -6,6 +6,7 @@ description: "Kick and ban players on a V Rising server"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 14
 related: ["gameserver/v-rising/enable-server-list", "gameserver/v-rising/fix-eos-notready-error", "gameserver/v-rising/join-server", "gameserver/v-rising/set-server-password"]
 ---
 
-You can kick and ban players using in-game console commands or via the `banlist.txt`.
+You can kick and ban players using in-game console commands. You can also ban players via the ban list `banlist.txt`, which you edit in the **Config Editor** or directly as a file.
 
 > [!NOTE]
 > You need admin rights to kick and ban players. See [Add Admin](/tutorials/gameserver/v-rising/add-admin).
@@ -55,6 +56,20 @@ You can kick and ban players using in-game console commands or via the `banlist.
    unban <name>
    ```
 
+## Ban players in the Config Editor
+
+1. **Open the Config Editor**\
+   Open the dashboard of your server and navigate to the **Config Editor**.
+
+2. **Enter the SteamID64**\
+   Under **Player lists**, enter the player's SteamID64 in the **Banned players** list.
+
+3. **Restart the server**\
+   Save the change and restart your server so the ban takes effect.
+
+> [!NOTE]
+> If the **Config Editor** shows a note pointing to the player page instead of the list, manage the banned players in the dashboard under **Players**.
+
 ## Ban players via banlist.txt (alternative)
 
 You can also ban players manually via the ban list:
@@ -83,4 +98,4 @@ You can also ban players manually via the ban list:
 
 ## Unban a player
 
-Use the console command `unban <name>` or remove the corresponding SteamID64 from the `banlist.txt` and restart the server.
+Use the console command `unban <name>` or remove the corresponding SteamID64 from the **Banned players** list in the **Config Editor** or from the `banlist.txt` and restart the server.

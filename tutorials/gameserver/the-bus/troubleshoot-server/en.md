@@ -6,6 +6,7 @@ description: "Find and fix common problems on a The Bus server"
 tags: []
 date: "2026-10-05"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-bus"]
 author: "EmeraldHost Team"
@@ -44,7 +45,7 @@ To download the full log:
 
 **Symptom:** Your server is running, but you cannot find it in the public server list in the game.
 
-**Cause:** If the **Serverliste** (server list) field in the Config Editor is set to `0`, your server is hidden from the public server list.
+**Cause:** If the **Listed in the server list** switch in the Config Editor is off, your server is hidden from the public server list.
 
 **Solution:**
 
@@ -55,7 +56,7 @@ To download the full log:
    Navigate to the **Config Editor**.
 
 3. **Enable the server list**\
-   Set the **Serverliste** field to `1`.
+   Turn on **Listed in the server list**.
 
 4. **Restart the server**\
    Save the setting and restart your server.
@@ -70,7 +71,7 @@ To download the full log:
 **Cause:** Typical reasons are:
 
 - **Different versions**: After an update, the server and the game run different versions.
-- **Server password set**: If a password is entered in the **Server Passwort** (server password) field in the Config Editor, players have to enter it when joining.
+- **Server password set**: If a password is entered in the **Server password** field in the Config Editor, players have to enter it when joining.
 - **Missing DLC**: If your server runs a DLC map such as **Hamburg** (Hamburg City DLC) or a DLC is required for joining, all players need to own this DLC.
 - **Console instead of PC**: The Bus multiplayer is only available on PC. Players on PlayStation 5 or Xbox Series X|S cannot join a server.
 
@@ -82,11 +83,11 @@ To download the full log:
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Check Auto Update**\
-   Check whether the **Auto Update** field is set to `1`. Only then is your server updated automatically on every start.
+3. **Check automatic updates**\
+   Check whether the **Automatic updates** switch is on. Only then is your server updated automatically on every start.
 
 4. **Check the password**\
-   Check the **Server Passwort** field. Share the password with your players or leave the field empty if your server should be reachable without a password.
+   Check the **Server password** field. Share the password with your players or leave the field empty if your server should be reachable without a password.
 
 5. **Restart the server**\
    Save the setting and restart your server so that it is brought to the current version.
@@ -180,7 +181,7 @@ If you cannot find the cause, start your server without mods as a test. If it th
    Navigate to the **Config Editor**.
 
 3. **Change the values**\
-   Change the values in the **Server Name**, **Server Passwort**, **Admin Passwort**, **Maximale Spieler** or **Serverliste** fields.
+   Change the values in the **Server name**, **Server password**, **Admin password** and **Maximum players** fields or with the **Listed in the server list** switch.
 
 4. **Restart the server**\
    Save the setting and restart your server.
@@ -192,7 +193,7 @@ If you cannot find the cause, start your server without mods as a test. If it th
 
 **Symptom:** Players cannot reach your server via the GUID shown in the console.
 
-**Cause:** In versions before version 1.1 (June 2026), a wrong server GUID was shown on first start. If your server still runs an older version, e.g. because **Auto Update** is set to `0`, this bug can occur.
+**Cause:** In versions before version 1.1 (June 2026), a wrong server GUID was shown on first start. If your server still runs an older version, e.g. because the **Automatic updates** switch is off, this bug can occur.
 
 **Solution:**
 
@@ -202,8 +203,8 @@ If you cannot find the cause, start your server without mods as a test. If it th
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Enable Auto Update**\
-   Set the **Auto Update** field to `1` so that your server is brought to the current version.
+3. **Turn on automatic updates**\
+   Turn on **Automatic updates** so that your server is brought to the current version.
 
 4. **Restart the server**\
    Save the setting and restart your server.

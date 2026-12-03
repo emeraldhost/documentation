@@ -6,6 +6,7 @@ description: "Map auf einem s&box Server ändern"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["sbox"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 4
 related: ["gameserver/sbox/add-admin", "gameserver/sbox/change-gamemode", "gameserver/sbox/create-backup", "gameserver/sbox/join-server"]
 ---
 
-Maps sind in s&box – genau wie Gamemodes – Packages von sbox.game. Du gibst die gewünschte Map als zweiten Wert hinter dem Gamemode an.
+Maps sind in s&box – genau wie Gamemodes – Packages von sbox.game. Die gewünschte Map trägst Du im **Config-Editor** zusätzlich zum Gamemode ein.
 
 ## Package-Ident der Map herausfinden
 
@@ -35,28 +36,31 @@ Jede Map auf sbox.game hat eine Adresse nach dem Muster `sbox.game/<organisation
    Öffne die Verwaltung Deines Servers.
 
 2. **Config-Editor öffnen**\
-   Navigiere zum **Config-Editor** beziehungsweise zu den Startparametern Deines Servers.
+   Navigiere zum **Config-Editor**.
 
 3. **Map eintragen**\
-   Ergänze den Startparameter `+game` um den Package-Ident der Map. Der erste Wert ist immer der Gamemode, der zweite die Map:
+   Trage im Bereich **Spiel und Karte** den Package-Ident der Map im Feld **Karte** ein. Der Gamemode steht im Feld **Spiel** darüber:
 
-   ```text
-   +game facepunch.sandbox facepunch.flatgrass
-   ```
+   | Feld | Beispiel |
+   |------|----------|
+   | **Spiel** | `facepunch.sandbox` |
+   | **Karte** | `facepunch.flatgrass` |
+
+   Die Verwaltung hängt die Map beim Start selbst hinter den Gamemode an den Startparameter `+game` an. Bringt der Gamemode seine Map selbst mit, lässt Du das Feld **Karte** leer.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
 
 ## Map im laufenden Betrieb wechseln
 
-Du kannst die Map auch live über die **Server-Konsole** in der Verwaltung wechseln. Gib dabei Gamemode und Map gemeinsam an:
+Du kannst die Map auch live über die **Konsole** in der Verwaltung wechseln. Gib dabei Gamemode und Map gemeinsam an:
 
 ```text
 game facepunch.sandbox facepunch.flatgrass
 ```
 
 > [!WARNING]
-> Der Wechsel trennt alle verbundenen Spieler und lädt den Server neu. Die Änderung gilt nur bis zum nächsten Neustart – dauerhaft stellst Du die Map über den Startparameter `+game` ein.
+> Der Wechsel trennt alle verbundenen Spieler und lädt den Server neu. Die Änderung gilt nur bis zum nächsten Neustart – dauerhaft stellst Du die Map im **Config-Editor** im Feld **Karte** ein.
 
 > [!NOTE]
 > Im offiziellen Sandbox-Modus steht zusätzlich der Befehl `map` zur Verfügung, mit dem Du nur die Map wechselst:

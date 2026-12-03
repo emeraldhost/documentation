@@ -6,6 +6,7 @@ description: "Admin auf einem The Cenozoic Era Server hinzufügen"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-cenozoic-era"]
 author: "EmeraldHost Team"
@@ -42,7 +43,7 @@ Admin-Rechte vergibst Du auf Deinem The Cenozoic Era Server über die Konfigurat
    ```
 
 4. **Spieler eintragen**\
-   Trage hinter `Owners=` die Steam NetID des Spielers ein, der Owner werden soll.
+   Trage hinter `Owners=` die SteamID64 des Spielers ein, der Owner werden soll. Das ist die 17-stellige Zahl in seinem Steam-Profil-Link.
 
 5. **Weitere Owner ergänzen**\
    Für jeden weiteren Owner fügst Du eine eigene Zeile mit `Owners=` hinzu. Der Eintrag darf so oft wiederholt werden, wie Du Owner brauchst.
@@ -51,7 +52,7 @@ Admin-Rechte vergibst Du auf Deinem The Cenozoic Era Server über die Konfigurat
    Speichere die Datei und starte Deinen Server. Die Datei wird beim Start eingelesen – ohne Neustart greift die Änderung nicht.
 
 > [!NOTE]
-> Laut Kommentar in der `Game.ini` trägst Du bei `Owners=` eine **Steam NetID** ein. Ein Owner erhält damit Zugriff auf die Befehle und einen farbig hervorgehobenen Namen im Spiel.
+> Laut Kommentar in der `Game.ini` trägst Du bei `Owners=` eine **Steam NetID** ein, also die SteamID64 des Spielers. Ein Owner erhält damit Zugriff auf die Befehle und einen farbig hervorgehobenen Namen im Spiel.
 
 > [!WARNING]
 > **Nur `Owners=` ist dokumentiert**\
@@ -59,7 +60,7 @@ Admin-Rechte vergibst Du auf Deinem The Cenozoic Era Server über die Konfigurat
 
 ## Namensfarben der Rollen
 
-Im Abschnitt „Colors“ der `Game.ini` legst Du fest, in welcher Farbe die einzelnen Rollen im Spiel angezeigt werden. Die Werte werden als Hex-sRGB angegeben:
+Im Abschnitt „Colors“ der `Game.ini` legst Du fest, in welcher Farbe die einzelnen Rollen im Spiel angezeigt werden. Die Werte werden als Hex-sRGB im Format RRGGBBAA angegeben. Im **Config-Editor** findest Du sie im **Expertenmodus** im Bereich **Namensfarben** (die Rolle Supporter heißt dort **Unterstützer**):
 
 | Eintrag | Rolle | Standardwert |
 |---------|-------|--------------|
@@ -119,7 +120,7 @@ Clear, Partly Cloudy, Cloudy, Overcast, Foggy, Light Rain, Rain, Storm
 | `-2` | Einfrieren wieder aufheben |
 
 > [!WARNING]
-> Einige Werte in der `Game.ini` werden bei jedem Serverstart aus dem **Config-Editor** Deiner **Verwaltung** überschrieben. Passe solche Werte deshalb dort an und nicht in der Datei – sonst sind Deine Änderungen nach dem nächsten Start wieder verschwunden.
+> Einige Werte in der `Game.ini` werden bei jedem Serverstart aus dem **Config-Editor** Deiner **Verwaltung** überschrieben: **Servername**, **Willkommensnachricht**, **Karte**, **Spielmodus**, **Wachstum: Sekunden pro Stufe**, **Wartezeit beim Ausloggen** und **Namensschilder für alle**. Passe diese Werte deshalb dort an und nicht in der Datei – sonst sind Deine Änderungen nach dem nächsten Start wieder verschwunden.
 
 > [!NOTE]
 > Der Konfigurationsordner heißt auch auf Deinem Linux-Server `WindowsServer`. The Cenozoic Era stellt nur ein Windows-Serverprogramm bereit, das auf Linux-Servern über eine Kompatibilitätsschicht läuft. Einen Ordner namens `LinuxServer` gibt es nicht.

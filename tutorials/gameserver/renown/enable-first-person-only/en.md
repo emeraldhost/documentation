@@ -6,6 +6,7 @@ description: "Enable or disable First Person Only on a Renown server"
 tags: []
 date: "2026-05-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["renown"]
 author: "EmeraldHost Team"
@@ -26,10 +27,10 @@ When enabled, only the first-person view is available on your server. Players ca
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Adjust First Person Only**\
-   Set the **First Person Only** field to the desired value:
-   - `1` – first person only is enabled
-   - `0` – first person only is disabled
+3. **Adjust First person only**\
+   In the **Players** group, set the **First person only** switch as desired:
+   - on – only the first-person view is allowed (default)
+   - off – players may also use the view from behind
 
 4. **Restart the server**\
    Save the setting and restart your server.

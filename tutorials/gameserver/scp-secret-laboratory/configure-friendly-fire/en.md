@@ -6,6 +6,7 @@ description: "Configure friendly fire on a SCP: Secret Laboratory server"
 tags: []
 date: "2026-08-24"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -20,11 +21,13 @@ related: ["gameserver/scp-secret-laboratory/adjust-gameplay-settings", "gameserv
 
 Using the `config_gameplay.txt` file you can enable damage between teammates (friendly fire) and configure the automatic teamkill detector.
 
+The easiest way to switch friendly fire itself on or off is in the dashboard in the **Config Editor**: in the **Gameplay** section, you find the **Friendly fire** switch (default: off). It writes the `friendly_fire` key to `config_gameplay.txt`. The Config Editor has no fields for the damage multiplier and the teamkill detector, you change these keys directly in the file via SFTP.
+
 > [!WARNING]
 > The path to the configuration file contains the Game Port of your server: `/.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt`. Replace `<Port>` with the actual Game Port of your server. You can find it in the dashboard under **Overview**.
 
 > [!IMPORTANT]
-> If you only set `friendly_fire: true`, you automatically arm the teamkill detector as well: the spawn detector and the explosion detector are enabled out of the box and **ban** players for 48 hours – the spawn detector already triggers at 2 teamkills or 180 team damage within 120 seconds after spawning. If players on your server complain about "random" automatic bans, the detector is almost always the cause. The recipes below show how to disable or soften it.
+> If you only switch on friendly fire (**Friendly fire** switch in the Config Editor or `friendly_fire: true` in the file), you automatically arm the teamkill detector as well: the spawn detector and the explosion detector are enabled out of the box and **ban** players for 48 hours – the spawn detector already triggers at 2 teamkills or 180 team damage within 120 seconds after spawning. If players on your server complain about "random" automatic bans, the detector is almost always the cause. The recipes below show how to disable or soften it.
 
 ## Configure friendly fire
 

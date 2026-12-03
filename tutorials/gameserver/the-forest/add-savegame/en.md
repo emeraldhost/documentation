@@ -6,6 +6,7 @@ description: "Add a savegame to a The Forest server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-forest"]
 author: "EmeraldHost Team"
@@ -41,7 +42,23 @@ The Forest has **no world name**, it uses five fixed **save slots** (`1` to `5`)
 3. **Select the slot folder**\
    Inside you find the folders `Slot1` to `Slot5`. Choose the folder of the savegame you want to transfer – you need the **complete folder** including its contents.
 
-## Upload the savegame
+## Upload the save in the dashboard
+
+1. **Pack the save**\
+   Pack the slot folder, e.g. `Slot1`, with all of its files into a `.zip`.
+
+2. **Open Worlds**\
+   Open your server's dashboard and click **Worlds** in the left sidebar.
+
+3. **Upload**\
+   Click **Upload** at the top, choose your `.zip` and click **Upload**. If the slot is taken already or the name does not fit, choose **Replace** or enter a free slot number from `1` to `5` under **New name**.
+
+4. **Activate the save**\
+   In the menu (**…**) of the uploaded save, choose **Set as standard** or **Switch now**. The dashboard then enters the slot in the **Config Editor** in the **Save slot** field.
+
+Afterwards, check in the **Config Editor** in the **Save and world** category that **On start** is set to **Continue the save**. You can find more about the **Worlds** page under [Manage Worlds](/tutorials/gameserver/manage-worlds).
+
+## Upload the savegame via SFTP
 
 1. **Stop the server**\
    Stop your server via the dashboard. While the server is running it writes to the save files itself.
@@ -62,34 +79,24 @@ The Forest has **no world name**, it uses five fixed **save slots** (`1` to `5`)
 4. **Upload the slot folder**\
    Upload the complete folder `Slot1` (or `Slot2` to `Slot5`) with all of its files into this directory. If a folder with the same name already exists there, delete it first or rename your uploaded folder to a free slot number.
 
-5. **Set the slot in the configuration**\
-   Open the following file:
+5. **Choose the slot in the Config Editor**\
+   Open the **dashboard**, switch to the **Config Editor** and, in the **Save and world** category, choose the slot you uploaded in the **Save slot** field, e.g. **Slot 1** for the folder `Slot1`.
 
-   ```text
-   /TheForestDedicatedServer_Data/forest/config/config.cfg
-   ```
-
-   Enter the number of the slot you uploaded:
-
-   ```text
-   slot 1
-   ```
-
-6. **Set Init Type to Continue**\
-   Open the **dashboard**, switch to the **Config Editor** and change the **Init Type** field from `New` to `Continue`.
+6. **Set On start to Continue the save**\
+   In the same category, set the **On start** field to **Continue the save**.
 
 7. **Start the server**\
    Save all changes and start your server. On startup it now loads your uploaded savegame.
 
 > [!IMPORTANT]
-> **Init Type** has to be set to `Continue`. If the value stays on `New`, the server generates a fresh world on every start and your progress is not saved – your uploaded savegame would be lost.
+> **On start** has to be set to **Continue the save**. If it is set to **Begin a new game**, the server generates a fresh world on every start and your progress is not saved – your uploaded savegame would be lost.
 
 > [!WARNING]
-> Some values in `config.cfg` are rewritten on server start from the fields in the dashboard – among them `initType`, `serverName`, `serverPassword`, `serverPlayers`, `difficulty`, the ports and `serverSteamAccount`. Only change those values in the dashboard. The `slot` value is not affected and stays in the file.
+> Some values in `config.cfg` are rewritten on server start from the fields in the dashboard – among them `initType`, `serverName`, `serverPassword`, `serverPasswordAdmin`, `serverPlayers`, `difficulty`, `enableVAC`, the ports and `serverSteamAccount`. Only change those values in the **Config Editor**. The `slot` value is also easiest to set there in the **Save slot** field.
 
 > [!CAUTION]
-> **Do not forget the Steam Account Token**\
-> Without a valid Steam Game Server Login Token (GSLT) your server runs anonymously – player data and savegames may then not be stored correctly. Create a token with **App ID 242760** at [steamcommunity.com/dev/managegameservers](https://steamcommunity.com/dev/managegameservers) and enter it in the dashboard in the **Config Editor** in the **Steam Account Token** field.
+> **Do not forget the Steam server token**\
+> Without a valid Steam Game Server Login Token (GSLT) your server runs anonymously – player data and savegames may then not be stored correctly. Create a token with **App ID 242760** at [steamcommunity.com/dev/managegameservers](https://steamcommunity.com/dev/managegameservers) and enter it in the dashboard in the **Config Editor** in the **Server and performance** category in the **Steam server token** field.
 
 > [!NOTE]
-> The server saves automatically. How often is controlled by the `serverAutoSaveInterval` value in `config.cfg` – the value is given in minutes, and values below `15` are not possible.
+> The server saves automatically. You set how often in the **Config Editor** in the **Save and world** category in the **Auto save every** field – in minutes, from `15` to `60`. In `config.cfg` the value is stored as `serverAutoSaveInterval`.

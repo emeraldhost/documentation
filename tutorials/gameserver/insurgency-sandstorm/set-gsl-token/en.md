@@ -6,6 +6,7 @@ description: "Set the GSL Token on an Insurgency: Sandstorm server"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -37,7 +38,7 @@ The GSL Token (Game Server Login Token) is required for your server to appear in
    Navigate to the **Config Editor**.
 
 3. **Enter the token**\
-   Paste the token into the **GSL Token** field and save the setting.
+   Paste the token into the **Steam game server token** field in the **Server and mods** group and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

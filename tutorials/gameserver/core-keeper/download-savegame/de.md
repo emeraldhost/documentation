@@ -6,6 +6,7 @@ description: "Savegame von einem Core Keeper Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -23,6 +24,9 @@ Du kannst die Welt Deines Servers jederzeit auf Deinen PC herunterladen – zum 
 > [!WARNING]
 > Stoppe Deinen Server, bevor Du die Dateien herunterlädst. Während der Server läuft, speichert er regelmäßig – Du würdest sonst einen unvollständigen oder beschädigten Spielstand herunterladen.
 
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung unter **Welten**: Dort lädst Du eine Welt über **Herunterladen** auf Deinen PC, siehe [Welten verwalten](/tutorials/gameserver/manage-worlds).
+
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
 
@@ -33,7 +37,7 @@ Du kannst die Welt Deines Servers jederzeit auf Deinen PC herunterladen – zum 
    Wechsle in folgendes Verzeichnis:
 
    ```text
-   /.config/unity3d/Pugstorm/CoreKeeper/DedicatedServer/worlds/
+   /.config/unity3d/Pugstorm/Core Keeper/DedicatedServer/worlds/
    ```
 
 4. **Welt-Datei herunterladen**\
@@ -44,7 +48,7 @@ Du kannst die Welt Deines Servers jederzeit auf Deinen PC herunterladen – zum 
 
 > [!TIP]
 > **Die richtige Welt-Datei finden**\
-> Die Zahl vor `.world.gzip` ist der **World Index**. Welche Welt Dein Server aktuell lädt, erkennst Du am World Index im **Config-Editor**: Steht dieser auf `0`, ist `0.world.gzip` die aktive Welt, bei `3` entsprechend `3.world.gzip`.
+> Die Zahl vor `.world.gzip` ist die **Weltnummer**. Welche Welt Dein Server aktuell lädt, erkennst Du am Feld **Weltnummer** im **Config-Editor**: Steht es auf `0`, ist `0.world.gzip` die aktive Welt, bei `3` entsprechend `3.world.gzip`.
 
 > [!TIP]
 > Möchtest Du die heruntergeladene Welt lokal im Einzelspieler weiterspielen, legst Du die `.world.gzip`-Datei auf Deinem PC in folgendem Ordner ab:

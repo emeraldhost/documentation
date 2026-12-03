@@ -6,7 +6,7 @@ description: "Einem Mindustry Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["mindustry"]
 author: "EmeraldHost Team"
@@ -77,7 +77,7 @@ Mindustry hat im Beitritts-Menü eine echte Direktverbindung: Du trägst die **I
 ## Server wird nicht gefunden
 
 > [!WARNING]
-> Dein Server ist erst erreichbar, wenn er tatsächlich eine Karte hostet. Solange keine Karte geladen ist, nimmt er keine Verbindungen an. Prüfe in der **Konsole** Deiner Verwaltung, ob eine Karte läuft, und starte sie andernfalls:
+> Dein Server ist erst erreichbar, wenn er tatsächlich eine Karte hostet. Beim Start lädt er automatisch den Spielstand aus dem Feld **Welt-Slot** im **Config-Editor** oder, wenn es keinen gibt, die Karte aus dem Feld **Karte**. Hast Du die Partie mit `stop` beendet, nimmt er keine Verbindungen mehr an. Prüfe in der **Konsole** Deiner Verwaltung, ob eine Karte läuft, und starte sie andernfalls:
 >
 > ```text
 > host <Kartenname>

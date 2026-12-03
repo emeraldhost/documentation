@@ -6,6 +6,7 @@ description: "Change server description on an Empyrion server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["empyrion-galactic-survival"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ You can customize your server's description that is shown to players in the serv
    Navigate to the **Config Editor**.
 
 3. **Change server description**\
-   Enter the desired text in the **Server Description** field and save the setting.
+   In the **General** section, enter the desired text in the **Description** field (at most 127 characters) and save the setting. You can use `[b]bold[/b]` and `[url=…]links[/url]`.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

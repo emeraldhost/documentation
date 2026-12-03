@@ -6,6 +6,7 @@ description: "Admin auf einem Sons Of The Forest Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["sons-of-the-forest"]
 author: "EmeraldHost Team"
@@ -52,10 +53,8 @@ Du benötigst die **SteamID64** jedes gewünschten Admins. Das ist eine rein num
    > **Beispiel**
    >
    > ```text
-   > # Max
+   > # Max Mustermann
    > 76561198000000000
-   > # Lisa
-   > 76561198111111111
    > ```
 
 5. **Server starten**\

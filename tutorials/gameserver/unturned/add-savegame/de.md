@@ -6,6 +6,7 @@ description: "Savegame auf einem Unturned Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["unturned"]
 author: "EmeraldHost Team"
@@ -60,7 +61,7 @@ Ein Unturned-Spielstand ist kein einzelnes File, sondern besteht aus den Ordnern
    Lade die Ordner `Level/` und `Players/` Deines Spielstands vollständig in dieses Verzeichnis hoch.
 
 6. **Karte eintragen**\
-   Öffne die Datei
+   Trage in der Verwaltung im **Config-Editor** im Bereich **Karte und Gameplay** im Feld **Karte** die Karte ein, die zum Ordnernamen unter `Level/` passt. Alternativ öffnest Du die Datei
 
    ```text
    /Servers/<ServerID>/Server/Commands.dat
@@ -77,7 +78,7 @@ Ein Unturned-Spielstand ist kein einzelnes File, sondern besteht aus den Ordnern
 
 > [!CAUTION]
 > **Karte und Ordnername müssen zusammenpassen**\
-> Heißt der Ordner unter `Level/` zum Beispiel `Elver`, muss in der `Commands.dat` auch `Map Elver` stehen. Stimmt der Name nicht überein, erzeugt der Server eine neue, leere Welt – Dein hochgeladener Spielstand wird dann ignoriert.
+> Heißt der Ordner unter `Level/` zum Beispiel `Elver`, muss im Feld **Karte** auch `Elver` stehen, in der `Commands.dat` also `Map Elver`. Groß- und Kleinschreibung zählt. Stimmt der Name nicht überein, erzeugt der Server eine neue, leere Welt – Dein hochgeladener Spielstand wird dann ignoriert.
 
 > [!WARNING]
 > **Workshop-Karten zusätzlich eintragen**\
@@ -92,4 +93,4 @@ Im Ordner `Players/` liegen die Spielerstände. Möchtest Du nur die Welt übern
 > Ob sich eine Einzelspieler-Welt aus dem `Worlds`-Ordner Deiner lokalen Unturned-Installation auf einem Dedicated Server verwenden lässt, ist **nicht dokumentiert**. Es gibt dafür kein offizielles Verfahren. Arbeite in jedem Fall nur mit Kopien und erstelle vorher ein Backup – ein Versuch kann fehlschlagen oder zu unerwartetem Verhalten führen. Zuverlässig funktioniert der Wechsel zwischen zwei Spielständen, die beide von einem Dedicated Server stammen.
 
 > [!NOTE]
-> Unturned speichert nicht automatisch. Damit Dein Fortschritt erhalten bleibt, gib vor jedem Stoppen `save` in der Konsole ein oder fahre den Server mit `shutdown` herunter.
+> Unturned speichert die Welt in festen Abständen automatisch, standardmäßig alle 30 Minuten. Stoppst Du Deinen Server über die Verwaltung, speichert er den aktuellen Stand vorher. Möchtest Du sofort speichern, gib `save` in der Konsole ein.

@@ -6,6 +6,7 @@ description: "Configure PvP and PvE on a Soulmask server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -24,13 +25,13 @@ related: ["gameserver/soulmask/change-max-players", "gameserver/soulmask/change-
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Enter game mode**\
-   Enter the desired mode in the **Game Mode** field:
+3. **Select game mode**\
+   In the **General** section, select the desired mode in the **Game mode** field:
 
-   | Value | Description |
-   |-------|-------------|
-   | `pve` | Players cannot attack each other |
-   | `pvp` | Players can attack each other at any time |
+   | Selection | Description |
+   |-----------|-------------|
+   | **PvE** | Players only fight the world and cannot attack each other |
+   | **PvP** (default) | Players can attack each other and destroy bases |
 
 4. **Restart the server**\
    Save the setting and restart your server.

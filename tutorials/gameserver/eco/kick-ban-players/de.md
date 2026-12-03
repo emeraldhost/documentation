@@ -6,7 +6,7 @@ description: "Spieler auf einem Eco Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["eco"]
 author: "EmeraldHost Team"
@@ -100,7 +100,7 @@ Kurzform: `/unban`
 
 ## Listen über die Konfigurationsdatei verwalten
 
-Banns und Stummschaltungen kannst Du auch ohne laufendes Spiel direkt in der Konfiguration setzen:
+Banns und Stummschaltungen kannst Du auch ohne laufendes Spiel direkt in der Konfiguration setzen. Gebannte Spieler pflegst Du am einfachsten in der Verwaltung auf der Seite **Spieler** im Tab **Gebannte Spieler**, wirksam nach dem nächsten Neustart (siehe [Spieler verwalten](/tutorials/gameserver/manage-players)). In der Datei stehen die Listen hier:
 
 ```text
 /Configs/Users.eco
@@ -123,12 +123,14 @@ Banns und Stummschaltungen kannst Du auch ohne laufendes Spiel direkt in der Kon
 
    ```json
    "BlackList": {
-     "System.String": {
-       "$type": "System.Collections.Generic.List`1[[System.String, System.Private.CoreLib]], System.Private.CoreLib",
-       "$values": [
-         "76561198012345678",
-         "76561198087654321"
-       ]
+     "Collection": {
+       "System.String": {
+         "$type": "System.Collections.Generic.List`1[[System.String, System.Private.CoreLib]], System.Private.CoreLib",
+         "$values": [
+           "76561198012345678",
+           "76561198087654321"
+         ]
+       }
      }
    }
    ```
@@ -147,4 +149,4 @@ Banns und Stummschaltungen kannst Du auch ohne laufendes Spiel direkt in der Kon
 
 > [!NOTE]
 > **Whitelist**\
-> `Users.eco` enthält zusätzlich eine `WhiteList`. Sie ist laut offizieller Dokumentation **keine Zugangssperre**: Benutzer auf der Whitelist müssen lediglich kein Server-Passwort eingeben, um sich zu verbinden. Zum Aussperren einzelner Spieler nutzt Du die `BlackList`.
+> `Users.eco` enthält zusätzlich eine `WhiteList`, in der Verwaltung der Tab **Whitelist** auf der Seite **Spieler**. Ist sie nicht leer, dürfen nur die eingetragenen Spieler beitreten. Zum Aussperren einzelner Spieler nutzt Du die `BlackList`.

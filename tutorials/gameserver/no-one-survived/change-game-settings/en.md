@@ -6,6 +6,7 @@ description: "Change the game settings of a No One Survived server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-one-survived"]
 author: "EmeraldHost Team"
@@ -24,7 +25,7 @@ How harsh your server is gets defined in the `Game.ini` file: the number and str
 > **Two sections, two responsibilities**\
 > The `Game.ini` consists of two sections:
 >
-> - **`[ServerSetting]`** – base data of the server such as name, password and save name. You control these values through the **dashboard**.
+> - **`[ServerSetting]`** – base data of the server such as name, admin password and save name. You control these values in the dashboard through the **Config Editor**.
 > - **`[GameSettings]`** – the actual game rules. These values do not exist in the dashboard, you enter them directly in the file.
 
 > [!CAUTION]
@@ -105,14 +106,14 @@ GiftBagForNovices=True
 
 ## Zombie count
 
-The number of zombies per attack wave is not stored in the `[GameSettings]` section but in `[ServerSetting]` – and you change it through the **dashboard**:
+The number of zombies per attack wave is not stored in the `[GameSettings]` section but in `[ServerSetting]` – and you change it in the dashboard in the **Config Editor** in the **Zombies** section in the **Zombies per attack wave** field (default: 50):
 
 | Setting | Values | Meaning |
 |---------|--------|---------|
 | `NumOfZombieSpawn` | 25–100 | Number of zombies in an attack wave |
 
 > [!WARNING]
-> Values from the `[ServerSetting]` section get overwritten from the dashboard fields on server start. If you change them manually in `Game.ini`, they are gone again after the next start. The values in the `[GameSettings]` section are not affected and stay in place.
+> On every server start, the dashboard rewrites these entries in the `[ServerSetting]` section: `SaveName`, `ServerName`, `NeedPassword`, `Password`, `MaxPlayers`, `NumOfZombieSpawn`, `Region` and `AdminPassword`. If you change them manually in `Game.ini`, they are gone again after the next start. All other entries, including those in the `[GameSettings]` section, are not affected and stay in place.
 
 > [!TIP]
 > **Changes take effect on the next start**\

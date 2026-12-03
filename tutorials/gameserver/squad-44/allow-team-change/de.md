@@ -6,6 +6,7 @@ description: "Teamwechsel auf einem Squad 44 Server erlauben oder deaktivieren"
 tags: []
 date: "2026-04-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["squad-44"]
 author: "EmeraldHost Team"
@@ -27,9 +28,9 @@ Du kannst festlegen, ob Spieler während eines Spiels das Team wechseln dürfen.
    Navigiere zum **Config-Editor**.
 
 3. **Teamwechsel erlauben anpassen**\
-   Setze das Feld **Teamwechsel erlauben** auf den gewünschten Wert:
-   - `true` – Teamwechsel ist aktiviert
-   - `false` – Teamwechsel ist deaktiviert
+   Stelle im Bereich **Teams** den Schalter **Teamwechsel erlauben** ein:
+   - Eingeschaltet (Standard): Spieler dürfen während des Spiels das Team wechseln
+   - Ausgeschaltet: Spieler bleiben in ihrem Team
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

@@ -6,7 +6,7 @@ description: "Spieler auf einem Palworld Server kicken und bannen"
 tags: []
 date: "2026-02-28"
 visibility: "public"
-updated: "2026-07-16"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["palworld"]
 author: "EmeraldHost Team"
@@ -23,6 +23,9 @@ Du kannst als Admin Spieler per Befehl kicken oder dauerhaft bannen.
 
 > [!NOTE]
 > Du benötigst Admin-Rechte, um diese Befehle nutzen zu können. Siehe [Admin hinzufügen](/tutorials/gameserver/palworld/add-admin).
+
+> [!TIP]
+> Ohne Befehle geht es auf der Seite **Spieler** in der Verwaltung Deines Servers: Dort kickst und bannst Du Spieler, die gerade online sind, und pflegst die Liste **Gebannte Spieler**. Mehr dazu in [Spieler verwalten](/tutorials/gameserver/manage-players). In der Konsole der Verwaltung funktionieren die Befehle unten ebenfalls, dort gibst Du sie ohne `/` ein, z.B. `ShowPlayers`.
 
 ## Spieler-Liste anzeigen
 

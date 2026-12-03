@@ -6,7 +6,7 @@ description: "Create a backup of a Soldat server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soldat"]
 author: "EmeraldHost Team"
@@ -43,8 +43,6 @@ You can find the exact process for creating, managing and restoring a backup in 
 
 If you only want to secure the most important files, download them via [SFTP](/tutorials/gameserver/establish-sftp-connection).
 
-Classic Soldat server:
-
 | File or folder | Contents |
 |----------------|----------|
 | `soldat.ini` | Main configuration of the server |
@@ -52,23 +50,9 @@ Classic Soldat server:
 | `mapslist.txt` | Map rotation |
 | `banned.txt` | Banned IP addresses |
 | `remote.txt` | Permanent admin list |
-| Maps folder | Your custom `.pms` maps |
+| `maps/` | Your custom `.pms` maps |
 | `scripts/` | Your server scripts |
 | `logs/` | Logs, among them `gamestat.txt` |
-
-OpenSoldat:
-
-| File or folder | Contents |
-|----------------|----------|
-| `configs/` | Server configuration including `server.cfg` |
-| `maps/` | Your custom `.pms` maps |
-| `mods/` | Your `.smod` mod packages |
-| `scripts/` | Your server scripts |
-| `logs/` | Logs |
-| `demos/` | Recorded rounds, if you use recording |
-
-> [!NOTE]
-> You can tell which of the two variants you are running by whether the main directory holds a `soldat.ini` or a `configs` folder with a `server.cfg`.
 
 > [!WARNING]
 > Stop your server before creating or restoring a backup. That way no file is being written to while the backup runs – the server writes `banned.txt` and the log files during operation.

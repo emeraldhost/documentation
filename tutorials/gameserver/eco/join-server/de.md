@@ -6,6 +6,7 @@ description: "Einem Eco Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["eco"]
 author: "EmeraldHost Team"
@@ -78,19 +79,18 @@ Der Eintrag über die IP-Adresse ist der zuverlässigste Weg auf Deinen Server. 
 
 ## Server erscheint nicht in der Liste
 
-Damit Dein Server in der öffentlichen Serverliste auftaucht, muss er dort angemeldet sein. Gesteuert wird das über die Datei `/Configs/Network.eco`:
+Damit Dein Server in der öffentlichen Serverliste auftaucht, muss er dort angemeldet sein. Das stellst Du in der Verwaltung im **Config-Editor** im Bereich **Serverliste** ein:
 
-| Einstellung | Bedeutung |
-|-------------|-----------|
-| **Public Server** | Legt fest, ob der Server an die öffentliche Serverliste von Strange Loop Games gemeldet wird |
-| **Server Category** | Kategorie, unter der Dein Server einsortiert wird: `Beginner`, `Established`, `BeginnerHard` oder `Strange` |
+| Feld | Bedeutung |
+|------|-----------|
+| **In der Serverliste** | Schalter: eingeschaltet meldet sich Dein Server in der öffentlichen Serverliste an, ausgeschaltet verbinden sich Spieler nur direkt über die Adresse |
+| **Kategorie** | Kategorie, unter der Spieler Deinen Server bei **New Game** finden: **Keine**, **Für Einsteiger**, **Etabliert**, **Einsteiger, schwer** oder **Ungewöhnlich** |
 
 > [!NOTE]
-> **Groß- und Kleinschreibung beachten**\
-> `Network.eco` ist eine JSON-Datei. Die Kategoriewerte werden genau so geschrieben wie oben – `BeginnerHard` also ohne Leerzeichen und mit großem `B` und `H`. Ein abweichend geschriebener Wert wird nicht erkannt.
+> Die Verwaltung schreibt beide Werte bei jedem Start als `PublicServer` und `ServerCategory` in die Datei `/Configs/Network.eco`. Änderst Du sie direkt in der Datei, hat das deshalb keine Wirkung.
 
 > [!WARNING]
-> Änderungen an den Konfigurationsdateien werden erst mit einem **Neustart des Servers** übernommen. Ein Server, auf dem ein Passwort gesetzt ist, taucht in der öffentlichen Liste in der Regel ebenfalls nicht auf.
+> Änderungen werden erst mit einem **Neustart des Servers** übernommen. Ein Server, auf dem ein Passwort gesetzt ist, taucht in der öffentlichen Liste in der Regel ebenfalls nicht auf.
 
 > [!TIP]
 > **Server trotzdem erreichbar**\

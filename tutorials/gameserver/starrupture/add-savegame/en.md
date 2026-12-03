@@ -6,6 +6,7 @@ description: "Add a savegame to a StarRupture server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["starrupture"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 1
 related: ["gameserver/starrupture/create-backup", "gameserver/starrupture/download-savegame", "gameserver/starrupture/join-server"]
 ---
 
-A StarRupture save consists of a **folder** named exactly like the session of your server, containing **two files with the same base name**: `AutoSave0.sav` and `AutoSave0.met`. In addition you have to enter the session name in the configuration file `DSSettings.txt` so the server finds and loads the save.
+A StarRupture save consists of a **folder** named exactly like the session of your server, containing **two files with the same base name**: `AutoSave0.sav` and `AutoSave0.met`. In addition you have to enter the name of this folder in the **Config Editor** of the dashboard so the server finds and loads the save.
 
 > [!TIP]
 > Create a [backup](/tutorials/gameserver/starrupture/create-backup) of your current server save before uploading, in case you want to switch back later.
@@ -36,37 +37,34 @@ A StarRupture save consists of a **folder** named exactly like the session of yo
 
 ## The DSSettings.txt file
 
-Which session the server uses and whether it loads an existing save or creates a new world is controlled in the file `DSSettings.txt` in the main directory of your server:
+Which session the server uses and whether it loads an existing save or creates a new world is set in the **Save** section of the **Config Editor** in the dashboard. The values are stored in the file `DSSettings.txt` in the main directory of your server:
 
 ```text
 /DSSettings.txt
 ```
 
-Its content uses JSON format:
+After the installation the file looks like this:
 
 ```text
 {
-  "SessionName": "MyServer",
-  "SaveGameName": "AutoSave0.sav",
-  "SaveGameInterval": "300",
-  "StartNewGame": "false",
-  "LoadSavedGame": "true"
+    "SessionName": "MySaveGame",
+    "SaveGameInterval": "300",
+    "StartNewGame": "false",
+    "LoadSavedGame": "true",
+    "SaveGameName": "AutoSave0.sav"
 }
 ```
 
-> [!WARNING]
-> All values are enclosed in quotation marks – including numbers and `"true"`/`"false"`. If you enter them without quotation marks, the server cannot read the file.
-
-| Value | Meaning |
-|-------|---------|
-| `SessionName` | Name of the session – matches the folder name under `Saved/SaveGames/` exactly, maximum 20 characters |
-| `SaveGameName` | File name of the save, `AutoSave0.sav` by default |
-| `SaveGameInterval` | Interval of the automatic save in seconds, `"300"` by default |
-| `StartNewGame` | `"true"` creates a completely new world on startup |
-| `LoadSavedGame` | `"true"` loads the existing save of the configured session |
+| Field in the Config Editor | Value in DSSettings.txt | Meaning |
+|----------------------------|-------------------------|---------|
+| **Save folder** | `SessionName` | Name of the session – matches the folder name under `Saved/SaveGames/` exactly. Letters, digits, `_` and `-` only, `MySaveGame` by default |
+| **Load save** | `LoadSavedGame` | When on, the server loads the chosen save on start (default) |
+| **Save file** | `SaveGameName` | File name of the save, `AutoSave0.sav` by default. Must end in `.sav` and only applies when **Load save** is on |
+| **Create a new world on start** | `StartNewGame` | When on, the server creates a completely new world on the next start |
+| **Auto save every** | `SaveGameInterval` | Interval of the automatic save in seconds (`60` to `3600`, `300` by default) |
 
 > [!WARNING]
-> If `SessionName`, `StartNewGame` or `LoadSavedGame` are offered in the **Config Editor** of your **dashboard**, only change them there. The `DSSettings.txt` can be rewritten from those fields when the server starts – manual changes in the file would be overwritten again.
+> Change these values in the **Config Editor** and not directly in the file. The dashboard rewrites `SessionName` and `SaveGameInterval` from the **Config Editor** into the `DSSettings.txt` on every server start – a change in the file gets lost.
 
 ## Find your local savegame
 
@@ -98,13 +96,13 @@ C:\Program Files (x86)\Steam\userdata\<SteamID64>\1631270\remote\Saved\SaveGames
    > If the folder does not exist yet, start the server once so the folder structure is created. Stop it again afterwards before uploading the files.
 
 4. **Create the session folder**\
-   Create a folder there named exactly like the `SessionName` value in your `DSSettings.txt`. The name may be up to 20 characters long.
+   Create a folder there named exactly like the **Save folder** field in the **Config Editor**, or choose a new name and enter it there in step 7. The name may be up to 20 characters long and may only consist of letters, digits, `_` and `-`.
 
 5. **Upload the files**\
    Upload the `.sav` file and the matching `.met` file of your save into that folder.
 
 6. **Rename the files**\
-   Rename both files so they match the `SaveGameName` value:
+   Rename both files so they match the **Save file** field in the **Config Editor**:
 
    ```text
    AutoSave0.sav
@@ -114,21 +112,21 @@ C:\Program Files (x86)\Steam\userdata\<SteamID64>\1631270\remote\Saved\SaveGames
    > [!WARNING]
    > The base name has to be identical for both files. `AutoSave0.sav` together with `MySave.met` will not work.
 
-7. **Adjust DSSettings.txt**\
-   Open the file `/DSSettings.txt` and set the following values:
+7. **Adjust the Config Editor**\
+   Open the **Config Editor** in the dashboard and set the following in the **Save** section:
 
-   ```text
-   "SessionName": "<your folder name>",
-   "SaveGameName": "AutoSave0.sav",
-   "StartNewGame": "false",
-   "LoadSavedGame": "true"
-   ```
+   | Field | Setting |
+   |-------|---------|
+   | **Save folder** | Your folder name |
+   | **Load save** | on |
+   | **Save file** | `AutoSave0.sav` |
+   | **Create a new world on start** | off |
 
 8. **Start the server**\
-   Save all changes and start your server. Your uploaded save is now loaded on startup.
+   Save the settings and start your server. Your uploaded save is now loaded on startup.
 
 > [!IMPORTANT]
-> `StartNewGame` has to be `"false"`. If the value stays on `"true"`, the server creates a fresh world on every start and overwrites your uploaded save.
+> **Create a new world on start** has to be off. If the switch stays on, the server creates a fresh world on every start and overwrites your uploaded save.
 
 ## Create a new world
 
@@ -138,12 +136,7 @@ If you want to start with a completely new world instead, proceed as follows:
    Stop your server via the dashboard.
 
 2. **Enable a new world**\
-   Open the file `/DSSettings.txt`, enter the desired `SessionName` and set:
-
-   ```text
-   "StartNewGame": "true",
-   "LoadSavedGame": "false"
-   ```
+   Open the **Config Editor**, enter the desired name in the **Save folder** field of the **Save** section, turn **Create a new world on start** on and **Load save** off. Save the settings.
 
 3. **Start the server**\
    Start your server. It now creates a new world.
@@ -158,18 +151,13 @@ If you want to start with a completely new world instead, proceed as follows:
    Leave the server and stop it afterwards via the dashboard.
 
 7. **Reset the values**\
-   Set both values in `/DSSettings.txt` back again:
-
-   ```text
-   "StartNewGame": "false",
-   "LoadSavedGame": "true"
-   ```
+   In the **Config Editor**, turn **Create a new world on start** off again and **Load save** on again. Save the settings.
 
 8. **Start the server**\
    Start your server again. From now on your new world is loaded on every start and progress is kept.
 
 > [!IMPORTANT]
-> Do not forget this last step. If `StartNewGame` stays on `"true"`, the world you just created is replaced by a fresh one on the next server start.
+> Do not forget this last step. If **Create a new world on start** stays on, the world you just created is replaced by a fresh one on the next server start.
 
 > [!NOTE]
-> The server saves automatically while running. How often is controlled by the `SaveGameInterval` value in `DSSettings.txt` – the value is given in seconds.
+> The server saves automatically while running. How often is set in the **Auto save every** field of the **Config Editor** – the value is given in seconds.

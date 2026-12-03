@@ -6,6 +6,7 @@ description: "Download a savegame from a Minecraft Endstone Edition server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -23,17 +24,13 @@ You can download the world of your server to your PC at any time – for example
 > Stop your server before downloading the files. While running, the server constantly writes to the world database – without stopping it you would download an incomplete or corrupted save.
 
 1. **Find the active world**\
-   In the main folder of your server, open the `server.properties` file. The `level-name` entry names the folder of the currently loaded world:
-
-   ```text
-   level-name=my_world
-   ```
+   Open the **Config Editor** in the dashboard. The **World name** field in the **World** section names the folder of the currently loaded world (in `server.properties` it is stored as `level-name`).
 
 2. **Stop the server**\
    Stop your server via the dashboard.
 
 3. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection) or use the file browser in the dashboard.
+   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection). The file browser of the dashboard does not download complete folders.
 
 4. **Open the directory**\
    In the main folder of your server, navigate to the following folder:
@@ -47,6 +44,10 @@ You can download the world of your server to your PC at any time – for example
 
 6. **Start the server**\
    Start your server again.
+
+> [!TIP]
+> **Without SFTP**\
+> On the **Worlds** page of your dashboard you download every world directly as an archive via **Download**. There you also see which world is currently loaded as the standard.
 
 > [!IMPORTANT]
 > The `db` subfolder contains the actual database with all chunks of the world. Without it the downloaded save is worthless.

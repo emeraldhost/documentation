@@ -6,6 +6,7 @@ description: "Upload a savegame to a Soulmask server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -48,6 +49,8 @@ Replace `<SteamID>` with your Steam ID and `<InviteCode>` with the invite code o
    /WS/Saved/Worlds/Dedicated/Level01_Main/
    ```
 
+   `Level01_Main` is the folder of the **Cloud Mist Forest** map. If you selected **Shifting Sands** in the **Map** field of the **Config Editor**, upload the file to the `DLC_Level01_Main` folder instead.
+
 4. **Upload settings (optional)**\
    If you want to transfer your gameplay settings as well, upload the `GameXishu.json` file to:
 
@@ -63,3 +66,6 @@ Replace `<SteamID>` with your Steam ID and `<InviteCode>` with the invite code o
 
 > [!TIP]
 > If your local settings file is named `GameXishu_2.json`, rename it to `GameXishu.json` before uploading.
+
+> [!TIP]
+> Without SFTP, use the **Worlds** page of your dashboard: via **Upload world** you upload a world as a `.zip` or `.tar.gz` archive, and it is extracted on the server automatically.

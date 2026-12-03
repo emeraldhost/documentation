@@ -6,6 +6,7 @@ description: "Map auf einem Rust Server ändern"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -21,10 +22,10 @@ related: ["gameserver/rust/change-autosave-interval", "gameserver/rust/change-ma
 Mit der Map legst Du fest, welche Welt Rust auf Deinem Server verwenden soll.
 
 > [!NOTE]
-> Die Welt, die Rust verwenden soll. Übliche Werte sind `Procedural Map`, `Barren` oder ein konkreter Map-Seed bzw. Name. Standard: `Procedural Map`.
+> Im Feld **Karte** wählst Du zwischen **Zufallskarte**, **Barren**, **Hapis Island**, **Savas Island** und **Craggy Island**. Die **Zufallskarte** erzeugt eine Karte aus **Größe der Welt** und **Seed**, die übrigen sind feste Karten. Standard: **Zufallskarte**.
 
 > [!WARNING]
-> Die Änderung greift erst, wenn eine neue Map generiert wird.
+> Die Änderung greift erst, wenn eine neue Map generiert wird. Dafür kannst Du im Bereich **Wipe** den Schalter **Beim nächsten Start wipen** einschalten. Der Wipe löscht Karte und Spielerdaten.
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -33,7 +34,10 @@ Mit der Map legst Du fest, welche Welt Rust auf Deinem Server verwenden soll.
    Navigiere zum **Config-Editor**.
 
 3. **Map anpassen**\
-   Trage den gewünschten Wert im Feld **Map** ein und speichere die Einstellung.
+   Wähle im Bereich **Welt und Karte** die gewünschte Map im Feld **Karte** aus und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.
+
+> [!TIP]
+> Eine eigene Map lädst Du über das Feld **Eigene Karte (URL)**, siehe [Custom Map URL setzen](/tutorials/gameserver/rust/set-custom-map-url).

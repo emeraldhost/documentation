@@ -6,6 +6,7 @@ description: "Admin auf einem Palworld Server hinzufügen"
 tags: []
 date: "2026-02-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["palworld"]
 author: "EmeraldHost Team"
@@ -18,24 +19,24 @@ sort: 1
 related: ["gameserver/palworld/broadcast-message", "gameserver/palworld/adjust-hunger-stamina", "gameserver/palworld/change-day-night-speed", "gameserver/palworld/change-drop-rate"]
 ---
 
-Du kannst über ein Admin Passwort Dir und anderen Spielern Admin-Rechte vergeben.
+Du kannst über ein Admin-Passwort Dir und anderen Spielern Admin-Rechte vergeben.
 
 ## Admin Passwort festlegen
 
-1. **Verwaltung öffnen**\
-   Öffne die Verwaltung Deines Servers.
+1. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Config-Editor**.
 
-2. **Config-Editor öffnen**\
-   Navigiere zum **Config-Editor**.
+2. **Admin-Passwort finden**\
+   Klicke links unter **Einstellungen** auf die Kategorie **Allgemein**. Dort findest Du das Feld **Admin-Passwort**.
 
-3. **Admin Passwort setzen**\
-   Trage das gewünschte Admin Passwort ein und speichere die Einstellung.
+3. **Admin-Passwort setzen**\
+   Trage das gewünschte Admin-Passwort ein. Erlaubt sind nur Buchstaben, Zahlen, `-` und `_`. Ab Werk ist ein Standard-Passwort eingetragen, ändere es unbedingt.
 
-4. **Server neu starten**\
-   Starte Deinen Server neu, damit die Änderung übernommen wird.
+4. **Prüfen und speichern**\
+   Klicke auf **Prüfen und speichern**. Läuft Dein Server, wähle im Dialog **Änderungen speichern** unter **Beim Speichern** die Option **Neu starten** und bestätige mit **Stoppen, speichern und starten**.
 
 > [!WARNING]
-> Setze das Admin Passwort nicht direkt in der `PalWorldSettings.ini`, da es beim nächsten Serverstart von der Verwaltung überschrieben wird.
+> Setze das Admin-Passwort nicht direkt in der `PalWorldSettings.ini`, da es beim nächsten Serverstart von der Verwaltung überschrieben wird.
 
 ## Als Admin anmelden
 
@@ -56,4 +57,4 @@ Du kannst über ein Admin Passwort Dir und anderen Spielern Admin-Rechte vergebe
 > Die Admin-Anmeldung gilt nur für die aktuelle Sitzung. Nach einem Neuverbinden musst Du den Befehl erneut eingeben.
 
 > [!TIP]
-> Teile das Admin Passwort nur mit vertrauenswürdigen Spielern. Jeder mit dem Passwort kann sich Admin-Rechte vergeben.
+> Teile das Admin-Passwort nur mit vertrauenswürdigen Spielern. Jeder mit dem Passwort kann sich Admin-Rechte vergeben.

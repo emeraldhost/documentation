@@ -6,6 +6,7 @@ description: "Add a savegame to a Terraria server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria"]
 author: "EmeraldHost Team"
@@ -35,7 +36,20 @@ You can transfer a local world to your server to continue playing with an existi
 2. **Select the world**\
    Pick the desired `.wld` file, e.g. `MyWorld.wld`. Avoid spaces in the file name and use underscores instead, e.g. `My_World.wld`.
 
-## Upload and apply the savegame
+## Upload the world in the dashboard
+
+1. **Open Worlds**\
+   Open your server's dashboard and click **Worlds** in the left sidebar.
+
+2. **Upload**\
+   Click **Upload** at the top, choose your `.wld` file or a `.zip` containing the world and click **Upload**. The world name may be at most 20 characters long and may only contain letters, digits, `_` and `-`. If a world with this name exists already, choose **Replace** or **New name**.
+
+3. **Activate the world**\
+   In the menu (**…**) of the uploaded world, choose **Set as standard** or **Switch now**. The dashboard then enters the name in the **Config Editor** in the **World name** field.
+
+You can find more about the **Worlds** page under [Manage Worlds](/tutorials/gameserver/manage-worlds).
+
+## Upload and apply the savegame via SFTP
 
 1. **Stop the server**\
    Stop your server via the dashboard.
@@ -51,7 +65,7 @@ You can transfer a local world to your server to continue playing with an existi
    ```
 
 4. **Set the world name**\
-   Open the dashboard, navigate to the **Config Editor** and enter the file name of your world in the **World Name** field – **without** the `.wld` extension (e.g. `My_World` for `My_World.wld`).
+   Open the dashboard, navigate to the **Config Editor** and enter the file name of your world in the **World** category in the **World name** field – **without** the `.wld` extension (e.g. `My_World` for `My_World.wld`).
 
 5. **Start the server**\
    Save the settings and start your server.
@@ -60,7 +74,7 @@ You can transfer a local world to your server to continue playing with an existi
 > The world name is matched **exactly** as you enter it, including upper and lower case. If the server does not find a matching `.wld` file in `/saves/Worlds/`, it automatically generates a **new, empty world** with that name on startup. So if your file is named `MyWorld.wld` and you enter `myworld`, you end up in a freshly generated world instead of your uploaded one.
 
 > [!WARNING]
-> Do not edit the file `serverconfig.txt` by hand to switch worlds. The values `worldpath`, `worldname`, `world`, `difficulty`, `autocreate`, `port`, `maxplayers`, `motd`, `seed`, `password` and `npcstream` are rewritten from the **Config Editor** in the dashboard on **every server start**. Always change the matching setting in the panel instead.
+> Do not edit the file `serverconfig.txt` by hand to switch worlds. The values `worldpath`, `worldname`, `world`, `difficulty`, `autocreate`, `port`, `maxplayers`, `motd`, `seed` and `password` are rewritten by the dashboard on **every server start**. Always change the matching setting in the **Config Editor** instead.
 
 > [!WARNING]
 > **Switching worlds**\

@@ -6,6 +6,7 @@ description: "Admin auf einem Satisfactory Server hinzufügen"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["satisfactory"]
 author: "EmeraldHost Team"
@@ -79,7 +80,7 @@ Servername sowie Admin- und Server-Passwort änderst Du im Server Manager im Rei
 > Kennst Du das Admin Passwort nicht mehr, kannst Du den Server zurücksetzen:
 >
 > 1. Stoppe den Server über die Verwaltung.
-> 2. Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) und öffne das Verzeichnis `/.config/Epic/FactoryGame/Saved/SaveGames/`.
+> 2. Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) und öffne das Verzeichnis `/.config/Epic/FactoryGame/Saved/SaveGames/server/`.
 > 3. Lösche die Datei, die mit `ServerSettings.` beginnt und den Game Port Deines Servers im Namen trägt.
 > 4. Starte den Server. Er gilt jetzt wieder als nicht beansprucht und kann neu beansprucht werden.
 >

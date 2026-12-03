@@ -6,6 +6,7 @@ description: "Savegame von einem Sons Of The Forest Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["sons-of-the-forest"]
 author: "EmeraldHost Team"
@@ -19,6 +20,21 @@ related: ["gameserver/sons-of-the-forest/add-savegame", "gameserver/sons-of-the-
 ---
 
 Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – zum Beispiel als zusätzliche Sicherung, zum Archivieren einer Welt oder um sie auf einen anderen Server zu übertragen.
+
+## Spielstand in der Verwaltung herunterladen
+
+1. **Welten öffnen**\
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Welten**.
+
+2. **Herunterladen wählen**\
+   Wähle im Menü (**…**) des gewünschten Spielstands **Herunterladen**. Die Spielstände heißen wie ihr Slot, der Spielstand mit dem Status **Aktiv** ist der, den Dein Server lädt.
+
+3. **Archiv herunterladen**\
+   Klicke auf **Archiv erstellen** und anschließend auf **Herunterladen**. Läuft Dein Server, zeigt Dir der Dialog, ob die Verwaltung ihn für eine vollständige Kopie kurz stoppt oder ob im Archiv der Stand der letzten Speicherung steckt.
+
+Mehr zur Seite **Welten** erfährst Du unter [Welten verwalten](/tutorials/gameserver/manage-worlds).
+
+## Spielstand per SFTP herunterladen
 
 > [!WARNING]
 > Stoppe Deinen Server, bevor Du die Dateien herunterlädst. Während der Server läuft, speichert er regelmäßig – Du würdest sonst einen unvollständigen oder beschädigten Spielstand herunterladen.
@@ -47,7 +63,7 @@ Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – 
 
 > [!TIP]
 > **Welcher Ordner ist der richtige?**\
-> Welchen Spielstand Dein Server aktuell verwendet, erkennst Du am Wert `SaveSlot` in der Datei `/serverconfig/dedicatedserver.cfg`. Steht dort z.B. `"SaveSlot": 1`, benötigst Du den Ordner `0000000001`.
+> Welchen Spielstand Dein Server aktuell verwendet, siehst Du in der Verwaltung im **Config-Editor** in der Kategorie **Welt und Spielstand** im Feld **Spielstand-Slot**. Steht dort z.B. `1`, benötigst Du den Ordner `0000000001`.
 
 > [!NOTE]
 > Spielerdaten wie Inventar, Position und Kleidung sind nicht Teil des Welt-Savegames. Gesichert werden ausschließlich der Weltzustand und Deine Bauwerke.

@@ -6,6 +6,7 @@ description: "Download a savegame from a Terraria tShock server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria-tshock"]
 author: "EmeraldHost Team"
@@ -46,13 +47,13 @@ You can download your server's world to your PC at any time – for example as a
 
 > [!TIP]
 > **Which file is the right one?**\
-> You can tell which world is loaded from the **World Name** field in the **Config Editor** of the dashboard. If it contains `MyWorld`, for example, you need the file `MyWorld.wld`.
+> You can tell which world is loaded from the **World name** field in the **Config Editor** of the dashboard (under **World and backups**, default: `world`). If it contains `MyWorld`, for example, you need the file `MyWorld.wld`.
 
 ## Other data that belongs to your savegame
 
 | Path | Content |
 |------|---------|
-| `/<World Name>.wld` | The world itself – terrain, buildings, chests, NPCs |
+| `/<World name>.wld` | The world itself – terrain, buildings, chests, NPCs |
 | `/tshock/tshock.sqlite` | Accounts, groups, bans and – with Server Side Characters enabled – the character data of your players |
 | `/tshock/config.json` | The tShock server settings |
 | `/tshock/backups/` | The automatic world backups created by tShock |

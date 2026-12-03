@@ -6,6 +6,7 @@ description: "Change server seed on a Rust server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -20,8 +21,11 @@ related: ["gameserver/rust/change-map", "gameserver/rust/change-max-players", "g
 
 The seed determines which world is generated on your server.
 
+> [!NOTE]
+> The seed is a number with up to 10 digits. The same seed and the same **World size** give the same map. With `0` your server keeps its current seed. If you have entered a **Custom map (URL)**, the seed is not used.
+
 > [!WARNING]
-> Changing the seed on an existing save has no effect – it only applies when a new map is generated.
+> Changing the seed on an existing save has no effect, it only applies when a new map is generated. To do so, you can turn on the **Wipe on next start** switch in the **Wipe** section. The wipe deletes the map and player data.
 
 1. **Open dashboard**\
    Open the dashboard of your server.
@@ -30,7 +34,7 @@ The seed determines which world is generated on your server.
    Navigate to the **Config Editor**.
 
 3. **Change seed**\
-   Enter the desired value in the **World Seed** field and save the setting.
+   In the **World and map** section, enter the desired value in the **Seed** field and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

@@ -6,7 +6,7 @@ description: "Join a CryoFall server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["cryofall"]
 author: "EmeraldHost Team"
@@ -60,7 +60,7 @@ This is the most reliable way – it works even when your server is not listed p
 Your server only shows up in the public server list if it is registered as a public server.
 
 1. **Enable the server list**\
-   In the **dashboard** of your server, set the **Server List** option to enabled and restart the server.
+   In the **dashboard** of your server, turn on **Listed in the server list** in the **Config Editor** and restart the server. After the installation the switch is already on.
 
 2. **Search for the server**\
    Select **SERVERS** in the main menu and then **Community servers list**. Search for the name of your server there.

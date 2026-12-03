@@ -6,6 +6,7 @@ description: "Configure the kill feed on an Insurgency: Sandstorm server"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -20,6 +21,24 @@ related: ["gameserver/insurgency-sandstorm/change-scenario", "gameserver/insurge
 
 The kill feed shows who eliminated whom. You can enable, disable or customize it – for example for a more competitive feel by showing less information.
 
+## Kill feed in the Config Editor
+
+1. **Open dashboard**\
+   Open the dashboard of your server.
+
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor** and open the **Combat and communication** group.
+
+3. **Set the switches**\
+   Turn on **Kill feed** to show on screen who killed whom (default: off). **Killer info** sets whether a player sees who killed them after they die (default: on).
+
+4. **Save**\
+   Save the settings. The **Config Editor** stops your server first.
+
+## More settings in Game.ini
+
+There is no field for the following values.
+
 1. **Stop the server**\
    Stop your server via the dashboard.
 
@@ -30,21 +49,17 @@ The kill feed shows who eliminated whom. You can enable, disable or customize it
    The `Game.ini` file is located in the `Insurgency/Saved/Config/LinuxServer/` directory. Open it.
 
 4. **Add the settings**\
-   Add the following section and adjust the desired values:
+   Add the desired values to the `[/Script/Insurgency.INSGameMode]` section. If the section is missing, add it:
 
    ```ini
    [/Script/Insurgency.INSGameMode]
-   bKillFeed=False
    bKillFeedSpectator=True
-   bKillerInfo=True
    bKillerInfoRevealDistance=False
    ```
 
    | Setting | Default | Description |
    |---------|---------|-------------|
-   | `bKillFeed` | `False` | Enables the kill feed when set to `True` |
    | `bKillFeedSpectator` | `True` | Kill feed for dedicated spectators and replays only |
-   | `bKillerInfo` | `True` | Shows the victim information such as the killer and weapon |
    | `bKillerInfoRevealDistance` | `False` | Also reveals the distance of the kill to the victim |
 
 5. **Start the server**\

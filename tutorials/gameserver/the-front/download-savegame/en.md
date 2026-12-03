@@ -6,6 +6,7 @@ description: "Download a savegame from a The Front server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-front"]
 author: "EmeraldHost Team"
@@ -33,18 +34,12 @@ The save of a The Front server is not a single file but the complete folder `Gam
    Navigate to the following directory:
 
    ```text
-   /TheFrontManager/<ConfigName>/Saved/
+   /TheFrontManager/<Save>/Saved/
    ```
 
    > [!NOTE]
-   > **Which config name?**\
-   > The folder carries the config name of your server – the same name that appears in the configuration file `ServerConfig_<ConfigName>.ini`. Simply open the folder `/TheFrontManager/` – usually there is exactly one subfolder in there, and that is yours.
-   >
-   > If you cannot find a `TheFrontManager` folder, your server runs without a dedicated user directory. The save is then located here:
-   >
-   > ```text
-   > /ProjectWar/Saved/
-   > ```
+   > **Which folder?**\
+   > The folder carries the name shown in the dashboard in the **Config Editor** under **Gameplay** in the **Save** field (default: `new`).
 
 4. **Download GameStates**\
    Download the complete folder `GameStates` including all subfolders and files to your PC.
@@ -70,12 +65,8 @@ The save of a The Front server is not a single file but the complete folder `Gam
 > | `GuildData.sav` | The guilds on your server |
 
 > [!TIP]
-> **Back up the configuration as well**\
-> If you also want to save your server settings, download the configuration file in addition:
->
-> ```text
-> /TheFrontManager/ServerConfig_<ConfigName>.ini
-> ```
+> **Server settings**\
+> Your server settings are not stored in a file on the server. The dashboard passes them from the **Config Editor** as startup parameters on every start. Note them down there if needed.
 
 > [!TIP]
 > **Restoring the savegame**\

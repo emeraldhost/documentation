@@ -6,6 +6,7 @@ description: "Welt-Einstellungen wie Multiplikatoren, Meteoriten, NPCs und Sync-
 tags: []
 date: "2026-09-27"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -17,7 +18,7 @@ short_title: "Welt-Einstellungen ändern"
 sort: 17
 related: ["gameserver/space-engineers/change-block-limits", "gameserver/space-engineers/configure-trash-removal", "gameserver/space-engineers/enable-experimental-mode", "gameserver/space-engineers/restore-automatic-backup"]
 ---
-Viele Einstellungen Deiner Welt gibt es nicht als Feld in der Verwaltung – zum Beispiel die Inventargröße, die Geschwindigkeit von Assemblern und Raffinerien, Meteoriten, NPC-Schiffe oder die Sync-Distanz. Diese Einstellungen änderst Du direkt in der Datei `Sandbox_config.sbc` Deiner Welt.
+Die wichtigsten Einstellungen Deiner Welt findest Du in der Verwaltung im **Config-Editor** – zum Beispiel die Inventargröße, die Geschwindigkeit von Assemblern und Raffinerien, Meteoriten, NPC-Schiffe oder die Synchronisationsweite. Der Config-Editor schreibt sie in die Datei `Sandbox_config.sbc` Deiner Welt. Alle weiteren Einstellungen änderst Du direkt in dieser Datei.
 
 > [!NOTE]
 > Für Deine Welt gilt nur die Datei `/config/Saves/World/Sandbox_config.sbc`. Beim Laden ersetzt der Server damit die Einstellungen aus `Sandbox.sbc` – diese Datei musst Du also nicht mitändern.
@@ -31,11 +32,55 @@ Viele Einstellungen Deiner Welt gibt es nicht als Feld in der Verwaltung – zum
 >
 > | Schlüssel in der Datei | Feld in der Verwaltung | Anleitung |
 > | --- | --- | --- |
-> | `GameMode` | **Game Mode** | [Game Mode ändern](/tutorials/gameserver/space-engineers/change-game-mode) |
+> | `GameMode` | **Spielmodus** | [Game Mode ändern](/tutorials/gameserver/space-engineers/change-game-mode) |
 > | `MaxPlayers` | **Maximale Spieler** | [Maximale Spieleranzahl ändern](/tutorials/gameserver/space-engineers/change-max-players) |
-> | `EnableSaving`, `AutoSaveInMinutes` | **Automatische Backup**, **Automatischer Backup Interval** | [Automatische Backups einrichten](/tutorials/gameserver/space-engineers/configure-automatic-backups) |
-> | `ExperimentalMode` | **Experimental Modus** | [Experimental Modus aktivieren](/tutorials/gameserver/space-engineers/enable-experimental-mode) |
-> | `EnableIngameScripts` | **Ingame Skripte** | [Ingame Skripte erlauben](/tutorials/gameserver/space-engineers/enable-ingame-scripts) |
+> | `EnableSaving`, `AutoSaveInMinutes` | **Automatisch speichern**, **Speichern alle** | [Automatische Backups einrichten](/tutorials/gameserver/space-engineers/configure-automatic-backups) |
+> | `ExperimentalMode` | **Experimenteller Modus** (Expertenmodus) | [Experimental Modus aktivieren](/tutorials/gameserver/space-engineers/enable-experimental-mode) |
+> | `EnableIngameScripts` | **Skripte im Spiel** (Expertenmodus) | [Ingame Skripte erlauben](/tutorials/gameserver/space-engineers/enable-ingame-scripts) |
+
+Die folgenden Einstellungen stehen ebenfalls als Feld im **Config-Editor**. Die Verwaltung überschreibt sie beim Start nicht: Du kannst sie im Config-Editor oder direkt in `Sandbox_config.sbc` ändern. Am einfachsten geht es im Config-Editor, Felder mit dem Zusatz (Expertenmodus) siehst Du erst, wenn Du dort in den **Expertenmodus** wechselst.
+
+| Schlüssel in der Datei | Feld im Config-Editor | Bereich |
+| --- | --- | --- |
+| `OnlineMode` | **Wer beitreten darf** | Allgemein |
+| `EnvironmentHostility` | **Meteoriten** | Welt und Umgebung |
+| `EnableOxygen` | **Sauerstoff** | Welt und Umgebung |
+| `EnableOxygenPressurization` | **Druckausgleich in Räumen** | Welt und Umgebung |
+| `EnableSunRotation` | **Sonne dreht sich** | Welt und Umgebung |
+| `SunRotationIntervalMinutes` | **Länge eines Tages** | Welt und Umgebung |
+| `WeatherSystem` | **Wetter** | Welt und Umgebung |
+| `EnableEconomy` | **Wirtschaft** | Welt und Umgebung |
+| `EnableContainerDrops` | **Versorgungskisten** | Welt und Umgebung |
+| `EnableEncounters` | **Zufällige Begegnungen** | Welt und Umgebung |
+| `CargoShipsEnabled` | **Frachtschiffe** | Welt und Umgebung |
+| `EnableDrones` | **Feindliche Drohnen** | Welt und Umgebung |
+| `EnableWolfs` | **Wölfe** | Welt und Umgebung |
+| `EnableSpiders` | **Spinnen** | Welt und Umgebung |
+| `InventorySizeMultiplier` | **Inventar der Spieler** | Raten und Inventar |
+| `BlocksInventorySizeMultiplier` | **Inventar von Blöcken** | Raten und Inventar |
+| `RefinerySpeedMultiplier` | **Tempo der Raffinerie** | Raten und Inventar |
+| `AssemblerSpeedMultiplier` | **Tempo des Assemblers** | Raten und Inventar |
+| `AssemblerEfficiencyMultiplier` | **Effizienz des Assemblers** | Raten und Inventar |
+| `WelderSpeedMultiplier` | **Tempo beim Schweißen** | Raten und Inventar |
+| `GrinderSpeedMultiplier` | **Tempo beim Schleifen** | Raten und Inventar |
+| `EnableJetpack` | **Jetpack** | Spieler |
+| `Enable3rdPersonView` | **Third-Person-Ansicht** | Spieler |
+| `SpawnWithTools` | **Mit Werkzeug starten** | Spieler |
+| `EnableRespawnShips` | **Respawn-Schiffe** | Spieler |
+| `PermanentDeath` | **Permanenter Tod** | Spieler |
+| `EnableResearch` | **Forschung** | Spieler |
+| `WeaponsEnabled` | **Waffen** | Spieler |
+| `ThrusterDamage` | **Schaden durch Triebwerke** | Spieler |
+| `DestructibleBlocks` | **Zerstörbare Blöcke** | Spieler |
+| `EnableCopyPaste` | **Kopieren und Einfügen** (Expertenmodus) | Spieler |
+| `EnableSpectator` | **Zuschauerkamera** (Expertenmodus) | Spieler |
+| `AFKTimeountMin` | **AFK-Kick nach** (Expertenmodus) | Spieler |
+| `BlockLimitsEnabled` | **Blocklimits** | Limits und Leistung |
+| `TotalPCU` | **PCU gesamt** | Limits und Leistung |
+| `TrashRemovalEnabled` | **Müll automatisch entfernen** | Limits und Leistung |
+| `MaxFloatingObjects` | **Maximale lose Objekte** (Expertenmodus) | Limits und Leistung |
+| `ViewDistance` | **Sichtweite** (Expertenmodus) | Limits und Leistung |
+| `SyncDistance` | **Synchronisationsweite** (Expertenmodus) | Limits und Leistung |
 
 ## Welt-Einstellungen ändern
 
@@ -155,7 +200,7 @@ Werte außerhalb dieser Bereiche setzt der Server beim Laden auf die nächste Gr
 ## Erzwungener Experimental Modus
 
 > [!WARNING]
-> Einige Einstellungen schalten den [Experimental Modus](/tutorials/gameserver/space-engineers/enable-experimental-mode) beim Laden ein – auch wenn er in der Verwaltung auf `false` steht. Welche Einstellung dafür verantwortlich ist, zeigt die Server-Konsole, zum Beispiel:
+> Einige Einstellungen schalten den [Experimental Modus](/tutorials/gameserver/space-engineers/enable-experimental-mode) beim Laden ein – auch wenn der Schalter **Experimenteller Modus** im Config-Editor aus ist. Welche Einstellung dafür verantwortlich ist, zeigt die Server-Konsole, zum Beispiel:
 >
 > ```text
 > Experimental mode reason: ExperimentalMode, SyncDistance
@@ -175,7 +220,7 @@ Werte außerhalb dieser Bereiche setzt der Server beim Laden auf die nächste Gr
 | `BlockLimitsEnabled` | `NONE` |
 | `AdaptiveSimulationQuality` | `false` |
 | `EnableSpectator`, `PermanentDeath`, `ResetOwnership`, `EnableSubgridDamage`, `StationVoxelSupport`, `EnableSupergridding` | `true` |
-| **Maximale Spieler** (Verwaltung) | mehr als `16` |
-| **Ingame Skripte** (Verwaltung) | `true` |
+| **Maximale Spieler** (Config-Editor) | mehr als `16` |
+| **Skripte im Spiel** (Config-Editor) | eingeschaltet |
 
-In der Konsole erscheinen die Einstellungen unter ihrem Namen aus der Datei. Ausnahmen: `EnableSupergridding` heißt dort `SupergriddingEnabled`, **Maximale Spieler** `MaxPlayers` und **Ingame Skripte** `EnableIngameScripts`. Mehr zu `TotalPCU` und `BlockLimitsEnabled` findest Du unter [Block- und PCU-Limits ändern](/tutorials/gameserver/space-engineers/change-block-limits).
+In der Konsole erscheinen die Einstellungen unter ihrem Namen aus der Datei. Ausnahmen: `EnableSupergridding` heißt dort `SupergriddingEnabled`, **Maximale Spieler** `MaxPlayers` und **Skripte im Spiel** `EnableIngameScripts`. Mehr zu `TotalPCU` und `BlockLimitsEnabled` findest Du unter [Block- und PCU-Limits ändern](/tutorials/gameserver/space-engineers/change-block-limits).

@@ -6,6 +6,7 @@ description: "Change server name on a Rust server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -20,6 +21,9 @@ related: ["gameserver/rust/change-seed", "gameserver/rust/change-server-descript
 
 You can change the display name of your server that is shown in the server list.
 
+> [!NOTE]
+> The server name can be up to 60 characters long.
+
 1. **Open dashboard**\
    Open the dashboard of your server.
 
@@ -27,7 +31,7 @@ You can change the display name of your server that is shown in the server list.
    Navigate to the **Config Editor**.
 
 3. **Change server name**\
-   Enter the desired value in the **Server Name** field and save the setting.
+   In the **General** section, enter the desired name in the **Server name** field and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

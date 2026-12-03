@@ -6,6 +6,7 @@ description: "Mods auf einem Avorion Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["avorion"]
 author: "EmeraldHost Team"
@@ -47,7 +48,7 @@ Avorion bringt ein eigenes Mod-System mit. Du musst die Mods nicht selbst hochla
    ```
 
    > [!NOTE]
-   > Der Galaxie-Ordner heißt genauso wie der in der **Verwaltung** eingetragene Galaxie-Name (**Galaxy Name**). Existiert die Datei noch nicht, starte Deinen Server einmal, damit die Ordnerstruktur angelegt wird, und stoppe ihn anschließend wieder.
+   > Der Galaxie-Ordner heißt genauso wie der in der **Verwaltung** eingetragene Galaxie-Name (Feld **Galaxie** in der Gruppe **Neue Galaxie**). Existiert die Datei noch nicht, starte Deinen Server einmal, damit die Ordnerstruktur angelegt wird, und stoppe ihn anschließend wieder.
 
 4. **Mods eintragen**\
    Trage jede Mod mit ihrer Workshop-ID im Block `mods` ein:

@@ -6,6 +6,7 @@ description: "Serverliste auf einem Barotrauma Server aktivieren oder deaktivier
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -25,12 +26,12 @@ related: ["gameserver/barotrauma/create-backup", "gameserver/barotrauma/download
    Navigiere zum **Config-Editor**.
 
 3. **Serverliste einstellen**\
-   Trage im Feld **Serverliste** den gewünschten Wert ein:
+   Stelle den Schalter **In der Serverliste** ein:
 
-   | Wert | Beschreibung |
-   |------|-------------|
-   | `True` | Server wird in der öffentlichen Serverliste angezeigt |
-   | `False` | Server wird nicht in der Serverliste angezeigt |
+   | Schalter | Beschreibung |
+   |----------|-------------|
+   | Eingeschaltet (Standard) | Server wird in der öffentlichen Serverliste angezeigt |
+   | Ausgeschaltet | Server wird nicht in der Serverliste angezeigt, Spieler verbinden sich nur direkt über IP und Port |
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

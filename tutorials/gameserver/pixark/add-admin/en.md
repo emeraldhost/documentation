@@ -6,6 +6,7 @@ description: "Add an admin to a PixARK server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["pixark"]
 author: "EmeraldHost Team"
@@ -68,7 +69,7 @@ Add the players to a text file on the server. They then receive their rights aut
    Open the **dashboard** of your server and switch to the **Config Editor**.
 
 2. **Enter the password**\
-   Enter your desired password in the field for the **admin password** (`ServerAdminPassword`).
+   Enter your desired password in the **Admin password** field. Spaces, quotation marks (`"`) and question marks (`?`) are not allowed. The value is passed to the server on start as `ServerAdminPassword`.
 
 3. **Restart the server**\
    Save the change and restart your server so the new password is applied.
@@ -95,7 +96,7 @@ As an alternative to the game you can administer your server through RCON. That 
    Set the admin password as described above first. Without an admin password no RCON login is possible.
 
 2. **Gather the connection details**\
-   You need the **IP address**, the **RCON Port** from the dashboard and your **admin password**.
+   You need the **IP address**, the **RCON Port** and your **admin password**. You find the RCON Port in the dashboard in the **Config Editor** in **Expert mode** in the **RCON port** field.
 
 3. **Connect an RCON client**\
    Connect with an RCON client. For ARK based servers **Arkon** has proven itself: enter the IP address, RCON Port and admin password there and establish the connection.

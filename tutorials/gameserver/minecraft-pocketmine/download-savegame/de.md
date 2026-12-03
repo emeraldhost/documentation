@@ -6,6 +6,7 @@ description: "Savegame von einem Minecraft PocketMine Edition Server herunterlad
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-pocketmine"]
 author: "EmeraldHost Team"
@@ -24,17 +25,13 @@ Du kannst die Welt Deines Servers jederzeit auf Deinen PC herunterladen – zum 
 > Stoppe Deinen Server, bevor Du die Dateien herunterlädst. Im laufenden Betrieb schreibt der Server ständig in die Welt-Datenbank – Du würdest sonst einen unvollständigen oder beschädigten Spielstand herunterladen.
 
 1. **Aktive Welt herausfinden**\
-   Öffne im Hauptordner Deines Servers die Datei `server.properties`. Der Eintrag `level-name` nennt den Ordnernamen der aktuell geladenen Welt:
-
-   ```text
-   level-name=meine_welt
-   ```
+   Öffne in der Verwaltung den **Config-Editor**. Das Feld **Weltname** im Bereich **Welt** nennt den Ordnernamen der aktuell geladenen Welt (in der `server.properties` steht er als `level-name`).
 
 2. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
 
 3. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server oder nutze den Datei-Browser in der Verwaltung.
+   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server. Komplette Ordner lädst Du über den Datei-Browser der Verwaltung nicht herunter.
 
 4. **Verzeichnis öffnen**\
    Wechsle im Hauptordner Deines Servers in folgenden Ordner:
@@ -48,6 +45,10 @@ Du kannst die Welt Deines Servers jederzeit auf Deinen PC herunterladen – zum 
 
 6. **Server starten**\
    Starte Deinen Server wieder.
+
+> [!TIP]
+> **Ohne SFTP**\
+> Auf der Seite **Welten** Deiner Verwaltung lädst Du jede Welt direkt über **Herunterladen** als Archiv herunter. Dort siehst Du auch, welche Welt gerade als Standard geladen wird.
 
 > [!IMPORTANT]
 > Der Unterordner `db` enthält die eigentliche LevelDB-Datenbank mit allen Chunks. Ohne ihn ist der heruntergeladene Spielstand wertlos.

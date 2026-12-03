@@ -6,6 +6,7 @@ description: "Download a savegame from a VEIN server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["vein"]
 author: "EmeraldHost Team"
@@ -37,13 +38,13 @@ You can download your server's savegame to your PC at any time – for example a
    ```
 
 4. **Download the files**\
-   Download all `.vns` files (e.g. `Server.vns`) from this directory to your PC. The savegame consists solely of these files.
+   Download the `Server.vns` file from this directory to your PC. This is the save your server loads.
 
 5. **Start the server**\
    Start your server again.
 
 > [!TIP]
-> Your server's savegame is usually named `Server.vns`. If there are several `.vns` files in the folder, it is best to download all of them – that way older saves are backed up as well.
+> If there are further `.vns` files in the folder, it is best to download all of them – that way older saves are backed up as well.
 
 > [!TIP]
 > **Restoring the savegame**\

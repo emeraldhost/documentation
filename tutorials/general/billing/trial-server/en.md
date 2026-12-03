@@ -37,9 +37,9 @@ With a **trial server** you try out a game server for free for a limited trial t
    Choose the location your server should run in and the team. The package is fixed for the trial. You can move some sliders up to a limit, other settings are fixed ("This setting is fixed during the trial. Once the server is yours, you decide.").
 
 4. **Start the trial**\
-   The **Order Summary** shows the length of the trial time. Click **Try for free**. If you are not signed in, it says **Log in** instead.
+   The **Order Summary** shows the length of the trial time. The platform of your trial server is listed there as "Mid-range". You only choose it yourself when you convert the server, under **Performance Booster**, where the tiles are called "Standard" and "Performance". Click **Try for free**. If you are not signed in, it says **Log in** instead.
 
-   ![Order summary of a trial server with a 24 hour trial, total price 0.00 € and the "Try for free" button highlighted](images/04-test-starten.webp)
+   ![Order summary of a trial server with the platform "Mittelklasse" (Mid-range), a 24 hour trial, total price 0.00 € and the "Try for free" button highlighted](images/04-test-starten.webp)
 
 5. **Open the server**\
    You see "Your trial server is being set up. You will find it in your overview shortly." Then open the **Dashboard** in the left sidebar, where your trial server appears.
@@ -85,7 +85,7 @@ You open the **Convert trial server** dialog in several ways:
 1. **Choose the setup**\
    In the **Setup** step, choose how your server should be equipped, and the **Location** below. You cannot pick less storage than your files currently take up. Click **Next**.
 
-   !["Convert trial server" dialog at the "Setup" step with the selected tile "Standard" (surcharge "None") under "Performance Booster" (1), next to it "Performance" with a surcharge of + €6.00](images/06-ausstattung-waehlen.webp)
+   !["Convert trial server" dialog at the "Setup" step with the step list on the left and the selected tile "Standard" (surcharge "None") under "Performance Booster" (1), next to it "Performance" with a surcharge of + €6.00](images/06-ausstattung-waehlen.webp)
 
 2. **Choose the term**\
    In the **Term** step, choose how long your server should run. The paid term starts as soon as your server is converted. Click **Next**.

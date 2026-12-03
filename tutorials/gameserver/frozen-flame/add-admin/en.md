@@ -6,6 +6,7 @@ description: "Use admin rights on a Frozen Flame server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["frozen-flame"]
 author: "EmeraldHost Team"
@@ -31,10 +32,12 @@ RCON is already set up on your server. You only need three details:
   You can find the IP address of your server in the **dashboard**.
 
 - **RCON Port**\
-  The RCON Port is also listed in the **dashboard** in the port overview. It is not the same as the Game Port or the Query Port.
+  You see the RCON Port in the **dashboard** in the **Config Editor** in the **Server** section in the **RCON port** field. It is not the same as the Game Port or the Query Port and cannot be changed.
 
 - **RCON password**\
-  You can find and change the RCON password in the **dashboard**.
+  You find and change the RCON password in the **dashboard** in the **Config Editor** in the **Server** section in the **RCON password** field. Spaces, commas and the characters `"`, `)` and `\` are not allowed in it. After a change, restart your server.
+
+You only see the **RCON port** and **RCON password** fields after switching to **Expert mode** in the **Config Editor**.
 
 ## Connect via RCON
 

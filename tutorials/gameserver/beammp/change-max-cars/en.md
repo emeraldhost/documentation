@@ -6,6 +6,7 @@ description: "Change maximum cars per player on a BeamMP server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["beammp"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ You can configure how many cars each player is allowed to spawn at the same time
    Navigate to the **Config Editor**.
 
 3. **Set max cars**\
-   Enter the desired number in the **Maximum Cars** field.
+   In the **Map and vehicles** section, enter the desired number in the **Vehicles per player** field. Values from `1` to `50` are allowed, the default is `1`.
 
 4. **Restart the server**\
    Save the setting and restart your server.

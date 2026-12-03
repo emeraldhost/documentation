@@ -6,6 +6,7 @@ description: "Download a savegame from a StarRupture server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["starrupture"]
 author: "EmeraldHost Team"
@@ -36,7 +37,7 @@ You can download your server's save to your PC at any time – for example as an
    /StarRupture/Saved/SaveGames/
    ```
 
-   Open the folder named after your session there. Which session your server uses is defined by the `SessionName` value in the file `/DSSettings.txt`.
+   Open the folder named after your session there. You see which session your server uses in the **Save folder** field of the **Config Editor** in the dashboard (in the file `/DSSettings.txt`: `SessionName`).
 
 4. **Download the files**\
    Download both files of the save to your PC:
@@ -60,7 +61,7 @@ You can download your server's save to your PC at any time – for example as an
 > /DSSettings.txt
 > ```
 >
-> It contains values such as `SessionName`, `SaveGameName` and the save interval.
+> It contains values such as `SessionName`, `SaveGameName` and the save interval. The dashboard rewrites `SessionName` and the save interval from the **Config Editor** into the file on every start – so on another server, set these values in the **Config Editor**.
 
 > [!TIP]
 > **Restoring the savegame**\

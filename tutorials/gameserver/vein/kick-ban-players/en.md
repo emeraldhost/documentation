@@ -6,6 +6,7 @@ description: "Kick and ban players on a VEIN server"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["vein"]
 author: "EmeraldHost Team"
@@ -36,18 +37,18 @@ You can permanently ban players from your server using the `Game.ini`.
    ```
 
 4. **Add BannedPlayers**\
-   Add a new line for each banned player:
+   Add the following line for the first banned player:
 
    ```text
    BannedPlayers=<SteamID64>
    ```
 
-   Example:
+   Write every further player on a new line starting with a `+`. Without the `+`, only the last line counts:
 
    ```text
    [/Script/Vein.VeinGameStateBase]
    BannedPlayers=76561198000000001
-   BannedPlayers=76561198000000002
+   +BannedPlayers=76561198000000002
    ```
 
 5. **Start the server**\
@@ -58,4 +59,4 @@ You can permanently ban players from your server using the `Game.ini`.
 
 ## Unban a player
 
-Remove the corresponding `BannedPlayers=<SteamID64>` line from the `Game.ini` and restart the server.
+Stop your server, remove the line with the corresponding SteamID64 from the `Game.ini` and start the server again.

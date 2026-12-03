@@ -6,6 +6,7 @@ description: "Add a savegame to a Longvinter server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["longvinter"]
 author: "EmeraldHost Team"
@@ -73,4 +74,4 @@ Longvinter stores several `.sav` files in the `SaveGames` folder that belong tog
 > /Longvinter/Saved/Config/LinuxServer/Game.ini
 > ```
 >
-> If you also want to take your settings and admins with you, transfer that file as well – see [Add Admin](/tutorials/gameserver/longvinter/add-admin).
+> The dashboard writes the server name, server password, the message on the signs, website, maximum players, admins, PvP, tent decay and tents per player from the **Config Editor** into this file on every start. You therefore transfer these values, your admins included, in the **Config Editor** – see [Add Admin](/tutorials/gameserver/longvinter/add-admin). To take all other settings with you, transfer the file as well.

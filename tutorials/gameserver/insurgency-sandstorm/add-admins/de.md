@@ -6,6 +6,7 @@ description: "Admins auf einem Insurgency: Sandstorm Server hinzufügen"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -42,11 +43,14 @@ Admins werden über die Datei `Admins.txt` festgelegt, indem Du die **SteamID64*
    76561198000000001
    ```
 
-6. **Server starten**\
-   Speichere die Datei und starte Deinen Server. Die Änderungen werden erst nach einem Neustart (oder Map-Wechsel) übernommen.
+6. **Admin-Liste aktivieren**\
+   Speichere die Datei. Öffne in der Verwaltung den **Config-Editor**, wechsle in den **Expertenmodus** und trage in der Gruppe **Server und Mods** im Feld **Zusätzliche Startparameter** den Parameter `-AdminList=Admins` ein. Ohne diesen Parameter lädt Dein Server die `Admins.txt` nicht, das Feld ist ab Werk leer. Stehen dort schon andere Parameter wie `-Mods`, ergänze ihn mit einem Leerzeichen dahinter.
+
+7. **Server starten**\
+   Speichere die Einstellung und starte Deinen Server. Spätere Änderungen an der `Admins.txt` werden erst nach einem Neustart (oder Map-Wechsel) übernommen.
 
 > [!TIP]
-> Du kannst mehrere Admin-Listen mit unterschiedlichen Namen anlegen und über den Startparameter `-AdminList=Dateiname` auswählen, welche geladen wird (Dateiname ohne `.txt`). So lässt sich z.B. schnell zwischen verschiedenen Admin-Teams umschalten.
+> Du kannst mehrere Admin-Listen mit unterschiedlichen Namen anlegen und über den Parameter `-AdminList=Dateiname` im Feld **Zusätzliche Startparameter** auswählen, welche geladen wird (Dateiname ohne `.txt`). So lässt sich z.B. schnell zwischen verschiedenen Admin-Teams umschalten.
 
 > [!NOTE]
 > Achte darauf, dass die Datei exakt `Admins.txt` heißt (nicht `Admins.txt.txt` – Windows blendet bekannte Dateiendungen standardmäßig aus).

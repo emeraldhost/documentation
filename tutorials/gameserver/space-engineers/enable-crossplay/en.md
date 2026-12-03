@@ -6,6 +6,7 @@ description: "Enable crossplay on a Space Engineers server"
 tags: []
 date: "2026-09-27"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ For your world to start with crossplay, it must meet these conditions:
 
 - **At most three different planet types** – with crossplay, the server only allows three planet types per world. If your world contains more, startup aborts with the message `World contains too many planet types and could not be loaded.`
 - **No Steam Workshop mods** – crossplay servers only load mods from mod.io. If a Steam Workshop mod is in the mod list, the world does not start. Remove such mods from the `<Mods>` block first (see [Add Mods](/tutorials/gameserver/space-engineers/add-mods)).
-- **Block limits enabled** – in `Sandbox_config.sbc`, `<BlockLimitsEnabled>` must not be `NONE` and `<TotalPCU>` must not be `0`. The preinstalled world already meets this.
+- **Block limits enabled** – in `Sandbox_config.sbc`, `<BlockLimitsEnabled>` must not be `NONE` and `<TotalPCU>` must not be `0`. In the **Config Editor**, these are the **Block limits** field (not **None**) and the **Total PCU** field (not `0`) in the **Limits and performance** section. The preinstalled world already meets this.
 
 > [!IMPORTANT]
 > The preinstalled world on your server contains **six** planet types (EarthLike, Mars, Moon, Alien, Europa and Titan) and does not start with crossplay. Upload a world with at most three planet types first – see [Upload a World](/tutorials/gameserver/space-engineers/upload-world).

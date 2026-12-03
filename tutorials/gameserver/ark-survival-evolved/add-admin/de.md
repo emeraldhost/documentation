@@ -6,7 +6,7 @@ description: "Admin auf einem ARK Survival Evolved Server hinzufügen"
 tags: []
 date: "2025-12-24"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["ark-survival-evolved"]
 author: "EmeraldHost Team"
@@ -24,7 +24,7 @@ related: ["gameserver/ark-survival-evolved/add-mods", "gameserver/ark-survival-e
 
 ## Methode 1: Admin Passwort (temporäre Admin-Rechte)
 
-Mit dieser Methode kannst Du Dich im Spiel als Admin anmelden, indem Du das Admin Passwort eingibst.
+Mit dieser Methode kannst Du Dich im Spiel als Admin anmelden, indem Du das Admin-Passwort eingibst.
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -32,8 +32,8 @@ Mit dieser Methode kannst Du Dich im Spiel als Admin anmelden, indem Du das Admi
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Admin Passwort setzen**\
-   Trage ein sicheres Passwort im Feld **Admin Passwort** ein und speichere die Änderung.
+3. **Admin-Passwort setzen**\
+   Trage im Bereich **Allgemein** ein sicheres Passwort im Feld **Admin-Passwort** ein und speichere die Änderung. Leerzeichen und die Zeichen `?`, `#`, `"`, `*` und `[` sind nicht erlaubt.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.
@@ -52,27 +52,20 @@ Mit dieser Methode kannst Du Dich im Spiel als Admin anmelden, indem Du das Admi
 
 Mit dieser Methode wirst Du dauerhaft als Admin hinterlegt und musst kein Passwort eingeben.
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor** und wechsle in den Bereich **Spieler und Rechte**.
 
-3. **Datei öffnen**\
-   Erstelle oder öffne die Datei `AllowedCheaterSteamIDs.txt` im Verzeichnis:
+3. **SteamID64 eintragen**\
+   Trage in der Liste **Admins** die SteamID64 des Spielers ein und klicke auf **Hinzufügen**. Für mehrere Admins wiederholst Du diesen Schritt, ein Eintrag pro SteamID64.
 
-   ```text
-   /ShooterGame/Saved/AllowedCheaterSteamIDs.txt
-   ```
-
-4. **SteamID64 eintragen**\
-   Füge Deine SteamID64 in einer neuen Zeile ein.
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Server neu starten**\
+   Starte Deinen Server neu, damit die Änderung übernommen wird.
 
 > [!NOTE]
-> Wenn Du mehrere Admins hinzufügen möchtest, füge einfach mehrere SteamID64s ein – jede in einer neuen Zeile.
+> Die Liste **Admins** steht in der Datei `ShooterGame/Saved/AllowedCheaterSteamIDs.txt`. Du kannst diese Datei bei gestopptem Server auch per [SFTP](/tutorials/gameserver/establish-sftp-connection) bearbeiten: eine SteamID64 pro Zeile.
 
 ## Wichtige Admin-Befehle
 

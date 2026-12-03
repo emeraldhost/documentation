@@ -6,6 +6,7 @@ description: "Add an admin to a Soldat 2 server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soldat-2"]
 author: "EmeraldHost Team"
@@ -56,13 +57,13 @@ Soldat 2 identifies players by their **PlayFab ID**, a 16-character hexadecimal 
    Stop your server via the **dashboard**.
 
 2. **Store the ID**\
-   Enter the PlayFab ID into the admin field in the **dashboard**.
+   In the **dashboard**, enter the PlayFab ID in the **Config Editor** in the **General** section in the **Admin (PlayFab ID)** field. Only letters and numbers are allowed.
 
 3. **Start the server**\
    Start your server. The value is written into the `autoconfig.ini` on start:
 
    ```text
-   AdminPlayfabId=9FD985AB3FE67850
+   AdminPlayfabId = 9FD985AB3FE67850
    ```
 
 4. **Join and verify**\
@@ -72,11 +73,7 @@ Soldat 2 identifies players by their **PlayFab ID**, a 16-character hexadecimal 
 > The `autoconfig.ini` is completely rewritten when the server **stops**. Any change you write into the file while the server is running is lost in the process. Only edit the file while the server is stopped.
 
 > [!WARNING]
-> The values `Name`, `Port`, `WebSocketsPort`, `WebSocketsRconPort`, `RconPassword`, `MaxPlayers`, `GreetMessage`, `AdminPlayfabId` and `ServerPassword` are written from the **dashboard** into the `autoconfig.ini` on **every server start**. These values therefore belong in the dashboard, not in the file.
-
-> [!NOTE]
-> **Spelling**\
-> You will find two spellings of this key online: `AdminPlayfabId` and `AdminPlayfabID`. What counts is the spelling that is already in your `autoconfig.ini` – keep it exactly as it is.
+> The values `Port`, `WebSocketsPort`, `WebSocketsRconPort`, `RconPassword`, `MaxPlayers`, `AdminPlayfabId` and `ServerPassword` in the `[GameServerConfig]` section are written from the **dashboard** into the `autoconfig.ini` on **every server start**. The dashboard also passes the server name directly to the server on start. You therefore change these values in the **Config Editor**, not in the file.
 
 ## Further admins via the RCON password
 
@@ -86,7 +83,7 @@ For all further admins you use the RCON password. With it, any player can log in
    Stop your server via the **dashboard**.
 
 2. **Set the password**\
-   Enter your own long password into the RCON password field in the **dashboard**.
+   In the **dashboard**, enter your own long password in the **Config Editor** in the **RCON password** field in the **Server and RCON** section. You only see the field once you switch to **Expert mode**. Spaces and the characters `"`, `` ` ``, `#`, `;` and `\` are not allowed.
 
 3. **Start the server**\
    Start your server.

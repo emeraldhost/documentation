@@ -6,6 +6,7 @@ description: "Welt Index auf einem Core Keeper Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -27,11 +28,14 @@ Der Welt Index bestimmt, welche Welt geladen wird. Er muss mit der Zahl Deiner W
    Navigiere zum **Config-Editor**.
 
 3. **Welt Index eintragen**\
-   Trage die gewünschte Zahl im Feld **Welt Index** ein.
+   Trage die gewünschte Zahl (`0` bis `99`) im Feld **Weltnummer** im Bereich **Welt** ein.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
 
 > [!TIP]
 > **Beispiel**\
-> Wenn Deine Welt-Datei `3.world.gzip` heißt, muss der Welt Index `3` sein.
+> Wenn Deine Welt-Datei `3.world.gzip` heißt, muss die Weltnummer `3` sein.
+
+> [!NOTE]
+> Gibt es zu einer Nummer noch keine Welt, startet der Server eine neue Welt. Die bisherige Welt bleibt erhalten und lässt sich später über ihre Nummer wieder laden.

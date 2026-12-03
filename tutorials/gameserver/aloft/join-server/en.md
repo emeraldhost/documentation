@@ -6,7 +6,7 @@ description: "Step-by-step instructions on how to join your Aloft server using b
 tags: []
 date: "2025-10-09"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["aloft"]
 author: "EmeraldHost Team"
@@ -18,6 +18,8 @@ short_title: "Join Server"
 sort: 8
 related: ["gameserver/aloft/create-backup", "gameserver/aloft/download-savegame", "gameserver/aloft/kick-ban-players", "gameserver/aloft/open-ingame-console"]
 ---
+
+You can join your Aloft server via the room code or the public server list.
 
 ## Room code variant
 
@@ -57,19 +59,19 @@ related: ["gameserver/aloft/create-backup", "gameserver/aloft/download-savegame"
 ## Public server list variant
 
 > [!NOTE]
-> If you cannot find your server, make sure that the server region matches the region in the server list.
+> If you cannot find your server, make sure that the region your server is located in is selected in the server list.
 
 1. **Open dashboard**\
    Open your dashboard and select your Aloft server.
 
 2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
+   Click **Config Editor** in the left sidebar.
 
 3. **Find server list**\
-   Scroll down to "Server list".
+   On the left under **Settings**, click the **General** category. There you find the **Listed in the server list** setting.
 
 4. **Enable server list**\
-   Set the value to `true`.
+   Turn on **Listed in the server list** (default: on). If you changed the setting, click **Review and save** and restart your server.
 
 5. **Start Aloft**\
    Launch the game.

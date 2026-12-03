@@ -6,7 +6,7 @@ description: "Spieler auf einem Black Mesa Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["black-mesa"]
 author: "EmeraldHost Team"
@@ -93,25 +93,19 @@ Die Dauer steht in Minuten vor der SteamID, `0` bannt dauerhaft. Der Zusatz `kic
 
 Über RCON führst Du dieselben Befehle auch von außerhalb der Verwaltung aus.
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **server.cfg öffnen**\
-   Öffne per [SFTP](/tutorials/gameserver/establish-sftp-connection) folgende Datei. Existiert sie noch nicht, lege sie an:
-
-   ```text
-   /bms/cfg/server.cfg
-   ```
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
 3. **Passwort setzen**\
-   Trage folgende Zeile ein und wähle ein sicheres Passwort:
+   Trage in der Gruppe **Sicherheit** im Feld **RCON-Passwort** ein sicheres Passwort ein. Leerzeichen, `"` und `;` sind nicht erlaubt. Lässt Du das Feld leer, ist RCON abgeschaltet.
 
-   ```text
-   rcon_password "dein-passwort"
-   ```
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
-4. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+Der **Config-Editor** schreibt das Passwort als `rcon_password` in die Datei `/bms/cfg/server.cfg`.
 
 > [!NOTE]
 > RCON läuft über denselben Port wie das Spiel – einen eigenen RCON-Port gibt es nicht. Den passenden Port findest Du als **Game Port** in der Verwaltung Deines Servers.

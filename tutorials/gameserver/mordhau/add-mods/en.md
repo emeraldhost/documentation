@@ -6,6 +6,7 @@ description: "Add mods to a Mordhau server through mod.io"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["mordhau"]
 author: "EmeraldHost Team"
@@ -69,7 +70,7 @@ Mods for Mordhau are distributed through **mod.io** – not through the Steam Wo
 
 ## Add map mods to the rotation
 
-A `Mods=` entry only downloads a map mod – it is only played once the map is part of the rotation as well. To do that, add a `MapRotation=` line with the map name from the mod description to the section `[/Script/Mordhau.MordhauGameMode]`:
+A `Mods=` entry only downloads a map mod – it is only played once the map is part of the rotation as well. To do that, add an entry with the map name from the mod description to the **Map rotation** field in the **Config Editor** in the dashboard, for example `HRD_Catacombs`. The Config Editor writes each entry as its own `MapRotation=` line into the section `[/Script/Mordhau.MordhauGameMode]` of the `Game.ini`:
 
 ```ini
 [/Script/Mordhau.MordhauGameSession]
@@ -105,7 +106,7 @@ SpawnServerActorsOnMapLoad=/ServerSideCmds/BP_ServerSideCMDs.BP_ServerSideCMDs_C
 
 Whether your players need a mod as well depends on the mod: pure server mods run on the server only, while map and content mods are also needed locally by the players. What applies to your mod is stated in its description on mod.io.
 
-Whether client-side mods are allowed on your server at all is controlled by the following entry in the section `[/Script/Mordhau.MordhauGameMode]`:
+Whether client-side mods are allowed on your server at all is controlled in the dashboard in the **Config Editor** with the **Disable client mods** switch. It sets the following entry in the section `[/Script/Mordhau.MordhauGameMode]`:
 
 ```ini
 [/Script/Mordhau.MordhauGameMode]
@@ -114,8 +115,8 @@ bDisableClientMods=False
 
 | Value | Meaning |
 |-------|---------|
-| `False` | Client-side mods are allowed |
-| `True` | Client-side mods are blocked on your server |
+| `False` | Switch off: client-side mods are allowed |
+| `True` | Switch on: client-side mods are blocked on your server |
 
 ## Remove a mod
 
@@ -123,13 +124,13 @@ bDisableClientMods=False
    Stop your server via the **dashboard**.
 
 2. **Delete the entries**\
-   Remove the mod's `Mods=` line from the `Game.ini` – and, if present, the matching entries under `MapRotation=` and `SpawnServerActorsOnMapLoad=` as well.
+   Remove the mod's `Mods=` line from the `Game.ini` and, if present, the matching entry under `SpawnServerActorsOnMapLoad=` as well. You remove the mod's map from the **Map rotation** field in the **Config Editor**.
 
 3. **Start the server**\
    Save the file and start your server.
 
 > [!WARNING]
-> If a map whose mod you removed stays in the `MapRotation=`, the server tries to switch to a map that does not exist. Always clean up both entries together.
+> If a map whose mod you removed stays in the **Map rotation**, the server tries to switch to a map that does not exist. Always clean up both entries together.
 
 > [!NOTE]
-> The folder `LinuxServer` and the `Game.ini` are only created after your server has fully started once. If you cannot find the file, start your server once and stop it again.
+> The `Game.ini` is already created when your server is installed, at first with only a few entries. Mordhau writes the remaining entries into it once your server has been started and stopped again. If an entry you want to change is missing, start your server once and stop it again.

@@ -6,7 +6,7 @@ description: "Einem Terraria Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria"]
 author: "EmeraldHost Team"
@@ -61,7 +61,7 @@ Terraria hat keinen Ingame-Serverbrowser für dedizierte Server. Du verbindest D
    > ```
 
 7. **Verbinden**\
-   Bestätige die Eingabe, um dem Server beizutreten. Ist auf dem Server ein Passwort gesetzt, wirst Du danach zur Eingabe aufgefordert.
+   Bestätige die Eingabe, um dem Server beizutreten. Ist auf dem Server ein Passwort gesetzt, wirst Du danach zur Eingabe aufgefordert. Das Passwort legst Du in der Verwaltung im **Config-Editor** in der Kategorie **Allgemein** im Feld **Server-Passwort** fest.
 
 > [!NOTE]
 > Die Optionen **Join** und **Join via Steam** im Multiplayer-Menü sind für Spiele gedacht, die ein Freund direkt aus dem Spiel heraus hostet. Für Deinen dedizierten Server benötigst Du immer **Join via IP**.

@@ -6,6 +6,7 @@ description: "Download a savegame from a Soulmask server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -51,7 +52,11 @@ You can download your server's savegame to your PC at any time – for example a
 
 > [!TIP]
 > **Find the right folder**\
-> The `Level01_Main` folder corresponds to the default map Cloud Mist Forest. If your server runs a different map, the `world.db` is located in the folder matching the value of the map setting in the dashboard (e.g. `DLC_Level01_Main` for Shifting Sands).
+> The `Level01_Main` folder corresponds to the default map Cloud Mist Forest. If you selected **Shifting Sands** in the **Map** field of the **Config Editor**, the `world.db` is located in the `DLC_Level01_Main` folder.
+
+> [!TIP]
+> **Without SFTP**\
+> On the **Worlds** page of your dashboard you can also save the world of each map directly via **Download**.
 
 > [!TIP]
 > **Restore the savegame**\

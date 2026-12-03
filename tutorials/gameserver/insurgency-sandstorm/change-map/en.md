@@ -6,6 +6,7 @@ description: "Change the default map on an Insurgency: Sandstorm server"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ The map determines which map is loaded when the server starts (e.g. `Ministry`, 
    Navigate to the **Config Editor**.
 
 3. **Change the map**\
-   Enter the name of the desired map in the **Map** field and save the setting.
+   In the **General** group, enter the name of the desired map in the **Start map** field and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

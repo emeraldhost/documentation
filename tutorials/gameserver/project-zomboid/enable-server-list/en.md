@@ -6,6 +6,7 @@ description: "Enable or disable server list on a Project Zomboid server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["project-zomboid"]
 author: "EmeraldHost Team"
@@ -27,12 +28,12 @@ You can configure whether your server is shown in the public server list.
    Navigate to the **Config Editor**.
 
 3. **Configure server list**\
-   Enter the desired value in the **Server List** field:
+   In the **General** section, set the **Show in server list** switch:
 
-   | Value | Description |
+   | Switch | Description |
    |-------|-------------|
-   | `true` | Server is shown in the public server list |
-   | `false` | Server is not shown in the server list (only reachable via Direct Connect) |
+   | On (default) | Server is shown in the public server list |
+   | Off | Server is not shown in the server list. Players can then only join via the IP address and port, see [Join Server](/tutorials/gameserver/project-zomboid/join-server). |
 
 4. **Restart the server**\
    Save the setting and restart your server.

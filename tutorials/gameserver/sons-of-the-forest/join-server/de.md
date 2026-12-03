@@ -6,7 +6,7 @@ description: "Einem Sons Of The Forest Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["sons-of-the-forest"]
 author: "EmeraldHost Team"
@@ -25,6 +25,8 @@ Du kannst Deinem Server direkt über die IP-Adresse beitreten oder ihn im Server
 
 > [!WARNING]
 > Die **IP-Adresse** und die Ports Deines Servers findest Du in der **Verwaltung**. Für die Direktverbindung benötigst Du den **Game Port**, für den Eintrag im Steam-Server-Browser den **Query Port**. Verwende immer die dort angezeigten Werte – die Ports werden Deinem Server fest zugewiesen und können von den Standard-Ports des Spiels abweichen.
+
+IP-Adresse und Game Port zeigt Dir die Verwaltung in der Kopfzeile unter dem Namen Deines Servers und in der **Übersicht**. Den Query Port findest Du im **Config-Editor** im **Expertenmodus** in der Kategorie **Server und Leistung** im Feld **Query-Port**. Das Passwort Deines Servers legst Du im **Config-Editor** in der Kategorie **Allgemein** im Feld **Server-Passwort** fest.
 
 ## Über die Direktverbindung
 
@@ -96,4 +98,4 @@ Du kannst Deinem Server direkt über die IP-Adresse beitreten oder ihn im Server
 
 > [!WARNING]
 > **Server wird nicht gefunden**\
-> Steht in der Serverkonfiguration `LanOnly` auf `true`, erscheint Dein Server grundsätzlich nicht in der öffentlichen Serverliste. Die Einstellung findest Du in der Datei `/serverconfig/dedicatedserver.cfg`, die Du per [SFTP](/tutorials/gameserver/establish-sftp-connection) bearbeiten kannst.
+> Ist der Schalter **Nur im LAN** eingeschaltet, erscheint Dein Server grundsätzlich nicht in der öffentlichen Serverliste. Du findest ihn im **Config-Editor** im **Expertenmodus** in der Kategorie **Allgemein**. In der Datei `/serverconfig/dedicatedserver.cfg` steht er als `LanOnly`.

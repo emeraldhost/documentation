@@ -6,7 +6,7 @@ description: "Install mods on a DayZ server"
 tags: []
 date: "2026-01-22"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -44,7 +44,7 @@ This method is the easiest and recommended for most users.
    Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection) and upload the `.html` file as `modlist.html`.
 
 7. **Configure modlist**\
-   Go to the **Config Editor** in your dashboard and enter the filename under **Modlist File (Exported from DayZ Launcher)**. By default, `modlist.html` is already set.
+   Go to the **Config Editor** in your dashboard and enter the filename in the **Mod list from the launcher** field in the **Mods** section. By default, `modlist.html` is already set.
 
 8. **Start the server**\
    Start your server.
@@ -81,14 +81,14 @@ This method offers more control and is required for server-side only mods.
    Open the mod folder and navigate to the `Keys` subfolder. Download all `.bikey` files and upload them to the `/keys` folder on your server.
 
 9. **Activate mods**\
-   Go to the **Config Editor** in your dashboard and enter the mod names under **Additional Mods**, separated by semicolons:
+   Go to the **Config Editor** in your dashboard and enter the mod names in the **Additional mods** field, separated by semicolons:
 
    ```text
    @CF;@ModName1;@ModName2
    ```
 
 > [!TIP]
-> Mods under **Additional Mods** will require players to install the mods, while mods under **Mods** are server-side only and will not.
+> Mods under **Additional mods** have to be installed by players as well. Mods that only the server loads go into the **Server-side mods** field in **Expert mode**, also separated by semicolons. Players do not need to install these mods.
 
 10. **Start the server**\
     Start your server.

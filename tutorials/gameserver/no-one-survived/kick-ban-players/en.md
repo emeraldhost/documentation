@@ -6,6 +6,7 @@ description: "Kick and ban players on a No One Survived server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-one-survived"]
 author: "EmeraldHost Team"
@@ -76,4 +77,4 @@ On a No One Survived server you remove players through the **in-game admin panel
 > There is **no server console, there are no chat commands and there is no RCON** documented for No One Survived. Everything related to kicking and banning runs through the in-game admin panel. Commands such as `Kick <player>`, `Ban <player>` or `Unban <player>` do not appear in the official documentation – do not rely on circulated command lists.
 
 > [!TIP]
-> If you generally want to restrict your server to specific players, set a server password and only share it with those people. There is no whitelist in No One Survived.
+> There is no whitelist in No One Survived, and you currently cannot set a server password in the dashboard. That is why you keep unwanted players away via the blacklist in the admin panel.

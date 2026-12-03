@@ -6,6 +6,7 @@ description: "Change map on a Rust server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -21,10 +22,10 @@ related: ["gameserver/rust/change-autosave-interval", "gameserver/rust/change-ma
 The map setting determines which world Rust uses on your server.
 
 > [!NOTE]
-> The world Rust should use. Common values are `Procedural Map`, `Barren`, or a specific map seed/name. Default: `Procedural Map`.
+> In the **Map** field you choose between **Procedural map**, **Barren**, **Hapis Island**, **Savas Island** and **Craggy Island**. The **Procedural map** builds a map from **World size** and **Seed**, the others are fixed maps. Default: **Procedural map**.
 
 > [!WARNING]
-> Only takes effect when a new map is generated.
+> The change only takes effect when a new map is generated. To do so, you can turn on the **Wipe on next start** switch in the **Wipe** section. The wipe deletes the map and player data.
 
 1. **Open dashboard**\
    Open the dashboard of your server.
@@ -33,7 +34,10 @@ The map setting determines which world Rust uses on your server.
    Navigate to the **Config Editor**.
 
 3. **Change map**\
-   Enter the desired value in the **Map** field and save the setting.
+   In the **World and map** section, select the desired map in the **Map** field and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.
+
+> [!TIP]
+> You load a map of your own via the **Custom map (URL)** field, see [Set Custom Map URL](/tutorials/gameserver/rust/set-custom-map-url).

@@ -6,6 +6,7 @@ description: "Join a Frozen Flame server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["frozen-flame"]
 author: "EmeraldHost Team"
@@ -62,12 +63,12 @@ You connect to your Frozen Flame server through the private server list: you add
 
 > [!WARNING]
 > **EasyAntiCheat**\
-> If you get disconnected from the server after roughly 20 to 30 seconds, the developers point to EasyAntiCheat as the cause. If your server runs without EasyAntiCheat (startup parameter `-noeac`), **every player has to launch the game without EasyAntiCheat as well**. To do so, choose the second launch option without EasyAntiCheat when starting the game in Steam. Server and client always have to match.
+> If you get disconnected from the server after roughly 20 to 30 seconds, the developers point to EasyAntiCheat as the cause. Server and client have to match. Your server starts without the startup parameter `-noeac`, so with EasyAntiCheat, and you cannot change this startup parameter. Therefore launch the game in Steam with the normal launch option with EasyAntiCheat and not with the second launch option without EasyAntiCheat.
 
 ## Public server list
 
 > [!NOTE]
-> Your server does not show up in a public server list automatically. The official server documentation provides a separate service for that, which is connected through additional entries in the `Engine.ini`. Whether that service is still running cannot be confirmed. Always connect directly via the IP address – that method works regardless of whether your server is listed anywhere.
+> You set the name your server shows in the in-game server list in the dashboard in the **Config Editor** in the **Server name** field. The most reliable way to connect, however, is directly via the IP address as described above.
 
 ## Which ports does Frozen Flame use?
 

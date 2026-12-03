@@ -6,6 +6,7 @@ description: "Add a savegame to a The Lord of the Rings Return to Moria server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-lord-of-the-rings-return-to-moria"]
 author: "EmeraldHost Team"
@@ -63,7 +64,7 @@ A world in Return to Moria is a single file with the prefix `MW_` and the extens
    Upload your `MW_*.sav` file into this directory. Keep the file name unchanged – if a file with the same name already exists there, rename one of the two beforehand.
 
 5. **Set the world in the configuration**\
-   Open the file `MoriaServerConfig.ini` in the main directory of your server and define in the `[World]` section which world should be loaded:
+   Open the **Config Editor** in the dashboard, switch to **Expert mode** and enter the file name of your world including `.sav` in the **World file name** field under **General**, e.g. `MW_BAD1ED294904FE2C24A8ED8BC98145AB.sav`. The **Config Editor** writes the value as `OptionalWorldFilename` into the `[World]` section of the file `MoriaServerConfig.ini` in the main directory of your server. Alternatively, enter it directly in the file while the server is stopped:
 
    ```text
    [World]
@@ -83,7 +84,7 @@ A world in Return to Moria is a single file with the prefix `MW_` and the extens
 The `[World]` section also contains a `Name` entry. A world can be selected through it as well, but for your server that is not the right approach.
 
 > [!WARNING]
-> The `Name` entry is applied automatically from the **Config Editor** of your server on every start. Changing it directly in `MoriaServerConfig.ini` therefore does not persist. Always use `OptionalWorldFilename` to load an uploaded savegame.
+> The `Name` entry is applied automatically from the **World name** field in the **Config Editor** of your server on every start. Changing it directly in `MoriaServerConfig.ini` therefore does not persist. Always use `OptionalWorldFilename` to load an uploaded savegame.
 
 > [!IMPORTANT]
 > If the server does not find a world with the configured world name, it automatically creates a **new** world using the values from the `[World.Create]` section – with the game mode, seed and difficulty configured there. Your uploaded savegame stays on the disk but is not loaded.

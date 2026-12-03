@@ -6,6 +6,7 @@ description: "Change server name on a Renown server"
 tags: []
 date: "2026-05-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["renown"]
 author: "EmeraldHost Team"
@@ -27,7 +28,10 @@ You can change the display name of your server that is shown in the server list.
    Navigate to the **Config Editor**.
 
 3. **Change server name**\
-   Enter the desired name in the **Server Name** field and save the setting.
+   Enter the desired name in the **Server name** field (at most 64 characters) and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.
+
+> [!TIP]
+> In the same section you also find the fields **Server description** (short text in the server list) and **Message of the day** (text players see when they join).

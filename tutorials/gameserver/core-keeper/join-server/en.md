@@ -6,7 +6,7 @@ description: "Join a Core Keeper server"
 tags: []
 date: "2026-04-09"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -24,7 +24,7 @@ You can join your Core Keeper server in two ways: directly via the **IP address 
 ## Find connection details
 
 > [!NOTE]
-> You can find the IP address and the Game Port of your server in the **dashboard** of your server under the overview. The Game ID is printed in the server console at startup.
+> You can find the IP address and the Game Port of your server in the **dashboard** of your server under the overview. The Game ID is printed in the **Console** at startup. You also find it in the **Config Editor** in **Expert mode** in the **Game ID** file, which the server creates on the first start.
 
 ## Via IP and port (recommended)
 

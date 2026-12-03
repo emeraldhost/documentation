@@ -6,6 +6,7 @@ description: "Speicher-Intervall auf einem Soulmask Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -20,8 +21,8 @@ related: ["gameserver/soulmask/kick-ban-players", "gameserver/soulmask/set-admin
 
 Du kannst einstellen, wie oft der Server den Spielstand sichert. Es gibt zwei Intervalle:
 
-- **Save Time Interval** – Wie oft der Server den Zustand der Welt in einer In-Memory-Datenbank sichert
-- **Backup Interval** – Wie oft der Server die In-Memory-Datenbank in die Datei `world.db` auf der Festplatte speichert
+- **Weltstand sichern alle** – Wie oft der Server den Zustand der Welt im Arbeitsspeicher sichert
+- **Auf die Festplatte schreiben alle** – Wie oft der Server die Welt fest in die Datei `world.db` auf der Festplatte schreibt
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -30,12 +31,12 @@ Du kannst einstellen, wie oft der Server den Spielstand sichert. Es gibt zwei In
    Navigiere zum **Config-Editor**.
 
 3. **Intervalle anpassen**\
-   Passe die Werte in den folgenden Feldern an (Angabe in Sekunden):
+   Passe im Bereich **Welt und Speichern** die Werte in den folgenden Feldern an (Angabe in Sekunden, jeweils `60` bis `7200`):
 
    | Feld | Standard | Beschreibung |
    |------|----------|-------------|
-   | **Save Time Interval** | `600` (10 Minuten) | Sichert den Weltzustand in der In-Memory-Datenbank |
-   | **Backup Interval** | `900` (15 Minuten) | Speichert die Datenbank in die Datei `world.db` |
+   | **Weltstand sichern alle** | `600` (10 Minuten) | Sichert den Weltzustand im Arbeitsspeicher |
+   | **Auf die Festplatte schreiben alle** | `900` (15 Minuten) | Schreibt die Welt in die Datei `world.db`. Was danach passiert, geht bei einem Absturz verloren. |
 
 4. **Server neu starten**\
    Speichere die Einstellungen und starte Deinen Server neu.

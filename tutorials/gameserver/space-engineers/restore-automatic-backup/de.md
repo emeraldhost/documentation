@@ -6,6 +6,7 @@ description: "Automatisches Backup auf einem Space Engineers Server wiederherste
 tags: []
 date: "2026-09-27"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -38,7 +39,7 @@ Jeder Backup-Ordner enthält eine Kopie aller Dateien, die direkt in `/config/Sa
 
 Unterordner wie `Storage`, in dem manche Mods ihre Daten ablegen, sichert der Server dabei nicht mit.
 
-Dein Server legt ein neues Backup an, sobald er die Welt erfolgreich gespeichert hat. Automatisch speichert er im Abstand aus dem Feld **Automatischer Backup Interval** im **Config-Editor** der Verwaltung (Standard: alle `5` Minuten). Das neueste Backup entspricht also immer dem zuletzt gespeicherten Stand Deiner Welt.
+Dein Server legt ein neues Backup an, sobald er die Welt erfolgreich gespeichert hat. Automatisch speichert er im Abstand aus dem Feld **Speichern alle** im **Config-Editor** der Verwaltung (Standard: alle `5` Minuten). Das neueste Backup entspricht also immer dem zuletzt gespeicherten Stand Deiner Welt.
 
 > [!NOTE]
 > Mit den Standardwerten behält Dein Server nur die letzten 5 Backups und löscht bei jedem neuen Backup das älteste. Die automatischen Backups reichen damit nur etwa 25 Minuten Laufzeit zurück. Für ältere Stände brauchst Du ein [Backup der Verwaltung](/tutorials/gameserver/create-backup). Wie Du mehr automatische Backups aufbewahrst, erfährst Du unter [Anzahl der Backups ändern](#anzahl-der-backups-andern).
@@ -82,7 +83,7 @@ Dein Server legt ein neues Backup an, sobald er die Welt erfolgreich gespeichert
 > [!NOTE]
 > Im Datei-Browser der Verwaltung kannst Du in Schritt 7 die Dateien auch direkt aus dem Backup-Ordner nach `/config/Saves/World/` verschieben, statt sie herunter- und wieder hochzuladen. Das gewählte Backup ist danach allerdings nicht mehr vorhanden. Den leeren Backup-Ordner kannst Du anschließend löschen.
 
-Mit dem Backup übernimmst Du auch die Welt-Einstellungen und die Mod-Liste aus der `Sandbox_config.sbc` zum Zeitpunkt des Backups. Hast Du seitdem Mods hinzugefügt, trage sie erneut ein (siehe [Mods hinzufügen](/tutorials/gameserver/space-engineers/add-mods)). Die Werte aus dem **Config-Editor** der Verwaltung, zum Beispiel **Game Mode** und **Maximale Spieler**, schreibt die Verwaltung beim Start ohnehin neu in die Welt. Admins und gebannte Spieler, die Du in der Datei `/config/SpaceEngineers-Dedicated.cfg` eingetragen hast (siehe [Admins hinzufügen](/tutorials/gameserver/space-engineers/add-admins) und [Spieler kicken und bannen](/tutorials/gameserver/space-engineers/kick-ban-players)), liegen außerhalb des Weltordners und bleiben unverändert. Ränge, die Du direkt im Spiel über **Promote** vergeben hast, speichert der Server dagegen in der Welt. Sie entsprechen nach dem Wiederherstellen wieder dem Stand des Backups.
+Mit dem Backup übernimmst Du auch die Welt-Einstellungen und die Mod-Liste aus der `Sandbox_config.sbc` zum Zeitpunkt des Backups. Hast Du seitdem Mods hinzugefügt, trage sie erneut ein (siehe [Mods hinzufügen](/tutorials/gameserver/space-engineers/add-mods)). Die Werte aus dem **Config-Editor** der Verwaltung, zum Beispiel **Spielmodus** und **Maximale Spieler**, schreibt die Verwaltung beim Start ohnehin neu in die Welt. Admins und gebannte Spieler, die Du in der Datei `/config/SpaceEngineers-Dedicated.cfg` eingetragen hast (siehe [Admins hinzufügen](/tutorials/gameserver/space-engineers/add-admins) und [Spieler kicken und bannen](/tutorials/gameserver/space-engineers/kick-ban-players)), liegen außerhalb des Weltordners und bleiben unverändert. Ränge, die Du direkt im Spiel über **Promote** vergeben hast, speichert der Server dagegen in der Welt. Sie entsprechen nach dem Wiederherstellen wieder dem Stand des Backups.
 
 > [!TIP]
 > Sobald Dein Server wieder läuft, legt er bei jedem Speichern ein neues Backup an und löscht dabei die ältesten. Möchtest Du mehrere Backups nacheinander ausprobieren, lade vorher den gesamten Ordner `Backup` auf Deinen PC herunter.
@@ -119,7 +120,7 @@ Wie viele automatische Backups Dein Server aufbewahrt, legt der Wert `MaxBackupS
 6. **Server starten**\
    Speichere die Datei und starte Deinen Server. Erscheint beim Laden der Welt in der Konsole die Zeile `Sandbox world configuration file found, overriding checkpoint settings.`, hat der Server Deine `Sandbox_config.sbc` übernommen.
 
-Wie weit die Backups zurückreichen, kannst Du grob so abschätzen: Anzahl der Backups × **Automatischer Backup Interval**. Mit `12` Backups und dem Standardintervall von `5` Minuten reichen die Backups also etwa eine Stunde zurück. Ein größeres Intervall verlängert diesen Zeitraum ebenfalls, dafür speichert der Server seltener (siehe [Automatische Backups einrichten](/tutorials/gameserver/space-engineers/configure-automatic-backups)).
+Wie weit die Backups zurückreichen, kannst Du grob so abschätzen: Anzahl der Backups × **Speichern alle**. Mit `12` Backups und dem Standardintervall von `5` Minuten reichen die Backups also etwa eine Stunde zurück. Ein größeres Intervall verlängert diesen Zeitraum ebenfalls, dafür speichert der Server seltener (siehe [Automatische Backups einrichten](/tutorials/gameserver/space-engineers/configure-automatic-backups)).
 
 > [!WARNING]
 > Setzt Du `MaxBackupSaves` auf `0`, legt der Server keine automatischen Backups mehr an und löscht beim nächsten Speichern den kompletten Ordner `Backup` mit allen vorhandenen Backups.

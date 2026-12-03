@@ -6,6 +6,7 @@ description: "Savegame auf einen Core Keeper Server hochladen"
 tags: []
 date: "2026-03-22"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -31,9 +32,12 @@ Dein lokales Savegame findest Du auf Deinem PC unter:
 > [!TIP]
 > Drücke `Windows + R`, gib `%USERPROFILE%\AppData\LocalLow\Pugstorm\Core Keeper\Steam\` ein und navigiere in den Ordner mit Deiner SteamID, dann in `worlds`.
 
-Die Welt-Datei heißt z.B. `0.world.gzip`. Die Zahl vor `.world.gzip` ist der **World Index**.
+Die Welt-Datei heißt z.B. `0.world.gzip`. Die Zahl vor `.world.gzip` ist die **Weltnummer**.
 
 ## Savegame hochladen
+
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung unter **Welten**: Dort lädst Du Deine `.world.gzip`-Datei über **Hochladen** hoch. Sie bekommt die Nummer des Slots, den Du dabei wählst, siehe [Welten verwalten](/tutorials/gameserver/manage-worlds).
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -45,15 +49,15 @@ Die Welt-Datei heißt z.B. `0.world.gzip`. Die Zahl vor `.world.gzip` ist der **
    Lade die `.world.gzip`-Datei in folgendes Verzeichnis hoch:
 
    ```text
-   /.config/unity3d/Pugstorm/CoreKeeper/DedicatedServer/worlds/
+   /.config/unity3d/Pugstorm/Core Keeper/DedicatedServer/worlds/
    ```
 
-4. **World Index anpassen**\
-   Stelle sicher, dass der **World Index** im **Config-Editor** mit der Zahl Deiner Welt-Datei übereinstimmt.
+4. **Weltnummer anpassen**\
+   Stelle sicher, dass die **Weltnummer** im **Config-Editor** (Bereich **Welt**) mit der Zahl Deiner Welt-Datei übereinstimmt.
 
    > [!TIP]
    > **Beispiel**\
-   > Wenn Deine Datei `0.world.gzip` heißt, muss der World Index `0` sein. Bei `3.world.gzip` muss er `3` sein.
+   > Wenn Deine Datei `0.world.gzip` heißt, muss die Weltnummer `0` sein. Bei `3.world.gzip` muss sie `3` sein.
 
 5. **Server starten**\
    Starte Deinen Server.

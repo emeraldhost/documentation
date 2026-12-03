@@ -6,6 +6,7 @@ description: "Join an Abiotic Factor server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["abiotic-factor"]
 author: "EmeraldHost Team"
@@ -43,7 +44,7 @@ There is **no documented input field for a direct connection via IP address insi
    Refresh the server list so the server is queried again.
 
 6. **Join**\
-   Select your server from the list and click on **Join**. If a server password is set, you are asked for it now.
+   Select your server from the list and click on **Join**. Enter the server password. Your server always has one set; you find and change it in the **Config Editor** in the **General** category in the **Server password** field.
 
 ## Via Steam favorites
 

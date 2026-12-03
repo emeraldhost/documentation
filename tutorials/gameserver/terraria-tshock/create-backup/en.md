@@ -6,7 +6,7 @@ description: "Create a backup of a Terraria tShock server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria-tshock"]
 author: "EmeraldHost Team"
@@ -60,13 +60,13 @@ These backups are complete world files – you turn one back into a world by ren
    Download the existing `.wld` file from the main directory or rename it, in case you want to return to the current state.
 
 4. **Restore the backup**\
-   Copy the desired file from `/tshock/backups/` into the main directory of your server and name it exactly like the **World Name** field in the Config Editor – for example `MyWorld.wld`. Remove the timestamp and the `.bak` extension in the process.
+   Copy the desired file from `/tshock/backups/` into the main directory of your server and name it exactly like the **World name** field in the **Config Editor** – for example `MyWorld.wld`. Remove the timestamp and the `.bak` extension in the process.
 
 5. **Start the server**\
    Start your server. The restored state is now loaded.
 
 > [!NOTE]
-> How often tShock creates backups and how long they are kept is controlled by the values `BackupInterval` and `BackupKeepFor` in the file `/tshock/config.json`. Both values are given in minutes. Setting `BackupInterval` to `0` disables the tShock world backups.
+> How often tShock creates backups and how long they are kept is set in the dashboard in the **Config Editor** under **World and backups**: with **Backup every** (default: `10` minutes) and **Keep backups for** (default: `240` minutes, only visible in **Expert mode**). They write the values `BackupInterval` and `BackupKeepFor` into the file `/tshock/config.json`. Both values are given in minutes. Setting **Backup every** to `0` disables the tShock world backups.
 
 > [!IMPORTANT]
 > The tShock backups only contain the **world**. Accounts, groups, bans and – with Server Side Characters enabled – the character data of your players are stored in `/tshock/tshock.sqlite` and are not included. For a complete backup use the backup function of the dashboard.

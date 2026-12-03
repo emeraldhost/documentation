@@ -6,7 +6,7 @@ description: "Enable txAdmin on a FiveM server and open it for the first time"
 tags: []
 date: "2026-08-07"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -130,11 +130,11 @@ As long as no txAdmin account exists, txAdmin generates a four-digit PIN on star
 After that txAdmin is ready to use and guides you through setting up your server.
 
 > [!TIP]
-> During the txAdmin setup, use the `server.cfg` from the main directory `/home/container`. It is already configured with the port of your game server. If your server ends up running on the wrong port, see [Set Port](/tutorials/gameserver/fivem/set-port).
+> txAdmin sets your server's port and the slot limit itself on start. You do not have to enter anything for this in the txAdmin setup. Read more under [Set Port](/tutorials/gameserver/fivem/set-port).
 
 ## What the dashboard overwrites
 
-Some lines of the `server.cfg` in the main directory are rewritten from the **Config Editor** in your dashboard on **every** server start:
+Some lines of the `server.cfg` in the main directory are rewritten by the dashboard on **every** server start, with your server's port and the values from the **Config Editor**:
 
 ```text
 endpoint_add_tcp
@@ -146,7 +146,9 @@ sv_maxclients
 ```
 
 > [!WARNING]
-> If your txAdmin profile uses the `server.cfg` from the main directory and you edit these lines by hand or in the txAdmin CFG Editor, they are gone again after the next start. Maintain them in the **Config Editor** of your dashboard instead. All other lines of your `server.cfg` stay untouched.
+> If your txAdmin profile uses the `server.cfg` from the main directory and you edit these lines by hand or in the txAdmin CFG Editor, they are gone again after the next start. All other lines of your `server.cfg` stay untouched.
+>
+> If the `server.cfg` of your txAdmin profile is located elsewhere (e.g. after a recipe), the dashboard writes nothing into it. txAdmin then sets the port and the slot limit, and you change the server name and the license key in the **Config Editor**.
 
 ## Lost access to txAdmin
 

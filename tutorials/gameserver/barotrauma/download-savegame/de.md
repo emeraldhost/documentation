@@ -6,6 +6,7 @@ description: "Savegame von einem Barotrauma Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -33,8 +34,11 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
    Wechsle in folgendes Verzeichnis:
 
    ```text
-   /config/Multiplayer/
+   /.local/share/Daedalic Entertainment GmbH/Barotrauma/Multiplayer/
    ```
+
+   > [!TIP]
+   > Der Ordner `.local` beginnt mit einem Punkt. Zeigt Dein SFTP-Programm ihn nicht an, aktiviere dort die Anzeige versteckter Dateien.
 
 4. **Dateien herunterladen**\
    Lade die gewünschte `.save`-Datei auf Deinen PC herunter. Möchtest Du alle Kampagnen sichern, lade den kompletten Inhalt des Ordners herunter.

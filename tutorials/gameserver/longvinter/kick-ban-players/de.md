@@ -6,6 +6,7 @@ description: "Spieler auf einem Longvinter Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["longvinter"]
 author: "EmeraldHost Team"
@@ -63,4 +64,4 @@ Spieler entfernst Du auf einem Longvinter Server über das **Admin-Panel im Spie
 > Spieler kickst und bannst Du ausschließlich über das Admin-Panel. Dafür gibt es **keine Chatbefehle** und **kein RCON**. Auch die Konsole in der Verwaltung nimmt keine Spielbefehle entgegen – sie zeigt nur die Ausgaben des Servers an. Kursierende Befehlslisten mit Einträgen wie `/kick`, `/ban` oder `/announce` sind nicht belegt und funktionieren nicht. Andere Adminbefehle im Chat, etwa `/noclip` oder `/give`, gibt es zwar – zum Entfernen von Spielern führt aber kein Weg am Admin-Panel vorbei.
 
 > [!TIP]
-> Möchtest Du Deinen Server nur bestimmten Spielern zugänglich machen, setze in der **Verwaltung** ein Serverpasswort und gib es nur an diese Spieler weiter. Beachte dabei, dass das Passwort nur aus Buchstaben und Zahlen bestehen darf.
+> Möchtest Du Deinen Server nur bestimmten Spielern zugänglich machen, setze in der Verwaltung im **Config-Editor** im Feld **Server-Passwort** ein Passwort und gib es nur an diese Spieler weiter. Beachte dabei, dass das Passwort nur aus Buchstaben und Zahlen bestehen darf.

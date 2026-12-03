@@ -6,6 +6,7 @@ description: "Download a savegame from a V Rising server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -33,7 +34,7 @@ You can download your server's savegame to your PC at any time – for example a
    Navigate to the following directory:
 
    ```text
-   Saves/v1
+   save-data/Saves/v4
    ```
 
 4. **Download the savegame folder**\
@@ -43,7 +44,7 @@ You can download your server's savegame to your PC at any time – for example a
    Start your server again.
 
 > [!TIP]
-> The `Saves/v1` directory contains one folder per world. Usually you will find only one folder there – if there are several, you can identify the active save by the most recent modification date.
+> The `save-data/Saves/v4` directory contains one folder per save. You can see which one is active in the dashboard in the **Config Editor** under **Server and saving** in the **Save name** field (default: `world1`).
 
 > [!TIP]
 > **Restoring the savegame**\

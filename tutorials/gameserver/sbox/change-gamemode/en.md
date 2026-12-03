@@ -6,6 +6,7 @@ description: "Change the gamemode on an s&box server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["sbox"]
 author: "EmeraldHost Team"
@@ -38,31 +39,36 @@ Every gamemode on sbox.game has an address following the pattern `sbox.game/<org
    Open the dashboard of your server.
 
 2. **Open the Config Editor**\
-   Navigate to the **Config Editor** or to the startup parameters of your server.
+   Navigate to the **Config Editor**.
 
 3. **Enter the gamemode**\
-   Enter the package ident of the desired gamemode after `+game`:
+   In the **Game and map** section, enter the package ident of the desired gamemode in the **Game** field, for example:
 
    ```text
-   +game facepunch.sandbox
+   facepunch.sandbox
    ```
+
+   The dashboard sets the startup parameter `+game` itself on start. After the installation the field contains `facepunch.walker`.
 
 4. **Restart the server**\
    Save the setting and restart your server.
 
 > [!TIP]
-> You can name a map directly after the gamemode: `+game facepunch.sandbox facepunch.flatgrass`. See [Change Map](/tutorials/gameserver/sbox/change-map) for details.
+> You enter the matching map in the **Map** field right below. See [Change Map](/tutorials/gameserver/sbox/change-map) for details.
+
+> [!NOTE]
+> In **Expert mode** you also find the **Local project** field. If you enter the path to a `.sbproj` file in the `projects` folder there, your server starts this project of your own instead of the gamemode from the **Game** field.
 
 ## Switch the gamemode while the server is running
 
-You can also switch the gamemode live via the **server console** in the dashboard:
+You can also switch the gamemode live via the **Console** in the dashboard:
 
 ```text
 game facepunch.sandbox
 ```
 
 > [!WARNING]
-> The switch disconnects all connected players and reloads the server. This change only lasts until the next restart – to set the gamemode permanently, use the startup parameter `+game`.
+> The switch disconnects all connected players and reloads the server. This change only lasts until the next restart – to set the gamemode permanently, use the **Game** field in the **Config Editor**.
 
 ## What happens during a switch?
 

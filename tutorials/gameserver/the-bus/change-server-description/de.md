@@ -6,7 +6,7 @@ description: "Serverbeschreibung und Server-Links auf einem The Bus Server ände
 tags: []
 date: "2026-10-05"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-bus"]
 author: "EmeraldHost Team"
@@ -62,4 +62,4 @@ Auf Deinem The Bus Server kannst Du eine **Serverbeschreibung** und **Server-Lin
    Speichere die Datei und starte Deinen Server wieder.
 
 > [!NOTE]
-> TML Studios dokumentiert den Aufbau dieses Eintrags nicht offiziell. Die Schlüssel `serverDescription`, `description` und `externalLinks` sowie die möglichen `type`-Werte stammen aus einer Community-Quelle. Sieht der Eintrag in Deiner Datei anders aus, übernimm den Aufbau aus Deiner Datei und ändere nur die Texte und Links.
+> TML Studios dokumentiert den Aufbau dieses Eintrags nicht offiziell. Die Schlüssel `serverDescription`, `description` und `externalLinks` stehen nach der Installation bereits leer in der Datei, die möglichen `type`-Werte stammen aus einer Community-Quelle. Sieht der Eintrag in Deiner Datei anders aus, übernimm den Aufbau aus Deiner Datei und ändere nur die Texte und Links.

@@ -6,7 +6,7 @@ description: "Add mods to a Factorio server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["factorio"]
 author: "EmeraldHost Team"
@@ -23,6 +23,9 @@ Factorio has its own mod system and does **not** use the Steam Workshop. Mods co
 
 > [!WARNING]
 > Stop your server before adding or removing mods. After a game update, mods may be incompatible and prevent the server from starting.
+
+> [!NOTE]
+> As long as mods are enabled in the `mods` folder, automatic updates stay on the installed Factorio series (e.g. 2.0) and only install its newest version. The console then tells you that a new series is available. Once your mods support it, enter the series (e.g. `2.1`) in the **Config Editor** in the **Factorio version** field (expert mode) and restart your server.
 
 ## Download a mod
 

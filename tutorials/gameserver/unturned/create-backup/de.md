@@ -6,7 +6,7 @@ description: "Backup eines Unturned Servers erstellen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["unturned"]
 author: "EmeraldHost Team"
@@ -31,8 +31,8 @@ Ein regelmäßiges Backup Deines Unturned Servers schützt Dich vor Datenverlust
 - In regelmäßigen Abständen, damit Du jederzeit einen sicheren Stand hast
 
 > [!CAUTION]
-> **Unturned speichert nicht automatisch**\
-> Unturned hat **keine automatische Speicherfunktion**. Alles, was seit dem letzten Speichern passiert ist, geht verloren, wenn der Server hart beendet wird. Speichere deshalb immer erst, bevor Du ein Backup erstellst.
+> **Erst speichern**\
+> Unturned speichert die Welt nur in festen Abständen automatisch, standardmäßig alle 30 Minuten. Alles, was seit dem letzten Speichern passiert ist, geht verloren, wenn der Server hart beendet wird. Speichere deshalb immer erst, bevor Du ein Backup erstellst. Stoppst Du Deinen Server über die Verwaltung, speichert er vorher.
 
 ## Vor dem Backup speichern
 

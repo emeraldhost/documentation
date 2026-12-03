@@ -6,6 +6,7 @@ description: "First Person Only auf einem Renown Server aktivieren oder deaktivi
 tags: []
 date: "2026-05-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["renown"]
 author: "EmeraldHost Team"
@@ -26,10 +27,10 @@ Wenn aktiviert, ist auf Deinem Server ausschließlich die First-Person-Ansicht v
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **First Person Only anpassen**\
-   Setze das Feld **First Person Only** auf den gewünschten Wert:
-   - `1` – First Person Only ist aktiviert
-   - `0` – First Person Only ist deaktiviert
+3. **Nur Ego-Perspektive anpassen**\
+   Stelle in der Gruppe **Spieler** den Schalter **Nur Ego-Perspektive** wie gewünscht ein:
+   - eingeschaltet – nur die First-Person-Ansicht ist erlaubt (Standard)
+   - ausgeschaltet – Spieler dürfen auch die Ansicht von hinten nutzen
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

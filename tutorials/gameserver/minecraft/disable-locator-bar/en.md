@@ -6,7 +6,7 @@ description: "Disable the Locator Bar on a Minecraft Java Edition server"
 tags: []
 date: "2026-06-28"
 visibility: "public"
-updated: "2026-08-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -19,10 +19,10 @@ sort: 30
 related: ["gameserver/minecraft/disable-end", "gameserver/minecraft/disable-nether", "gameserver/minecraft/download-world", "gameserver/minecraft/enable-whitelist"]
 ---
 
-The Locator Bar is a compass-like bar above the hotbar that was added in the **1.21.6 "Chase the Skies"** update. It shows the direction of other nearby players. Using the `locatorBar` game rule you can turn it off server-wide for all players.
+The Locator Bar is a compass-like bar above the hotbar that was added in the **1.21.6 "Chase the Skies"** update. It shows the direction of other nearby players. Using the `locator_bar` game rule (up to version 1.21.10: `locatorBar`) you can turn it off server-wide for all players.
 
 > [!NOTE]
-> `locatorBar` is a **Vanilla game rule** and works on all Java server variants – Vanilla, Paper, Spigot, Purpur, Folia, Forge, Fabric and NeoForge (from version 1.21.6).
+> `locator_bar` is a **Vanilla game rule** and works on all Java server variants – Vanilla, Paper, Spigot, Purpur, Folia, Forge, Fabric and NeoForge (from version 1.21.6).
 
 ## Requirement
 
@@ -33,7 +33,7 @@ You need OP rights (at least level 2) to change game rules. See [Grant OP Rights
 You can run the command either directly in the in-game chat or via the server console in the dashboard:
 
 ```text
-/gamerule locatorBar false
+/gamerule locator_bar false
 ```
 
 > [!NOTE]
@@ -42,15 +42,17 @@ You can run the command either directly in the in-game chat or via the server co
 !["Live Console" card with the start lines of the server, the input with the command gamerule locatorBar false is highlighted](images/01-konsole-gamerule.webp)
 
 > [!WARNING]
-> Pay attention to the capitalization: the game rule is `locatorBar` (camelCase), **not** `locatorbar` or `locator_bar`. With the wrong spelling the command fails silently.
+> Pay attention to the spelling: since version 1.21.11 the game rule is called `locator_bar`. On versions 1.21.6 to 1.21.10 it is still called `locatorBar` (camelCase), there the command is `/gamerule locatorBar false`.
 
 ## Re-enable the Locator Bar
 
 Set the game rule back to `true`:
 
 ```text
-/gamerule locatorBar true
+/gamerule locator_bar true
 ```
+
+On versions 1.21.6 to 1.21.10 the command is `/gamerule locatorBar true`.
 
 > [!TIP]
 > The game rule is saved with the world and persists across server restarts – so you only need to run the command once. By default the Locator Bar is enabled (`true`).

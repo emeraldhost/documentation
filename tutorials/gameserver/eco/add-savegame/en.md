@@ -6,6 +6,7 @@ description: "Add a savegame to an Eco server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["eco"]
 author: "EmeraldHost Team"
@@ -72,7 +73,7 @@ It contains a `.db` and an `.eco` file as well. You need both of them for the up
 
    > [!NOTE]
    > **Why exactly these names?**\
-   > On startup the server loads the save that is entered under `SaveName` in `/Configs/Storage.eco`. By default this is `Game` – which is why the files have to be named `Game.db` and `Game.eco`. Alternatively you can enter the name of your files there.
+   > On startup the server loads the save that is entered under `SaveName` in `/Configs/Storage.eco`. By default this is `Game` – which is why the files have to be named `Game.db` and `Game.eco`. Alternatively, enter the name of your files in the dashboard in the **Config Editor** in the **Server** section in the **Save** field. The dashboard writes it into `Storage.eco` as `SaveName`.
 
 7. **Start the server**\
    Start your server. The uploaded save is now loaded.
@@ -92,6 +93,8 @@ If you want to start with a freshly generated world, remove the existing save:
 
    > [!NOTE]
    > If the server does not find files with the expected names on startup, it automatically generates a new world. Also delete or rename the folder `/Storage/Backup/` – it holds the automatic snapshots of the server the old state can come back from. Download the snapshots beforehand if you still need them.
+   >
+   > You can also do it without deleting files via the **Config Editor**: if you enter a new name in the **Save** field, the server generates a new world on the next start. The old one is kept and can be loaded again later by entering its name again.
 
 4. **Start the server**\
    Start your server. Generating the world can take a few minutes on the first start.
@@ -106,10 +109,13 @@ The file `/Configs/Storage.eco` controls how and where the save is stored:
 
 | Setting | Meaning |
 |---------|---------|
-| `SaveName` | Name of the save file that is loaded on startup |
-| `StorageDirectory` | Folder the saves are placed in |
+| `SaveName` | Name of the save file that is loaded on startup. In the **Config Editor**, this is the **Save** field (letters, digits, `_` and `-`, at most 32 characters) |
+| `StorageDirectory` | Folder the saves are placed in. Do not change this value: with a custom folder the server crashes. |
 | `SaveFrequency` | How often the server writes to disk, in seconds |
 | `NewGameTemplate` | File a new world is created from. If nothing is entered, the world is generated |
 
 > [!WARNING]
 > Changes to the configuration files only take effect after a **restart of the server**.
+
+> [!TIP]
+> Without SFTP, use the **Worlds** page in the dashboard: there you upload a save as a `.zip` or `.tar.gz` file with the `.db` and the `.eco` file, create new worlds and choose which save is loaded. Learn more under [Manage worlds](/tutorials/gameserver/manage-worlds).

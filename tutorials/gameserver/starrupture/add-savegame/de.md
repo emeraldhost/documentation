@@ -6,6 +6,7 @@ description: "Savegame auf einem StarRupture Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["starrupture"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 3
 related: ["gameserver/starrupture/create-backup", "gameserver/starrupture/download-savegame", "gameserver/starrupture/join-server"]
 ---
 
-Ein Spielstand von StarRupture besteht aus einem **Ordner**, der genauso heißt wie die Session Deines Servers, und darin aus **zwei Dateien mit demselben Basisnamen**: `AutoSave0.sav` und `AutoSave0.met`. Zusätzlich musst Du den Namen der Session in der Konfigurationsdatei `DSSettings.txt` eintragen, damit der Server den Spielstand findet und lädt.
+Ein Spielstand von StarRupture besteht aus einem **Ordner**, der genauso heißt wie die Session Deines Servers, und darin aus **zwei Dateien mit demselben Basisnamen**: `AutoSave0.sav` und `AutoSave0.met`. Zusätzlich musst Du den Namen dieses Ordners in der Verwaltung im **Config-Editor** eintragen, damit der Server den Spielstand findet und lädt.
 
 > [!TIP]
 > Erstelle vor dem Hochladen ein [Backup](/tutorials/gameserver/starrupture/create-backup) Deines bisherigen Server-Spielstands, falls Du später zurückwechseln möchtest.
@@ -36,37 +37,34 @@ Ein Spielstand von StarRupture besteht aus einem **Ordner**, der genauso heißt 
 
 ## Die Datei DSSettings.txt
 
-Welche Session der Server verwendet und ob er einen vorhandenen Spielstand lädt oder eine neue Welt erzeugt, steuerst Du in der Datei `DSSettings.txt` im Hauptverzeichnis Deines Servers:
+Welche Session der Server verwendet und ob er einen vorhandenen Spielstand lädt oder eine neue Welt erzeugt, legst Du in der Verwaltung im **Config-Editor** im Bereich **Spielstand** fest. Die Werte stehen in der Datei `DSSettings.txt` im Hauptverzeichnis Deines Servers:
 
 ```text
 /DSSettings.txt
 ```
 
-Der Inhalt ist im JSON-Format aufgebaut:
+Nach der Installation sieht die Datei so aus:
 
 ```text
 {
-  "SessionName": "MeinServer",
-  "SaveGameName": "AutoSave0.sav",
-  "SaveGameInterval": "300",
-  "StartNewGame": "false",
-  "LoadSavedGame": "true"
+    "SessionName": "MySaveGame",
+    "SaveGameInterval": "300",
+    "StartNewGame": "false",
+    "LoadSavedGame": "true",
+    "SaveGameName": "AutoSave0.sav"
 }
 ```
 
-> [!WARNING]
-> Alle Werte stehen in Anführungszeichen – auch Zahlen und `"true"`/`"false"`. Trägst Du sie ohne Anführungszeichen ein, kann der Server die Datei nicht auswerten.
-
-| Wert | Bedeutung |
-|------|-----------|
-| `SessionName` | Name der Session – entspricht exakt dem Ordnernamen unter `Saved/SaveGames/`, maximal 20 Zeichen |
-| `SaveGameName` | Dateiname des Spielstands, standardmäßig `AutoSave0.sav` |
-| `SaveGameInterval` | Abstand der automatischen Speicherung in Sekunden, standardmäßig `"300"` |
-| `StartNewGame` | `"true"` erzeugt beim Start eine komplett neue Welt |
-| `LoadSavedGame` | `"true"` lädt den vorhandenen Spielstand der eingetragenen Session |
+| Feld im Config-Editor | Wert in der DSSettings.txt | Bedeutung |
+|-----------------------|----------------------------|-----------|
+| **Spielstand-Ordner** | `SessionName` | Name der Session – entspricht exakt dem Ordnernamen unter `Saved/SaveGames/`. Nur Buchstaben, Zahlen, `_` und `-`, Standard `MySaveGame` |
+| **Spielstand laden** | `LoadSavedGame` | Eingeschaltet lädt der Server beim Start den gewählten Spielstand (Standard) |
+| **Spielstand-Datei** | `SaveGameName` | Dateiname des Spielstands, standardmäßig `AutoSave0.sav`. Muss auf `.sav` enden und gilt nur, wenn **Spielstand laden** eingeschaltet ist |
+| **Beim Start neue Welt anlegen** | `StartNewGame` | Eingeschaltet erzeugt der Server beim nächsten Start eine komplett neue Welt |
+| **Automatisch speichern alle** | `SaveGameInterval` | Abstand der automatischen Speicherung in Sekunden (`60` bis `3600`, Standard `300`) |
 
 > [!WARNING]
-> Werden `SessionName`, `StartNewGame` oder `LoadSavedGame` im **Config-Editor** Deiner **Verwaltung** angeboten, nimm die Änderungen ausschließlich dort vor. Die `DSSettings.txt` kann beim Serverstart aus diesen Feldern neu geschrieben werden – manuelle Änderungen in der Datei wären dann wieder überschrieben.
+> Ändere diese Werte im **Config-Editor** und nicht direkt in der Datei. `SessionName` und `SaveGameInterval` schreibt die Verwaltung bei jedem Serverstart aus dem **Config-Editor** neu in die `DSSettings.txt` – eine Änderung in der Datei geht dabei verloren.
 
 ## Lokalen Spielstand finden
 
@@ -98,13 +96,13 @@ C:\Program Files (x86)\Steam\userdata\<SteamID64>\1631270\remote\Saved\SaveGames
    > Existiert der Ordner noch nicht, starte den Server einmal, damit die Ordnerstruktur angelegt wird. Stoppe ihn anschließend wieder, bevor Du die Dateien hochlädst.
 
 4. **Ordner für die Session anlegen**\
-   Lege dort einen Ordner an, der exakt so heißt wie der Wert `SessionName` in Deiner `DSSettings.txt`. Der Name darf maximal 20 Zeichen lang sein.
+   Lege dort einen Ordner an, der exakt so heißt wie das Feld **Spielstand-Ordner** im **Config-Editor**, oder wähle einen neuen Namen und trage ihn in Schritt 7 dort ein. Der Name darf maximal 20 Zeichen lang sein und nur aus Buchstaben, Zahlen, `_` und `-` bestehen.
 
 5. **Dateien hochladen**\
    Lade die `.sav`-Datei und die zugehörige `.met`-Datei Deines Spielstands in diesen Ordner hoch.
 
 6. **Dateien umbenennen**\
-   Benenne beide Dateien so um, dass sie zum Wert `SaveGameName` passen:
+   Benenne beide Dateien so um, dass sie zum Feld **Spielstand-Datei** im **Config-Editor** passen:
 
    ```text
    AutoSave0.sav
@@ -114,21 +112,21 @@ C:\Program Files (x86)\Steam\userdata\<SteamID64>\1631270\remote\Saved\SaveGames
    > [!WARNING]
    > Der Basisname muss bei beiden Dateien identisch sein. `AutoSave0.sav` zusammen mit `Spielstand.met` funktioniert nicht.
 
-7. **DSSettings.txt anpassen**\
-   Öffne die Datei `/DSSettings.txt` und setze folgende Werte:
+7. **Config-Editor anpassen**\
+   Öffne in der Verwaltung den **Config-Editor** und stelle im Bereich **Spielstand** Folgendes ein:
 
-   ```text
-   "SessionName": "<dein Ordnername>",
-   "SaveGameName": "AutoSave0.sav",
-   "StartNewGame": "false",
-   "LoadSavedGame": "true"
-   ```
+   | Feld | Einstellung |
+   |------|-------------|
+   | **Spielstand-Ordner** | Dein Ordnername |
+   | **Spielstand laden** | eingeschaltet |
+   | **Spielstand-Datei** | `AutoSave0.sav` |
+   | **Beim Start neue Welt anlegen** | ausgeschaltet |
 
 8. **Server starten**\
-   Speichere alle Änderungen und starte Deinen Server. Beim Start wird jetzt Dein hochgeladener Spielstand geladen.
+   Speichere die Einstellungen und starte Deinen Server. Beim Start wird jetzt Dein hochgeladener Spielstand geladen.
 
 > [!IMPORTANT]
-> `StartNewGame` muss auf `"false"` stehen. Bleibt der Wert auf `"true"`, erzeugt der Server bei jedem Start eine frische Welt und überschreibt damit Deinen hochgeladenen Spielstand.
+> **Beim Start neue Welt anlegen** muss ausgeschaltet sein. Bleibt der Schalter eingeschaltet, erzeugt der Server bei jedem Start eine frische Welt und überschreibt damit Deinen hochgeladenen Spielstand.
 
 ## Neue Welt erstellen
 
@@ -138,12 +136,7 @@ Möchtest Du stattdessen mit einer komplett neuen Welt beginnen, gehst Du so vor
    Stoppe Deinen Server über die Verwaltung.
 
 2. **Neue Welt aktivieren**\
-   Öffne die Datei `/DSSettings.txt`, trage den gewünschten `SessionName` ein und setze:
-
-   ```text
-   "StartNewGame": "true",
-   "LoadSavedGame": "false"
-   ```
+   Öffne den **Config-Editor**, trage im Bereich **Spielstand** im Feld **Spielstand-Ordner** den gewünschten Namen ein, schalte **Beim Start neue Welt anlegen** ein und **Spielstand laden** aus. Speichere die Einstellungen.
 
 3. **Server starten**\
    Starte Deinen Server. Er erzeugt jetzt eine neue Welt.
@@ -158,18 +151,13 @@ Möchtest Du stattdessen mit einer komplett neuen Welt beginnen, gehst Du so vor
    Verlasse den Server und stoppe ihn anschließend über die Verwaltung.
 
 7. **Werte zurücksetzen**\
-   Setze in der `/DSSettings.txt` die beiden Werte wieder zurück:
-
-   ```text
-   "StartNewGame": "false",
-   "LoadSavedGame": "true"
-   ```
+   Schalte im **Config-Editor** **Beim Start neue Welt anlegen** wieder aus und **Spielstand laden** wieder ein. Speichere die Einstellungen.
 
 8. **Server starten**\
    Starte Deinen Server erneut. Ab jetzt wird Deine neue Welt bei jedem Start geladen und der Fortschritt bleibt erhalten.
 
 > [!IMPORTANT]
-> Vergiss diesen letzten Schritt nicht. Bleibt `StartNewGame` auf `"true"`, wird Deine gerade erstellte Welt beim nächsten Serverstart wieder durch eine frische Welt ersetzt.
+> Vergiss diesen letzten Schritt nicht. Bleibt **Beim Start neue Welt anlegen** eingeschaltet, wird Deine gerade erstellte Welt beim nächsten Serverstart wieder durch eine frische Welt ersetzt.
 
 > [!NOTE]
-> Der Server speichert im Betrieb automatisch. Wie oft, steuert der Wert `SaveGameInterval` in der `DSSettings.txt` – die Angabe erfolgt in Sekunden.
+> Der Server speichert im Betrieb automatisch. Wie oft, legst Du im **Config-Editor** im Feld **Automatisch speichern alle** fest – die Angabe erfolgt in Sekunden.

@@ -6,6 +6,7 @@ description: "Server Namen auf einem Project Zomboid Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["project-zomboid"]
 author: "EmeraldHost Team"
@@ -24,8 +25,8 @@ related: ["gameserver/project-zomboid/change-max-players", "gameserver/project-z
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Server Name eintragen**\
-   Trage den gewünschten Namen im Feld **Server Name** ein.
+3. **Servername eintragen**\
+   Trage im Bereich **Allgemein** den gewünschten Namen im Feld **Servername** ein (bis zu 64 Zeichen).
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

@@ -6,6 +6,7 @@ description: "Set server password on an Empyrion server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["empyrion-galactic-survival"]
 author: "EmeraldHost Team"
@@ -27,10 +28,10 @@ You can protect your server with a password so that only players with the passwo
    Navigate to the **Config Editor**.
 
 3. **Set server password**\
-   Enter the desired password in the **Server Password** field and save the setting.
+   In the **General** section, enter the desired password in the **Server password** field (at most 64 characters) and save the setting. A password made of numbers only must not start with `0` or `+`.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.
 
 > [!TIP]
-> To remove the password and make the server public again, clear the field and save the setting.
+> To remove the password and open the server to everyone again, clear the field and save the setting.

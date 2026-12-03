@@ -2,10 +2,11 @@
 slug: "welt-seed-aendern"
 language: "de"
 title: "So änderst Du den Welt Seed Deines Stormforge Servers"
-description: "Welt Seed Deines Stormforge Servers in der settings.json eintragen und mit einer neuen Welt wirksam machen."
+description: "Welt Seed Deines Stormforge Servers im Config-Editor eintragen und mit einer neuen Welt wirksam machen."
 tags: []
 date: "2026-11-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["stormforge"]
 author: "EmeraldHost Team"
@@ -18,35 +19,28 @@ sort: 10
 related: ["gameserver/stormforge/reset-world", "gameserver/stormforge/change-world-settings", "gameserver/stormforge/create-backup", "gameserver/stormforge/download-savegame"]
 ---
 
-Der Welt Seed ist die Grundlage der Welt-Generierung. Bei Stormforge steht er als Text im Schlüssel `seed` im Block `worldSettings` der Datei `settings.json`. Im Spiel wird bei Seeds zwischen Groß- und Kleinschreibung unterschieden, übernimm einen Seed deshalb genau so, wie Du ihn bekommen hast.
+Der Welt Seed ist die Grundlage der Welt-Generierung. Du legst ihn in der Verwaltung im **Config-Editor** im Feld **Seed** fest. Im Spiel wird bei Seeds zwischen Groß- und Kleinschreibung unterschieden, übernimm einen Seed deshalb genau so, wie Du ihn bekommen hast.
 
 > [!WARNING]
 > Der Seed wird nur verwendet, wenn eine neue Welt generiert wird. Ein neuer Seed baut eine bestehende Welt nicht um. Damit er wirkt, brauchst Du eine neue Welt, siehe [Welt zurücksetzen](/tutorials/gameserver/stormforge/reset-world).
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung. Bearbeite die Datei nur bei gestopptem Server, denn der laufende Server schreibt sie selbst neu.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **settings.json öffnen**\
-   Öffne in der Verwaltung den [Datei-Browser](/tutorials/gameserver/use-file-browser) und wähle bei der Datei `settings.json` im Menü (⋮) **Bearbeiten**. Alternativ bearbeitest Du die Datei per [SFTP](/tutorials/gameserver/establish-sftp-connection):
-
-   ```text
-   /settings.json
-   ```
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
 3. **Seed eintragen**\
-   Trage im Block `worldSettings` in der Zeile `seed` Deinen Seed als Text in Anführungszeichen ein und speichere die Datei:
+   Trage im Bereich **Welt** im Feld **Seed** Deinen Seed ein (höchstens 64 Zeichen), zum Beispiel `Smaragdkueste`.
 
-   ```json
-   "seed": "Smaragdkueste",
-   ```
+4. **Speichern**\
+   Klicke auf **Prüfen und speichern** und wähle **Gestoppt lassen**. Der Server wird gestoppt, und der Seed wird in die Datei `settings.json` geschrieben.
 
-   Die übrigen Zeilen lässt Du unverändert.
-
-4. **Neue Welt generieren lassen**\
+5. **Neue Welt generieren lassen**\
    Folge jetzt der Anleitung [Welt zurücksetzen](/tutorials/gameserver/stormforge/reset-world), Dein Server ist dafür bereits gestoppt. Beim Start am Ende dieser Anleitung generiert der Server eine neue Welt mit Deinem Seed.
 
 > [!NOTE]
-> Im Auslieferungszustand ist der Seed leer (`"seed": ""`).
+> Im Auslieferungszustand ist der Seed leer. Du kannst das Feld auch leer lassen.
 
 > [!TIP]
-> Achte darauf, dass die Datei gültiges JSON bleibt, also Anführungszeichen und das Komma am Zeilenende erhalten bleiben. Was bei einer fehlerhaften `settings.json` passiert, liest Du unter [Welt-Einstellungen ändern](/tutorials/gameserver/stormforge/change-world-settings).
+> Das Feld **Seed** schreibt den Schlüssel `seed` im Block `worldSettings` der Datei `settings.json`. Bearbeitest Du die Datei stattdessen von Hand, achte darauf, dass sie gültiges JSON bleibt. Was bei einer fehlerhaften `settings.json` passiert, liest Du unter [Welt-Einstellungen ändern](/tutorials/gameserver/stormforge/change-world-settings).

@@ -6,7 +6,7 @@ description: "Backup eines Arma 3 Servers erstellen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-3"]
 author: "EmeraldHost Team"
@@ -44,7 +44,7 @@ Den genauen Ablauf zum Erstellen, Verwalten und Wiederherstellen eines Backups f
 > |------|--------|
 > | `/server.cfg` | Servereinstellungen, Admins und Missionsauswahl |
 > | `/mpmissions` | Deine Missionen als `.pbo`-Dateien |
-> | `/serverprofile` | Serverprofil inklusive Spielstand persistenter Missionen |
+> | `/.local/share/Arma 3 - Other Profiles/server` | Serverprofil inklusive Spielstand persistenter Missionen |
 > | `/@modname` | Die einzelnen Mod-Ordner |
 > | `/keys` | Die `.bikey`-Dateien Deiner Mods |
 

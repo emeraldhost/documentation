@@ -6,7 +6,7 @@ description: "Admin auf einem Minecraft Endstone Edition Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -28,14 +28,15 @@ Endstone bringt kein eigenes Admin-System mit, sondern nutzt die Operator-Stufen
 | `member` | Standardstufe – kann bauen, abbauen und craften |
 | `operator` | Vollständige Adminrechte inklusive aller Admin-Befehle |
 
+Welche Stufe neue Spieler beim ersten Beitreten bekommen, legst Du in der Verwaltung im **Config-Editor** im Bereich **Spieler und Zugang** im Feld **Rechte neuer Spieler** fest (Standard: **Mitglied**).
+
 > [!IMPORTANT]
-> Damit Befehle **im Spiel-Chat** genutzt werden können, muss in der Datei `server.properties` im Hauptordner Deines Servers folgender Eintrag gesetzt sein:
+> Damit Befehle **im Spiel-Chat** genutzt werden können, schalte in der Verwaltung im **Config-Editor** im Bereich **Gameplay** den Schalter **Cheats erlauben** ein (Standard: aus) und starte Deinen Server neu. Der Eintrag `allow-cheats` in der `server.properties` wird bei jedem Start aus diesem Schalter gesetzt, eine Änderung direkt in der Datei hat deshalb keine Wirkung.
 >
-> ```text
-> allow-cheats=true
-> ```
->
-> Steht dort `false`, kann auch ein Spieler mit der Stufe Operator im Chat keine Befehle ausführen. In der Konsole Deines Servers stehen Dir die Befehle unabhängig von dieser Einstellung zur Verfügung.
+> Ist der Schalter aus, kann auch ein Spieler mit der Stufe Operator im Chat keine Befehle ausführen. In der Konsole Deines Servers stehen Dir die Befehle unabhängig von dieser Einstellung zur Verfügung.
+
+> [!TIP]
+> Ohne Befehle geht es auf der Seite **Spieler** Deiner Verwaltung: In der Liste **Operatoren** fügst Du Spieler hinzu oder entfernst sie wieder.
 
 ## Admin über die Konsole hinzufügen
 

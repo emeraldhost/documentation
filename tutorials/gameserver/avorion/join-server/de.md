@@ -6,6 +6,7 @@ description: "Einem Avorion Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["avorion"]
 author: "EmeraldHost Team"
@@ -60,10 +61,10 @@ Avorion bietet Dir zwei Wege auf Deinen Server: den Serverbrowser im Spiel oder 
    Suche in der Liste nach dem Namen Deines Servers und tritt ihm per Doppelklick beziehungsweise über **Join** bei.
 
 > [!NOTE]
-> Im Serverbrowser erscheint Dein Server nur, wenn er öffentlich gelistet ist. Gesteuert wird das in der **Verwaltung** über die Einstellung **Serverliste** (`true` = gelistet, `false` = nicht gelistet); intern entspricht das dem Startparameter `--listed` beziehungsweise dem Wert `isListed` in der `server.ini`. Findest Du Deinen Server dort nicht, nutze die Direktverbindung über **Join via IP**.
+> Im Serverbrowser erscheint Dein Server nur, wenn er öffentlich gelistet ist. Gesteuert wird das im **Config-Editor** in der Gruppe **Allgemein** über den Schalter **In der Serverliste**. Der Eintrag `isListed` in der `server.ini` hat dagegen keine Wirkung, weil die Verwaltung den Wert bei jedem Start vorgibt. Findest Du Deinen Server dort nicht, nutze die Direktverbindung über **Join via IP**.
 
 > [!WARNING]
 > Nach einem Neustart oder einer Änderung im **Config-Editor** dauert es einen Moment, bis der Server wieder erreichbar ist. Prüfe in der **Verwaltung**, ob der Server vollständig gestartet ist, bevor Du Dich verbindest.
 
 > [!TIP]
-> Ein Avorion-Server belegt neben dem Game Port zusätzlich einen Query Port sowie Ports für die Steam-Abfrage. Alle Werte werden Deinem Server in der **Verwaltung** zugewiesen. Trage zum Verbinden zuerst den **Game Port** ein – klappt die Verbindung damit nicht, versuche denselben Eintrag mit dem **Query Port**.
+> Ein Avorion-Server belegt neben dem Game Port zusätzlich einen Query Port sowie Ports für die Steam-Abfrage. Alle Werte werden Deinem Server in der **Verwaltung** zugewiesen und lassen sich nicht ändern. Du siehst sie im **Config-Editor** im **Expertenmodus** in der Gruppe **Server und Leistung**. Trage zum Verbinden zuerst den **Game Port** ein – klappt die Verbindung damit nicht, versuche denselben Eintrag mit dem **Query Port**.

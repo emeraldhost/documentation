@@ -6,7 +6,7 @@ description: "The Bus Server über die Verwaltung, das Admin-Menü und die Serve
 tags: []
 date: "2026-02-24"
 visibility: "public"
-updated: "2026-10-05"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-bus"]
 author: "EmeraldHost Team"
@@ -27,12 +27,15 @@ In der Verwaltung kannst Du folgende Optionen anpassen:
 
 | Einstellung | Beschreibung |
 |-------------|-------------|
-| **Server Name** | Der angezeigte Name Deines Servers |
-| **Server Passwort** | Passwort, das Spieler zum Beitreten eingeben müssen |
-| **Admin Passwort** | Passwort für das Admin-Menü. Standard ist `BitteAendereMich`, das Feld darf nicht leer sein. |
-| **Maximale Spieler** | Die maximale Anzahl an Spielern auf dem Server |
-| **Serverliste** | `1` = Server wird in der öffentlichen Serverliste angezeigt, `0` = Server ist dort ausgeblendet |
-| **Auto Update** | `1` = Server wird beim Start automatisch aktualisiert, `0` = kein automatisches Update |
+| **Servername** | Der Name, unter dem Dein Server in der Serverliste im Spiel erscheint (maximal 64 Zeichen) |
+| **Server-Passwort** | Passwort, das Spieler zum Beitreten eingeben müssen. Leer lassen für einen offenen Server. |
+| **Admin-Passwort** | Passwort für das Admin-Menü. Standard ist `BitteAendereMich`, das Feld darf nicht leer sein. |
+| **Maximale Spieler** | Die maximale Anzahl an Spielern auf dem Server (`1` bis `64`, Standard `20`) |
+| **In der Serverliste** | Schalter: eingeschaltet wird Dein Server in der öffentlichen Serverliste angezeigt, ausgeschaltet ist er dort ausgeblendet |
+| **Automatische Updates** | Schalter: eingeschaltet holt Dein Server bei jedem Start die neueste Version des Spiels, ausgeschaltet bleibt die installierte Version |
+| **Steam-Beta-Branch** (Expertenmodus) | Name einer Steam-Beta-Branch, leer lassen für die normale Version. Nach einer Änderung installierst Du den Server neu. |
+
+Das Feld **Steam-Beta-Branch** siehst Du erst, wenn Du im **Config-Editor** in den **Expertenmodus** wechselst.
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -69,7 +72,7 @@ Wie Du Map, Fahrplan und Flotte im Detail änderst, erfährst Du in den Anleitun
 
 ## Weitere Einstellungen in der ServerSettings.cfg
 
-Alle übrigen Einträge der `/TheBus/Settings/ServerSettings.cfg` überschreibt die Verwaltung nicht. Diese kannst Du direkt in der Datei ändern:
+Alle übrigen Einträge der `/TheBus/Settings/ServerSettings.cfg` überschreibt die Verwaltung nicht. Diese findest Du im **Config-Editor** im **Expertenmodus** unter **Weitere Einstellungen**, oder Du änderst sie direkt in der Datei:
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.

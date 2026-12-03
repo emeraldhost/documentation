@@ -6,6 +6,7 @@ description: "Add an admin to an Abiotic Factor server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["abiotic-factor"]
 author: "EmeraldHost Team"
@@ -41,14 +42,6 @@ On an Abiotic Factor server you define admins in the `Admin.ini` file. What you 
    /AbioticFactor/Saved/SaveGames/Server/Admin.ini
    ```
 
-   > [!NOTE]
-   > **A different path is possible**\
-   > The location of the file can be moved with the start parameter `-AdminIniPath=` – its value is given relative to the `Saved` folder. If you cannot find the file at the path above, also check here:
-   >
-   > ```text
-   > /AbioticFactor/Saved/Config/WindowsServer/Admin.ini
-   > ```
-
 4. **Enter the SteamID64**\
    Add the SteamID64 under the `[Moderators]` section. Use one line per admin:
 
@@ -66,13 +59,10 @@ On an Abiotic Factor server you define admins in the `Admin.ini` file. What you 
 
 ## Alternative via an admin password
 
-Abiotic Factor also supports the start parameter `-AdminPassword=<password>`. If it is set, a player can grant themselves admin rights in-game by entering that password – without any entry in `Admin.ini`.
+Abiotic Factor also knows the start parameter `-AdminPassword=<password>`, which lets a player grant themselves admin rights in-game by entering a password.
 
 > [!NOTE]
-> Whether your dashboard offers a field for the admin password or for additional start parameters can be seen in the **Config Editor**. The admin password is independent of the server password – these are two different passwords.
-
-> [!WARNING]
-> Everyone who knows the admin password can gain admin rights on your server. Only share it with people you trust and use a different password than your server password.
+> This start parameter is not set on your server, and the **Config Editor** has no field for an admin password. The **Server password** in the **Config Editor** is only the join password and does not grant admin rights. So you always add admins through `Admin.ini`, as described above.
 
 ## Open the admin menu in the game
 
@@ -93,4 +83,4 @@ Abiotic Factor also supports the start parameter `-AdminPassword=<password>`. If
 
 > [!WARNING]
 > **No chat or console commands**\
-> There are **no** documented admin commands in the chat and no server console for Abiotic Factor that you could use to grant admin rights. Commonly circulated commands such as `#SetAdmin` or configuration values such as `AdminSteamIDs` do not appear in the official documentation – you grant admin rights through `Admin.ini` or the admin password.
+> There are **no** documented admin commands in the chat and no server console for Abiotic Factor that you could use to grant admin rights. Commonly circulated commands such as `#SetAdmin` or configuration values such as `AdminSteamIDs` do not appear in the official documentation – you grant admin rights through `Admin.ini`.

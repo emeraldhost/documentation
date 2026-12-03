@@ -6,7 +6,7 @@ description: "Einem Soldat 2 Server beitreten"
 tags: []
 date: "2026-07-31"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soldat-2"]
 author: "EmeraldHost Team"
@@ -41,7 +41,7 @@ Soldat 2 nutzt für die Verbindung **nur einen einzigen Port** – den **Game Po
    Wähle Deinen Server aus und tritt ihm bei.
 
 > [!NOTE]
-> Damit Dein Server überhaupt in der öffentlichen Liste auftaucht, muss in der `autoconfig.ini` der Wert `VisibleInGamesList` auf `True` stehen. Steht dort `False`, ist Dein Server weiterhin erreichbar – aber nur noch über die Direktverbindung.
+> Damit Dein Server überhaupt in der öffentlichen Liste auftaucht, muss im **Config-Editor** im Bereich **Allgemein** der Schalter **In der Serverliste** eingeschaltet sein (in der `autoconfig.ini` steht dann `VisibleInGamesList = True`). Ist er ausgeschaltet, ist Dein Server weiterhin erreichbar – aber nur noch über die Direktverbindung.
 
 ## Direkt über die IP verbinden
 
@@ -76,7 +76,7 @@ Ist für Deinen Server ein Spielpasswort gesetzt, wirst Du beim Beitreten danach
 > Taucht Dein Server nicht in der Liste auf, prüfe der Reihe nach:
 >
 > - Läuft der Server in der **Verwaltung** und ist der Start abgeschlossen?
-> - Steht `VisibleInGamesList` in der `autoconfig.ini` auf `True`?
+> - Ist im **Config-Editor** der Schalter **In der Serverliste** eingeschaltet?
 > - Nutzt Du wirklich die IP-Adresse und den Game Port aus der **Verwaltung**?
 >
 > Neu gestartete Server brauchen einen Moment, bis sie in der Serverliste erscheinen. Über die Direktverbindung erreichst Du Deinen Server sofort.
@@ -94,4 +94,4 @@ Ist für Deinen Server ein Spielpasswort gesetzt, wirst Du beim Beitreten danach
 > Einen eigenen Query Port gibt es bei Soldat 2 nicht – die Serverabfrage läuft über denselben Port wie das Spiel. Welche Ports für Deinen Server gelten, siehst Du in der **Verwaltung**.
 
 > [!WARNING]
-> Ports, Servername und Spielpasswort werden bei jedem Serverstart aus der **Verwaltung** in die `autoconfig.ini` geschrieben. Trägst Du diese Werte von Hand in die Datei ein, werden sie beim nächsten Start wieder überschrieben – ändere sie deshalb immer in der Verwaltung.
+> Ports und Spielpasswort werden bei jedem Serverstart aus der **Verwaltung** in die `autoconfig.ini` geschrieben, den Servernamen übergibt die Verwaltung beim Start direkt an den Server. Trägst Du diese Werte von Hand in die Datei ein, gelten sie nicht. Servername und Spielpasswort änderst Du deshalb im **Config-Editor** in den Feldern **Servername** und **Server-Passwort**. Die Ports vergibt EmeraldHost automatisch, sie lassen sich nicht ändern.

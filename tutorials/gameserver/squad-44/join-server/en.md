@@ -6,7 +6,7 @@ description: "Join a Squad 44 server"
 tags: []
 date: "2026-04-28"
 visibility: "public"
-updated: "2026-05-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["squad-44"]
 author: "EmeraldHost Team"
@@ -19,7 +19,7 @@ sort: 8
 related: ["gameserver/squad-44/enable-server-list", "gameserver/squad-44/force-team-balance", "gameserver/squad-44/prevent-team-change", "gameserver/squad-44/record-demos"]
 ---
 
-Squad 44 does not offer a direct connection via IP address – you always join your server through the **Custom Browser** in-game.
+This is how you find your server in-game through the **Custom Browser** and join it.
 
 ## Prerequisite
 
@@ -43,4 +43,4 @@ Note down the **server name** of your server. You can change it via the dashboar
    Select your server from the list and click **Join Server**. If your server is password-protected, enter the password and confirm.
 
 > [!TIP]
-> For your server to appear in the server list, the **Server List** option must be enabled. See [Enable Server List](/tutorials/gameserver/squad-44/enable-server-list).
+> For your server to appear in the server list, the **Listed in the server list** switch in the **Config Editor** must be on. See [Enable Server List](/tutorials/gameserver/squad-44/enable-server-list).

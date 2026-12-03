@@ -6,6 +6,7 @@ description: "Spieler auf einem No One Survived Server kicken und bannen"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-one-survived"]
 author: "EmeraldHost Team"
@@ -76,4 +77,4 @@ Spieler entfernst Du auf einem No One Survived Server über das **Admin-Panel im
 > Für No One Survived sind **keine Serverkonsole, keine Chat-Befehle und kein RCON** dokumentiert. Alles, was Kicken und Bannen betrifft, läuft über das Admin-Panel im Spiel. Befehle wie `Kick <Spieler>`, `Ban <Spieler>` oder `Unban <Spieler>` tauchen in der offiziellen Dokumentation nicht auf – verlasse Dich nicht auf kursierende Befehlslisten.
 
 > [!TIP]
-> Möchtest Du Deinen Server generell nur bestimmten Spielern zugänglich machen, setze ein Server-Passwort und gib es nur an diese Personen weiter. Eine Whitelist gibt es für No One Survived nicht.
+> Eine Whitelist gibt es für No One Survived nicht, und ein Server-Passwort kannst Du in der Verwaltung derzeit nicht festlegen. Unerwünschte Spieler hältst Du deshalb über die Blacklist im Admin-Panel fern.

@@ -6,6 +6,7 @@ description: "Savegame von einem DayZ Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 8
 related: ["gameserver/dayz/configure-pvp", "gameserver/dayz/create-backup", "gameserver/dayz/enable-crosshair", "gameserver/dayz/enable-third-person"]
 ---
 
-Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – zum Beispiel als zusätzliche Sicherung, zum Archivieren oder um es auf einen anderen Server zu übertragen. Das Savegame befindet sich im `storage_1` Ordner.
+Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – zum Beispiel als zusätzliche Sicherung, zum Archivieren oder um es auf einen anderen Server zu übertragen. Das Savegame befindet sich im Ordner `storage_<Nummer>` der Mission, die Dein Server lädt, nach der Installation `storage_1`.
 
 > [!NOTE]
 > DayZ-Spielstände werden ausschließlich serverseitig gespeichert. Der heruntergeladene Ordner lässt sich daher nur auf einem anderen DayZ-Server wieder einspielen, nicht in einem Singleplayer-Spiel.
@@ -54,7 +55,7 @@ Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – 
 
 > [!TIP]
 > **Die richtige Mission finden**\
-> Der `storage_1` Ordner liegt immer innerhalb des Missions-Ordners der Map, die Dein Server aktuell lädt: `dayzOffline.chernarusplus` für Chernarus, `dayzOffline.enoch` für Livonia. Lädst Du eine andere Map, findest Du den Ordner entsprechend im Missions-Ordner dieser Map unter `/mpmissions/`.
+> Der `storage_1` Ordner liegt immer innerhalb des Missions-Ordners der Map, die Dein Server aktuell lädt: `dayzOffline.chernarusplus` für Chernarus, `dayzOffline.enoch` für Livonia. Lädst Du eine andere Map, findest Du den Ordner entsprechend im Missions-Ordner dieser Map unter `/mpmissions/`, z.B. `dayzOffline.sakhal` für Sakhal oder `dayzOffline.nasdara` für Nasdara. Die Map wählst Du im **Config-Editor** im Feld **Karte**, die Nummer des Ordners steht im **Expertenmodus** im Feld **Instanz-ID**.
 
 > [!TIP]
 > **Spielstand wieder einspielen**\

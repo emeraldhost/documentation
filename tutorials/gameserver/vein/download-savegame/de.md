@@ -6,6 +6,7 @@ description: "Savegame von einem VEIN Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["vein"]
 author: "EmeraldHost Team"
@@ -37,13 +38,13 @@ Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – 
    ```
 
 4. **Dateien herunterladen**\
-   Lade alle `.vns` Dateien (z.B. `Server.vns`) aus diesem Verzeichnis auf Deinen PC herunter. Der Spielstand besteht ausschließlich aus diesen Dateien.
+   Lade die Datei `Server.vns` aus diesem Verzeichnis auf Deinen PC herunter. Das ist der Spielstand, den Dein Server lädt.
 
 5. **Server starten**\
    Starte Deinen Server wieder.
 
 > [!TIP]
-> Der Spielstand Deines Servers heißt in der Regel `Server.vns`. Liegen mehrere `.vns` Dateien im Ordner, lade sie am besten alle herunter – so hast Du auch ältere Spielstände gesichert.
+> Liegen weitere `.vns` Dateien im Ordner, lade sie am besten alle herunter – so hast Du auch ältere Spielstände gesichert.
 
 > [!TIP]
 > **Spielstand wieder einspielen**\

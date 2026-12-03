@@ -6,7 +6,7 @@ description: "Schritt-für-Schritt-Anleitung, wie Du in American Truck Simulator
 tags: []
 date: "2025-09-09"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["american-truck-simulator"]
 author: "EmeraldHost Team"
@@ -19,21 +19,19 @@ sort: 6
 related: ["gameserver/american-truck-simulator/add-mods", "gameserver/american-truck-simulator/create-backup", "gameserver/american-truck-simulator/join-server", "gameserver/american-truck-simulator/kick-ban-players"]
 ---
 
-1. **Dashboard öffnen**\
-   Öffne Dein Dashboard und wähle Deinen American Truck Simulator Server aus.
+Ob Fahrzeuge bei Zusammenstößen zwischen Spielern Schaden nehmen, stellst Du in der Verwaltung Deines Servers im **Config-Editor** ein.
 
-2. **Datei-Browser öffnen**\
-   Gehe zum Datei-Browser.
+1. **Server stoppen**\
+   Öffne die Verwaltung Deines American Truck Simulator Servers und stoppe den Server. Die Servereinstellungen lassen sich nur speichern, während der Server gestoppt ist.
 
-3. **Datei öffnen**\
-   Öffne die Datei `server_config.sii`.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-4. **Eintrag suchen**\
-   Suche den folgenden Eintrag:
+3. **Schalter ausschalten**\
+   Schalte im Bereich **Verkehr und Gameplay** den Schalter **Schaden bei Kollisionen** aus.
 
-   ```text
-   player_damage: true
-   ```
+4. **Speichern und starten**\
+   Speichere die Einstellung und starte Deinen Server.
 
-5. **Wert ändern**\
-   Ändere den Wert auf `false`.
+> [!NOTE]
+> Der Schalter steuert den Eintrag `player_damage` in der Datei `server_config.sii` im Ordner `.local/share/American Truck Simulator`. Nach der Installation ist er eingeschaltet (`player_damage: true`).

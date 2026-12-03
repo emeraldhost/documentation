@@ -6,6 +6,7 @@ description: "Add an admin to a Ground Branch server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["ground-branch"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/ground-branch/add-mods", "gameserver/ground-branch/create-
 Admins on a Ground Branch server are managed through the file `Admin.ini`. The fastest way, however, is the **admin setup password**: it makes you a SuperAdmin directly in the game without having to look up any SteamID first.
 
 > [!NOTE]
-> All configuration files are located in `/GroundBranch/ServerConfig/`. They are only created on the **first server start**, so start your server once before looking for the files.
+> All configuration files are located in `/GroundBranch/ServerConfig/`. The installation creates `Server.ini`, the other files such as `Admin.ini` and `AdminSetupPassword.txt` are only created by the server on the **first server start**, so start your server once before looking for these files.
 
 ## Method 1: Using the admin setup password
 
@@ -98,6 +99,24 @@ Alternatively you can add admins directly in the configuration file. For that yo
 
 > [!NOTE]
 > The SteamID64 is entered without any additions. The suffix `:0` mentioned in older guides is no longer required.
+
+## Method 3: Using the Players page
+
+You can also add admins to `Admin.ini` on the **Players** page of your dashboard without opening the file yourself.
+
+1. **Open the Players page**\
+   Open your server's dashboard and click **Players** in the left sidebar.
+
+2. **Add the player**\
+   Click **Add player** at the top and enter the player's SteamID64 or Steam profile link in the **Player ID** field.
+
+3. **Choose the list**\
+   Under **Where to?**, choose the list **Admins** and confirm.
+
+4. **Restart the server**\
+   Ground Branch only reads `Admin.ini` on start. Restart your server so the new admin gets their rights.
+
+The dashboard adds the player to the admin group `Admin`. Which rights they get is set by the group of the same name in `Admin.ini`, see [Admin groups](#admin-groups). To learn how the page works in detail, see [Manage players](/tutorials/gameserver/manage-players).
 
 ## Admin groups
 

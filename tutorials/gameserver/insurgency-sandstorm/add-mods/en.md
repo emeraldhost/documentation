@@ -6,6 +6,7 @@ description: "Add mods via mod.io on an Insurgency: Sandstorm server"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -22,7 +23,7 @@ Mods for Insurgency: Sandstorm are provided via **mod.io**. The server logs in w
 
 > [!NOTE]
 > **Changed with update 1.20**\
-> With update **1.20 (Operation: Clear Sight)**, mod.io changed the mod process. Mods are now loaded via a **dedicated server account** and a one-time **security code**. The previous methods (access token in `GameUserSettings.ini`, `Mods.txt` / `-ModList`) **no longer work**.
+> With update **1.20 (Operation: Clear Sight)**, mod.io changed the mod process. Mods are now loaded via a **dedicated server account** and a one-time **security code**. The previous method with an access token in `GameUserSettings.ini` **no longer works**.
 
 > [!WARNING]
 > The server needs its **own separate mod.io account** with its own email address – **not** the same account you use as a player in-game. With a shared account the server will not download any mods.
@@ -40,7 +41,7 @@ Create a new [mod.io](https://mod.io/) account exclusively for your server and r
    Open the [Insurgency: Sandstorm section](https://mod.io/g/insurgencysandstorm) and subscribe to every mod the server should load.
 
    > [!NOTE]
-   > Mods are controlled exclusively via the **subscriptions** of the server account. Adding and removing mods is only possible through the mod.io web portal.
+   > The easiest way to control the mods is through the **subscriptions** of the server account in the mod.io web portal. Alternatively, you can enter mod.io IDs in the file `Insurgency/Config/Server/Mods.txt`, one ID per line. This file only applies with the start parameter `-Mods`.
 
 ## Step 3: Request the security code
 
@@ -62,24 +63,27 @@ On the first launch, the server has to authorize itself with mod.io once using a
 ## Step 4: Authorize the server once
 
 1. **Open dashboard**\
-   Open the dashboard and navigate to the **Config Editor**.
+   Open the dashboard, navigate to the **Config Editor** and switch to **Expert mode**.
 
-2. **Enter the security code**\
-   Enter the code you received by email in the **Security Code** field (replacing the default value `none`) and save the setting.
+2. **Enable the mod system**\
+   Enter the parameter `-Mods` in the **Additional start parameters** field in the **Server and mods** group. The field is empty by default, and without `-Mods` the server does not load any mods.
 
-3. **Start the server**\
+3. **Enter the security code**\
+   Enter the code you received by email in the **mod.io security code** field (replacing the default value `none`) and save the settings.
+
+4. **Start the server**\
    Start your server. It authorizes itself once with the code and downloads the subscribed mods.
 
 ## Step 5: Reset the security code
 
-The security code is **one-time** and is used up after the first launch. Set the **Security Code** field back to `none` afterwards and restart the server.
+The security code is **one-time** and is used up after the first launch. Set the **mod.io security code** field back to `none` afterwards and restart the server.
 
 > [!TIP]
-> The **Security Code** field defaults to `none`, and `-Mods` is already active in the **Additional Parameters** field. You only enter the code for the **one-time** first launch and set the field back to `none` afterwards.
+> The **mod.io security code** field defaults to `none`. You only enter the code for the **one-time** first launch and set the field back to `none` afterwards. Keep the `-Mods` parameter in the **Additional start parameters** field permanently.
 
 ## Load a modded map
 
-To make the server travel directly to a modded map after the download, add the following in the **Additional Parameters** field:
+To make the server travel directly to a modded map after the download, add the following in the **Additional start parameters** field after `-Mods`, separated by a space:
 
 ```text
 -ModDownloadTravelTo=MAP?Scenario=SCENARIO
@@ -88,7 +92,7 @@ To make the server travel directly to a modded map after the download, add the f
 The exact `MAP` and `SCENARIO` values are listed in the map mod's description on mod.io.
 
 > [!WARNING]
-> The **Map**/**Scenario** set as the boot map must be a **vanilla** map – a modded map cannot be used as the start map because it has not been downloaded yet at startup. The server boots on the vanilla map, downloads the mods and only then travels to the modded map via `-ModDownloadTravelTo`.
+> The **Start map** and **Scenario** fields must point to a **vanilla** map – a modded map cannot be used as the start map because it has not been downloaded yet at startup. The server boots on the vanilla map, downloads the mods and only then travels to the modded map via `-ModDownloadTravelTo`.
 
 ## Troubleshooting
 
@@ -96,8 +100,8 @@ If the server does not download any mods, check the following:
 
 - The server account is its **own** account (not your player account).
 - The server account has **subscribed** to the desired mods in the web portal.
-- `-Mods` is set in the **Additional Parameters** field.
-- Message "Security code has already been redeemed": the code has already been used – set the **Security Code** field to `none` (the server is already authorized then).
+- `-Mods` is set in the **Additional start parameters** field.
+- Message "Security code has already been redeemed": the code has already been used – set the **mod.io security code** field to `none` (the server is already authorized then).
 - Persistent download problems: delete the mod.io cache (folder `mod.io/254/`) via [SFTP](/tutorials/gameserver/establish-sftp-connection) and re-authorize the server with a new code.
 
 > [!NOTE]

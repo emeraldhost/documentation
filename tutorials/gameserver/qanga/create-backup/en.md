@@ -6,7 +6,7 @@ description: "Create a backup of a QANGA server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["qanga"]
 author: "EmeraldHost Team"
@@ -42,7 +42,7 @@ You can find the exact process for creating, managing and restoring a backup in 
 > Lock important backups (e.g. before major changes) so they cannot be overwritten by automatic backups. Also download especially important backups to your PC in case your backup limit is reached.
 
 > [!NOTE]
-> QANGA does not use configuration files for the server – all server settings are set through the startup parameters in the **dashboard**. A backup therefore mainly secures the server files and the world data. Write down your settings from the dashboard separately, since they are stored there and not inside the server files.
+> QANGA does not use configuration files for the server – you set all server settings in the **dashboard** in the **Config Editor**, which passes them to the server as startup parameters. A backup therefore mainly secures the server files and the world data. Write down your settings from the dashboard separately, since they are stored there and not inside the server files.
 
 > [!NOTE]
 > Since EmeraldHost 2.0, you can set up automatic backups and restarts yourself in the dashboard under **Schedules**, see [Set Up Scheduled Tasks](/tutorials/gameserver/set-up-scheduled-tasks).

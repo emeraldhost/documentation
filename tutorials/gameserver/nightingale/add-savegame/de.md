@@ -6,6 +6,7 @@ description: "Savegame auf einem Nightingale Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["nightingale"]
 author: "EmeraldHost Team"
@@ -82,6 +83,9 @@ Diesen Weg nutzt Du für einen Spielstand, der bereits von einem Nightingale Ser
 > [!WARNING]
 > Lade Realms und Charaktere immer gemeinsam hoch. Fehlt der Ordner `Profiles` des passenden Spielers, fehlt auch der Charakter, der zu den Welten gehört.
 
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung unter **Welten**: Packe den Ordner `Offline` in ein `.zip`- oder `.tar.gz`-Archiv und lade es dort über **Ersetzen** hoch (bzw. über **Hochladen**, wenn auf dem Server noch kein Spielstand liegt).
+
 ## Spielstand zurücksetzen
 
 Möchtest Du auf Deinem Server neu anfangen, löschst Du den gespeicherten Zustand komplett:
@@ -112,4 +116,4 @@ Möchtest Du auf Deinem Server neu anfangen, löschst Du den gespeicherten Zusta
 ## Schwierigkeit der ersten Welt
 
 > [!NOTE]
-> Die Startschwierigkeit setzt Du in der **Verwaltung** über die Variable **Difficulty** (`easy`, `medium`, `hard` oder `extreme`). Sie wirkt nur auf die **allererste Welt**, die der Server selbst erzeugt – also nur dann, wenn kein Charakter mit eigenen Realms importiert wird. Bereits vorhandene Realms bleiben unverändert.
+> Die Startschwierigkeit setzt Du in der **Verwaltung** im **Config-Editor** im Feld **Schwierigkeit der Startkarte** (**Leicht**, **Mittel**, **Schwer** oder **Extrem**, Standard ist **Leicht**). Sie wirkt nur auf die **allererste Welt**, die der Server selbst erzeugt – also nur dann, wenn kein Charakter mit eigenen Realms importiert wird. Bereits vorhandene Realms bleiben unverändert.
