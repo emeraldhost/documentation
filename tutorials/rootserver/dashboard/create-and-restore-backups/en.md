@@ -34,12 +34,12 @@ A **backup** saves your complete root server: operating system, programs, settin
 3. **Open the dialog**\
    Click **Create Backup**. The **Create Backup** dialog opens.
 
-   ![Backup list of a rootserver with three backups, one of them locked, and the "Create Backup" button highlighted](images/01-backup-erstellen.webp)
+   ![Backup list of a rootserver with three backups, one of them locked, and the "Create Backup" button highlighted](images/01-backup-erstellen.en.webp)
 
 4. **Name the backup**\
    Under **Backup Name**, enter a name you will recognize later, e.g. "Before Update". Without a name, the backup cannot be started.
 
-   !["Create Backup" dialog with the backup name "Vor Update" in the highlighted "Backup Name" field](images/02-backup-benennen.webp)
+   !["Create Backup" dialog with the backup name "Vor Update" in the highlighted "Backup Name" field](images/02-backup-benennen.en.webp)
 
 5. **Start the backup**\
    Click **Create**. You get the message "Backup is being created". The backup appears in the list with the state **In Progress** and changes to **Done** once it has finished. Only then do you also see its size.
@@ -66,7 +66,7 @@ When all slots are used, the **Create Backup** dialog shows the notice "You have
 - **Add backup slots**\
   With this button at the top right of the page you book more slots. The **Change resources** dialog opens, as described in [Change resources and book addons](/tutorials/rootserver/dashboard/change-resources-and-addons). Only team owners see the button, and only while your package still offers more slots.
 
-!["Create Backup" dialog with 5 of 5 backup slots in use, the note that an old backup has to be deleted and the "Automatically delete oldest backup" option highlighted](images/03-backup-plaetze-voll.webp)
+!["Create Backup" dialog with 5 of 5 backup slots in use, the note that an old backup has to be deleted and the "Automatically delete oldest backup" option highlighted](images/03-backup-plaetze-voll.en.webp)
 
 ## Manage backups
 
@@ -86,7 +86,7 @@ The **Search backups...** field finds a backup by its name.
 1. **Open the menu**\
    In the row of the backup, open the menu and choose **Restore**. The **Restore Backup** dialog opens with the name of the backup.
 
-   ![Backup list with the menu of the backup "Nach Einrichtung Webserver" open and the "Restore" entry highlighted](images/04-backup-wiederherstellen.webp)
+   ![Backup list with the menu of the backup "Nach Einrichtung Webserver" open and the "Restore" entry highlighted](images/04-backup-wiederherstellen.en.webp)
 
 2. **Read the warning**\
    The dialog warns: "The current server state will be completely overwritten and cannot be recovered. The server will be stopped during the restore."

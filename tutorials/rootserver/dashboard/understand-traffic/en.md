@@ -28,7 +28,7 @@ related: ["rootserver/dashboard/change-resources-and-addons", "rootserver/dashbo
 2. **Check the resource usage**\
    In the **Resource Usage** box, the **Traffic** row shows the usage of the current month followed by your monthly volume in TB.
 
-   !["Resource Usage" box with the "Traffic" row highlighted: 412.37 GB of 20 TB used in the current month](images/01-traffic-verbrauch.webp)
+   !["Resource Usage" box with the "Traffic" row highlighted: 412.37 GB of 20 TB used in the current month](images/01-traffic-verbrauch.en.webp)
 
 The **Traffic** row only appears if your package includes a traffic volume. Even without this row, a standard volume applies to your server, and reaching it also leads to throttling.
 

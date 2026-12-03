@@ -32,7 +32,7 @@ If your root server needs more power or more space, you adjust its resources dir
 
 You can reach the **Change resources** dialog in several ways:
 
-!["Resource usage" box with CPU, RAM, storage and traffic and the "Change resources" link highlighted](images/01-ressourcen-aendern-oeffnen.webp)
+!["Resource usage" box with CPU, RAM, storage and traffic and the "Change resources" link highlighted](images/01-ressourcen-aendern-oeffnen.en.webp)
 
 - Click the lightning icon **Change Resources** in your server's header.
 - Open the **More** dropdown and choose **Change Resources**.
@@ -51,7 +51,7 @@ You can reach the **Change resources** dialog in several ways:
 3. **Check the price**\
    At the bottom of the dialog, **Monthly Price** shows the new monthly price and **To Pay** the amount for the remaining runtime. If it gets cheaper, it says **Credit** instead, if the price stays the same, **No Change**. If the change costs something, choose how you want to pay in the **Payment** step.
 
-   !["Change resources" dialog in the "Configuration" step with the packages KOHLE (current) and EISEN (picked) and the price display at the bottom highlighted: "To Pay" for the rest of the term and the "Monthly Price" of €13.99](images/02-ressourcen-konfiguration.webp)
+   !["Change resources" dialog in the "Configuration" step with the packages KOHLE (current) and EISEN (picked) and the price display at the bottom highlighted: "To Pay" for the rest of the term and the "Monthly Price" of €13.99](images/02-ressourcen-konfiguration.en.webp)
 
 4. **Confirm the change**\
    In the **Review** step, check the **Current monthly price**, the **New monthly price** and, for a package change, the **New package**, and confirm the change with **Change resources**.

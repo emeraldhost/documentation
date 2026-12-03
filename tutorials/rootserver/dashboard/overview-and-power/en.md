@@ -30,7 +30,7 @@ If an entry in the sidebar is greyed out, your team role is missing the matching
 
 The header is shown on every page of the dashboard:
 
-![Header of a running rootserver with the status "Running" (1), the server ID (2) and the IP address and operating system below the name (3) highlighted](images/01-kopfzeile.webp)
+![Header of a running rootserver with the status "Running" (1), the server ID (2) and the IP address and operating system below the name (3) highlighted](images/01-kopfzeile.en.webp)
 
 - **Status**\
   A badge at the top left shows the current state, e.g. **Running**, **Starting**, **Stopping** or **Offline**. While the status is still being fetched, it reads **Loading…**. If maintenance is currently running on your host system and your server is not reachable, the badge shows **Maintenance**.
@@ -72,7 +72,7 @@ You find the controls at the top right of the header. Which button appears depen
 1. **Choose shut down**\
    Click **Shut Down**. The **Confirm Shutdown** dialog opens.
 
-   ![Buttons at the top right of a running rootserver with the "Shut Down" button highlighted next to the "More" dropdown](images/02-herunterfahren.webp)
+   ![Buttons at the top right of a running rootserver with the "Shut Down" button highlighted next to the "More" dropdown](images/02-herunterfahren.en.webp)
 
 2. **Confirm**\
    Click **Shutdown** in the dialog. The server now shuts down cleanly.
@@ -80,7 +80,7 @@ You find the controls at the top right of the header. Which button appears depen
 3. **Force stop if needed**\
    If the operating system does not react to the shutdown, the server stays online and **Force Stop** appears at the top right. Click it and confirm in the **Confirm Force Stop** dialog.
 
-   ![Buttons at the top right of a rootserver that is still shutting down, with the "Force Stop" button highlighted in place of "Shut Down"](images/03-stop-erzwingen.webp)
+   ![Buttons at the top right of a rootserver that is still shutting down, with the "Force Stop" button highlighted in place of "Shut Down"](images/03-stop-erzwingen.en.webp)
 
 > [!WARNING]
 > **Force Stop** ends the server immediately, without giving running programs a chance to save their data. This can lead to data loss. Only use it when the shutdown hangs.
@@ -93,7 +93,7 @@ You find the controls at the top right of the header. Which button appears depen
 2. **Choose restart**\
    Select **Restart**. The entry only appears while your server is running and no other action is in progress.
 
-   ![Open "More" dropdown of a running rootserver with the "Restart" entry highlighted](images/04-aktionen-neustarten.webp)
+   ![Open "More" dropdown of a running rootserver with the "Restart" entry highlighted](images/04-aktionen-neustarten.en.webp)
 
 3. **Confirm**\
    Click **Restart** in the **Confirm Restart** dialog.

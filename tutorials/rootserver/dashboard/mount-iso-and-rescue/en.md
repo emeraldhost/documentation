@@ -54,7 +54,7 @@ As long as an ISO is mounted, your server boots from that ISO and not from its d
 3. **Mount it**\
    Click **Mount** in its row. The ISO is placed on the first free drive automatically and you see the message "ISO mounted".
 
-   !["Available ISOs" section with a search for SystemRescue (1) and the "Mount" button in the ISO row highlighted (2)](images/01-iso-einhaengen.webp)
+   !["Available ISOs" section with a search for SystemRescue (1) and the "Mount" button in the ISO row highlighted (2)](images/01-iso-einhaengen.en.webp)
 
 4. **Start the server**\
    Click **Start** at the top right. Your server now boots from the ISO.
@@ -106,7 +106,7 @@ A rescue system helps when your server no longer boots or you can no longer get 
 1. **Choose unmount**\
    Under **Mounted ISOs**, click **Unmount** for the drive in question.
 
-   ![The two drives under "Mounted ISOs": SystemRescue 12.01 on SATA0 with the "Unmount" button highlighted, SATA1 is empty](images/02-iso-aushaengen.webp)
+   ![The two drives under "Mounted ISOs": SystemRescue 12.01 on SATA0 with the "Unmount" button highlighted, SATA1 is empty](images/02-iso-aushaengen.en.webp)
 
 2. **Confirm**\
    Confirm with **Unmount** in the **Unmount ISO** dialog.

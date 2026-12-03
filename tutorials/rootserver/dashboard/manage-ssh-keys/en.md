@@ -41,7 +41,7 @@ The public key is then stored in the file `id_ed25519.pub` in the `.ssh` folder 
 2. **Open the dialog**\
    Click **Add key**. The **Add SSH key** dialog opens.
 
-   !["SSH keys" page with one stored key "Laptop" and the "Add key" button highlighted](images/01-schluessel-hinzufuegen.webp)
+   !["SSH keys" page with one stored key "Laptop" and the "Add key" button highlighted](images/01-schluessel-hinzufuegen.en.webp)
 
 3. **Paste the public key**\
    Copy the complete contents of your `.pub` file into the **Public key** field. It consists of a single line, e.g. `ssh-ed25519 AAAA... your-comment`.

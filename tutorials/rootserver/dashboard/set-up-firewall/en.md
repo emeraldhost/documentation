@@ -59,7 +59,7 @@ A port is a number between 1 and 65535 through which a specific service on a ser
 2. **Open the firewall**\
    In the left sidebar, click **Firewall**. You see the **Firewall Options** card and below it the list of rules with the columns **Priority**, **Direction**, **Action**, **Protocol**, **Port**, **Comment** and **Status**.
 
-   !["Firewall Options" card with "Firewall Status" Yes and DROP as "Default Policy (IN)" and "Default Policy (OUT)" (1), below it the "Create Rule" button (2)](images/01-firewall-optionen.webp)
+   !["Firewall Options" card with "Firewall Status" Yes and DROP as "Default Policy (IN)" and "Default Policy (OUT)" (1), below it the "Create Rule" button (2)](images/01-firewall-optionen.en.webp)
 
 The **Port** column only shows the destination port. You only see the source address, destination address and source port when you edit a rule. The **Search rules...** field finds rules by their comment.
 
@@ -215,7 +215,7 @@ Each row has a menu with three dots on the right:
 | **Disable** / **Enable** | Switches the rule off or on again without deleting it. Ideal for testing. |
 | **Delete** | Removes the rule permanently after you confirm in the **Delete Firewall Rule** dialog. |
 
-![Firewall rule list with the actions menu of the own HTTPS rule open and the "Edit" entry highlighted](images/04-firewall-regelliste-aktionen.webp)
+![Firewall rule list with the actions menu of the own HTTPS rule open and the "Edit" entry highlighted](images/04-firewall-regelliste-aktionen.en.webp)
 
 The **Status** column shows whether a rule is currently active: **Enabled** or **Disabled**. Rely on this column if you are unsure after switching a rule.
 
