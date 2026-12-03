@@ -42,7 +42,7 @@ On a larger screen, e.g. on a PC or laptop, you can detach the console from the 
    - **Floating window:** The console appears as a movable window inside the dashboard.
    - **New browser window:** The console opens in a separate window of your browser.
 
-   ![Open menu of the "Detach console" icon at the top right of the "Live Console" box with the entries "Floating window" and "New browser window" (1)](images/01-konsole-loesen.webp)
+   ![Open menu of the "Detach console" icon at the top right of the "Live Console" box with the entries "Floating window" and "New browser window" (1)](images/01-konsole-loesen.en.webp)
 
 3. **Bring the console back**\
    While the console is detached, the box shows the hint "Console detached". Click **Bring back** to return it to the page.
@@ -63,7 +63,7 @@ The detached window also has buttons to start, stop and restart your server.
 3. **Send it**\
    Press `Enter` or click the send button on the right. The command is sent to your server and the response appears in the console.
 
-   ![Bottom lines of the live console with the command "say Der Server startet in 5 Minuten neu" without a slash in the input field, the slash icon to its left (1) and the send button to its right (2) highlighted](images/02-befehl-senden.webp)
+   ![Bottom lines of the live console with the command "say Der Server startet in 5 Minuten neu" without a slash in the input field, the slash icon to its left (1) and the send button to its right (2) highlighted](images/02-befehl-senden.en.webp)
 
 Which commands are available depends on the game. In Minecraft, for example, this command sends a message to all players:
 

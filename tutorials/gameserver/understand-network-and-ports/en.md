@@ -47,7 +47,7 @@ The ports are split into two areas. Each port appears as a tile with its name an
 
 In some games, players do not connect through the game port but through another port. That tile then carries the **Connection port** badge. The address in the header and in the **Overview** uses exactly this port.
 
-!["Game ports" section of an Enshrouded server with the "Game port" tile (169.254.169.254:15636) and the highlighted "Query Port" tile with the "Connection port" badge (169.254.169.254:15637)](images/02-verbindungsport.webp)
+!["Game ports" section of an Enshrouded server with the "Game port" tile (169.254.169.254:15636) and the highlighted "Query Port" tile with the "Connection port" badge (169.254.169.254:15637)](images/02-verbindungsport.en.webp)
 
 Below the tiles, a hint following the pattern "… would be port …, but it is not allocated to your server." can appear. Your game would normally use this port as well, but it does not belong to your server and is therefore not shown as a tile.
 
@@ -79,7 +79,7 @@ If your server has no ports at all, the page shows **No ports found**.
 2. **Copy**\
    Click the tile. The full address of IP address and port is now in your clipboard.
 
-   !["Network" page with the "Game port" tile (169.254.169.254:25565) under "Game ports" (1) and an additional port under "Free-to-use ports" (2)](images/01-netzwerk-ports.webp)
+   !["Network" page with the "Game port" tile (169.254.169.254:25565) under "Game ports" (1) and an additional port under "Free-to-use ports" (2)](images/01-netzwerk-ports.en.webp)
 
 > [!TIP]
 > The fastest way to copy the address for your players is directly in your server's header. To learn how, see [Overview and power](/tutorials/gameserver/server-overview-and-power).
@@ -91,7 +91,7 @@ At the top of the left sidebar you also find the most important details:
 - At the very top is the address to connect. A click copies it.
 - **Additional Ports:** a list with the **Game Port** first and the other ports of your game. A click on a row copies only the port number.
 
-![Sidebar with the address 169.254.169.254:25565 at the top (1) and the "Additional Ports" list with the "Game Port" first (2)](images/03-seitenleiste-ports.webp)
+![Sidebar with the address 169.254.169.254:25565 at the top (1) and the "Additional Ports" list with the "Game Port" first (2)](images/03-seitenleiste-ports.en.webp)
 
 The info icon next to **Additional Ports** reminds you: "Some games differ from the standard game port. Check the correct port before establishing a connection."
 

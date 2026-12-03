@@ -31,7 +31,7 @@ You can reach the **Change resources** dialog in several ways:
 - Open the **Actions** dropdown and select **Change Resources**.
 - In the **Overview**, click the **Change resources** link in the **Resource usage** box.
 
-![Header of a gameserver with the "Change Resources" icon highlighted](images/01-kopfzeile-ressourcen-aendern.webp)
+![Header of a gameserver with the "Change Resources" icon highlighted](images/01-kopfzeile-ressourcen-aendern.en.webp)
 
 ## Adjust RAM and Storage
 

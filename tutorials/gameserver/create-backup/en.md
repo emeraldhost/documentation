@@ -34,12 +34,12 @@ With a backup, you save your entire server with one click: world, configurations
 3. **Create new backup**\
    Click **Create Backup**. The **Create Backup** dialog opens.
 
-   ![Backup list of a gameserver with two backups, one of them locked, and the "Create Backup" button highlighted](images/01-backup-erstellen.webp)
+   ![Backup list of a gameserver with two backups, one of them locked, and the "Create Backup" button highlighted](images/01-backup-erstellen.en.webp)
 
 4. **Name the backup**\
    Enter a name in the **Backup Name** field that helps you recognize the backup later, e.g. "Before mod update". You cannot create the backup without a name.
 
-   !["Create Backup" dialog with the name "Vor Mod-Update" in the "Backup Name" field (1) and the "Create" button highlighted (2)](images/02-backup-benennen.webp)
+   !["Create Backup" dialog with the name "Vor Mod-Update" in the "Backup Name" field (1) and the "Create" button highlighted (2)](images/02-backup-benennen.en.webp)
 
 5. **Start the backup**\
    Click **Create**. You see the message "Backup is being created" with the note that this may take several minutes. Meanwhile, the backup shows its progress in the table.
@@ -65,7 +65,7 @@ If all backup slots are used, the **Create Backup** dialog shows the hint "You h
 - **Delete an old backup yourself:** Delete a backup you no longer need and then create the new one.
 - **Use auto cleanup:** Enable the **Auto cleanup** option in the dialog. The oldest backup that is not locked is then deleted as soon as the new backup has completed successfully.
 
-!["Create Backup" dialog with all slots in use, showing the note "You have reached the maximum number of backups (5/5)" and the "Auto cleanup" option highlighted](images/03-alle-plaetze-belegt.webp)
+!["Create Backup" dialog with all slots in use, showing the note "You have reached the maximum number of backups (5/5)" and the "Auto cleanup" option highlighted](images/03-alle-plaetze-belegt.en.webp)
 
 Locked backups are never deleted by auto cleanup. If all backups are locked, the message "All backups are locked" appears and no new backup is created.
 
@@ -95,12 +95,12 @@ Each row in the table has a menu (**…**) on the right. It offers the following
 2. **Choose restore**\
    Click **Restore**. The **Restore Backup** dialog opens and shows you once more which backup you are restoring your server from.
 
-   ![Backup list with the menu of the backup "Wöchentliches Backup" open and the "Restore" entry highlighted](images/04-backup-wiederherstellen-menue.webp)
+   ![Backup list with the menu of the backup "Wöchentliches Backup" open and the "Restore" entry highlighted](images/04-backup-wiederherstellen-menue.en.webp)
 
 3. **Check the existing-files option**\
    The option **Delete existing files before restoring** is enabled by default. It removes all existing server files before the backup is applied, so no old files are left behind.
 
-   !["Restore Backup" dialog with the enabled option "Delete existing files before restoring" (1) and the "Restore" button (2)](images/05-backup-wiederherstellen-dialog.webp)
+   !["Restore Backup" dialog with the enabled option "Delete existing files before restoring" (1) and the "Restore" button (2)](images/05-backup-wiederherstellen-dialog.en.webp)
 
 4. **Start the restore**\
    Click **Restore** to start, or **Cancel** to leave everything as it is.

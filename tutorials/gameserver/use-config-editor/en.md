@@ -42,7 +42,7 @@ In the Config Editor, you use a toggle to switch between two views:
 | **Simple mode** | The most important settings of your server, each with a short explanation. |
 | **Expert mode** | All settings, start variables and the configuration files in raw format. Next to every name is the key from the file. Depending on the game, some start variables are read-only. |
 
-![Header of the config editor with the switch between "Simple mode" and "Expert mode" highlighted](images/01-einfacher-modus-expertenmodus.webp)
+![Header of the config editor with the switch between "Simple mode" and "Expert mode" highlighted](images/01-einfacher-modus-expertenmodus.en.webp)
 
 In simple mode, a hint tells you that expert mode contains more settings, start variables and raw files. Click **Switch to expert mode** to switch directly.
 
@@ -105,7 +105,7 @@ In expert mode, you also find the **Files** list on the left. On a Minecraft ser
 - `spigot.yml`
 - `bukkit.yml`
 
-![Left column of the config editor in expert mode with the categories under "Settings" (1) and the "Files" list with server.properties, paper-global.yml, paper-world-defaults.yml, spigot.yml and bukkit.yml (2)](images/03-kategorien-und-dateien.webp)
+![Left column of the config editor in expert mode with the categories under "Settings" (1) and the "Files" list with server.properties, paper-global.yml, paper-world-defaults.yml, spigot.yml and bukkit.yml (2)](images/03-kategorien-und-dateien.en.webp)
 
 Files that do not exist on your server yet are marked **Not created yet**. Many files are only created by your game on its first start. The Config Editor then tells you that the file does not exist yet and shows the **Start server** button. As soon as the file has been created, it loads the settings automatically.
 
@@ -149,7 +149,7 @@ While the Config Editor is saving, you cannot start or restart your server. Stop
 
 On Minecraft, **Java version** lets you choose the Java version your server starts with. The matching version is marked **recommended**. Select the version and click **Save**. Then restart your server so it runs on the new Java version.
 
-!["Java version" card in the config editor with Java 21 selected, its "recommended" badge and the "Save" button (1)](images/05-java-version.webp)
+!["Java version" card in the config editor with Java 21 selected, its "recommended" badge and the "Save" button (1)](images/05-java-version.en.webp)
 
 ## Server no longer starts after a change
 

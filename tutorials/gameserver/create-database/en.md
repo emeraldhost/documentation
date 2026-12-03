@@ -37,7 +37,7 @@ You can create your own MySQL databases for your game server, for example for pl
 4. **Enter the database name**\
    Enter a name for your database in the required **Database Name** field, e.g. `plugins`. The name can be at most 48 characters long.
 
-   !["Create Database" dialog with the name "plugins" in the "Database Name" field (1) and the "Create Database" button highlighted (2)](images/01-datenbank-erstellen.webp)
+   !["Create Database" dialog with the name "plugins" in the "Database Name" field (1) and the "Create Database" button highlighted (2)](images/01-datenbank-erstellen.en.webp)
 
 5. **Create**\
    Click **Create Database**. After the message "Database created", the new database appears in the table.
@@ -85,7 +85,7 @@ The menu (**…**) at the end of a table row offers these actions:
 1. **Open the menu**\
    In the row of your database, click the menu (**…**) and select **Rotate Password**.
 
-   ![Open menu (…) of the database s7_plugins with the "Rotate Password" entry highlighted](images/03-menue-passwort-aendern.webp)
+   ![Open menu (…) of the database s7_plugins with the "Rotate Password" entry highlighted](images/03-menue-passwort-aendern.en.webp)
 
 2. **Confirm**\
    The **Rotate Password** dialog shows the hint "This will generate a new password. The old password will no longer work." Click **Rotate Password** to generate the new password, or **Cancel** to leave everything unchanged.

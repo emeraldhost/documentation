@@ -33,7 +33,7 @@ You see which runtimes are available for your server in the **Renew Server** dia
 1. **Open the renewal**\
    Open your server's dashboard and click **Renew** at the top. The **Renew Server** dialog opens.
 
-   ![Top bar of the gameserver management with the "Renew" button highlighted](images/01-verlaengern-oeffnen.webp)
+   ![Top bar of the gameserver management with the "Renew" button highlighted](images/01-verlaengern-oeffnen.en.webp)
 
 2. **Choose a duration**\
    In the **Runtime** step, choose how long you want to renew your server. Your game's default runtime is preselected. At the bottom you see the **Total** for the selected duration.
@@ -59,7 +59,7 @@ With automatic renewal, your server is renewed automatically for its default run
 1. **Open auto-renewal**\
    Open your server's **Overview**. As long as your server is not renewed automatically, the **Auto-renewal** box shows "Your server will not renew automatically" and the status **Inactive**. Click this box to open the **Auto-renewal** dialog.
 
-   !["Server Information" card with the "Auto-renewal" box highlighted: "Your server will not renew automatically" and the status "Inactive"](images/03-automatische-verlaengerung-oeffnen.webp)
+   !["Server Information" card with the "Auto-renewal" box highlighted: "Your server will not renew automatically" and the status "Inactive"](images/03-automatische-verlaengerung-oeffnen.en.webp)
 
 2. **Choose a payment method**\
    In the **Payment method** step, pick a saved payment method or add a new one with **Add new payment method**. The dialog shows you which payment methods are available to you.

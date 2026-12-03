@@ -60,7 +60,7 @@ This applies to creating, editing, pausing, deleting and manually running a task
 
    For **Send command**, enter the command in the **Command** field just as you would in the console, without a `/` at the start.
 
-   !["Create schedule" wizard at the "Action" step with the action "Restart" selected (1) and the option "Only while the server is running" enabled (2)](images/01-zeitplan-aktion-waehlen.webp)
+   !["Create schedule" wizard at the "Action" step with the action "Restart" selected (1) and the option "Only while the server is running" enabled (2)](images/01-zeitplan-aktion-waehlen.en.webp)
 
 4. **Only while the server is running**\
    If **Only while the server is running** is enabled, this run is skipped while your server is off. This option is not shown for the **Start** action. Then click **Next**.
@@ -71,7 +71,7 @@ This applies to creating, editing, pausing, deleting and manually running a task
    > [!NOTE]
    > All times are in your time zone, e.g. Europe/Berlin.
 
-   !["Create schedule" wizard at the "Schedule" step with the choice of Minutes, Hours, Weekly and Monthly (1), the days with Daily, Weekdays and Weekend (2) and the "Only within a time window" switch (3)](images/02-zeitplan-festlegen.webp)
+   !["Create schedule" wizard at the "Schedule" step with the choice of Minutes, Hours, Weekly and Monthly (1), the days with Daily, Weekdays and Weekend (2) and the "Only within a time window" switch (3)](images/02-zeitplan-festlegen.en.webp)
 
 6. **Save the schedule**\
    In the **Overview**, check the action, the schedule and the next runs, and click **Save schedule**. The task is active immediately after saving.

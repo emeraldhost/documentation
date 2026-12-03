@@ -37,7 +37,7 @@ If your server has not collected values for long enough yet, a chart shows "Not 
 
 Use the buttons **Hour** to **Year** to choose which time range the charts show. **Week** is selected when you open the page.
 
-![Header of the "Metrics" page with "Last 7 days", the buttons Hour to Year with "Week" selected (1) and Ø, Max and Min with "Max" selected (2)](images/01-zeitraum-und-werte.webp)
+![Header of the "Metrics" page with "Last 7 days", the buttons Hour to Year with "Week" selected (1) and Ø, Max and Min with "Max" selected (2)](images/01-zeitraum-und-werte.en.webp)
 
 | Button | Time range |
 | ------ | ---------- |

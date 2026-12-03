@@ -61,12 +61,12 @@ You find all details in [Create Backup](/tutorials/gameserver/create-backup).
 2. **Choose reinstall**\
    Select **Reinstall Server**. The **Reinstall Server** dialog opens and warns you that all data will be permanently lost.
 
-   ![Open "Actions" dropdown with the "Reinstall Server" entry highlighted](images/01-aktionen-server-neu-installieren.webp)
+   ![Open "Actions" dropdown with the "Reinstall Server" entry highlighted](images/01-aktionen-server-neu-installieren.en.webp)
 
 3. **Confirm**\
    Click **Yes, reinstall** to start, or **Cancel** to change nothing.
 
-   !["Reinstall Server" dialog with the data loss warning and the "Yes, reinstall" button highlighted](images/02-neu-installieren-bestaetigen.webp)
+   !["Reinstall Server" dialog with the data loss warning and the "Yes, reinstall" button highlighted](images/02-neu-installieren-bestaetigen.en.webp)
 
 4. **Wait for the installation**\
    Instead of the usual page you now see "Your server is being reinstalled". This usually takes a few minutes. As soon as everything is done, the page continues on its own.
@@ -89,7 +89,7 @@ The team owner also receives a notification about the reinstallation. You choose
 3. **Confirm**\
    Click **Yes, update**.
 
-   !["Update Server" dialog explaining that only the current server files are downloaded again, with the "Yes, update" button highlighted](images/03-server-aktualisieren-bestaetigen.webp)
+   !["Update Server" dialog explaining that only the current server files are downloaded again, with the "Yes, update" button highlighted](images/03-server-aktualisieren-bestaetigen.en.webp)
 
 4. **Wait for the update**\
    You see "Your server is being updated". This also usually takes a few minutes.
@@ -106,7 +106,7 @@ If the setup does not work, the dashboard shows "The installation did not work".
 
 If **Continue to server** is shown, it takes you back to the dashboard.
 
-!["The installation did not work" notice in the management with the highlighted "Contact support" and "Continue to server" buttons](images/04-installation-fehlgeschlagen.webp)
+!["The installation did not work" notice in the management with the highlighted "Contact support" and "Continue to server" buttons](images/04-installation-fehlgeschlagen.en.webp)
 
 If the server cannot start the reinstallation right now, you see "The server cannot be reinstalled right now. Please try again in a moment." Wait a moment and try again.
 

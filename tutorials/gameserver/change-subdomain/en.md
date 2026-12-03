@@ -24,7 +24,7 @@ New game servers at EmeraldHost automatically get their own subdomain in the for
 
 Your current subdomain is shown in your server's dashboard directly below the server name. Click it to copy it to your clipboard. A message then confirms that the subdomain was copied.
 
-![Header of the server "Pixelschmiede Survival" with the subdomain pixelschmiede.emerald.game below the server name highlighted](images/03-subdomain-kopieren.webp)
+![Header of the server "Pixelschmiede Survival" with the subdomain pixelschmiede.emerald.game below the server name highlighted](images/03-subdomain-kopieren.en.webp)
 
 You can also find the subdomain on the **Overview** page in the **Server Information** box, in the **Subdomain** row.
 
@@ -36,7 +36,7 @@ You can also find the subdomain on the **Overview** page in the **Server Informa
 2. **Edit the subdomain**\
    In the **Server Information** box, click the pencil icon in the **Subdomain** row. The **Manage Subdomain** dialog opens.
 
-   !["Server Information" card with the "Create Subdomain" entry and the pencil icon in the "Subdomain" row highlighted](images/01-subdomain-bearbeiten.webp)
+   !["Server Information" card with the "Create Subdomain" entry and the pencil icon in the "Subdomain" row highlighted](images/01-subdomain-bearbeiten.en.webp)
 
 3. **Choose a subdomain**\
    In the **Choose subdomain** step, enter the name you want in the subdomain name field. If the name is still available, a message tells you so.

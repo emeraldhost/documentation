@@ -112,7 +112,7 @@ A kick disconnects the player from the server. They can join again right away. F
 1. **Choose kick**\
    Click **Kick** in the player's menu (**…**) or **Kick player** at the top.
 
-   ![Open menu (…) of the player Luca with the "Kick" entry highlighted](images/04-menue-kicken.webp)
+   ![Open menu (…) of the player Luca with the "Kick" entry highlighted](images/04-menue-kicken.en.webp)
 
 2. **Enter a reason (optional)**\
    The player sees the **Reason** when disconnected.
