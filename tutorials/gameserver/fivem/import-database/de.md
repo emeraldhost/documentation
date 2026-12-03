@@ -6,6 +6,7 @@ description: "SQL-Datei über phpMyAdmin in die Datenbank Deines FiveM Servers i
 tags: []
 date: "2026-08-07"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -45,7 +46,7 @@ Wenn in Deiner Datenbank schon Daten liegen, exportiere sie vor dem Import.
 > Ein [Backup](/tutorials/gameserver/create-backup) aus der Verwaltung sichert die Dateien Deines Servers. Deine Datenbank sicherst Du separat über phpMyAdmin.
 
 1. **phpMyAdmin öffnen**\
-   Klicke in der Verwaltung unter **Datenbanken** auf das **External-Symbol** neben Deiner Datenbank und melde Dich an.
+   Klicke in der Verwaltung unter **Datenbanken** in der Zeile Deiner Datenbank auf den Button **phpMyAdmin** und melde Dich mit dem **Benutzernamen** und dem **Passwort** aus der Tabelle an.
 
 2. **Datenbank auswählen**\
    Klicke in der linken Seitenleiste auf Deine Datenbank.

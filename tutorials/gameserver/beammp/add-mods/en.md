@@ -6,7 +6,7 @@ description: "Add mods to a BeamMP server"
 tags: []
 date: "2025-10-15"
 visibility: "public"
-updated: "2026-04-10"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["beammp"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/beammp/add-admin", "gameserver/beammp/add-savegame", "game
 You can install mods on your server to enhance the gameplay experience.
 
 > [!WARNING]
-> Stop your server before adding mods. Mods must **not be archived** (e.g. `.zip`) – extract them first.
+> Stop your server before adding mods. Mods for the players stay **`.zip` files**: do not extract them, the server only loads `.zip` files in `Resources/Client/`.
 
 1. **Download mods**\
    Download the desired mods from [BeamNG.drive Mods](https://www.beamng.com/resources/) or the [BeamMP Forum](https://forum.beammp.com/).
@@ -34,7 +34,7 @@ You can install mods on your server to enhance the gameplay experience.
    Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
 
 4. **Upload mods**\
-   Upload the extracted mod files to the following directory:
+   Upload the mod files in `.zip` format to the following directory:
 
    ```text
    /Resources/Client/

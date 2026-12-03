@@ -6,6 +6,7 @@ description: "Add an admin to a Fistful of Frags server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fistful-of-frags"]
 author: "EmeraldHost Team"
@@ -59,7 +60,7 @@ For the admin list you need the SteamID in the format `STEAM_0:x:xxxxxxx`.
    "STEAM_0:1:16"		"bce"			// generic, kick, unban for this SteamID, no immunity
    "STEAM_0:1:12345678"	"99:z"			// all permissions, immunity level 99
    "[U:1:24691357]"	"z"			// same permissions using the Steam3 format
-   "!127.0.0.1"		"5:z"			// all permissions for this IP, immunity level 5
+   "!169.254.169.254"		"5:z"			// all permissions for this IP, immunity level 5
    ```
 
 4. **Apply the changes**\
@@ -133,27 +134,19 @@ Admins
 
 If you do not want to install plugins, the **server console** in the dashboard remains. You can run every server command there without being an admin inside the game.
 
-On top of that you can enable RCON to run the same commands from outside:
+On top of that you can use RCON to run the same commands from outside. RCON is active from the installation on, with the preset password `BitteAendereMich`. Be sure to set your own password:
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Open the Config Editor**\
+   Navigate to the **Config Editor** in the dashboard of your server and switch to **Expert mode**.
 
-2. **Open server.cfg**\
-   Open the following file via [SFTP](/tutorials/gameserver/establish-sftp-connection):
+2. **Set a password**\
+   In the **Server and downloads** group, enter a secure password in the **RCON password** field.
 
-   ```text
-   /fof/cfg/server.cfg
-   ```
+3. **Save and restart**\
+   Click **Review and save** and choose **Restart**.
 
-3. **Set a password**\
-   Add the following line and choose a secure password:
-
-   ```text
-   rcon_password "your-password"
-   ```
-
-4. **Start the server**\
-   Save the file and start your server.
+> [!WARNING]
+> The dashboard rewrites the `rcon_password` line in the `/fof/cfg/server.cfg` with the value of the **RCON password** field on every server start. If you change it directly in the file, it has no effect. The same applies to `hostname` and `sv_password`, which you set in the **Config Editor** in the **Server name** and **Server password** fields.
 
 > [!IMPORTANT]
 > In Fistful of Frags RCON runs over TCP on the same port number as the game – there is no separate RCON port. Anyone who knows your RCON password has full control over your server. When in doubt use the built-in console in the **dashboard** and pick a long, unique password.

@@ -6,7 +6,7 @@ description: "Configure a The Bus server using the dashboard, the admin menu and
 tags: []
 date: "2026-02-24"
 visibility: "public"
-updated: "2026-10-05"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-bus"]
 author: "EmeraldHost Team"
@@ -27,12 +27,15 @@ In the dashboard you can adjust the following options:
 
 | Setting | Description |
 |---------|-------------|
-| **Server Name** | The displayed name of your server |
-| **Server Passwort** | Password that players need to enter to join |
-| **Admin Passwort** | Password for the admin menu. The default is `BitteAendereMich`, and the field cannot be empty. |
-| **Maximale Spieler** | The maximum number of players on the server |
-| **Serverliste** | `1` = the server is shown in the public server list, `0` = the server is hidden there |
-| **Auto Update** | `1` = the server is updated automatically on start, `0` = no automatic update |
+| **Server name** | The name your server shows in the in-game server list (64 characters at most) |
+| **Server password** | Password that players need to enter to join. Leave it empty for an open server. |
+| **Admin password** | Password for the admin menu. The default is `BitteAendereMich`, and the field cannot be empty. |
+| **Maximum players** | The maximum number of players on the server (`1` to `64`, default `20`) |
+| **Listed in the server list** | Switch: when on, your server is shown in the public server list, when off it is hidden there |
+| **Automatic updates** | Switch: when on, your server fetches the latest game version on every start, when off it keeps the installed version |
+| **Steam beta branch** (expert mode) | Name of a Steam beta branch, leave it empty for the regular version. Reinstall the server after a change. |
+
+You only see the **Steam beta branch** field after switching to **Expert mode** in the **Config Editor**.
 
 1. **Open the dashboard**\
    Open the dashboard of your server.
@@ -69,7 +72,7 @@ You can find out how to change the map, operating plan and fleet in detail in th
 
 ## Other Settings in the ServerSettings.cfg
 
-The dashboard does not overwrite any other entries in `/TheBus/Settings/ServerSettings.cfg`. You can change these directly in the file:
+The dashboard does not overwrite any other entries in `/TheBus/Settings/ServerSettings.cfg`. You find them in the **Config Editor** in **Expert mode** under **More settings**, or you change them directly in the file:
 
 1. **Stop the server**\
    Stop your server via the dashboard.

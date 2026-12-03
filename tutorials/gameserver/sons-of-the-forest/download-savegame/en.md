@@ -6,6 +6,7 @@ description: "Download a savegame from a Sons Of The Forest server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["sons-of-the-forest"]
 author: "EmeraldHost Team"
@@ -19,6 +20,21 @@ related: ["gameserver/sons-of-the-forest/add-savegame", "gameserver/sons-of-the-
 ---
 
 You can download your server's savegame to your PC at any time – for example as an additional backup, to archive a world, or to move it to another server.
+
+## Download the save in the dashboard
+
+1. **Open Worlds**\
+   Open your server's dashboard and click **Worlds** in the left sidebar.
+
+2. **Choose Download**\
+   In the menu (**…**) of the save you want, choose **Download**. The saves are named after their slot, and the save with the status **Active** is the one your server loads.
+
+3. **Download the archive**\
+   Click **Create archive** and then **Download**. If your server is running, the dialog shows you whether the dashboard stops it briefly for a complete copy or whether the archive holds the state of the last save.
+
+You can find more about the **Worlds** page under [Manage Worlds](/tutorials/gameserver/manage-worlds).
+
+## Download the save via SFTP
 
 > [!WARNING]
 > Stop your server before downloading the files. While the server is running it saves regularly – otherwise you would download an incomplete or corrupted save.
@@ -47,7 +63,7 @@ You can download your server's savegame to your PC at any time – for example a
 
 > [!TIP]
 > **Which folder is the right one?**\
-> You can tell which save your server currently uses from the `SaveSlot` value in the file `/serverconfig/dedicatedserver.cfg`. If it contains `"SaveSlot": 1`, for example, you need the folder `0000000001`.
+> You can see which save your server currently uses in the dashboard in the **Config Editor** in the **World and save** category in the **Save slot** field. If it says `1`, for example, you need the folder `0000000001`.
 
 > [!NOTE]
 > Player data such as inventory, position and clothing is not part of the world savegame. Only the world state and your buildings are saved.

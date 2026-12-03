@@ -6,7 +6,7 @@ description: "Einem V Rising Server beitreten"
 tags: []
 date: "2026-04-09"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/v-rising/enable-server-list", "gameserver/v-rising/fix-eos
 ## Verbindungsdaten finden
 
 > [!WARNING]
-> Für die Verbindung benötigst Du die **IP-Adresse** und den **Query Port** Deines Servers. Den Query Port findest Du im **Config-Editor** Deines Servers in der Verwaltung. Verwende **nicht** den Game Port, sondern den Query Port!
+> Für die Verbindung benötigst Du die **IP-Adresse** und den **Query Port** Deines Servers. Den Query-Port findest Du in der Verwaltung im **Config-Editor** im **Expertenmodus** im Bereich **Server und Speichern** im Feld **Query-Port**. Er wird automatisch vergeben und lässt sich nicht ändern. Verwende **nicht** den Game Port, sondern den Query-Port!
 
 ## Über den Steam-Server-Browser
 

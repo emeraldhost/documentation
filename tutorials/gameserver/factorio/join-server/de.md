@@ -6,7 +6,7 @@ description: "Einem Factorio Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["factorio"]
 author: "EmeraldHost Team"
@@ -55,27 +55,17 @@ Factorio hat keinen Steam-Server-Browser für Mietserver. Du verbindest Dich sta
 Ist Dein Server öffentlich gelistet, kannst Du ihn auch über **Multiplayer** → **Browse public games** suchen und beitreten.
 
 > [!NOTE]
-> Damit Dein Server dort erscheint, benötigst Du gültige factorio.com-Zugangsdaten. Trage sie in der Verwaltung im **Config-Editor** in den Feldern **Server Benutzername** und **Server Token** ein. Der Token ist sicherer als das Passwort und lässt sich auf factorio.com in Deinem Profil abrufen.
+> Damit Dein Server dort erscheint, benötigst Du gültige factorio.com-Zugangsdaten. Trage sie in der Verwaltung im **Config-Editor** in der Gruppe **Server** in den Feldern **factorio.com-Benutzername** und **factorio.com-Token** ein. Der Token ist sicherer als das Passwort und lässt sich auf factorio.com in Deinem Profil abrufen.
 >
-> Zusätzlich muss in der Datei `data/server-settings.json` die Sichtbarkeit auf öffentlich stehen. Die Datei bearbeitest Du per [SFTP](/tutorials/gameserver/establish-sftp-connection):
+> Zusätzlich muss in der Gruppe **Allgemein** der Schalter **In der öffentlichen Serverliste** eingeschaltet sein. Nach der Installation ist er bereits eingeschaltet.
 >
-> ```json
-> "visibility":
-> {
->   "public": true
-> }
-> ```
->
-> Starte Deinen Server anschließend neu.
-
-> [!TIP]
-> Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server nicht mehr startet.
+> Speichere anschließend und starte Deinen Server neu.
 
 > [!WARNING]
-> Trage `username` und `token` nicht direkt in der Datei `data/server-settings.json` ein. Beide Werte werden bei jedem Serverstart aus den Feldern **Server Benutzername** und **Server Token** der Verwaltung überschrieben.
+> Trage `username` und `token` nicht direkt in der Datei `data/server-settings.json` ein. Beide Werte werden bei jedem Serverstart aus den Feldern **factorio.com-Benutzername** und **factorio.com-Token** der Verwaltung überschrieben.
 
 > [!IMPORTANT]
 > Client und Server müssen **exakt dieselbe Spielversion** und **dieselben Mods** verwenden. Factorio prüft dies per Prüfsumme und verweigert die Verbindung, wenn etwas abweicht.
 
 > [!NOTE]
-> Standardmäßig ist auf einem Factorio-Server die Option `require_user_verification` aktiv. Spieler benötigen dadurch einen gültigen factorio.com-Account, um beitreten zu können.
+> Standardmäßig ist auf einem Factorio-Server die Option `require_user_verification` aktiv. Spieler benötigen dadurch einen gültigen factorio.com-Account, um beitreten zu können. Ändern kannst Du das im **Config-Editor** mit dem Schalter **Nur mit factorio.com-Konto** in der Gruppe **Spiel**.

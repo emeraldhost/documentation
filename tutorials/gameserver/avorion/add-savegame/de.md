@@ -6,6 +6,7 @@ description: "Savegame auf einem Avorion Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["avorion"]
 author: "EmeraldHost Team"
@@ -67,25 +68,25 @@ Lade den Ordner deshalb immer **vollständig** hoch – einzelne Dateien daraus 
    Du erkennst es daran, dass darin bereits ein Ordner mit dem Namen Deiner aktuellen Galaxie liegt – mit den Dateien `server.ini`, `admin.xml` und `modconfig.lua` darin.
 
    > [!NOTE]
-   > Welches Verzeichnis Dein Server verwendet, gibt der Startparameter `--datapath` vor; der Galaxie-Ordner liegt darin unter seinem Namen (`<Datenverzeichnis>/<Galaxie-Name>`). Existiert noch gar kein Galaxie-Ordner, starte den Server einmal – die Ordnerstruktur und die `server.ini` werden erst beim ersten Start angelegt. Stoppe ihn anschließend wieder.
+   > Deine Galaxien liegen immer im Ordner `galaxy`, jede in einem eigenen Unterordner mit ihrem Namen (`/galaxy/<Galaxie-Name>`). Den Ordner Deiner ersten Galaxie samt `server.ini` legt bereits die Installation an.
 
 4. **Galaxie-Ordner hochladen**\
    Lade den kompletten Ordner Deiner Galaxie mit allen enthaltenen Dateien in dieses Verzeichnis hoch.
 
    > [!WARNING]
-   > Verwende einen Ordnernamen ohne Leerzeichen und Sonderzeichen und halte ihn kurz. Ersetze Leerzeichen am besten durch Unterstriche, zum Beispiel `Meine_Galaxie` – Leerzeichen im Ordnernamen führen sonst zu Problemen beim Start.
+   > Verwende einen Ordnernamen ohne Leerzeichen und Sonderzeichen und halte ihn kurz. Ersetze Leerzeichen am besten durch Unterstriche, zum Beispiel `Meine_Galaxie` – das Feld **Galaxie** im **Config-Editor** erlaubt keine Leerzeichen.
 
 5. **Galaxie-Namen eintragen**\
-   Öffne die **Verwaltung**, wechsle zum **Config-Editor** und trage im Feld für den Galaxie-Namen (**Galaxy Name**) exakt den Ordnernamen Deiner hochgeladenen Galaxie ein – inklusive Groß- und Kleinschreibung.
+   Öffne die **Verwaltung**, wechsle zum **Config-Editor** und trage in der Gruppe **Neue Galaxie** im Feld **Galaxie** exakt den Ordnernamen Deiner hochgeladenen Galaxie ein – inklusive Groß- und Kleinschreibung. Das Feld erlaubt nur Buchstaben, Ziffern, `_` und `-`.
 
 6. **Server starten**\
    Speichere alle Änderungen und starte Deinen Server. Beim Start wird jetzt Deine hochgeladene Galaxie geladen.
 
 > [!IMPORTANT]
-> Ordnername und eingetragener Galaxie-Name müssen **exakt** übereinstimmen. Passen sie nicht zusammen, legt Dein Server beim Start einfach eine neue, leere Galaxie unter dem eingetragenen Namen an – Deine hochgeladene Galaxie bleibt dann unberührt liegen und wird nicht geladen.
+> Ordnername und eingetragener Galaxie-Name müssen **exakt** übereinstimmen. Passen sie nicht zusammen, legt Dein Server beim Start eine neue, leere Galaxie unter dem eingetragenen Namen an (sofern ein Admin eingetragen ist) – Deine hochgeladene Galaxie bleibt dann unberührt liegen und wird nicht geladen.
 
 > [!WARNING]
-> Nimm Änderungen an den Servereinstellungen nur bei gestopptem Server vor. Werte, die Dein Server beim Start als Startparameter mitbekommt – etwa der Galaxie-Name –, werden beim Start in die `server.ini` geschrieben und überschreiben dort abweichende Einträge.
+> Nimm Änderungen an den Servereinstellungen nur bei gestopptem Server vor. Für die Einträge `name`, `maxPlayers`, `isListed` und `rconPassword` gibt die Verwaltung bei jedem Start die Werte aus dem **Config-Editor** vor, abweichende Einträge in der `server.ini` haben keine Wirkung. Ändere Servername, maximale Spieleranzahl, Sichtbarkeit in der Serverliste und RCON-Passwort deshalb dort.
 
 > [!TIP]
 > Möchtest Du Deine Galaxie zuerst sichern oder auf einen anderen Server umziehen, findest Du den Weg in die andere Richtung unter [Savegame herunterladen](/tutorials/gameserver/avorion/download-savegame).

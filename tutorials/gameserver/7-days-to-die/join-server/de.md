@@ -6,7 +6,7 @@ description: "Einem 7 Days to Die Server beitreten"
 tags: []
 date: "2026-03-18"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["7-days-to-die"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/7-days-to-die/download-savegame", "gameserver/7-days-to-di
 ## Verbindungsdaten finden
 
 > [!NOTE]
-> Die IP-Adresse und den Port Deines Servers findest Du in der **Verwaltung** Deines Servers unter der Übersicht. Der Standard-Port ist `26900`.
+> Die IP-Adresse und den Port Deines Servers findest Du in der **Verwaltung** Deines Servers unter der Übersicht. Nutze genau den Port aus der Übersicht, er kann vom Spiel-Standard `26900` abweichen.
 
 ## Über den Steam-Server-Browser
 

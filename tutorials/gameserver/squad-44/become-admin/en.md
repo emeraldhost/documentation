@@ -6,6 +6,7 @@ description: "Become an admin on a Squad 44 server"
 tags: []
 date: "2026-04-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["squad-44"]
 author: "EmeraldHost Team"
@@ -21,6 +22,9 @@ related: ["gameserver/squad-44/allow-team-change", "gameserver/squad-44/change-m
 Using the `Admins.cfg` file you can assign admin or moderator rights to players. In Squad 44, admins are always assigned to a **group** that defines which permissions they have.
 
 ## Add an admin
+
+> [!TIP]
+> Without SFTP, go to **Players** in the dashboard: there you add admins with their SteamID64 and group to the **Admins** list. The change takes effect after a restart.
 
 1. **Find SteamID64**\
    Note down the [SteamID64](/tutorials/gameserver/steamid64-find-out) of the player you want to give admin rights to.

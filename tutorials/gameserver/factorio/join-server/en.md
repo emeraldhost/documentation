@@ -6,7 +6,7 @@ description: "Join a Factorio server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["factorio"]
 author: "EmeraldHost Team"
@@ -55,27 +55,17 @@ Factorio does not have a Steam server browser for rented servers. Instead, you c
 If your server is listed publicly, you can also find and join it via **Multiplayer** → **Browse public games**.
 
 > [!NOTE]
-> For your server to appear there, you need valid factorio.com credentials. Enter them in the dashboard in the **Config Editor** in the fields **Server Benutzername** and **Server Token**. The token is safer than the password and can be retrieved from your profile on factorio.com.
+> For your server to appear there, you need valid factorio.com credentials. Enter them in the dashboard in the **Config Editor** in the **Server** group in the fields **factorio.com username** and **factorio.com token**. The token is safer than the password and can be retrieved from your profile on factorio.com.
 >
-> In addition, the visibility must be set to public in the file `data/server-settings.json`. You can edit the file via [SFTP](/tutorials/gameserver/establish-sftp-connection):
+> In addition, the **Listed in the public server list** switch in the **General** group must be on. After the installation it is already on.
 >
-> ```json
-> "visibility":
-> {
->   "public": true
-> }
-> ```
->
-> Afterwards, restart your server.
-
-> [!TIP]
-> Check the file with a JSON formatter like [JSONLint](https://jsonlint.com/) after editing – a single missing or extra comma is enough to stop the server from starting.
+> Afterwards, save and restart your server.
 
 > [!WARNING]
-> Do not enter `username` and `token` directly in the file `data/server-settings.json`. Both values are overwritten on every server start from the **Server Benutzername** and **Server Token** fields in the dashboard.
+> Do not enter `username` and `token` directly in the file `data/server-settings.json`. Both values are overwritten on every server start from the **factorio.com username** and **factorio.com token** fields in the dashboard.
 
 > [!IMPORTANT]
 > Client and server must use the **exact same game version** and the **same mods**. Factorio verifies this by checksum and refuses the connection if anything differs.
 
 > [!NOTE]
-> By default the option `require_user_verification` is enabled on a Factorio server. Players therefore need a valid factorio.com account in order to join.
+> By default the option `require_user_verification` is enabled on a Factorio server. Players therefore need a valid factorio.com account in order to join. You change this in the **Config Editor** with the **Only with a factorio.com account** switch in the **Gameplay** group.

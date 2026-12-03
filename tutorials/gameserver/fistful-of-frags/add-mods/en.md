@@ -6,7 +6,7 @@ description: "Add mods and plugins to a Fistful of Frags server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fistful-of-frags"]
 author: "EmeraldHost Team"
@@ -112,6 +112,9 @@ Plugins on a Fistful of Frags server run through **Metamod:Source** and **Source
 4. **Load the map**\
    Start your server and switch to the new map in the server console with `changelevel <map name>`. The map name is entered without the `.bsp` extension.
 
+> [!TIP]
+> If the server should always start with your map, enter its name without `.bsp` in the **Config Editor** in the **Game mode and maps** group in the **Start map** field. At most 20 characters made of letters, digits and `_` are allowed. Alternatively, upload the map in the dashboard on the **Worlds** page via **Upload** (`.bsp`, `.nav` or `.zip`) and set it as the standard there.
+
 > [!NOTE]
 > **Steam Workshop**\
 > The [Steam Workshop for Fistful of Frags](https://steamcommunity.com/app/265630/workshop/) contains weapon and character skins, models, sounds, HUD tweaks and maps. Skins and sounds are **purely client-side** and are subscribed to by each player individually – they do nothing on the server. There is no server-side integration for Workshop maps: upload the map as a `.bsp` file to the `/fof/maps/` folder.
@@ -127,21 +130,32 @@ The mapcycle files are **not** located in the `cfg` folder but directly in the g
 /fof/mapcycle_tp.txt      <- Teamplay
 ```
 
-Each file contains one map name per line, without the `.bsp` extension. Which file is used is defined in `/fof/cfg/server.cfg`:
+Each file contains one map name per line, without the `.bsp` extension. You choose which file is used in the dashboard in the **Config Editor** in the **Game mode and maps** group in the **Map cycle** field. The Config Editor writes your choice as `mapcyclefile` to `/fof/cfg/server.cfg`:
 
 ```text
 mapcyclefile "mapcycle.txt"
 ```
 
 > [!NOTE]
-> On top of that the settings `fof_sv_mapcycle_dm`, `fof_sv_mapcycle_dm_12`, `fof_sv_mapcycle_dm_32` and `fof_sv_mapcycle_tp` define which of the four files belongs to which slot count or mode. You save a custom rotation as an additional `.txt` file in the same folder and enter its file name at `mapcyclefile`.
+> On top of that the settings `fof_sv_mapcycle_dm`, `fof_sv_mapcycle_dm_12`, `fof_sv_mapcycle_dm_32` and `fof_sv_mapcycle_tp` define which of the four files belongs to which slot count or mode. You save a custom rotation as an additional `.txt` file in the same folder and enter its file name at `mapcyclefile` in `/fof/cfg/server.cfg` via [SFTP](/tutorials/gameserver/establish-sftp-connection), since the **Map cycle** field only offers the bundled lists.
 
 > [!TIP]
 > Also add your custom maps to the mapcycle file in use so they show up in the regular rotation instead of only being reachable via `changelevel`.
 
 ## Deliver custom maps to your players
 
-Players who do not own a custom map cannot join the server. With a download server (FastDL) they download the files automatically when connecting. Add the following lines to `/fof/cfg/server.cfg`:
+Players who do not own a custom map cannot join the server. With a download server (FastDL) they download the files automatically when connecting. You set this up in the dashboard in the **Config Editor** in the **Server and downloads** group:
+
+1. **Allow downloads**\
+   Keep the **Allow downloads from the server** switch on. After the installation it is already on.
+
+2. **Enter the FastDL URL**\
+   Enter the address of your download server in the **FastDL URL** field, e.g. `https://emerald.game/fastdl/`.
+
+3. **Save and restart**\
+   Click **Review and save** and choose **Restart**.
+
+The Config Editor writes the values as `sv_allowdownload` and `sv_downloadurl` to `/fof/cfg/server.cfg`:
 
 ```text
 sv_allowdownload 1

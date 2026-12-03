@@ -6,6 +6,7 @@ description: "Reset the world of a RuneScape Dragonwilds server"
 tags: []
 date: "2026-09-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["runescape-dragonwilds"]
 author: "EmeraldHost Team"
@@ -17,7 +18,7 @@ short_title: "Reset World"
 sort: 13
 related: ["gameserver/runescape-dragonwilds/create-backup", "gameserver/runescape-dragonwilds/download-savegame", "gameserver/runescape-dragonwilds/add-savegame", "gameserver/runescape-dragonwilds/create-custom-world"]
 ---
-The dashboard has no button to reset the world. On startup, the server always loads the most recent `.sav` file from the `RSDragonwilds/Saved/SaveGames` folder. If it finds none, it automatically creates a new standard world. So you get a fresh world by emptying that folder.
+The dashboard has no dedicated button to reset the world. On startup, the server always loads the most recent `.sav` file from the `RSDragonwilds/Saved/SaveGames` folder. If it finds none, it automatically creates a new standard world. So you get a fresh world by emptying that folder.
 
 > [!IMPORTANT]
 > Resetting removes your current world for good: all buildings and placed objects and with them your entire progress in this world. There is no undo. So always create a backup **first** – without one there is no way back to your old state.
@@ -38,10 +39,13 @@ The dashboard has no button to reset the world. On startup, the server always lo
    ```
 
 4. **Delete the saves**\
-   Delete all files in this directory. Keep the `SaveGames` folder itself – only delete its contents.
+   Delete all files in this directory. Keep the `SaveGames` folder itself, only delete its contents.
+
+   > [!TIP]
+   > Without SFTP, go to **Saves** in the dashboard: there you remove each save via **Delete**.
 
 5. **Set the world name**\
-   Optional: Open the **Config Editor** in the dashboard and enter the name the new world should get in the **Server Name** field. If you leave the field unchanged, the new world gets the name that is currently entered there.
+   Optional: Open the **Config Editor** in the dashboard and enter the name the new world should get in the **World name** field in the **General** section. If you leave the field unchanged, the new world gets the name that is currently entered there.
 
 6. **Start the server**\
    Start your server via the dashboard. While booting up, it creates a new standard world with that name.
@@ -63,7 +67,7 @@ The dashboard has no button to reset the world. On startup, the server always lo
 
 ## Load a different world
 
-If several `.sav` files are in the `SaveGames` folder, the server always loads the **most recent** one – the **Server Name** field alone is not enough to switch between existing worlds. The world you want has to be the only one in the folder.
+If several `.sav` files are in the `SaveGames` folder, the server always loads the **most recent** one. The **World name** field alone is not enough to switch between existing worlds. The world you want has to be the only one in the folder.
 
 1. **Stop the server**\
    Stop your server via the dashboard.
@@ -75,7 +79,7 @@ If several `.sav` files are in the `SaveGames` folder, the server always loads t
    Download every `.sav` file that should not be loaded to your PC and then delete it from the folder. In the end, only the `.sav` file of the world you want remains.
 
 4. **Set the world name**\
-   Open the **Config Editor** in the dashboard and enter the filename of this world without the `.sav` extension in the **Server Name** field. This keeps the world name in the dashboard in line with the world that is loaded.
+   Open the **Config Editor** in the dashboard and enter the filename of this world without the `.sav` extension in the **World name** field. This keeps the world name in the dashboard in line with the world that is loaded.
 
 5. **Start the server**\
    Start your server. It now loads the remaining world.

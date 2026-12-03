@@ -6,6 +6,7 @@ description: "Admin auf einem Space Station 14 Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-station-14"]
 author: "EmeraldHost Team"
@@ -18,41 +19,35 @@ sort: 1
 related: ["gameserver/space-station-14/create-backup", "gameserver/space-station-14/join-server", "gameserver/space-station-14/kick-ban-players"]
 ---
 
-Adminrechte speichert Space Station 14 **in der Datenbank Deines Servers**, nicht in einer Textdatei. Eine Datei wie `admins.txt` gibt es nicht. Damit Du überhaupt den ersten Admin anlegen kannst, trägst Du Dich zunächst über die `server_config.toml` als Host ein. Alle weiteren Admins vergibst Du anschließend bequem über ein Fenster im Spiel.
+Adminrechte speichert Space Station 14 **in der Datenbank Deines Servers**, nicht in einer Textdatei. Eine Datei wie `admins.txt` gibt es nicht. Damit Du überhaupt den ersten Admin anlegen kannst, trägst Du Dich zunächst im **Config-Editor** als Host ein. Alle weiteren Admins vergibst Du anschließend bequem über ein Fenster im Spiel.
 
 > [!NOTE]
 > Space Station 14 nutzt keine SteamID. Eingetragen wird Dein **SS14-Benutzername** – der Name, mit dem Du Dich im Launcher anmeldest – oder alternativ Deine **User-ID** (eine GUID).
 
 ## Ersten Admin einrichten
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung. Die Konfiguration wird nur beim Serverstart eingelesen.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-3. **server_config.toml öffnen**\
-   Öffne die Datei `server_config.toml`. Sie liegt im Hauptverzeichnis Deines Servers, neben der Server-Anwendung `Robust.Server`.
-
-4. **Benutzernamen eintragen**\
-   Ergänze folgenden Abschnitt und ersetze den Platzhalter durch Deinen SS14-Benutzernamen:
-
-   ```toml
-   [console]
-   login_host_user = "DeinSS14Name"
-   loginlocal = false
-   ```
+3. **Benutzernamen eintragen**\
+   Trage im Bereich **Zugang und Admins** im Feld **Host-Admin** Deinen SS14-Benutzernamen ein. Erlaubt sind Buchstaben, Ziffern und `_`. Das Feld schreibt den Wert `login_host_user` im Abschnitt `[console]` der `server_config.toml`.
 
    Der eingetragene Benutzer erhält beim Verbinden automatisch volle Hostrechte (`+HOST`) – das entspricht dem Befehl `promotehost`.
 
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
-6. **Beitreten**\
+5. **Beitreten**\
    Verbinde Dich mit Deinem Server. Du bist nun Host und kannst alle weiteren Admins vergeben.
 
+6. **Feld wieder leeren**\
+   Hast Du Dir über das Berechtigungsfenster (siehe unten) dauerhafte Adminrechte gegeben, leere das Feld **Host-Admin** wieder. Es ist nur zum Einrichten gedacht.
+
 > [!WARNING]
-> `loginlocal` ist standardmäßig aktiviert und gibt jeder Verbindung von `127.0.0.1` beziehungsweise `::1` automatisch Hostrechte. Auf einem gemieteten Server gehört diese Adresse nicht Dir allein – setze den Wert deshalb wie oben gezeigt auf `false`.
+> `loginlocal` ist standardmäßig aktiviert und gibt jeder Verbindung von `127.0.0.1` beziehungsweise `::1` automatisch Hostrechte. Für diesen Wert gibt es kein Feld im **Config-Editor**. Möchtest Du ihn abschalten, ändere bei gestopptem Server in der `server_config.toml` im Hauptverzeichnis Deines Servers im Abschnitt `[console]` die vorhandene Zeile `loginlocal = true` zu `loginlocal = false`. Ergänze die Zeile nur, wenn sie fehlt, denn ein doppelter Eintrag macht die Datei ungültig. Die Datei erreichst Du per [SFTP](/tutorials/gameserver/establish-sftp-connection) oder im **Config-Editor** in der Ansicht **Expertenmodus**, die auch die Dateien im Rohformat zeigt.
 
 ## Weitere Admins über das Berechtigungsfenster vergeben
 
@@ -116,7 +111,7 @@ promotehost <Spielername>
 Der Befehl erwartet genau ein Argument – den Benutzernamen eines verbundenen Spielers – und vergibt die Rechte nur **vorübergehend**. Er funktioniert ausschließlich in der Server-Konsole, nicht im Spiel.
 
 > [!NOTE]
-> Ob die Konsole in der Verwaltung Eingaben an den Server durchreicht, hängt von Deinem Server ab. Funktioniert der Befehl nicht, nutze den Weg über `login_host_user` in der `server_config.toml`.
+> Ob die Konsole in der Verwaltung Eingaben an den Server durchreicht, hängt von Deinem Server ab. Funktioniert der Befehl nicht, nutze den Weg über das Feld **Host-Admin** im **Config-Editor**.
 
 ## Adminfunktionen im Spiel
 
@@ -131,7 +126,7 @@ Der Befehl erwartet genau ein Argument – den Benutzernamen eines verbundenen S
 | `adminnotes <Benutzername>` | Zeigt die Notizen zu einem Spieler |
 
 > [!NOTE]
-> Space Station 14 hat kein Mod-System. Anpassungen an Deinem Server nimmst Du ausschließlich über die `server_config.toml` vor.
+> Space Station 14 hat kein Mod-System. Anpassungen an Deinem Server nimmst Du über den **Config-Editor** und die `server_config.toml` vor.
 
 > [!TIP]
 > Wie Du Spieler als Admin vom Server entfernst, erfährst Du unter [Spieler kicken & bannen](/tutorials/gameserver/space-station-14/kick-ban-players).

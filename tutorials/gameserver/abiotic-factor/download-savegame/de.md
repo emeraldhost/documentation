@@ -6,6 +6,7 @@ description: "Savegame von einem Abiotic Factor Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["abiotic-factor"]
 author: "EmeraldHost Team"
@@ -47,11 +48,11 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 
 > [!NOTE]
 > **Welcher Ordner ist der richtige?**\
-> Liegen mehrere Weltordner nebeneinander, ist derjenige aktuell, der über den Weltnamen Deines Servers geladen wird – standardmäßig `Cascade`. Im Zweifel hilft der Zeitstempel der Dateien: Der zuletzt geänderte Ordner ist der aktive Spielstand.
+> Liegen mehrere Weltordner nebeneinander, ist derjenige aktuell, den Du im **Config-Editor** in der Kategorie **Welt** unter **Name des Spielstands** eingetragen hast, standardmäßig `Cascade`.
 
 > [!TIP]
 > **Einstellungen mitsichern**\
-> Die Gameplay- und Sandbox-Einstellungen Deiner Welt stehen in der Datei `SandboxSettings.ini` im Weltordner – sie wird also zusammen mit dem Ordner heruntergeladen. Über den Startparameter `-SandboxIniPath=` kann die Datei an einem anderen Ort liegen, zum Beispiel direkt unter `/AbioticFactor/Saved/`.
+> Die Gameplay- und Sandbox-Einstellungen Deiner Welt stehen in der Datei `SandboxSettings.ini` im Weltordner – sie wird also zusammen mit dem Ordner heruntergeladen.
 >
 > Deine Adminliste liegt außerhalb des Weltordners und muss separat gesichert werden:
 >

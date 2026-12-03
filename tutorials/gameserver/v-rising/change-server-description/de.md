@@ -6,6 +6,7 @@ description: "Server Beschreibung auf einem V Rising Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ related: ["gameserver/v-rising/change-game-settings", "gameserver/v-rising/chang
    Navigiere zum **Config-Editor**.
 
 3. **Beschreibung eintragen**\
-   Trage die gewünschte Beschreibung im Feld **Server Beschreibung** ein.
+   Trage im Bereich **Allgemein** die gewünschte Beschreibung im Feld **Serverbeschreibung** ein (höchstens 256 Zeichen).
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

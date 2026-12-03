@@ -6,6 +6,7 @@ description: "Spieler auf einem Abiotic Factor Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["abiotic-factor"]
 author: "EmeraldHost Team"
@@ -84,4 +85,4 @@ BannedPlayer=76561198012345678
 > Für Abiotic Factor sind **keine Serverkonsole, keine Chat-Befehle und kein RCON** dokumentiert. Alles, was Kicken und Bannen betrifft, läuft über das Admin-Menü im Spiel oder über die `Admin.ini`. Befehle wie `/kick` oder `/ban` tauchen in der offiziellen Dokumentation nicht auf – verlasse Dich nicht auf kursierende Befehlslisten.
 
 > [!TIP]
-> Möchtest Du Deinen Server generell nur bestimmten Spielern zugänglich machen, setze ein Server-Passwort und gib es nur an diese Personen weiter.
+> Möchtest Du Deinen Server generell nur bestimmten Spielern zugänglich machen, ändere das **Server-Passwort** im **Config-Editor** (Kategorie **Allgemein**) und gib es nur an diese Personen weiter.

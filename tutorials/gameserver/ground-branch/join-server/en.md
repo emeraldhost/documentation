@@ -6,6 +6,7 @@ description: "Join a Ground Branch server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["ground-branch"]
 author: "EmeraldHost Team"
@@ -40,7 +41,7 @@ Ground Branch ships with its own **Server Browser**. You can either find your se
    Enter your server name in the search field (**Search servers…**). You can additionally use the filters to show or hide password protected, full or empty servers as well as servers with mods.
 
 5. **Join the server**\
-   Select your server from the list and click **Connect**. **Spectate** joins as a spectator instead.
+   Select your server from the list and click **Connect**. **Spectate** joins as a spectator instead. This only works if the **Spectator slots** field in the **Config Editor** is set to a value above `0`. After the installation it is set to `0`, so spectator slots are switched off.
 
 > [!TIP]
 > Use the **star icon** next to the server name to save your server as a favorite. Afterwards you can always find it on the **Favorites** tab, no matter whether it currently shows up in the public list.
@@ -71,7 +72,7 @@ If your server does not appear in the list, connect to it directly.
 
 ## Password protected server
 
-If a password is set for your server, the dialog **Password required** appears when joining. Enter the server password you configured in the dashboard.
+If a password is set for your server, the dialog **Password required** appears when joining. Enter the password you set in the dashboard in the **Config Editor** in the **Server password** field.
 
 ## Servers with mods
 

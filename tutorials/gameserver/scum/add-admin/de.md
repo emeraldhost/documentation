@@ -6,6 +6,7 @@ description: "Admin auf einem SCUM Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scum"]
 author: "EmeraldHost Team"
@@ -40,6 +41,9 @@ Admins werden auf einem SCUM Server ausschließlich über Konfigurationsdateien 
    ```text
    /SCUM/Saved/Config/WindowsServer/AdminUsers.ini
    ```
+
+   > [!TIP]
+   > Statt per SFTP kannst Du die Datei auch im **Config-Editor** bearbeiten: Wechsle in den **Expertenmodus** und öffne die Datei **AdminUsers.ini**. Läuft Dein Server noch, stoppt der Config-Editor ihn vor dem Speichern.
 
 4. **SteamID64 eintragen**\
    Trage pro Zeile genau eine SteamID64 ein:

@@ -6,6 +6,7 @@ description: "Savegame auf einem PixARK Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["pixark"]
 author: "EmeraldHost Team"
@@ -30,7 +31,7 @@ Ein fremder Spielstand lädt nur, wenn er zur Konfiguration Deines Servers passt
 | Voraussetzung | Erklärung |
 |---------------|-----------|
 | Gleiche Karte | Der Spielstand muss von derselben Karte stammen, die Dein Server startet. Startet Dein Server eine andere Karte, wird der Spielstand nicht geladen. |
-| Gleicher Weltname | PixARK legt die Welt unter dem Weltnamen ab, der beim Serverstart vorgegeben wird. Stammt der Spielstand von einem Anbieter, der einen anderen Weltnamen verwendet hat, findet Dein Server ihn nicht und erzeugt stattdessen eine neue Welt. |
+| Gleicher Weltname | PixARK legt die Welt im Ordner `ShooterGame/Saved/CubeServers/<Karte>/<Weltname>/` ab. Den Weltnamen, den Dein Server beim Start lädt, legst Du in der Verwaltung im **Config-Editor** im Feld **Weltname** fest (Standard: `World`). Stammt der Spielstand von einem Anbieter, der einen anderen Weltnamen verwendet hat, trage diesen Namen dort ein. Sonst findet Dein Server den Spielstand nicht und erzeugt stattdessen eine neue Welt. |
 
 > [!WARNING]
 > Startet Dein Server nach dem Hochladen mit einer frisch erzeugten Welt statt mit Deinem Spielstand, ist eine dieser beiden Voraussetzungen nicht erfüllt. Spiele in diesem Fall nicht weiter, sondern stoppe den Server sofort – sonst überschreibst Du den hochgeladenen Stand.
@@ -72,3 +73,7 @@ Ein fremder Spielstand lädt nur, wenn er zur Konfiguration Deines Servers passt
 
 > [!NOTE]
 > Läuft der Server erst einmal mit dem neuen Spielstand und funktioniert alles, kannst Du den umbenannten Ordner `Saved_alt` löschen. Lade ihn vorher auf Deinen PC herunter, wenn Du ihn behalten möchtest.
+
+> [!TIP]
+> **Nur eine Welt übertragen**\
+> Einzelne Welten verwaltest Du in der Verwaltung unter **Welten**. Dort lädst Du einen Weltordner als `.zip`- oder `.tar.gz`-Archiv hoch und legst fest, welche Welt Dein Server beim Start lädt. Der Server wird dafür gestoppt.

@@ -6,6 +6,7 @@ description: "Kick and ban players on a CryoFall server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["cryofall"]
 author: "EmeraldHost Team"
@@ -137,6 +138,8 @@ CryoFall has no server password. If you want to keep your server private, use th
    ```text
    /mod.whiteList.enabled 1
    ```
+
+   Alternatively you turn on the whitelist in the dashboard in the **Config Editor** with the **Whitelist** switch.
 
 3. **Check the list**\
    Verify the result:

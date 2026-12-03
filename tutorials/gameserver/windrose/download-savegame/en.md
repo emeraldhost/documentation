@@ -6,6 +6,7 @@ description: "Download a savegame from a Windrose server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["windrose"]
 author: "EmeraldHost Team"
@@ -33,7 +34,7 @@ You can download your server's savegame to your PC at any time – for example a
    Navigate to the following directory:
 
    ```text
-   /R5/Saved/SaveProfiles/Default/RocksDB/<GameVersion>/Worlds/
+   /R5/Saved/SaveProfiles/Default/RocksDB_v2/<GameVersion>/Worlds/
    ```
 
    The placeholder `<GameVersion>` corresponds to the version the world was created with.
@@ -45,7 +46,7 @@ You can download your server's savegame to your PC at any time – for example a
    Start your server again.
 
 > [!TIP]
-> The `<WorldID>` folder is named with an alphanumeric string. You can tell which folder is the right one from your server's [island ID](/tutorials/gameserver/windrose/set-island-id) – it matches the folder name. Note down the `<GameVersion>` and the island ID as well, so you can restore the save correctly later.
+> The name of the `<WorldID>` folder consists of 32 characters, namely digits and the letters A to F. You can tell which folder is the right one from your server's [island ID](/tutorials/gameserver/windrose/set-island-id) – it matches the folder name. Note down the `<GameVersion>` and the island ID as well, so you can restore the save correctly later.
 
 > [!TIP]
 > **Restoring the savegame**\

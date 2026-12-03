@@ -6,6 +6,7 @@ description: "Download a savegame from a Terraria tModLoader server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria-tmodloader"]
 author: "EmeraldHost Team"
@@ -33,7 +34,7 @@ You can download your server's savegame to your PC at any time – for example a
    Go to the following directory:
 
    ```text
-   /.local/share/Terraria/tModLoader/Worlds/
+   /saves/Worlds/
    ```
 
 4. **Download the files**\
@@ -44,7 +45,7 @@ You can download your server's savegame to your PC at any time – for example a
 
 > [!TIP]
 > **Find the right files**\
-> If there are several worlds in the directory, you can identify the active world by the name selected in the **Config Editor** in the dashboard. The `.wld` and the `.twld` file of a world always share the same filename.
+> If there are several worlds in the directory, you can identify the active world by the name in the **World name** field of the **Config Editor** in the dashboard. The `.wld` and the `.twld` file of a world always share the same filename.
 
 > [!TIP]
 > **Restore the savegame**\

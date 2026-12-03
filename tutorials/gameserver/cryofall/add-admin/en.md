@@ -6,6 +6,7 @@ description: "Add an admin to a CryoFall server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["cryofall"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/cryofall/add-mods", "gameserver/cryofall/add-savegame", "g
 Admins are called **operators** in CryoFall. What you enter is not a SteamID64 but the **in-game name** of the player – written exactly as it is shown in the bottom right corner of the main menu.
 
 > [!IMPORTANT]
-> The operator commands in the game only work once you already are an operator. That means you cannot grant yourself the **first** operator rank from inside the game – use the console in the dashboard or the configuration file of your server for that.
+> The operator commands in the game only work once you already are an operator. That means you cannot grant yourself the **first** operator rank from inside the game – use the console or the **Config Editor** in the dashboard or the configuration file of your server for that.
 
 ## Find your name
 
@@ -54,6 +55,22 @@ This is the quickest way and works while the server is running.
    ```text
    opList
    ```
+
+## Add an operator in the Config Editor
+
+This way also works if you have never joined your server.
+
+1. **Open the dashboard**\
+   Open the dashboard of your server.
+
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
+
+3. **Enter the name**\
+   In the **Access and admins** section, enter your in-game name in the **Operators** list, one name per entry.
+
+4. **Save and start**\
+   Save the setting. If your server is running, the dashboard stops it for this. Start it again afterwards.
 
 ## Add an operator via the configuration file
 
@@ -101,7 +118,7 @@ Once you are an operator yourself you can grant further rights directly in the g
 
 ## Moderators
 
-Moderators can manage players – kick, ban and mute them – but do not have full operator access.
+Moderators can manage players – kick, ban and mute them – but do not have full operator access. You add them in the **Config Editor** in the **Moderators** list, in the game with `/moderatorAdd` or in the `SettingsServer.xml`:
 
 ```xml
 <server_moderators_list>Name1,Name2</server_moderators_list>
@@ -127,11 +144,11 @@ Moderators can manage players – kick, ban and mute them – but do not have fu
 
 ## What operators can do on top
 
-As an operator you can open the in-game menu (`Esc` key) and use the **Edit** button to adjust things like the description, the welcome message and the game rates of your server without editing any files.
+As an operator you can open the in-game menu (`Esc` key) and use the **Edit** button to adjust things like the welcome message and the game rates of your server without editing any files. You also find the welcome message in the **Config Editor** in the **Welcome message** field.
 
 > [!WARNING]
 > **Settings managed by the dashboard**\
-> Server name, description, server list, maximum players, autosave interval and the number of saved states are written from the **dashboard** into `SettingsServer.xml` on every start. If you change these values in the file or in the game they are lost on the next start – only change them in the dashboard.
+> Server name, description, server list, maximum players, autosave interval and the number of saved states are written from the **dashboard** into `SettingsServer.xml` on every start. If you change these values in the file or in the game, for example the description via **Edit**, they are lost on the next start – only change them in the dashboard in the **Config Editor**.
 
 > [!TIP]
 > To learn how to remove players from your server as an operator or moderator, see [Kick & Ban Players](/tutorials/gameserver/cryofall/kick-ban-players).

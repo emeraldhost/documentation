@@ -6,6 +6,7 @@ description: "Kick and ban players on a SCUM server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scum"]
 author: "EmeraldHost Team"
@@ -113,6 +114,9 @@ All lists are located in the following directory, accessible via [SFTP](/tutoria
 
 2. **Edit the file**\
    Open the desired file via SFTP and enter the SteamID64 – one per line. If the file does not exist yet, create it.
+
+   > [!TIP]
+   > You can also edit `BannedUsers.ini`, `ExclusiveUsers.ini` and `WhitelistedUsers.ini` in the **Config Editor**: switch to **Expert mode** and open the desired file. If your server is still running, the Config Editor stops it before saving.
 
 3. **Start the server**\
    Save the file and start your server.

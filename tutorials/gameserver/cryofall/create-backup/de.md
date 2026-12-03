@@ -6,7 +6,7 @@ description: "Backup eines CryoFall Servers erstellen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["cryofall"]
 author: "EmeraldHost Team"
@@ -42,12 +42,12 @@ Den genauen Ablauf zum Erstellen, Verwalten und Wiederherstellen eines Backups f
 
 ## Interne Speicherstände von CryoFall
 
-CryoFall legt zusätzlich eigene Sicherungen der Welt an. Zwei Werte dazu steuerst Du in der **Verwaltung** Deines Servers:
+CryoFall legt zusätzlich eigene Sicherungen der Welt an. Zwei Werte dazu steuerst Du in der **Verwaltung** Deines Servers im **Config-Editor**:
 
 | Einstellung | Bedeutung |
 |-------------|-----------|
-| **Automatischer Speicher Interval** | Abstand in Minuten, in dem die Welt automatisch gespeichert wird |
-| **Auto Backups Count** | Anzahl der Speicherstände, die der Server aufbewahrt |
+| **Automatisch speichern alle** | Abstand in Minuten, in dem die Welt automatisch gespeichert wird (`1` bis `1440`, Standard `30`) |
+| **Aufbewahrte Backups** | Anzahl der älteren Speicherstände, die der Server aufbewahrt, bevor er die ältesten löscht (`3` bis `100`, Standard `3`) |
 
 > [!IMPORTANT]
 > Diese internen Sicherungen liegen auf demselben Server wie Deine Welt. Sie helfen Dir bei einem beschädigten Spielstand, ersetzen aber kein richtiges Backup. Lade besonders wichtige Stände zusätzlich auf Deinen PC herunter.

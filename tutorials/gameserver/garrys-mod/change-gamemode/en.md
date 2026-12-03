@@ -6,6 +6,7 @@ description: "Change the gamemode on a Garry's Mod server"
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -60,7 +61,7 @@ An overview of some well-known gamemodes:
 The easiest way to install a gamemode is through your server's Workshop collection.
 
 1. **Add the gamemode to the collection**\
-   Add the gamemode in the [Steam Workshop for Garry's Mod](https://steamcommunity.com/app/4000/workshop/) to the collection your server loads. How to create a collection and enter it in the **Workshop ID** field is explained in [Add mods](/tutorials/gameserver/garrys-mod/add-mods).
+   Add the gamemode in the [Steam Workshop for Garry's Mod](https://steamcommunity.com/app/4000/workshop/) to the collection your server loads. How to create a collection and enter it in the **Workshop collection** field is explained in [Add mods](/tutorials/gameserver/garrys-mod/add-mods).
 
 2. **Find the folder name**\
    Find out the folder name of the gamemode as described in [Find the correct folder name](#find-the-correct-folder-name).
@@ -122,7 +123,7 @@ You upload gamemodes that do not come from the Workshop (for example from GitHub
    ```
 
 4. **Enter a matching map**\
-   Enter a map that matches the gamemode in the **Map** field. The default map `gm_flatgrass` is meant for Sandbox. How to enter a different map is explained in [Change map](/tutorials/gameserver/garrys-mod/change-map).
+   Enter a map that matches the gamemode in the **Start map** field. The default map `gm_flatgrass` is meant for Sandbox. How to enter a different map is explained in [Change map](/tutorials/gameserver/garrys-mod/change-map).
 
 5. **Restart the server**\
    Save the setting and restart your server.

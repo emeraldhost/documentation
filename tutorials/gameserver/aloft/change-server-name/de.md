@@ -6,7 +6,7 @@ description: "Schritt-für-Schritt-Anleitung, wie Du den Namen Deines Aloft-Serv
 tags: []
 date: "2025-10-09"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["aloft"]
 author: "EmeraldHost Team"
@@ -22,20 +22,17 @@ related: ["gameserver/aloft/add-savegame", "gameserver/aloft/change-number-of-is
 > [!NOTE]
 > Der Servername ist wichtig, um Deinen Aloft-Server in der öffentlichen Server Liste zu finden.
 
-1. **Dashboard öffnen**\
-   Öffne Dein Dashboard und wähle Deinen Aloft Server aus.
+1. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Aloft Servers und klicke in der linken Seitenleiste auf **Config-Editor**.
 
-2. **Config-Editor öffnen**\
-   Gehe zum **Config-Editor**.
+2. **Servername finden**\
+   Klicke links unter **Einstellungen** auf die Kategorie **Allgemein**. Dort findest Du das Feld **Servername**.
 
-3. **Server Name finden**\
-   Scrolle nach unten zu „Server Name“.
+3. **Namen ändern**\
+   Ändere den Namen auf den gewünschten Servernamen, höchstens 100 Zeichen.
 
-4. **Namen ändern**\
-   Ändere den Namen auf den gewünschten Servernamen.
-
-5. **Server neustarten**\
-   Starte Deinen Server neu, damit die Änderungen übernommen werden.
+4. **Prüfen und speichern**\
+   Klicke auf **Prüfen und speichern**. Läuft Dein Server, wähle im Dialog **Änderungen speichern** unter **Beim Speichern** die Option **Neu starten** und bestätige mit **Stoppen, speichern und starten**.
 
 > [!WARNING]
-> Der Servername darf keine Leerzeichen enthalten.
+> Der Servername darf keine Leerzeichen enthalten. Erlaubt sind nur Buchstaben, Zahlen, `_` und `-`.

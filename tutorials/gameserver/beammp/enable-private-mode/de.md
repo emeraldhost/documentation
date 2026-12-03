@@ -6,6 +6,7 @@ description: "Privat-Modus auf einem BeamMP Server aktivieren oder deaktivieren"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["beammp"]
 author: "EmeraldHost Team"
@@ -25,12 +26,12 @@ related: ["gameserver/beammp/download-savegame", "gameserver/beammp/enable-chat-
    Navigiere zum **Config-Editor**.
 
 3. **Privat-Modus einstellen**\
-   Trage im Feld **Private** den gewünschten Wert ein:
+   Stelle im Bereich **Allgemein** den Schalter **Privater Server** ein:
 
-   | Wert | Beschreibung |
+   | Schalter | Beschreibung |
    |------|-------------|
-   | `true` | Server ist privat und nicht in der Serverliste sichtbar |
-   | `false` | Server ist öffentlich und in der Serverliste sichtbar (Standard) |
+   | eingeschaltet | Server ist privat und nicht in der Serverliste sichtbar. Spieler treten nur über die direkte Adresse bei. |
+   | ausgeschaltet | Server ist öffentlich und in der Serverliste sichtbar (Standard) |
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

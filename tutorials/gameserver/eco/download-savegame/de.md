@@ -6,6 +6,7 @@ description: "Savegame von einem Eco Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["eco"]
 author: "EmeraldHost Team"
@@ -75,3 +76,9 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 > [!NOTE]
 > **Regelmäßige Sicherungen**\
 > Für automatische bzw. regelmäßige Sicherungen kannst Du auch die Backup-Funktion nutzen: [Backup erstellen](/tutorials/gameserver/eco/create-backup).
+
+> [!NOTE]
+> `Game` ist der Standardname. Hast Du in der Verwaltung im **Config-Editor** im Feld **Spielstand** einen anderen Namen eingetragen, heißen die beiden Dateien entsprechend, zum Beispiel `Testwelt.db` und `Testwelt.eco`.
+
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung auf der Seite **Welten**: Dort lädst Du einen Spielstand bei gestopptem Server herunter. Mehr dazu unter [Welten verwalten](/tutorials/gameserver/manage-worlds).

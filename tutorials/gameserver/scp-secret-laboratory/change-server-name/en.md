@@ -6,6 +6,7 @@ description: "Change the server name on a SCP: Secret Laboratory server"
 tags: []
 date: "2026-10-02"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -17,44 +18,25 @@ short_title: "Change Server Name"
 sort: 18
 related: ["gameserver/scp-secret-laboratory/set-up-server-info", "gameserver/scp-secret-laboratory/get-server-verified", "gameserver/scp-secret-laboratory/edit-config-files", "gameserver/scp-secret-laboratory/change-max-players"]
 ---
-The server name is the name under which your server is shown in the public SCP: Secret Laboratory server list. You set it with the `server_name` key in the `config_gameplay.txt` file. You can find the basics of editing the configuration files in the [Edit configuration files](/tutorials/gameserver/scp-secret-laboratory/edit-config-files) guide.
-
-> [!WARNING]
-> The path to the configuration file contains the game port of your server: `/.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt`. Replace `<Port>` with the actual game port of your server. You can find the game port in the dashboard under **Overview**.
+The server name is the name under which your server is shown in the public SCP: Secret Laboratory server list. You set it in the dashboard in the **Config Editor** in the **Server name** field. The field writes the `server_name` key to the `config_gameplay.txt` file.
 
 ## Change the server name
 
-1. **Find out the game port**\
-   Open the dashboard of your server and note the game port shown under **Overview**.
+1. **Open the Config Editor**\
+   Open the dashboard of your server and navigate to the **Config Editor**.
 
-2. **Stop the server**\
-   Stop your server via the dashboard.
-
-3. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
-
-4. **Open the configuration file**\
-   Open the following file – replace `<Port>` with your game port:
+2. **Enter the server name**\
+   In the **General** section, replace the placeholder `My Server Name` in the **Server name** field with the name you want for your server, e.g.:
 
    ```text
-   /.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt
+   Emerald Community | Vanilla
    ```
 
-5. **Enter the server name**\
-   The `server_name` key is at the very top of the file. By default, it contains a placeholder such as:
+3. **Save and restart**\
+   Click **Review and save** and choose **Restart**. The new name takes effect after the start.
 
-   ```text
-   server_name: My Server Name
-   ```
-
-   Replace the placeholder with the name you want for your server, e.g.:
-
-   ```text
-   server_name: Emerald Community | Vanilla
-   ```
-
-6. **Start the server**\
-   Save the file and start your server via the dashboard. The new name takes effect after the start.
+> [!TIP]
+> Alternatively, you can change the `server_name` key directly in the file `/.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt` via SFTP. Replace `<Port>` with the game port shown under **Overview** in the dashboard. How this works is shown in [Edit configuration files](/tutorials/gameserver/scp-secret-laboratory/edit-config-files).
 
 > [!NOTE]
 > Your server – and therefore its name – only appears in the public server list if it has been verified by Northwood. Without verification, players join via Direct Connect, see [Join the server](/tutorials/gameserver/scp-secret-laboratory/join-server).
@@ -64,7 +46,7 @@ The server name is the name under which your server is shown in the public SCP: 
 
 ## Customize the player list title
 
-Directly below `server_name` there are two more keys that control the title above the in-game player list:
+You set the title above the in-game player list in the **Config Editor** in the **Player list title** field. In `config_gameplay.txt`, there are two keys for it directly below `server_name`:
 
 ```text
 #default - uses server_name
@@ -81,7 +63,7 @@ An example of a custom title:
 player_list_title: Emerald Community – Player List
 ```
 
-You change these keys the same way as `server_name`: stop the server, edit the file, start the server via the dashboard.
+You change `player_list_title` in the **Player list title** field. There is no field of its own for `player_list_title_rate`: you find the key in the **Config Editor** in **Expert mode** under **More settings**, or you change it directly in the file via SFTP.
 
 > [!NOTE]
 > The `report_server_name` key further down in the file has nothing to do with the name in the server list – it is only used for player reports sent via a Discord webhook.

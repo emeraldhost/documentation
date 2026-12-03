@@ -6,6 +6,7 @@ description: "Kick and ban players on a DayZ server"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -76,6 +77,10 @@ You can also ban players directly via chat command without manually editing the 
    ```text
    #exec ban <name>
    ```
+
+## Ban via the Players page
+
+In the dashboard, the **Players** page has the lists **Banned players** (file `ban.txt`), **BattlEye bans** and **Whitelist**. With **Add player** you add a player with their SteamID64 or Steam profile link, and you remove them again via the menu (**…**) in their row. DayZ rewrites these files when it shuts down, so you can only edit the lists while your server is stopped. The changes apply from the next start. How the page works in detail is explained in [Manage players](/tutorials/gameserver/manage-players).
 
 ## Command overview
 

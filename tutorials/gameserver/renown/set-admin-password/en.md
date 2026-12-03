@@ -6,6 +6,7 @@ description: "Set the admin password on a Renown server"
 tags: []
 date: "2026-05-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["renown"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ The admin password lets you log in as an admin in-game and run admin commands.
    Navigate to the **Config Editor**.
 
 3. **Set admin password**\
-   Enter the desired password in the **Admin Password** field and save the setting.
+   Enter the desired password in the **Admin password** field and save the setting. The field must not be empty. At most 64 characters are allowed, without spaces and without the characters `"`, `'`, `` ` ``, `#`, `;` and `\`.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

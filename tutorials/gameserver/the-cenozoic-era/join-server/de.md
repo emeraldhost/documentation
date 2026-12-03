@@ -6,6 +6,7 @@ description: "Einem The Cenozoic Era Server beitreten"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-cenozoic-era"]
 author: "EmeraldHost Team"
@@ -36,7 +37,7 @@ The Cenozoic Era besitzt einen **Serverbrowser im Spiel**. Dort erscheint Dein S
    Öffne im Hauptmenü den Serverbrowser (**Servers** beziehungsweise **Server Browser**).
 
 3. **Nach Deinem Server suchen**\
-   Gib in der Suche den Namen Deines Servers ein. Es ist der Name, der in der Konfiguration Deines Servers hinterlegt ist.
+   Gib in der Suche den Namen Deines Servers ein. Es ist der Name aus dem Feld **Servername** im **Config-Editor** Deiner Verwaltung.
 
 4. **Liste aktualisieren**\
    Aktualisiere die Serverliste, damit die Server neu abgefragt werden.

@@ -6,6 +6,7 @@ description: "Download a savegame from a SCUM server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scum"]
 author: "EmeraldHost Team"
@@ -22,6 +23,9 @@ You can download your server's save to your PC at any time – for example as an
 
 > [!WARNING]
 > Stop your server before downloading the files. SCUM constantly writes to the database while running – otherwise you would download an incomplete or corrupted save.
+
+> [!TIP]
+> Without SFTP, open **Worlds** in the dashboard: there you download the save to your PC with **Download**. The database and its two companion files are always taken over together, see [Manage Worlds](/tutorials/gameserver/manage-worlds).
 
 1. **Stop the server**\
    Stop your server via the dashboard.

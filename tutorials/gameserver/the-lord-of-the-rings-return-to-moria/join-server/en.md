@@ -6,6 +6,7 @@ description: "Join a The Lord of the Rings Return to Moria server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-lord-of-the-rings-return-to-moria"]
 author: "EmeraldHost Team"
@@ -75,7 +76,7 @@ The direct connection works independently of the invite code and is the most rel
 If a password is set for your server, your friends need it both when joining with the invite code and when connecting directly.
 
 > [!WARNING]
-> The password is case-sensitive. Pass it on to your friends exactly as it is stored in the **Config Editor**.
+> The password is case-sensitive. Pass it on to your friends exactly as it is stored in the **Server password** field in the **Config Editor**.
 
 > [!NOTE]
 > The `OptionalPassword` entry in `MoriaServerConfig.ini` is applied automatically from the **Config Editor** of your server on every start. Changing it directly in the file therefore does not persist.

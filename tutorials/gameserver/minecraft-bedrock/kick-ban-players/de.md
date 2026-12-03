@@ -6,6 +6,7 @@ description: "Spieler auf einem Minecraft Bedrock Edition Server kicken und bann
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-bedrock"]
 author: "EmeraldHost Team"
@@ -18,11 +19,11 @@ sort: 11
 related: ["gameserver/minecraft-bedrock/increase-slots", "gameserver/minecraft-bedrock/join-server", "gameserver/minecraft-bedrock/upload-world", "gameserver/minecraft-bedrock/use-tp-command"]
 ---
 
-Du kannst Spieler per Ingame-Befehl oder über die Serverkonsole kicken und bannen.
+Du kannst Spieler per Ingame-Befehl, über die Serverkonsole oder in der Verwaltung auf der Seite **Spieler** kicken. Einen Bann-Befehl hat der Minecraft Bedrock Dedicated Server nicht.
 
 ## Spieler kicken
 
-Gib folgenden Befehl im Chat oder in der Serverkonsole ein:
+Gib folgenden Befehl im Chat oder in der Serverkonsole ein (in der Konsole ohne `/`):
 
 ```text
 /kick <Name>
@@ -30,33 +31,21 @@ Gib folgenden Befehl im Chat oder in der Serverkonsole ein:
 
 Der Spieler wird vom Server entfernt, kann aber erneut beitreten.
 
+> [!TIP]
+> Alternativ kickst Du einen Spieler in der Verwaltung auf der Seite **Spieler** über **Spieler kicken** per Gamertag. Das geht nur, solange Dein Server läuft und der Spieler online ist.
+
 ## Spieler bannen
 
-```text
-/ban <Name>
-```
-
-Der Spieler wird dauerhaft vom Server ausgeschlossen.
+Der Bedrock Dedicated Server kennt keinen `/ban`-Befehl und keine Bannliste. Möchtest Du Spieler dauerhaft fernhalten, nutze die [Allowlist](/tutorials/gameserver/minecraft-bedrock/enable-allowlist): Ist sie eingeschaltet, kommen nur die Spieler auf Deinen Server, die Du dort eingetragen hast.
 
 ## Spieler entbannen
 
-Es gibt keinen Ingame-Befehl zum Entbannen. Du musst die Banliste manuell bearbeiten:
-
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
-
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
-
-3. **Banliste bearbeiten**\
-   Öffne die Datei `banned-players.json` oder `banned-ips.json` und entferne den Eintrag des Spielers.
-
-4. **Server starten**\
-   Starte Deinen Server.
+Da es keine Bannliste gibt, gibt es auch nichts zu entbannen. Steht ein Spieler wegen der Allowlist draußen, trägst Du ihn wie unter [Allowlist aktivieren](/tutorials/gameserver/minecraft-bedrock/enable-allowlist) beschrieben in die Allowlist ein.
 
 ## Alle Befehle
 
 | Befehl | Beschreibung |
 |--------|-------------|
 | `/kick <Name>` | Spieler kicken |
-| `/ban <Name>` | Spieler bannen |
+| `allowlist add <Name>` | Spieler zur Allowlist hinzufügen (Serverkonsole) |
+| `allowlist remove <Name>` | Spieler von der Allowlist entfernen (Serverkonsole) |

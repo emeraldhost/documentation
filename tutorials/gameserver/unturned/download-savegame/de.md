@@ -6,6 +6,7 @@ description: "Savegame von einem Unturned Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["unturned"]
 author: "EmeraldHost Team"
@@ -22,7 +23,7 @@ Bei Unturned liegen Spielstand und Konfiguration gemeinsam in einem Ordner unter
 
 > [!CAUTION]
 > **Erst speichern**\
-> Unturned speichert **nicht automatisch**. Lädst Du die Dateien herunter, ohne vorher zu speichern, fehlt Dir der Fortschritt seit dem letzten Speichervorgang.
+> Unturned speichert nur in festen Abständen automatisch, standardmäßig alle 30 Minuten. Lädst Du die Dateien herunter, ohne vorher zu speichern, fehlt Dir der Fortschritt seit dem letzten Speichervorgang. Stoppst Du Deinen Server über die Verwaltung, speichert er vorher.
 
 1. **Spielstand speichern**\
    Öffne die **Konsole** in der Verwaltung und gib folgenden Befehl ein:
@@ -60,7 +61,7 @@ Bei Unturned liegen Spielstand und Konfiguration gemeinsam in einem Ordner unter
 |----------------|--------|
 | `Level/<Kartenname>/` | Die Weltdaten: Bauten, Fahrzeuge und Objekte – je Karte ein eigener Ordner |
 | `Players/` | Die Spielerstände, je Spieler ein eigener Unterordner |
-| `Server/Commands.dat` | Deine Serverbefehle und -einstellungen (Karte, Passwort, Spielerzahl) |
+| `Server/Commands.dat` | Deine Serverbefehle und -einstellungen (z.B. Karte und Spielerzahl). Servername, Passwort und GSLT übergibt die Verwaltung beim Start aus dem **Config-Editor**. |
 | `Server/Adminlist.dat` · `Server/Blacklist.dat` | Admin- und Bannliste |
 | `Config.txt` | Schwierigkeitsgrad und erweiterte Servereinstellungen |
 | `WorkshopDownloadConfig.json` | Die Liste Deiner Workshop-Mods und -Karten |

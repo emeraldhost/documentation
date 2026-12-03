@@ -6,6 +6,7 @@ description: "Tritt Deinem Stormforge Server per Direct IP mit IP-Adresse, Game 
 tags: []
 date: "2026-11-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["stormforge"]
 author: "EmeraldHost Team"
@@ -62,9 +63,9 @@ Klappt der Beitritt nicht, prüfe diese Punkte:
 
 - **Server gestartet**: Sieh in der **Verwaltung** nach, ob Dein Server läuft und vollständig gestartet ist.
 - **Adresse**: Trage IP-Adresse und Game Port exakt so ein, wie sie in der **Verwaltung** angezeigt werden, und gib den Port immer mit an.
-- **Passwort**: Das Passwort muss exakt dem Wert im Feld **Server Passwort** im **Config-Editor** entsprechen.
+- **Passwort**: Das Passwort muss exakt dem Wert im Feld **Server-Passwort** im **Config-Editor** entsprechen.
 - **Spielversion**: Spiel und Server müssen dieselbe Version haben. Die Version Deines Spiels steht im Hauptmenü.
 
 > [!TIP]
 > **Unterschiedliche Versionen**\
-> Starte Deinen Server neu, damit er die aktuelle Version installiert, und lass Steam Dein Spiel aktualisieren. Voraussetzung ist, dass im **Config-Editor** das Feld **Auto Update** auf `1` steht. Mehr dazu liest Du in [Automatische Updates steuern](/tutorials/gameserver/stormforge/control-automatic-updates).
+> Starte Deinen Server neu, damit er die aktuelle Version installiert, und lass Steam Dein Spiel aktualisieren. Voraussetzung ist, dass im **Config-Editor** der Schalter **Automatische Updates** eingeschaltet ist. Mehr dazu liest Du in [Automatische Updates steuern](/tutorials/gameserver/stormforge/control-automatic-updates).

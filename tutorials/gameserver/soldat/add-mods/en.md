@@ -6,6 +6,7 @@ description: "Add mods, custom maps and scripts to a Soldat server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soldat"]
 author: "EmeraldHost Team"
@@ -18,38 +19,30 @@ sort: 2
 related: ["gameserver/soldat/add-admin", "gameserver/soldat/create-backup", "gameserver/soldat/join-server", "gameserver/soldat/kick-ban-players"]
 ---
 
-Soldat has two completely different kinds of mods. Classic mods – different gostek graphics, weapon images, sounds and menus – are **purely client-side**: they live in the Soldat folder on the player's PC and are loaded there through a launch parameter. They do not belong on your server.
+Soldat has two completely different kinds of mods. Classic mods – different Gostek graphics, weapon images, sounds and menus – are **purely client-side**: they live in the Soldat folder on the player's PC and are loaded there through a startup parameter. They do not belong on your server.
 
-On the server side you extend your game in three ways:
+On the server side you extend your game in two ways:
 
-- **Custom maps** that the server transfers to players automatically
-- **Server scripting** (ScriptCore 3) for custom game rules and management features
-- **Mod packages** (`.smod`) – this option only exists on OpenSoldat
-
-> [!NOTE]
-> **Two server versions**\
-> There are two Soldat server versions with different configuration files. You can tell which one you are running from the file manager or via [SFTP](/tutorials/gameserver/establish-sftp-connection):
->
-> | File in the main directory | Version |
-> |----------------------------|---------|
-> | `soldat.ini` and `server.ini` | classic Soldat server |
-> | `configs/server.cfg` | OpenSoldat |
+- **Custom maps**, which the server transfers to the players automatically
+- **Server scripting** (ScriptCore 3) for your own game rules and management features
 
 ## Add custom maps
 
-Maps are the most practical way to give your server its own character. They come as `.pms` files.
+Maps are the most practical way to customize your server. They come as `.pms` files and belong in the `maps` folder on your server.
 
 1. **Download the map**\
    Download the map you want. You need the `.pms` file.
 
-2. **Stop the server**\
+2. **Upload the map**\
+   Open your server's dashboard and click **Worlds** in the left sidebar. There you see all maps of your server. Click **Upload** and choose the `.pms` file or a `.zip` containing the map. The map name may only contain letters, digits, `_` and `-`.
+
+   Alternatively, upload the `.pms` file via [SFTP](/tutorials/gameserver/establish-sftp-connection) into the `maps` folder.
+
+3. **Stop the server**\
    Stop your server via the dashboard.
 
-3. **Upload the map**\
-   Upload the `.pms` file into the maps folder of your server via [SFTP](/tutorials/gameserver/establish-sftp-connection). On OpenSoldat that is the folder `maps/`.
-
 4. **Add the map to the rotation**\
-   Open the file `mapslist.txt` in the main directory of your server and add the map – one map per line:
+   Open the file `mapslist.txt` in the main directory of your server via SFTP or in the File Manager and add the map – one map per line:
 
    ```text
    ctf_Ash
@@ -61,10 +54,12 @@ Maps are the most practical way to give your server its own character. They come
    Save the file and start your server.
 
 > [!IMPORTANT]
-> The map name is entered **without a path and without the `.pms` extension**, but **with the game mode prefix** (for example `ctf_`). The spelling is case sensitive – on your Linux server that matters. If the file is called `ctf_Laos.pms`, the list has to contain exactly `ctf_Laos`.
+> The map name is entered **without a path and without the `.pms` extension**, but **with the game mode prefix** (for example `ctf_`). Spelling is case-sensitive – on your Linux server this matters. If the file is called `ctf_Laos.pms`, the list must contain exactly `ctf_Laos`.
 
 > [!WARNING]
-> **Blank lines** in `mapslist.txt` cause loading errors, and entries for maps that are not present on the server can crash it. After every change, make sure each line matches an existing file.
+> **Empty lines** in `mapslist.txt` cause loading errors. If you add a map that is not in the `maps` folder, or write its name in the wrong upper and lower case, the server cannot load it and plays the map `Arena` instead. So only add a map once it shows up on the **Worlds** page.
+
+You can find more about the **Worlds** page under [Manage Worlds](/tutorials/gameserver/manage-worlds). Upload your own textures and scenery in the File Manager or via SFTP into the `textures` and `scenery-gfx` folders.
 
 ### Manage maps while the server is running
 
@@ -72,74 +67,51 @@ As a logged-in admin you can also adjust the rotation in the game:
 
 | Command | Description |
 |---------|-------------|
-| `/addmap <MapName>` | Add a map to the running rotation |
-| `/delmap <MapName>` | Remove a map from the rotation |
-| `/map <MapName>` | Switch to a specific map immediately |
+| `/addmap <map name>` | Add a map to the running rotation |
+| `/delmap <map name>` | Remove a map from the rotation |
+| `/map <map name>` | Switch to a specific map right away |
 | `/nextmap` | Switch to the next map |
 | `/restart` | Restart the current round |
 
 > [!NOTE]
-> `/delmap` can only remove maps that were previously added with `/addmap`. Permanent changes belong in `mapslist.txt`.
+> `/delmap` can only remove maps that were previously added with `/addmap`. Make permanent changes in `mapslist.txt`.
 
 ## Transfer maps to players automatically
 
-So your friends do not have to install your custom maps themselves, the server sends them on join.
+So that your fellow players do not have to install your custom maps themselves, the server transfers them when they join. This is controlled by the `Allow_Download` setting in the `[NETWORK]` section of `soldat.ini`:
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+```text
+Allow_Download=1
+```
 
-2. **Set the option**\
-   Classic server – in the `[NETWORK]` section of `soldat.ini`:
-
-   ```text
-   Allow_Download=1
-   ```
-
-   OpenSoldat – in `configs/server.cfg`:
-
-   ```text
-   set net_allowdownload 1
-   set fileserver_enable 1
-   ```
-
-3. **Start the server**\
-   Save the file and start your server.
+`Allow_Download` is set to `1` out of the box – so you only need to check it if downloads do not work. Stop your server before editing `soldat.ini` via [SFTP](/tutorials/gameserver/establish-sftp-connection), and start it again afterwards.
 
 > [!NOTE]
-> On the classic server `Allow_Download` is set to `1` out of the box – you only have to check it if downloads do not work. Maps, scenery and textures are transferred over TCP on the **Game Port + 10**. The values that apply to your server are shown in the **dashboard**.
-
-> [!TIP]
-> OpenSoldat can alternatively have missing files downloaded from a web address of your own. To do that, set the option `sv_downloadurl` in `configs/server.cfg`.
+> Maps, scenery and textures are transferred over TCP on **Game Port + 10**. You can see which ports apply to your server in the **dashboard**.
 
 ## Enable server scripting
 
-The actual mod system for Soldat servers is server-side scripting (ScriptCore 3). It lets you build custom game modes, statistics, automation and management commands.
+The actual mod system for Soldat servers is server-side scripting (ScriptCore 3). It lets you build your own game modes, statistics, automations and management commands.
 
 1. **Stop the server**\
    Stop your server via the dashboard.
 
-2. **Turn scripting on**\
-   Classic server – in the `[NETWORK]` section of `server.ini`:
+2. **Turn on scripting**\
+   Set the following in the `[NETWORK]` section of `server.ini`:
 
    ```text
    Scripting=1
    ```
 
-   OpenSoldat – in `configs/server.cfg`. Scripting is enabled there out of the box, so this entry is just a double check:
-
-   ```text
-   set sc_enable 1
-   ```
-
 3. **Upload the script**\
-   Upload your script into its own subfolder via [SFTP](/tutorials/gameserver/establish-sftp-connection):
+   Upload your script via [SFTP](/tutorials/gameserver/establish-sftp-connection) into its own subfolder:
 
    ```text
-   scripts/<ScriptName>/
+   scripts/<script name>/
    ```
 
 4. **Create the configuration file**\
-   Create the file `sc3.cfg` inside the script folder:
+   Create the file `sc3.cfg` in the script folder:
 
    ```text
    [Config]
@@ -149,60 +121,37 @@ The actual mod system for Soldat servers is server-side scripting (ScriptCore 3)
    ```
 
 5. **Start the server**\
-   Start your server and check the server console to see whether the script compiled without errors.
+   Start your server and check in the server console whether the script compiled without errors.
 
 ### Options in sc3.cfg
 
 | Option | Meaning |
 |--------|---------|
-| `Name` | Mandatory, at most 20 characters – appears in all console output for this script |
+| `Name` | Required, at most 20 characters – appears in every console output for this script |
 | `MainFile` | Entry file of the script, `main.pas` by default |
-| `Debug` | Enables additional debug output |
-| `Sandboxed` | File access of the script: `0` the whole drive, `1` the server folder, `2` only the script's own data (default) |
+| `Debug` | Enable additional debug output |
+| `Sandboxed` | File access of the script: `0` the whole drive, `1` the server folder, `2` only its own script data (default) |
 | `AllowDlls` | Allows the script to load external libraries |
 | `AllowIniEdit` | Allows the script to read and write `soldat.ini` and `server.ini` – only works with `Sandboxed=1` |
-| `Gamemod` | Marks the server as a gamemod server in the lobby list |
+| `Gamemod` | Registers the server in the lobby as a gamemod server |
 | `Legacy` | Compatibility mode for older scripts (ScriptCore 2) |
 
 The file also supports the sections `[SearchPaths]` and `[Defines]`.
 
 > [!IMPORTANT]
-> Leave `Sandboxed` at `2` whenever possible. With `0` a script may access the entire drive – only install scripts from sources you trust.
+> Keep `Sandboxed` at `2` wherever possible. With `0` a script may access the whole drive – only install scripts from sources you trust.
 
 > [!TIP]
-> **Behaviour on errors**\
-> If a script crashes, `OnScriptCrash` (classic) and `sc_onscriptcrash` (OpenSoldat) decide what happens: recompile, shut down the server, ignore it or disable the script.
-
-## Mod packages on OpenSoldat
-
-Only OpenSoldat can load a mod package on the server side. Mods come as `.smod` files there.
-
-1. **Stop the server**\
-   Stop your server via the dashboard.
-
-2. **Upload the mod**\
-   Upload the `.smod` file into the folder `mods/` via [SFTP](/tutorials/gameserver/establish-sftp-connection).
-
-3. **Enter the mod**\
-   In `configs/server.cfg`, enter the file name **without the `.smod` extension**:
-
-   ```text
-   set fs_mod MyMod
-   ```
-
-4. **Start the server**\
-   Save the file and start your server.
-
-> [!WARNING]
-> With `sv_pure` you require all players to use the same `.smod` file as the server. Without this setting players with different files can still join – with it, your friends need the mod file. To let them fetch missing files, you can additionally set `sv_downloadurl`.
+> **Behavior on errors**\
+> If a script crashes, `OnScriptCrash` controls what happens: recompile, shut down the server, ignore it or disable the script.
 
 ## What does not belong on the server
 
 > [!NOTE]
-> Classic Soldat mods from the `mods/` folder of the **game** are loaded through the client launch parameter `-mod <name>`. They only change the presentation on the player's PC and cannot be enforced server-side on the classic Soldat server. No mod parameter is documented for the classic server – use custom maps and server scripting there instead.
+> Classic Soldat mods from the **game's** `mods/` folder are loaded through the client startup parameter `-mod <name>`. They only change what is displayed on the player's PC and cannot be enforced on the Soldat server. Use custom maps and server scripting on the server instead.
 
 > [!WARNING]
-> Always stop your server before uploading files or editing configuration files. Changes to `mapslist.txt`, `soldat.ini`, `server.ini` and `configs/server.cfg` are only read on server start.
+> Always stop your server before editing configuration files. Changes to `mapslist.txt`, `soldat.ini` and `server.ini` are only read when the server starts.
 
 > [!TIP]
-> To learn how to give yourself admin rights so you can switch maps and game modes in the game, see [Add Admin](/tutorials/gameserver/soldat/add-admin).
+> To learn how to give yourself admin permissions so you can switch maps and game modes in the game, see [Add Admin](/tutorials/gameserver/soldat/add-admin).

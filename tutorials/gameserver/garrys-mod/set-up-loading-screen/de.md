@@ -6,7 +6,7 @@ description: "Eigenen Ladebildschirm auf einem Garry's Mod Server einrichten"
 tags: []
 date: "2026-10-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -35,43 +35,28 @@ Wenn Du keine eigene Webseite programmieren möchtest, kannst Du einen kostenlos
 
 Am Ende brauchst Du in jedem Fall die vollständige Adresse Deines Ladebildschirms, zum Beispiel `https://emerald.game/loading/`.
 
-## Ladebildschirm in der autoexec.cfg eintragen
+## Ladebildschirm im Config-Editor eintragen
 
-Das Garry's Mod Wiki beschreibt die Datei `autoexec.cfg` als Speicherort für `sv_loadingurl`. Die `server.cfg` Deines Servers enthält bereits eine leere Zeile `sv_loadingurl ""` und wird nach der `autoexec.cfg` ausgeführt. Diese Zeile entfernst Du deshalb zuerst, sonst würde sie Deine Adresse wieder mit einem leeren Wert überschreiben.
+Die Adresse Deines Ladebildschirms trägst Du im **Config-Editor** ein. Er schreibt sie als `sv_loadingurl` in die `server.cfg` Deines Servers.
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-3. **Leere Zeile aus der server.cfg entfernen**\
-   Öffne folgende Datei:
-
-   ```text
-   /garrysmod/cfg/server.cfg
-   ```
-
-   Lösche dort die Zeile `sv_loadingurl ""` und speichere die Datei.
-
-4. **Adresse in der autoexec.cfg eintragen**\
-   Öffne folgende Datei. Lege sie an, falls sie noch nicht existiert:
+3. **Adresse eintragen**\
+   Trage im Feld **Ladebildschirm (URL)** die Adresse Deines Ladebildschirms ein, zum Beispiel:
 
    ```text
-   /garrysmod/cfg/autoexec.cfg
-   ```
-
-   Trage dort die Adresse Deines Ladebildschirms ein:
-
-   ```text
-   sv_loadingurl "https://emerald.game/loading/"
+   https://emerald.game/loading/
    ```
 
    > [!WARNING]
-   > Die Adresse muss in Anführungszeichen stehen. Lege keine zweite `sv_loadingurl`-Zeile an, sonst gilt nur der zuletzt gelesene Wert.
+   > Die Adresse muss mit `http://` oder `https://` beginnen und darf keine Leerzeichen enthalten. Lege in der `server.cfg` oder in anderen Dateien wie der `autoexec.cfg` keine zweite `sv_loadingurl`-Zeile an, sonst gilt nur der zuletzt gelesene Wert.
 
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 ## Spielerdaten an die Seite übergeben
 
@@ -86,7 +71,7 @@ In der Adresse kannst Du zwei Platzhalter verwenden, die Garry's Mod beim Verbin
 > **Beispiel**
 >
 > ```text
-> sv_loadingurl "https://emerald.game/loading/?steamid=%s&map=%m"
+> https://emerald.game/loading/?steamid=%s&map=%m
 > ```
 >
 > Ein Spieler mit der SteamID64 `76561198000000001` sieht auf der Map `gm_flatgrass` dann die Seite `https://emerald.game/loading/?steamid=76561198000000001&map=gm_flatgrass`.
@@ -125,7 +110,7 @@ window.SetStatusChanged = function(status) {
    Während des Verbindens sollte nun Deine eigene Seite angezeigt werden.
 
 3. **Nach Änderungen neu verbinden**\
-   Hast Du an der Seite oder an der Adresse etwas geändert, trenne die Verbindung und verbinde Dich erneut, um das Ergebnis zu sehen. Änderungen an der `autoexec.cfg` werden erst nach einem Neustart des Servers übernommen.
+   Hast Du an der Seite oder an der Adresse etwas geändert, trenne die Verbindung und verbinde Dich erneut, um das Ergebnis zu sehen. Eine geänderte Adresse im **Config-Editor** wird erst nach einem Neustart des Servers übernommen.
 
 > [!TIP]
-> Erscheint weiterhin der Standard-Ladebildschirm, öffne die Adresse zuerst in Deinem normalen Browser. Lädt die Seite dort nicht, ist sie auch im Spiel nicht erreichbar. Prüfe außerdem, ob die Zeile in der `autoexec.cfg` korrekt geschrieben ist und in Anführungszeichen steht.
+> Erscheint weiterhin der Standard-Ladebildschirm, öffne die Adresse zuerst in Deinem normalen Browser. Lädt die Seite dort nicht, ist sie auch im Spiel nicht erreichbar. Prüfe außerdem, ob die Adresse im Feld **Ladebildschirm (URL)** korrekt geschrieben ist.

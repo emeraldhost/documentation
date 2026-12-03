@@ -6,6 +6,7 @@ description: "Change server name on a Windrose server"
 tags: []
 date: "2026-04-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["windrose"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 3
 related: ["gameserver/windrose/add-savegame", "gameserver/windrose/change-max-players", "gameserver/windrose/change-world-settings", "gameserver/windrose/create-backup"]
 ---
 
-You can change the display name of your server that is shown in the server list.
+You can change the display name of your server that players see in the game.
 
 1. **Open dashboard**\
    Open the dashboard of your server.
@@ -27,7 +28,10 @@ You can change the display name of your server that is shown in the server list.
    Navigate to the **Config Editor**.
 
 3. **Change server name**\
-   Enter the desired name in the **Server Name** field and save the setting.
+   In the **General** section, enter the desired name in the **Server name** field and save the setting. The name can be up to 64 characters long.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.
+
+> [!NOTE]
+> On every start, the dashboard writes the name as `ServerName` into the file `/R5/ServerDescription.json`. A change made directly in the file is therefore overwritten on the next start.

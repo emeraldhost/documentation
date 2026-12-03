@@ -6,6 +6,7 @@ description: "Add mods to a Kerbal Space Program server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["kerbal-space-program"]
 author: "EmeraldHost Team"
@@ -93,13 +94,13 @@ DarkMultiPlayer/Plugins/DarkMultiPlayer.dll=6a1c9a...
 
 ## Configure mod control
 
-How strictly your server checks is controlled by the value `modControl` in the file `/Config/Settings.txt`. Stop your server before editing the file.
+You set how strictly your server checks in the **Config Editor** of your dashboard. Switch to **Expert mode** there and choose one of the following options in the **Mod control** field in the **Universe** section. The field writes the `modControl` value into the file `/Config/Settings.txt`.
 
-| Value | Meaning |
-|-------|---------|
-| `ENABLED_STOP_INVALID_PART_SYNC` | Default. Vessels using forbidden parts are not synchronized to the other players. |
-| `ENABLED_STOP_INVALID_PART_LAUNCH` | Vessels using forbidden parts cannot be launched at all. |
-| `DISABLED` | No checks. Every player can use any mods. |
+| Option (value) | Meaning |
+|----------------|---------|
+| **Do not sync invalid parts** (`ENABLED_STOP_INVALID_PART_SYNC`) | Default. Vessels using forbidden parts are not synchronized to the other players. |
+| **Block launches with invalid parts** (`ENABLED_STOP_INVALID_PART_LAUNCH`) | Vessels using forbidden parts cannot be launched at all. |
+| **Off** (`DISABLED`) | No checks. Every player can use any mods. |
 
 > [!IMPORTANT]
 > Only disable mod control if you know what you are doing. Without checks, vessels with parts other players cannot load end up in the universe.
@@ -109,20 +110,20 @@ How strictly your server checks is controlled by the value `modControl` in the f
 Optionally your server can provide the matching mods to your players so nobody has to collect them one by one.
 
 1. **Choose the mode**\
-   Open the **dashboard**, switch to the **Config Editor** and set the field **Mod Pack Mode**:
+   Open the **dashboard**, switch to the **Config Editor** and there to **Expert mode**. In the **Server** section, choose in the **Modpack** field:
 
-   | Value | Meaning |
-   |-------|---------|
-   | `NONE` | Default. The server does not distribute any mods. |
-   | `CKAN` | The server sends a CKAN file containing the mod list to the players. |
-   | `GAMEDATA` | The server sends the complete mod files to the players. |
+   | Option | Meaning |
+   |--------|---------|
+   | **No modpack** | Default. The server does not distribute any mods. |
+   | **CKAN list** | The server sends a CKAN file containing the mod list to the players. |
+   | **GameData folder** | The server sends the complete mod files to the players. |
 
 2. **Upload the modpack**\
    Upload the mods via [SFTP](/tutorials/gameserver/establish-sftp-connection) into the matching location:
 
    ```text
-   /Config/GameData/            (for GAMEDATA)
-   /Config/DarkMultiPlayer.ckan (for CKAN)
+   /Config/GameData/            (for GameData folder)
+   /Config/DarkMultiPlayer.ckan (for CKAN list)
    ```
 
    > [!TIP]
@@ -142,7 +143,7 @@ Optionally your server can provide the matching mods to your players so nobody h
    To install the pack, players need the additional tool **DMP Modpack Updater** from [d-mp.org/downloads](https://d-mp.org/downloads). Kerbal Space Program has to be closed for that – the `GameData` folder cannot be modified while the game is running.
 
 > [!WARNING]
-> The values **Mod Pack Mode**, **Warp Mode**, **Game Mode**, **Game Difficulty** and **Server Name** are written from the dashboard into `Settings.txt` on every server start. Only change them in the **dashboard** – changes made directly in the file are overwritten on the next start.
+> The values of the **Server name**, **Maximum players**, **Game mode**, **Difficulty**, **Time warp** and **Modpack** fields are written from the dashboard into `Settings.txt` on every server start, and so is the port. Only change them in the **Config Editor** – changes made directly in the file are overwritten on the next start.
 
 > [!NOTE]
 > Distributing a modpack does not replace the `mod-control.txt`. It only makes sure players get the files – the actual checking still happens through the mod list.

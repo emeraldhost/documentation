@@ -6,6 +6,7 @@ description: "Einem Echoes of Elysium Server beitreten"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["echoes-of-elysium"]
 author: "EmeraldHost Team"
@@ -63,7 +64,7 @@ Du kannst Deinem Server auf zwei Wegen beitreten: über den Serverbrowser im Spi
    Wähle im Hauptmenü **Join**. Du siehst nun die Liste der verfügbaren Server.
 
 3. **Server suchen**\
-   Suche in der Liste nach dem Namen Deines Servers. Das ist der Name, den Du in der **Verwaltung** im **Config-Editor** gesetzt hast.
+   Suche in der Liste nach dem Namen Deines Servers. Das ist der Name, den Du in der **Verwaltung** im **Config-Editor** im Feld **Servername** gesetzt hast.
 
 4. **Server beitreten**\
    Wähle Deinen Server aus und klicke auf **Start Game**.

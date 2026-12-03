@@ -6,7 +6,7 @@ description: "Join a The Forest server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-forest"]
 author: "EmeraldHost Team"
@@ -25,6 +25,8 @@ The Forest has **no direct connection via IP address inside the game menu**. You
 
 > [!IMPORTANT]
 > You can find the IP address and the ports of your server in the **dashboard**. For the entry in your Steam favorites always use the **Query Port**, not the Game Port. This is the most common reason why joining fails.
+>
+> The dashboard shows the IP address and Game Port in the header below your server's name and in the **Overview**. You find the Query Port in the **Config Editor** in **Expert mode** in the **Server and performance** category in the **Query port** field.
 
 ## Via the in-game server browser
 

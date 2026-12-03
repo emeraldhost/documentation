@@ -6,6 +6,7 @@ description: "Savegame auf einen Barotrauma Server hochladen"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -45,8 +46,14 @@ Die Savegames sind `.save`-Dateien in diesem Ordner.
    Lade Deine `.save`-Datei in folgendes Verzeichnis auf dem Server hoch:
 
    ```text
-   /config/Multiplayer/
+   /.local/share/Daedalic Entertainment GmbH/Barotrauma/Multiplayer/
    ```
+
+   > [!TIP]
+   > Der Ordner `.local` beginnt mit einem Punkt. Zeigt Dein SFTP-Programm ihn nicht an, aktiviere dort die Anzeige versteckter Dateien. Fehlt der Ordner `Multiplayer`, lege ihn selbst an.
 
 4. **Server starten**\
    Starte Deinen Server und wähle das hochgeladene Savegame aus.
+
+> [!NOTE]
+> Savegames gehören zur Kampagne. Stelle dafür in der Verwaltung im **Config-Editor** im Feld **Spielmodus** den Wert **Kampagne** ein.

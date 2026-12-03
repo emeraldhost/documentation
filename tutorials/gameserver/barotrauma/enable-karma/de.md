@@ -6,6 +6,7 @@ description: "Karma-System auf einem Barotrauma Server aktivieren"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -18,33 +19,19 @@ sort: 5
 related: ["gameserver/barotrauma/enable-server-list", "gameserver/barotrauma/join-server", "gameserver/barotrauma/enable-traitors", "gameserver/barotrauma/kick-ban-players"]
 ---
 
-Das Karma-System bestraft Spieler, die Teammitglieder angreifen oder sabotieren. Spieler mit niedrigem Karma werden automatisch eingeschränkt oder vom Server gekickt.
+Das Karma-System bestraft Griefing automatisch, zum Beispiel das Verletzen von Mitspielern oder Sabotage am U-Boot. Nach der Installation ist es ausgeschaltet.
 
-> [!WARNING]
-> Stelle sicher, dass Dein Server gestoppt ist, bevor Du die Konfigurationsdatei bearbeitest.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+3. **Karma-System einschalten**\
+   Schalte im Bereich **Moderation** den Schalter **Karma-System** ein.
 
-3. **serversettings.xml öffnen**\
-   Öffne die Datei `serversettings.xml` unter:
-
-   ```text
-   /serversettings.xml
-   ```
-
-4. **KarmaEnabled aktivieren**\
-   Suche nach dem Eintrag `KarmaEnabled` und setze den Wert auf `true`:
-
-   ```xml
-   KarmaEnabled="true"
-   ```
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 > [!NOTE]
 > Das Karma-System reduziert den Karma-Wert eines Spielers bei schädlichem Verhalten wie Teamkills, Sabotage oder dem Beschädigen von Ausrüstung. Fällt der Wert unter einen bestimmten Schwellenwert, wird der Spieler automatisch gekickt.

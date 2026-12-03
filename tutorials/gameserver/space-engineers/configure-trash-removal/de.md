@@ -6,6 +6,7 @@ description: "Trash Removal, AFK-Kick und Pause bei leerem Server auf einem Spac
 tags: []
 date: "2026-09-27"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ In dieser Anleitung richtest Du drei Dinge ein:
 - **AFK-Kick** – inaktive Spieler automatisch vom Server trennen
 - **Simulation pausieren, wenn niemand online ist**
 
-Für keine dieser Einstellungen gibt es ein Feld in der Verwaltung. Du änderst sie in den Dateien Deines Servers oder im Admin-Menü im Spiel. Die Verwaltung überschreibt diese Werte beim Start nicht, Deine Änderungen bleiben also erhalten.
+Die wichtigsten Schalter dafür findest Du in der Verwaltung im **Config-Editor**, im Bereich **Limits und Leistung** **Müll automatisch entfernen** und **Maximale lose Objekte**, im Bereich **Spieler** **AFK-Kick nach** und im Bereich **Server** **Ohne Spieler pausieren**. **Maximale lose Objekte** und **AFK-Kick nach** siehst Du erst, wenn Du im Config-Editor in den **Expertenmodus** wechselst. Alle weiteren Werte änderst Du in den Dateien Deines Servers oder im Admin-Menü im Spiel. Die Verwaltung überschreibt diese Werte beim Start nicht, Deine Änderungen bleiben also erhalten.
 
 ## So bearbeitest Du die Dateien
 
@@ -108,7 +109,7 @@ Die Einträge stehen in der `Sandbox_config.sbc` direkt untereinander. In der vo
 
 | Eintrag | Standard | Bedeutung |
 | --- | --- | --- |
-| `TrashRemovalEnabled` | `true` | Schaltet Trash Removal ein (`true`) oder aus (`false`). Mit `false` entfallen auch `StopGridsPeriodMin`, `PlayerCharacterRemovalThreshold` und `RemoveOldIdentitiesH`. |
+| `TrashRemovalEnabled` | `true` | Schaltet Trash Removal ein (`true`) oder aus (`false`). Im Config-Editor ist das der Schalter **Müll automatisch entfernen**. Mit `false` entfallen auch `StopGridsPeriodMin`, `PlayerCharacterRemovalThreshold` und `RemoveOldIdentitiesH`. |
 | `BlockCountThreshold` | `20` | Grids mit mindestens so vielen Blöcken löscht Trash Removal nie. |
 | `PlayerDistanceThreshold` | `500` | Grids, die näher als diese Entfernung in Metern an einem Spieler sind, löscht Trash Removal nicht. |
 | `TrashFlagsValue` | `1562` | Legt fest, welche Eigenschaften ein Grid vor dem Löschen schützen. Ändere diesen Wert im Spiel, siehe [Schutzregeln im Spiel ändern](#schutzregeln-im-spiel-andern). |
@@ -129,13 +130,13 @@ Die Einträge stehen in der `Sandbox_config.sbc` direkt untereinander. In der vo
 
 ### Herumliegende Objekte begrenzen
 
-Mit `MaxFloatingObjects` legst Du fest, wie viele Objekte gleichzeitig frei in der Welt herumliegen dürfen – zum Beispiel Erz, Steine oder Bauteile. Wird die Grenze überschritten, entfernt der Server zuerst die ältesten Objekte. Der Eintrag steht ebenfalls in der `Sandbox_config.sbc`:
+Mit `MaxFloatingObjects` legst Du fest, wie viele Objekte gleichzeitig frei in der Welt herumliegen dürfen – zum Beispiel Erz, Steine oder Bauteile. Wird die Grenze überschritten, entfernt der Server zuerst die ältesten Objekte. Im Config-Editor stellst Du den Wert im Expertenmodus im Feld **Maximale lose Objekte** ein (`2` bis `1024`, Standard: `56`). In der `Sandbox_config.sbc` steht er hier:
 
 ```xml
 <MaxFloatingObjects>56</MaxFloatingObjects>
 ```
 
-Das Spiel sieht Werte von `2` bis `100` vor. Trägst Du mehr als `100` ein, schaltet der Server beim Laden automatisch den [Experimental Modus](/tutorials/gameserver/space-engineers/enable-experimental-mode) ein – auch wenn er in der Verwaltung auf `false` steht (siehe [Erzwungener Experimental Modus](/tutorials/gameserver/space-engineers/change-world-settings#erzwungener-experimental-modus)).
+Das Spiel sieht Werte von `2` bis `100` vor. Trägst Du mehr als `100` ein, schaltet der Server beim Laden automatisch den [Experimental Modus](/tutorials/gameserver/space-engineers/enable-experimental-mode) ein – auch wenn der Schalter **Experimenteller Modus** im Config-Editor aus ist (siehe [Erzwungener Experimental Modus](/tutorials/gameserver/space-engineers/change-world-settings#erzwungener-experimental-modus)).
 
 > [!NOTE]
 > **Crossplay-Server**\
@@ -190,7 +191,7 @@ Welche Eigenschaften ein Grid schützen, speichert `TrashFlagsValue` als Zahl. D
    Wählst Du in der zweiten Auswahlliste **Other**, findest Du **Optimal grid count**, **Delete offline char. after (m)** (`PlayerCharacterRemovalThreshold`), **AFK Timeout**, **Stop Grids Period (m)** und **Remove Old Identities (h)**.
 
 6. **Änderungen übernehmen**\
-   Klicke auf **Submit changes**. Stoppe oder starte Deinen Server danach erst neu, wenn die Server-Konsole `Autosave` gemeldet hat – erst dann stehen die neuen Werte in der `Sandbox_config.sbc`. Wie oft der Server speichert, legst Du mit **Automatischer Backup Interval** fest (siehe [Automatische Backups einrichten](/tutorials/gameserver/space-engineers/configure-automatic-backups)).
+   Klicke auf **Submit changes**. Stoppe oder starte Deinen Server danach erst neu, wenn die Server-Konsole `Autosave` gemeldet hat – erst dann stehen die neuen Werte in der `Sandbox_config.sbc`. Wie oft der Server speichert, legst Du mit **Speichern alle** fest (siehe [Automatische Backups einrichten](/tutorials/gameserver/space-engineers/configure-automatic-backups)).
 
 > [!WARNING]
 > Setzt Du bei **With respawn point** einen Haken, kann Trash Removal auch Schiffe und Stationen mit Medical Room oder Survival Kit löschen – und damit womöglich den einzigen Respawn-Punkt eines Spielers. Das Spiel weist Dich beim Setzen des Hakens selbst darauf hin.
@@ -202,7 +203,7 @@ Welche Eigenschaften ein Grid schützen, speichert `TrashFlagsValue` als Zahl. D
 
 Mit dem AFK-Kick trennt der Server Spieler automatisch, die eine bestimmte Zeit lang nichts eingegeben haben. Standardmäßig ist er aus.
 
-Setze in der `Sandbox_config.sbc` den Eintrag `AFKTimeountMin` auf die gewünschte Zeit in Minuten, zum Beispiel `30`:
+Am einfachsten trägst Du die Zeit in Minuten im Config-Editor im Expertenmodus im Feld **AFK-Kick nach** ein (`0` bis `1440`, `0` schaltet den AFK-Kick ab). In der `Sandbox_config.sbc` setzt Du dafür den Eintrag `AFKTimeountMin` auf die gewünschte Zeit in Minuten, zum Beispiel `30`:
 
 ```xml
 <AFKTimeountMin>30</AFKTimeountMin>
@@ -219,7 +220,7 @@ Eine Minute vor dem Kick zeigt das Spiel dem Spieler den Hinweis `Please note: I
 
 Normalerweise läuft Deine Welt auch ohne Spieler weiter. Mit `PauseGameWhenEmpty` berechnet der Server die Spielwelt nur, solange mindestens ein Spieler verbunden ist. Sobald jemand beitritt, läuft die Welt weiter.
 
-Der Eintrag steht nicht in der Welt, sondern in `/config/SpaceEngineers-Dedicated.cfg`. Setze ihn auf `true`:
+Schalte dafür im Config-Editor im Bereich **Server** den Schalter **Ohne Spieler pausieren** ein. Der Eintrag steht nicht in der Welt, sondern in `/config/SpaceEngineers-Dedicated.cfg`. Bearbeitest Du die Datei direkt, setze ihn auf `true`:
 
 ```xml
 <PauseGameWhenEmpty>true</PauseGameWhenEmpty>

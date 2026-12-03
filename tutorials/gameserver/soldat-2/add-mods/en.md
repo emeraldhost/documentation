@@ -6,6 +6,7 @@ description: "Add mods, custom maps and scripts to a Soldat 2 server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soldat-2"]
 author: "EmeraldHost Team"
@@ -29,7 +30,7 @@ All folders are located in the main directory of your server:
 
 | Folder | Contents |
 |--------|----------|
-| `Levels/` | Maps as JSON files, each inside its own subfolder |
+| `Levels/Custom/` | Your own maps as JSON files |
 | `Modifiers/Custom/` | Modifiers – change objects, weapon values and gameplay parameters |
 | `Rules/Custom/` | Game modes and round rules |
 | `Scripts/Custom/` | Custom C# scripts |
@@ -47,11 +48,17 @@ All folders are located in the main directory of your server:
    Stop your server via the **dashboard**.
 
 3. **Upload the map**\
-   Upload the map into a subfolder of `Levels/` via [SFTP](/tutorials/gameserver/establish-sftp-connection), keeping the structure it ships with:
+   Upload the map's `.json` file via [SFTP](/tutorials/gameserver/establish-sftp-connection) directly into the `Levels/Custom/` folder, without any further subfolder:
 
    ```text
-   Levels/<folder>/<mapname>.json
+   Levels/Custom/<mapname>.json
    ```
+
+   > [!WARNING]
+   > If the map sits in a subfolder such as `Levels/Custom/<folder>/`, the server does not find it. If it is part of your map cycle, the server then does not finish starting. Every update replaces the bundled map folders, only `Levels/Custom/` is kept.
+
+   > [!TIP]
+   > Without SFTP, open **Worlds** in the dashboard: there you upload maps as a `.json` or `.zip` file with **Upload**, see [Manage Worlds](/tutorials/gameserver/manage-worlds).
 
 4. **Start the server**\
    Start your server.
@@ -64,7 +71,7 @@ All folders are located in the main directory of your server:
    ```
 
 > [!WARNING]
-> The map name is given **without a path and without the `.json` extension**. The spelling is case sensitive – on your Linux server that matters. `rcon listmaps` shows which maps the server knows about.
+> The map name is the file name **without a path and without the `.json` extension**. The spelling is case sensitive – on your Linux server that matters. `rcon listmaps` shows which maps the server knows about.
 
 ## Add modifiers
 
@@ -197,19 +204,21 @@ A map rotation is defined in a cycle file. The server works through the rounds l
    ```
 
 4. **Enable the rotation**\
-   Enter the following values into the `autoconfig.ini`:
+   Open the **Config Editor** in the dashboard and set the following fields in the **Gameplay and bots** section:
 
-   ```text
-   GamesCycleFile=Cycles/Custom/MyRotation.json
-   UseLobby=False
-   AllowVoting=False
-   ```
+   | Field | Value |
+   |-------|-------|
+   | **Map cycle** | `Cycles/Custom/MyRotation.json` |
+   | **Lobby mode** | off |
+   | **Voting** | off |
+
+   The fields write their values into the `autoconfig.ini` (`GamesCycleFile`, `UseLobby` and `AllowVoting`).
 
 5. **Start the server**\
-   Save the file and start your server.
+   Save the setting and start your server.
 
 > [!WARNING]
-> Without `UseLobby=False` and `AllowVoting=False` the lobby and player voting override your rotation – the server then jumps to maps other than the ones in your cycle file.
+> With **Lobby mode** and **Voting** switched on, the lobby and player voting override your rotation – the server then jumps to maps other than the ones in your cycle file.
 
 > [!TIP]
 > A rotation can also be loaded while the server is running:
@@ -237,7 +246,7 @@ A map rotation is defined in a cycle file. The server works through the rounds l
 > The `autoconfig.ini` is completely rewritten when the server **stops**. Any change you write into the file while the server is running is lost in the process. Only edit the file while the server is stopped.
 
 > [!WARNING]
-> The values `Name`, `Port`, `WebSocketsPort`, `WebSocketsRconPort`, `RconPassword`, `MaxPlayers`, `GreetMessage`, `AdminPlayfabId` and `ServerPassword` are written from the **dashboard** into the `autoconfig.ini` on **every server start**. These values therefore belong in the dashboard, not in the file.
+> The values `Port`, `WebSocketsPort`, `WebSocketsRconPort`, `RconPassword`, `MaxPlayers`, `AdminPlayfabId` and `ServerPassword` in the `[GameServerConfig]` section are written from the **dashboard** into the `autoconfig.ini` on **every server start**. The dashboard also passes the server name directly to the server on start. You therefore change these values in the **Config Editor**, not in the file.
 
 > [!TIP]
 > Back up your configuration and your custom content before making larger changes: [Create Backup](/tutorials/gameserver/soldat-2/create-backup).

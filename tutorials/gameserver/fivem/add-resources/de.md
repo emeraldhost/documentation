@@ -6,7 +6,7 @@ description: "Resources auf einem FiveM Server installieren und in der server.cf
 tags: []
 date: "2026-08-07"
 visibility: "public"
-updated: "2026-11-04"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -111,7 +111,7 @@ Kategorien lassen sich auch verschachteln. Kategorienamen werden nie Teil des Re
    Speichere die Datei und starte Deinen Server über die Verwaltung.
 
 > [!NOTE]
-> Bei jedem Serverstart schreibt die Verwaltung die Zeilen `endpoint_add_tcp`, `endpoint_add_udp`, `sv_hostname`, `set sv_licenseKey`, `set steam_webApiKey` und `sv_maxclients` in der `server.cfg` neu. Deine `ensure`-Zeilen und alle anderen eigenen Einträge bleiben erhalten.
+> Bei jedem Serverstart schreibt die Verwaltung die Zeilen `endpoint_add_tcp`, `endpoint_add_udp`, `sv_hostname`, `set sv_licenseKey`, `set steam_webApiKey` und `sv_maxclients` in der `server.cfg` im Hauptverzeichnis neu. Deine `ensure`-Zeilen und alle anderen eigenen Einträge bleiben erhalten.
 
 ## ensure, start und stop im Vergleich
 

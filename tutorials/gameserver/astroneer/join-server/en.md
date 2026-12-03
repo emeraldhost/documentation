@@ -6,7 +6,7 @@ description: "Join an Astroneer server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["astroneer"]
 author: "EmeraldHost Team"
@@ -49,17 +49,7 @@ Some clients – in particular on Linux or Steam Deck, but occasionally also on 
 
 ### On the server
 
-1. **Open dashboard**\
-   Open the dashboard of your server.
-
-2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
-
-3. **Disable encryption**\
-   Enable the **Disable Encryption** toggle.
-
-4. **Restart the server**\
-   Save the setting and restart your server.
+The **Config Editor** currently has no switch to turn off your server's encryption yourself. The dashboard rewrites the `net.AllowEncryption` setting in `Engine.ini` on every server start, so changing it directly in the file has no effect. Contact our support if you need encryption turned off on the server.
 
 ### On the client
 

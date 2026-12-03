@@ -6,6 +6,7 @@ description: "Get a SCP: Secret Laboratory server verified by Northwood"
 tags: []
 date: "2026-08-24"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -22,13 +23,13 @@ For your server to appear on the public server list of SCP: Secret Laboratory, i
 
 ## Requirements
 
-Before you start the verification, the following points must be fulfilled. The keys mentioned here are located in the file `config_gameplay.txt` – see [Edit config files](/tutorials/gameserver/scp-secret-laboratory/edit-config-files) for where it is stored and how to edit it:
+Before you start the verification, the following points must be fulfilled. The keys mentioned here are located in the file `config_gameplay.txt`. You set all four in the dashboard in the **Config Editor** in the **General** section, the field is given in brackets. See [Edit config files](/tutorials/gameserver/scp-secret-laboratory/edit-config-files) for more about the fields and files:
 
 - **Community Server Guidelines read**: Your server must comply with the official [Community Server Guidelines](https://scpslgame.com/CSG.pdf) by Northwood.
-- **`server_name` set**: Your server needs a server name.
-- **`contact_email` set**: A valid email address you have access to. Emails to the verification team must be sent from exactly this address.
-- **Server info set up**: A server info must be set up via `serverinfo_pastebin_id` that contains at least one way for players to contact your server team, for example an email address or a Discord invite. Server rules are recommended in addition. See [Set up server info](/tutorials/gameserver/scp-secret-laboratory/set-up-server-info) for how to do this.
-- **`max_players` at most 60**: Verified servers are allowed a maximum of 60 slots – servers using more than 60 slots are removed from the list.
+- **`server_name` set** (**Server name** field): Your server needs a server name.
+- **`contact_email` set** (**Contact email** field): A valid email address you have access to. Emails to the verification team must be sent from exactly this address.
+- **Server info set up** (**Server info (Pastebin ID)** field): A server info must be set up via `serverinfo_pastebin_id` that contains at least one way for players to contact your server team, for example an email address or a Discord invite. Server rules are recommended in addition. See [Set up server info](/tutorials/gameserver/scp-secret-laboratory/set-up-server-info) for how to do this.
+- **`max_players` at most 60** (**Maximum players** field): Verified servers are allowed a maximum of 60 slots – servers using more than 60 slots are removed from the list.
 - **Stable operation**: Northwood expects verified servers to be available as continuously as possible. A verified server that stays offline for more than 14 consecutive days loses its verification again.
 
 > [!WARNING]

@@ -6,7 +6,7 @@ description: "Mods und Plugins auf einem Fistful of Frags Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fistful-of-frags"]
 author: "EmeraldHost Team"
@@ -112,6 +112,9 @@ Plugins laufen auf einem Fistful of Frags Server über **Metamod:Source** und **
 4. **Map starten**\
    Starte Deinen Server und wechsle in der Serverkonsole mit `changelevel <Mapname>` auf die neue Karte. Der Mapname wird ohne die Endung `.bsp` angegeben.
 
+> [!TIP]
+> Soll der Server immer mit Deiner Karte starten, trage ihren Namen ohne `.bsp` im **Config-Editor** in der Gruppe **Spielmodus und Karten** im Feld **Startkarte** ein. Erlaubt sind höchstens 20 Zeichen aus Buchstaben, Ziffern und `_`. Alternativ lädst Du die Karte in der Verwaltung auf der Seite **Welten** über **Hochladen** hoch (`.bsp`, `.nav` oder `.zip`) und legst sie dort als Standard fest.
+
 > [!NOTE]
 > **Steam Workshop**\
 > Der [Steam Workshop von Fistful of Frags](https://steamcommunity.com/app/265630/workshop/) enthält Waffen- und Charakter-Skins, Modelle, Sounds, HUD-Anpassungen sowie Karten. Skins und Sounds sind **rein clientseitig** und werden von jedem Spieler selbst abonniert – auf dem Server bringen sie nichts. Für Workshop-Karten gibt es keine serverseitige Anbindung: Lade die Karte als `.bsp`-Datei in den Ordner `/fof/maps/` hoch.
@@ -127,21 +130,32 @@ Die Mapcycle-Dateien liegen **nicht** im `cfg`-Ordner, sondern direkt im Spielor
 /fof/mapcycle_tp.txt      <- Teamplay
 ```
 
-In jeder Datei steht ein Kartenname pro Zeile, jeweils ohne die Endung `.bsp`. Welche Datei verwendet wird, legst Du in der `/fof/cfg/server.cfg` fest:
+In jeder Datei steht ein Kartenname pro Zeile, jeweils ohne die Endung `.bsp`. Welche Datei verwendet wird, wählst Du in der Verwaltung im **Config-Editor** in der Gruppe **Spielmodus und Karten** im Feld **Kartenrotation**. Der Config-Editor schreibt die Auswahl als `mapcyclefile` in die `/fof/cfg/server.cfg`:
 
 ```text
 mapcyclefile "mapcycle.txt"
 ```
 
 > [!NOTE]
-> Zusätzlich legen die Einstellungen `fof_sv_mapcycle_dm`, `fof_sv_mapcycle_dm_12`, `fof_sv_mapcycle_dm_32` und `fof_sv_mapcycle_tp` fest, welche der vier Dateien zu welcher Slotgröße beziehungsweise zu welchem Modus gehört. Eine eigene Rotation speicherst Du als zusätzliche `.txt`-Datei im selben Ordner und trägst den Dateinamen bei `mapcyclefile` ein.
+> Zusätzlich legen die Einstellungen `fof_sv_mapcycle_dm`, `fof_sv_mapcycle_dm_12`, `fof_sv_mapcycle_dm_32` und `fof_sv_mapcycle_tp` fest, welche der vier Dateien zu welcher Slotgröße beziehungsweise zu welchem Modus gehört. Eine eigene Rotation speicherst Du als zusätzliche `.txt`-Datei im selben Ordner und trägst den Dateinamen per [SFTP](/tutorials/gameserver/establish-sftp-connection) in der `/fof/cfg/server.cfg` bei `mapcyclefile` ein, da das Feld **Kartenrotation** nur die mitgelieferten Listen anbietet.
 
 > [!TIP]
 > Trage eigene Karten zusätzlich in die verwendete Mapcycle-Datei ein, damit sie auch in der regulären Rotation auftauchen und nicht nur per `changelevel` erreichbar sind.
 
 ## Eigene Karten an Spieler ausliefern
 
-Spieler, die eine eigene Karte nicht besitzen, können den Server nicht betreten. Über einen Download-Server (FastDL) laden sie die Dateien beim Verbinden automatisch herunter. Trage dafür in der `/fof/cfg/server.cfg` folgende Zeilen ein:
+Spieler, die eine eigene Karte nicht besitzen, können den Server nicht betreten. Über einen Download-Server (FastDL) laden sie die Dateien beim Verbinden automatisch herunter. Das stellst Du in der Verwaltung im **Config-Editor** in der Gruppe **Server und Downloads** ein:
+
+1. **Downloads erlauben**\
+   Lass den Schalter **Downloads vom Server erlauben** eingeschaltet. Nach der Installation ist er bereits eingeschaltet.
+
+2. **FastDL-URL eintragen**\
+   Trage im Feld **FastDL-URL** die Adresse Deines Download-Servers ein, z.B. `https://emerald.game/fastdl/`.
+
+3. **Speichern und neu starten**\
+   Klicke auf **Prüfen und speichern** und wähle **Neu starten**.
+
+Der Config-Editor schreibt die Werte als `sv_allowdownload` und `sv_downloadurl` in die `/fof/cfg/server.cfg`:
 
 ```text
 sv_allowdownload 1

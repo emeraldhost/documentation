@@ -6,7 +6,7 @@ description: "Step-by-step guide on how to disable player damage on your Euro Tr
 tags: []
 date: "2025-09-09"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["euro-truck-simulator-2"]
 author: "EmeraldHost Team"
@@ -19,21 +19,16 @@ sort: 4
 related: ["gameserver/euro-truck-simulator-2/add-mods", "gameserver/euro-truck-simulator-2/create-backup", "gameserver/euro-truck-simulator-2/join-server", "gameserver/euro-truck-simulator-2/kick-ban-players"]
 ---
 
-1. **Open dashboard**\
-   Open your dashboard and select your Euro Truck Simulator 2 server.
+1. **Open the dashboard**\
+   Open the dashboard of your Euro Truck Simulator 2 server.
 
-2. **Open file browser**\
-   Go to the file browser.
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-3. **Open config file**\
-   Open the file `server_config.sii`.
+3. **Turn off damage**\
+   In the **Traffic and gameplay** group, turn off the **Collision damage** switch. Crashes between players then have no effect.
 
-4. **Find entry**\
-   Look for the following entry:
+4. **Save and restart**\
+   Click **Review and save** and choose **Restart**.
 
-    ```text
-    player_damage: true
-    ```
-
-5. **Change value**\
-   Change the value to `false`.
+The Config Editor writes the value as `player_damage: false` to the `server_config.sii` file. Since the server rewrites this file when it stops, the Config Editor always stops it first before saving.

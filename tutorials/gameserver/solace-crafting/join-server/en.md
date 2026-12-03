@@ -6,7 +6,7 @@ description: "Join a Solace Crafting server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["solace-crafting"]
 author: "EmeraldHost Team"
@@ -28,40 +28,10 @@ Solace Crafting offers two ways onto a dedicated server from the main menu: the 
 
 ## Enter the ports in the server configuration
 
-Solace Crafting reads the Game Port and the Query Port from its configuration file. If the values there do not match the ports assigned to your server in the dashboard, nobody can reach your server. Check the entries before you hand out your connection details.
+Solace Crafting reads the Game Port and the Query Port from its configuration file `servercfg.dat`. The dashboard writes these values into the file itself on every start (`port` and `steamQueryPort`), matching the ports assigned to your server. You do not have to enter anything here.
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
-
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
-
-3. **Open the configuration file**\
-   Open the following file:
-
-   ```text
-   /.config/unity3d/Big Kitty Games/Solace Crafting/servercfg.dat
-   ```
-
-   > [!NOTE]
-   > The folder `.config` starts with a dot and is therefore a hidden folder. Enable the display of hidden files in your SFTP client if you cannot see it. If the file does not exist yet, start your server once – it is created on the first start.
-
-4. **Enter the ports**\
-   Set `port` to the **Game Port** and `steamQueryPort` to the **Query Port** from your dashboard:
-
-   ```json
-   "port": 27015,
-   "steamQueryPort": 27016,
-   ```
-
-   > [!WARNING]
-   > The numbers shown here are only an example. Only the ports assigned to your server in the dashboard are relevant.
-
-   > [!TIP]
-   > Check the file with a JSON formatter like [JSONLint](https://jsonlint.com/) after editing – a single missing or extra comma is enough to make the configuration unreadable for the server.
-
-5. **Start the server**\
-   Save the file and start your server.
+> [!WARNING]
+> Do not change `port` and `steamQueryPort` by hand in `servercfg.dat`. The dashboard overwrites your change again on the next start anyway.
 
 ## Join via the server list
 
@@ -102,15 +72,17 @@ The direct connection works regardless of whether your server shows up in the se
 
 ## Private server
 
-In the `servercfg.dat` the value `isPrivate` controls whether your server is publicly visible:
+Whether your server is publicly visible is set in the dashboard in the **Config Editor** in the **General** section with the **Private server** toggle. The dashboard writes the value into `servercfg.dat` as `isPrivate` on every start, so a change directly in the file is overwritten.
 
-| Value | Meaning |
-|-------|---------|
-| `false` | The server appears in the public server list |
-| `true` | The server does **not** appear in the list – it can only be joined via direct connection |
+| Toggle | Meaning |
+|--------|---------|
+| off (default) | The server appears in the public server list |
+| on | The server does **not** appear in the list – joining only via direct connection |
+
+Restart your server after a change.
 
 > [!TIP]
-> A private server is the easiest way to run a closed round: only hand out the IP address and Game Port to the players who are supposed to join.
+> A private server is the easiest way to run a closed round: only share the IP address and Game Port with the players who should join.
 
 ## Which ports does Solace Crafting use?
 
@@ -126,4 +98,4 @@ In the `servercfg.dat` the value `isPrivate` controls whether your server is pub
 
 > [!WARNING]
 > **Server is not found**\
-> If your server does not appear in the server list, first check that `isPrivate` is set to `false` and that the ports in the `servercfg.dat` match the ones from the dashboard. Independently of that, you can always reach your server via the direct connection using the IP address and Game Port.
+> If your server does not appear in the server list, first check that the **Private server** toggle in the **Config Editor** is switched off and that you restarted your server afterwards. Independently of that, you can always reach your server via the direct connection using the IP address and Game Port.

@@ -6,6 +6,7 @@ description: "Private Sitzung auf einem Renown Server aktivieren oder deaktivier
 tags: []
 date: "2026-05-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["renown"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 7
 related: ["gameserver/renown/change-map-rotation", "gameserver/renown/change-max-players", "gameserver/renown/change-public-server", "gameserver/renown/change-server-name"]
 ---
 
-Mit dieser Einstellung legst Du fest, ob Dein Server als private Sitzung läuft.
+Mit dieser Einstellung legst Du fest, ob Dein Server als private Sitzung läuft, die nicht öffentlich auftaucht.
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -27,12 +28,12 @@ Mit dieser Einstellung legst Du fest, ob Dein Server als private Sitzung läuft.
    Navigiere zum **Config-Editor**.
 
 3. **Private Sitzung anpassen**\
-   Setze das Feld **Private Sitzung** auf den gewünschten Wert:
-   - `True` – Private Sitzung ist aktiviert
-   - `False` – Private Sitzung ist deaktiviert
+   Stelle den Schalter **Private Sitzung** wie gewünscht ein:
+   - eingeschaltet – Dein Server läuft als private Sitzung
+   - ausgeschaltet – Dein Server läuft nicht als private Sitzung (Standard)
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
 
 > [!WARNING]
-> Wenn **Private Sitzung** auf `False` gesetzt ist, muss [Öffentlicher Server](/tutorials/gameserver/renown/change-public-server) auf `True` gesetzt sein. Die beiden Einstellungen schließen sich gegenseitig aus.
+> Damit Dein Server in der öffentlichen Serverliste erscheint, muss **Private Sitzung** ausgeschaltet und [In der Serverliste](/tutorials/gameserver/renown/change-public-server) eingeschaltet sein.

@@ -6,6 +6,7 @@ description: "Fix the EOS NotReady error on a V Rising server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -34,7 +35,7 @@ Usually this is only a momentary state during server startup. However, if the er
 
 ### 1. EOS listing not enabled
 
-Check in the [server list configuration](/tutorials/gameserver/v-rising/enable-server-list) whether both **Steam Server List** and **Epic Games Server List** are set to `true`. Both options are required for the server to register correctly.
+Check in the [server list configuration](/tutorials/gameserver/v-rising/enable-server-list) whether both the **Listed on Steam** switch and the **Listed on Epic (crossplay)** switch are turned on in the **Config Editor**. Both options are required for the server to register correctly.
 
 ### 2. Server not fully started yet
 

@@ -6,7 +6,7 @@ description: "Join a DayZ server"
 tags: []
 date: "2026-04-08"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/dayz/enable-crosshair", "gameserver/dayz/enable-third-pers
 ## Find connection details
 
 > [!WARNING]
-> To connect you need the **IP address** and the **Query Port** of your server. You can find the Query Port in the **Config Editor** of your server in the dashboard. Use the **Query Port**, not the Game Port!
+> To connect you need the **IP address** and the **Query Port** of your server. You can find the Query Port in the dashboard of your server on the **Network** page in the **Game ports** section. In the **Config Editor** it is shown in **Expert mode** in the **Query port** field, you cannot change it. Use the **Query Port**, not the Game Port!
 
 ## Via Steam server browser
 

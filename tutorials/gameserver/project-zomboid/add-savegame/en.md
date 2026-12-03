@@ -6,6 +6,7 @@ description: "Upload a savegame to a Project Zomboid server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["project-zomboid"]
 author: "EmeraldHost Team"
@@ -43,11 +44,16 @@ You can find your Project Zomboid multiplayer savegames on your PC at:
    Upload your savegame folder to the following directory on the server:
 
    ```text
-   /Zomboid/Saves/Multiplayer/
+   /.cache/Saves/Multiplayer/
    ```
+
+   The folder must have the same name as the save of your server, `ProjectZomboid` by default. You can see the name in the dashboard in the **Config Editor** in **Expert mode** in the **Server and network** section in the **Save name** field. Rename your folder accordingly before uploading.
 
 4. **Start the server**\
    Start your server. Your savegame will now be loaded.
+
+> [!TIP]
+> Without SFTP, go to **Worlds** in the dashboard: via **Upload** you replace the world of your server with a ZIP or tar.gz archive of your savegame folder. The folder is renamed to the right name automatically.
 
 > [!TIP]
 > Create a backup of the existing savegame on the server before uploading, in case you want to restore it later.

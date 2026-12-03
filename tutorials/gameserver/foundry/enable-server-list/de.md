@@ -6,6 +6,7 @@ description: "Serverliste auf einem FOUNDRY Server aktivieren"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["foundry"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 8
 related: ["gameserver/foundry/change-world-seed", "gameserver/foundry/create-backup", "gameserver/foundry/join-server", "gameserver/foundry/pause-server-when-empty"]
 ---
 
-Wenn die Serverliste aktiviert ist, wird Dein Server im Steam Server-Browser gelistet und ist dort öffentlich auffindbar.
+Ist die Option **In der Steam-Serverliste** eingeschaltet, wird Dein Server in der öffentlichen Steam-Serverliste gelistet und ist dort auffindbar. Standardmäßig ist sie eingeschaltet.
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -26,11 +27,11 @@ Wenn die Serverliste aktiviert ist, wird Dein Server im Steam Server-Browser gel
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Serverliste aktivieren**\
-   Aktiviere die Option **Serverliste** und speichere die Einstellung.
+3. **In der Steam-Serverliste einschalten**\
+   Schalte in der Gruppe **Allgemein** den Schalter **In der Steam-Serverliste** ein und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.
 
 > [!NOTE]
-> Ist die Serverliste aktiviert, wird Dein Server im Steam Server-Browser angezeigt und kann dort von anderen Spielern gefunden werden.
+> Schaltest Du die Option aus, taucht Dein Server nicht mehr in der Steam-Serverliste auf. Spieler brauchen dann die Adresse Deines Servers, um beizutreten, siehe [Server beitreten](/tutorials/gameserver/foundry/join-server).

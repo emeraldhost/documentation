@@ -6,6 +6,7 @@ description: "Kick and ban players on a Soldat 2 server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soldat-2"]
 author: "EmeraldHost Team"
@@ -122,7 +123,7 @@ rcon setteam 2 1
 | `rcon say "<text>"` | Send a message to everyone, e.g. as a warning |
 
 > [!TIP]
-> If you want to keep your server permanently limited to certain people, a game password is more reliable than individual bans. You set the password in the **dashboard**.
+> If you want to keep your server permanently limited to certain people, a game password is more reliable than individual bans. You set the password in the **dashboard** in the **Config Editor** in the **Server password** field.
 
 > [!NOTE]
 > Commands are not case sensitive. Pressing `Tab` shows the available commands in the console.

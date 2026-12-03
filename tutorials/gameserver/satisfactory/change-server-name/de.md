@@ -6,6 +6,7 @@ description: "Server Namen auf einem Satisfactory Server ändern"
 tags: []
 date: "2026-04-12"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["satisfactory"]
 author: "EmeraldHost Team"
@@ -18,31 +19,22 @@ sort: 8
 related: ["gameserver/satisfactory/add-savegame", "gameserver/satisfactory/change-max-players", "gameserver/satisfactory/create-backup", "gameserver/satisfactory/download-savegame"]
 ---
 
-Der Server Name wird in der Datei `Game.ini` festgelegt.
-
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
-
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
-
-3. **Game.ini öffnen**\
-   Öffne die Datei `Game.ini` unter:
-
-   ```text
-   /FactoryGame/Saved/Config/LinuxServer/Game.ini
-   ```
-
-4. **Server Name ändern**\
-   Trage folgenden Inhalt ein und passe den Namen an:
-
-   ```ini
-   [/Script/FactoryGame.FGServerSubsystem]
-   mServerGameState=(ServerSessionName="Dein Server Name")
-   ```
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+Den Server Namen legst Du in Satisfactory im Spiel über den **Server Manager** fest. Satisfactory speichert ihn zusammen mit Admin Passwort und Server Passwort in einer eigenen Datei des Servers, nicht in der `Game.ini`. In der Verwaltung gibt es dafür kein Feld.
 
 > [!NOTE]
-> Falls die Datei bereits einen `mServerGameState`-Eintrag enthält, ändere dort nur den Wert von `ServerSessionName`. Füge keinen zweiten Eintrag hinzu.
+> Für die Servereinstellungen brauchst Du Adminrechte. Wie Du Dich anmeldest, steht unter [Admin hinzufügen](/tutorials/gameserver/satisfactory/add-admin).
+
+1. **Server Manager öffnen**\
+   Starte Satisfactory, wähle im Hauptmenü **Server Manager** und dort Deinen Server aus.
+
+2. **Authentifizieren**\
+   Wechsle auf einen beliebigen Reiter außer **Status**, klicke auf **Authenticate** und melde Dich mit Deinem Admin Passwort an.
+
+3. **Servereinstellungen öffnen**\
+   Wechsle zum Reiter **Server Settings**.
+
+4. **Server Namen ändern**\
+   Ändere dort den Namen des Servers und bestätige die Eingabe.
+
+> [!TIP]
+> Ist Dein Server noch nicht beansprucht, fragt Dich das Spiel beim ersten Hinzufügen im Server Manager direkt nach einem Namen, siehe [Server beitreten](/tutorials/gameserver/satisfactory/join-server).

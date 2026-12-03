@@ -6,6 +6,7 @@ description: "Server Passwort auf einem FOUNDRY Server setzen"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["foundry"]
 author: "EmeraldHost Team"
@@ -27,10 +28,10 @@ Du kannst Deinen Server mit einem Passwort schützen, sodass nur Spieler mit dem
    Navigiere zum **Config-Editor**.
 
 3. **Passwort setzen**\
-   Trage im Feld **Server Passwort** das gewünschte Passwort ein und speichere die Einstellung.
+   Trage im Feld **Server-Passwort** das gewünschte Passwort ein und speichere die Einstellung. Erlaubt sind höchstens 20 Zeichen einer englischen Tastatur, ohne Leerzeichen und ohne `"`, `$` und `\`.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.
 
 > [!TIP]
-> Um das Passwort zu entfernen und den Server wieder öffentlich zu machen, lösche den Eintrag im Passwort-Feld und speichere.
+> Um das Passwort zu entfernen und den Server wieder für alle zu öffnen, lösche den Eintrag im Feld **Server-Passwort**, speichere und starte den Server neu.

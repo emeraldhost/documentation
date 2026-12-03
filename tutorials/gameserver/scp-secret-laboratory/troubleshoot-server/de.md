@@ -6,7 +6,7 @@ description: "Häufige Probleme auf einem SCP: Secret Laboratory Server finden u
 tags: []
 date: "2026-10-02"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -24,7 +24,7 @@ Taucht Dein Server nicht in der Serverliste auf, können Spieler nach einem Upda
 > Erstelle vor jeder Änderung an Deinem Server ein [Backup](/tutorials/gameserver/scp-secret-laboratory/create-backup). So kannst Du jederzeit zum letzten funktionierenden Stand zurückkehren.
 
 > [!NOTE]
-> Bei SCP: Secret Laboratory stellst Du nichts im Config-Editor der Verwaltung ein – die gesamte Konfiguration läuft über Dateien per SFTP. Wo die Dateien liegen, zeigt [Konfigurationsdateien bearbeiten](/tutorials/gameserver/scp-secret-laboratory/edit-config-files).
+> Die wichtigsten Einstellungen wie Servername, maximale Spieler, Kontakt-E-Mail und automatische Updates änderst Du im **Config-Editor** der Verwaltung, alles Weitere direkt in den Konfigurationsdateien. Welche Felder es gibt und wo die Dateien liegen, zeigt [Konfigurationsdateien bearbeiten](/tutorials/gameserver/scp-secret-laboratory/edit-config-files).
 
 ## Zuerst die Konsole prüfen
 
@@ -58,33 +58,19 @@ Fast jedes Problem hinterlässt Spuren in der Ausgabe des Servers. Die Konsole i
 
    Damit ist Dein Server wieder in der Liste – die folgenden Schritte brauchst Du in diesem Fall nicht.
 
-3. **Game Port herausfinden**\
-   Öffne die Verwaltung Deines Servers und notiere Dir den Game Port aus der **Übersicht**.
+3. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Servers und navigiere zum **Config-Editor**.
 
-4. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+4. **Kontakt-E-Mail eintragen**\
+   Trage im Bereich **Allgemein** im Feld **Kontakt-E-Mail** eine gültige E-Mail-Adresse ein, z.B. `admin@emerald.game`. Das Feld schreibt den Schlüssel `contact_email` in die `config_gameplay.txt`.
 
-5. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+5. **online_mode prüfen**\
+   Prüfe, dass `online_mode` in der `config_gameplay.txt` auf `true` (Standard) steht. Für diesen Schlüssel gibt es kein eigenes Feld: Du findest ihn im **Expertenmodus** unter **Weitere Einstellungen** oder per [SFTP](/tutorials/gameserver/establish-sftp-connection) in der Datei `/.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt` (ersetze `<Port>` durch Deinen Game Port aus der **Übersicht**).
 
-6. **contact_email und online_mode prüfen**\
-   Öffne folgende Datei – ersetze `<Port>` durch Deinen Game Port:
+6. **Speichern und neu starten**\
+   Klicke auf **Prüfen und speichern** und wähle **Neu starten**.
 
-   ```text
-   /.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt
-   ```
-
-   Trage bei `contact_email` eine gültige E-Mail-Adresse ein und prüfe, dass `online_mode` auf `true` (Standard) steht:
-
-   ```text
-   contact_email: admin@emerald.game
-   online_mode: true
-   ```
-
-7. **Server starten**\
-   Speichere die Datei und starte Deinen Server über die Verwaltung.
-
-8. **Verifizierung beantragen**\
+7. **Verifizierung beantragen**\
    Ist Dein Server noch nicht verifiziert, folge der Anleitung [Server verifizieren lassen](/tutorials/gameserver/scp-secret-laboratory/get-server-verified). Dafür muss `contact_email` gesetzt sein – sonst lehnt der Server den Befehl `!verify` ab.
 
 > [!TIP]
@@ -99,7 +85,7 @@ Fast jedes Problem hinterlässt Spuren in der Ausgabe des Servers. Die Konsole i
 **Lösung:**
 
 1. **Server neu starten**\
-   Starte Deinen Server über die Verwaltung neu. Bei jedem Start wird Dein Server automatisch auf die aktuelle Version gebracht.
+   Starte Deinen Server über die Verwaltung neu. Ist im **Config-Editor** der Schalter **Automatische Updates** eingeschaltet (Standard), prüft Dein Server bei jedem Start, ob es eine neue Version gibt, und installiert sie. Hast Du den Schalter ausgeschaltet, schalte ihn wieder ein oder nutze in der Verwaltung **Server aktualisieren**.
 
 2. **Plugins prüfen**\
    Nutzt Du EXILED oder LabAPI-Plugins, prüfe nach dem Update in der Konsole, ob alle Plugins geladen wurden. Nach einem Spiel-Update sind Plugins oft vorübergehend inkompatibel – siehe [Plugins laden nicht](/tutorials/gameserver/scp-secret-laboratory/plugins-not-loading).

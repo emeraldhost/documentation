@@ -6,7 +6,7 @@ description: "Set up FastDL for custom content on a Garry's Mod server"
 tags: []
 date: "2026-10-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -18,7 +18,7 @@ short_title: "Set Up FastDL"
 sort: 14
 related: ["gameserver/garrys-mod/add-mods", "gameserver/garrys-mod/change-map", "gameserver/garrys-mod/configure-server", "gameserver/garrys-mod/set-up-loading-screen"]
 ---
-For players to see your server's custom content such as models, textures, sounds or maps, they have to download it. With **FastDL** players download these files over HTTP from your webspace when they join. To set it up, you enter the address of the webspace in the `server.cfg` and use Lua to define which files should be downloaded.
+For players to see your server's custom content such as models, textures, sounds or maps, they have to download it. With **FastDL** players download these files over HTTP from your webspace when they join. To set it up, you enter the address of the webspace in the **Config Editor** and use Lua to define which files should be downloaded.
 
 > [!TIP]
 > The easier and faster way is the **Steam Workshop**. If your content is on the Workshop, add it to your collection and have it distributed to players with `resource.AddWorkshop`. You can find out how in [Add mods](/tutorials/gameserver/garrys-mod/add-mods). You only need FastDL for content that is not available on the Workshop.
@@ -78,33 +78,25 @@ Players request every file from your webspace address using **the same path** it
 
 ## Enter the download URL
 
-1. **Open the file**\
-   Open the following file via [SFTP](/tutorials/gameserver/establish-sftp-connection):
-
-   ```text
-   /garrysmod/cfg/server.cfg
-   ```
+1. **Open the Config Editor**\
+   Open the dashboard of your server and navigate to the **Config Editor**.
 
 2. **Enter the URL**\
-   The file already contains the line `sv_downloadurl ""`. Enter the address of your webspace between the quotation marks:
+   Enter the address of your webspace in the **FastDL URL** field, for example:
 
    ```text
-   sv_downloadurl "https://fastdl.emerald.game"
+   https://fastdl.emerald.game
    ```
 
-   The address has to point to the directory that contains the `materials/`, `models/` etc. folders.
+   The address has to start with `http://` or `https://` and point to the directory that contains the `materials/`, `models/` etc. folders. The Config Editor writes it into your `server.cfg` as `sv_downloadurl`.
 
 3. **Disable downloads from the game server**\
-   Add the following line below the line `// Add custom lines under here`:
-
-   ```text
-   sv_allowdownload 0
-   ```
+   Switch to **Expert mode** and turn off **Allow downloads from the server**. The Config Editor then writes `sv_allowdownload 0` into your `server.cfg`.
 
    This way players do not download any files directly from the game server. You can find out why this matters in [Download directly from the game server](#download-directly-from-the-game-server).
 
-4. **Save the file**\
-   Save the file.
+4. **Save the setting**\
+   Save the setting.
 
 ## Mark files for download
 
@@ -157,4 +149,4 @@ For players to download the files, you have to mark them for download in a serve
 With the ConVar `sv_allowdownload`, players can also download files directly from the game server. You should not use this method: at around 64 KB/s it is very slow.
 
 > [!IMPORTANT]
-> If `sv_allowdownload` is enabled, players with modified clients can spam file requests and severely slow down your server. Keep `sv_allowdownload 0` in your `server.cfg` and use FastDL or the Steam Workshop instead.
+> If `sv_allowdownload` is enabled, players with modified clients can spam file requests and severely slow down your server. Keep **Allow downloads from the server** in the **Config Editor** turned off and use FastDL or the Steam Workshop instead.

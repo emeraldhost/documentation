@@ -6,6 +6,7 @@ description: "Join a Renown server"
 tags: []
 date: "2026-05-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["renown"]
 author: "EmeraldHost Team"
@@ -37,4 +38,4 @@ related: ["gameserver/renown/enable-first-person-only", "gameserver/renown/enabl
    Select your server from the list and click **Join**. If your server is password-protected, enter the password and confirm.
 
 > [!TIP]
-> For your server to appear in the public server list, [Public Server](/tutorials/gameserver/renown/change-public-server) must be set to `True` and [Private Session](/tutorials/gameserver/renown/change-private-session) must be set to `False`.
+> For your server to appear in the public server list, [Listed in the server list](/tutorials/gameserver/renown/change-public-server) must be on and [Private session](/tutorials/gameserver/renown/change-private-session) must be off in the **Config Editor**.

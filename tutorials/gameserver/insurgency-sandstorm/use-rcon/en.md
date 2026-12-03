@@ -6,6 +6,7 @@ description: "Use RCON on an Insurgency: Sandstorm server"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -25,10 +26,10 @@ RCON lets you remotely control and moderate your server – for example to kick 
 RCON is **already enabled** on your server – you don't need to configure anything. You only need the RCON password and the RCON port:
 
 - **RCON password**\
-  You can find and change the password in the dashboard in the **RCON Password** field.
+  You can find and change the password in the dashboard in the **Config Editor** in **Expert mode** in the **RCON password** field in the **Server and mods** group. Spaces and the characters `"`, `\`, comma and `)` are not allowed.
 
 - **RCON port**\
-  You can find the RCON port in the dashboard in the **port overview**.
+  You can find the RCON port in the dashboard under **Network** and in the **Config Editor** in **Expert mode** in the **RCON port** field. EmeraldHost sets this port, it cannot be changed.
 
 > [!WARNING]
 > Treat the RCON password like an admin password and only share it with trusted people. Change the default password before first use.

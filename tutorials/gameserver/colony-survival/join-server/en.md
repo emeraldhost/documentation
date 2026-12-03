@@ -6,6 +6,7 @@ description: "Join a Colony Survival server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["colony-survival"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/colony-survival/add-savegame", "gameserver/colony-survival
 You do **not** connect to your Colony Survival server via IP address and port. Instead you use the in-game server browser: search for the **name of your server** there and join it with a click.
 
 > [!IMPORTANT]
-> The most important thing for joining is a **unique server name**. You can see the name of your server in the **dashboard**. If your server is called the same as hundreds of others, you will barely find it in the list again.
+> The most important thing for joining is a **unique server name**. You set the name in the **dashboard** in the **Config Editor** in the **Server name** field. If your server is called the same as hundreds of others, you will barely find it in the list again.
 
 ## Join the server in the game
 
@@ -48,7 +49,7 @@ You do **not** connect to your Colony Survival server via IP address and port. I
    Select your server and click **Join**.
 
 6. **Enter the password**\
-   If a password is set for your server, you will be asked for it now.
+   If a password is set in the **Config Editor** in the **Server password** field, you will be asked for it now. Left empty, your server is open.
 
 > [!TIP]
 > After joining for the first time you can find your server again through the **History** tab, without searching the whole server list every time.
@@ -58,7 +59,7 @@ You do **not** connect to your Colony Survival server via IP address and port. I
 > [!NOTE]
 > Your server uses Steam networking: this is how it registers with the server browser, and the actual connection is established through Steam as well. That is why you enter neither an IP address nor a port in the game.
 >
-> You can see the **Game Port** and the **Query Port** of your server in the **dashboard**. You do not need them for joining normally – they are used in the background.
+> You can see the **Game Port** of your server in the **dashboard**. You do not need it for joining normally – it is used in the background.
 
 > [!WARNING]
 > Older guides are usually written for self-hosted servers and explain port forwarding in your router. That is not necessary on your rented server – the ports are already set up and are listed in the **dashboard**.

@@ -6,6 +6,7 @@ description: "Automatisches Backup auf einem Valheim Server wiederherstellen"
 tags: []
 date: "2026-09-24"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -19,6 +20,9 @@ related: ["gameserver/valheim/create-backup", "gameserver/valheim/change-backup-
 ---
 Valheim legt auf Deinem Server selbstständig regelmäßige Backups Deiner Welt an. Damit kannst Du Deine Welt auf einen früheren Zeitpunkt zurücksetzen, zum Beispiel wenn sie beschädigt wurde oder etwas versehentlich zerstört wurde. Diese automatischen Backups sind unabhängig von den Backups der Verwaltung, die Du über [Backup erstellen](/tutorials/gameserver/valheim/create-backup) anlegst.
 
+> [!TIP]
+> Ohne Dateien umzubenennen geht es auf der Seite **Welten** Deiner Verwaltung: Dort findest Du die automatischen Sicherungen jeder Welt als Wiederherstellungspunkte und übernimmst eine davon als aktuellen Stand. Mehr dazu erfährst Du unter [Welten verwalten](/tutorials/gameserver/manage-worlds). Unten liest Du, wie Du ein Backup von Hand zurückspielst.
+
 ## So findest Du die automatischen Backups
 
 Die Welten und ihre automatischen Backups liegen auf Deinem Server unter:
@@ -27,14 +31,14 @@ Die Welten und ihre automatischen Backups liegen auf Deinem Server unter:
 /.config/unity3d/IronGate/Valheim/worlds_local/
 ```
 
-Seit Valheim 1.0 ist jede Welt ein eigener Ordner. Der Ordner Deiner Welt heißt so wie das Feld **Welt Name** im **Config-Editor** der Verwaltung (Standard: `Dedicated`).
+Seit Valheim 1.0 ist jede Welt ein eigener Ordner. Der Ordner Deiner Welt heißt so wie das Feld **Weltname** im **Config-Editor** der Verwaltung (Standard: `Dedicated`).
 
 Jedes automatische Backup ist ein weiterer Ordner im selben Verzeichnis. Sein Name folgt dem Muster `<WeltName>_backup_auto-JJJJMMTT-HHMMSS`. Den Ordner `MeineWelt_backup_auto-20260115-183000` hat Dein Server also am 15.01.2026 um 18:30:00 Uhr angelegt. Er enthält den zuletzt gespeicherten Stand der Welt `MeineWelt` vor diesem Zeitpunkt. Die Uhrzeit richtet sich nach der Systemzeit des Servers und kann deshalb von Deiner Ortszeit abweichen.
 
-Mit den Standardwerten behält Dein Server 4 automatische Backups: eines, das etwa 2 Stunden zurückliegt, und drei ältere im Abstand von jeweils 12 Stunden. Anzahl und Abstände änderst Du über die Felder **Backup Count**, **Backup Shorttime** und **Backup Longtime** (siehe [Backup Einstellungen ändern](/tutorials/gameserver/valheim/change-backup-settings)).
+Mit den Standardwerten behält Dein Server 4 automatische Backups: eines, das etwa 2 Stunden zurückliegt, und drei ältere im Abstand von jeweils 12 Stunden. Anzahl und Abstände änderst Du über die Felder **Aufbewahrte Weltbackups**, **Erstes Backup nach** und **Weitere Backups alle** (siehe [Backup Einstellungen ändern](/tutorials/gameserver/valheim/change-backup-settings)).
 
 > [!NOTE]
-> Findest Du keinen Backup-Ordner, prüfe Folgendes: Der Server legt automatische Backups nur beim Speichern der Welt an, also im Abstand aus dem Feld **Backup Interval** (Standard: alle 30 Minuten) und beim Stoppen. Das tut er erst, wenn er seit dem Start mindestens 20 Minuten gelaufen ist. Steht **Backup Count** auf `0` oder `1`, legt er gar keine automatischen Backups an.
+> Findest Du keinen Backup-Ordner, prüfe Folgendes: Der Server legt automatische Backups nur beim Speichern der Welt an, also im Abstand aus dem Feld **Speichern alle** (Standard: alle 30 Minuten) und beim Stoppen. Das tut er erst, wenn er seit dem Start mindestens 20 Minuten gelaufen ist. Steht **Aufbewahrte Weltbackups** auf `0` oder `1`, legt er gar keine automatischen Backups an.
 
 ## So stellst Du ein Backup wieder her
 
@@ -48,7 +52,7 @@ Mit den Standardwerten behält Dein Server 4 automatische Backups: eines, das et
    Erstelle über die Verwaltung ein [Backup](/tutorials/gameserver/valheim/create-backup), damit Du den aktuellen Stand notfalls zurückholen kannst.
 
 3. **Verzeichnis öffnen**\
-   Öffne den Dateimanager der Verwaltung und navigiere in folgendes Verzeichnis:
+   Öffne den **Datei-Browser** der Verwaltung und navigiere in folgendes Verzeichnis:
 
    ```text
    /.config/unity3d/IronGate/Valheim/worlds_local/
@@ -63,7 +67,7 @@ Mit den Standardwerten behält Dein Server 4 automatische Backups: eines, das et
    Benenne den Ordner Deiner aktuellen Welt um, zum Beispiel von `MeineWelt` in `MeineWelt_alt`. So bleibt der aktuelle Stand erhalten, wird aber nicht mehr geladen.
 
 6. **Backup-Ordner umbenennen**\
-   Benenne den gewählten Backup-Ordner exakt so um, wie Deine Welt im Feld **Welt Name** heißt, im Beispiel also in `MeineWelt`. Achte dabei auf Groß- und Kleinschreibung. Der Backup-Ordner wird damit zu Deiner aktiven Welt.
+   Benenne den gewählten Backup-Ordner exakt so um, wie Deine Welt im Feld **Weltname** heißt, im Beispiel also in `MeineWelt`. Achte dabei auf Groß- und Kleinschreibung. Der Backup-Ordner wird damit zu Deiner aktiven Welt.
 
    > [!IMPORTANT]
    > Benenne nur den Ordner selbst um. Die Dateien darin gehören als Satz zusammen: Benenne sie nicht um, verschiebe sie nicht und mische sie nicht mit Dateien aus anderen Backups.
@@ -72,7 +76,7 @@ Mit den Standardwerten behält Dein Server 4 automatische Backups: eines, das et
    Starte Deinen Server und prüfe im Spiel, ob der gewünschte Stand geladen wurde.
 
 > [!TIP]
-> Lädt der Server statt Deines Backups eine neue, leere Welt, stoppe ihn und prüfe den Namen des wiederhergestellten Ordners. Weicht er vom Feld **Welt Name** ab, hat der Server unter dem Namen aus **Welt Name** einen neuen Ordner mit einer neuen Welt angelegt. Lösche nur diesen neuen Ordner und benenne den wiederhergestellten Ordner korrekt um. Stimmt der Name dagegen überein, konnte der Server das Backup nicht laden, zum Beispiel weil es beschädigt ist. Spiele dann das [Backup](/tutorials/gameserver/valheim/create-backup) der Verwaltung aus Schritt 2 wieder ein und versuche es mit einem anderen automatischen Backup.
+> Lädt der Server statt Deines Backups eine neue, leere Welt, stoppe ihn und prüfe den Namen des wiederhergestellten Ordners. Weicht er vom Feld **Weltname** ab, hat der Server unter dem Namen aus **Weltname** einen neuen Ordner mit einer neuen Welt angelegt. Lösche nur diesen neuen Ordner und benenne den wiederhergestellten Ordner korrekt um. Stimmt der Name dagegen überein, konnte der Server das Backup nicht laden, zum Beispiel weil es beschädigt ist. Spiele dann das [Backup](/tutorials/gameserver/valheim/create-backup) der Verwaltung aus Schritt 2 wieder ein und versuche es mit einem anderen automatischen Backup.
 >
 > Der Ordner `MeineWelt_alt` bleibt als eigene Welt liegen und wird nicht geladen. Brauchst Du den alten Stand nicht mehr, kannst Du ihn löschen.
 
@@ -92,7 +96,7 @@ Laut Iron Gate kannst Du mit diesem Backup zum Beispiel Gegenstände zurückhole
    Erstelle über die Verwaltung ein [Backup](/tutorials/gameserver/valheim/create-backup).
 
 3. **Aktuelle Welt umbenennen**\
-   Öffne im Dateimanager oder per [SFTP](/tutorials/gameserver/establish-sftp-connection) das Verzeichnis `/.config/unity3d/IronGate/Valheim/worlds_local/` und benenne den Ordner Deiner aktuellen Welt um, zum Beispiel von `MeineWelt` in `MeineWelt_alt`.
+   Öffne im **Datei-Browser** oder per [SFTP](/tutorials/gameserver/establish-sftp-connection) das Verzeichnis `/.config/unity3d/IronGate/Valheim/worlds_local/` und benenne den Ordner Deiner aktuellen Welt um, zum Beispiel von `MeineWelt` in `MeineWelt_alt`.
 
    > [!NOTE]
    > Dieser Schritt ist notwendig: Liegen ein Weltordner und ein Dateipaar mit demselben Namen nebeneinander, lädt der Server nur den neueren Stand und legt den älteren wieder als Backup ab.

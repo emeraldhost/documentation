@@ -6,6 +6,7 @@ description: "Kick and ban players on a Minecraft Bedrock Edition server"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-bedrock"]
 author: "EmeraldHost Team"
@@ -18,11 +19,11 @@ sort: 16
 related: ["gameserver/minecraft-bedrock/increase-slots", "gameserver/minecraft-bedrock/join-server", "gameserver/minecraft-bedrock/upload-world", "gameserver/minecraft-bedrock/use-tp-command"]
 ---
 
-You can kick and ban players using in-game commands or via the server console.
+You can kick players using in-game commands, via the server console or in the dashboard on the **Players** page. The Minecraft Bedrock Dedicated Server has no ban command.
 
 ## Kick a player
 
-Enter the following command in the chat or server console:
+Enter the following command in the chat or server console (in the console without `/`):
 
 ```text
 /kick <name>
@@ -30,33 +31,21 @@ Enter the following command in the chat or server console:
 
 The player is removed from the server but can rejoin.
 
+> [!TIP]
+> Alternatively, you can kick a player by gamertag in the dashboard on the **Players** page via **Kick player**. This only works while your server is running and the player is online.
+
 ## Ban a player
 
-```text
-/ban <name>
-```
-
-The player is permanently banned from the server.
+The Bedrock Dedicated Server has no `/ban` command and no ban list. If you want to keep players out permanently, use the [allowlist](/tutorials/gameserver/minecraft-bedrock/enable-allowlist): while it is on, only the players you added to it can join your server.
 
 ## Unban a player
 
-There is no in-game command for unbanning. You need to edit the ban list manually:
-
-1. **Stop the server**\
-   Stop your server via the dashboard.
-
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
-
-3. **Edit ban list**\
-   Open the file `banned-players.json` or `banned-ips.json` and remove the player's entry.
-
-4. **Start the server**\
-   Start your server.
+Since there is no ban list, there is nothing to unban. If a player is kept out by the allowlist, add them to the allowlist as described in [Enable the allowlist](/tutorials/gameserver/minecraft-bedrock/enable-allowlist).
 
 ## All commands
 
 | Command | Description |
 |---------|-------------|
 | `/kick <name>` | Kick a player |
-| `/ban <name>` | Ban a player |
+| `allowlist add <name>` | Add a player to the allowlist (server console) |
+| `allowlist remove <name>` | Remove a player from the allowlist (server console) |

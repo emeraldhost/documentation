@@ -6,6 +6,7 @@ description: "Savegame von einem Aloft Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["aloft"]
 author: "EmeraldHost Team"
@@ -30,14 +31,14 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
 
 3. **Verzeichnis öffnen**\
-   Wechsle in folgendes Verzeichnis:
+   Wechsle in folgendes Verzeichnis. Liegen dort mehrere Ordner `Data` mit einer Nummer, nimm den mit der höchsten Nummer:
 
    ```text
-   /Aloft/Saved/SaveGames/
+   /.wine/drive_c/users/container/AppData/LocalLow/Astrolabe Interactive/Aloft/Data06/Saves/
    ```
 
 4. **Dateien herunterladen**\
-   Lade die Savegame-Dateien aus diesem Verzeichnis auf Deinen PC herunter. Am sichersten ist es, den kompletten Inhalt des Ordners zu übertragen, damit Dir kein Teil des Spielstands fehlt.
+   Lade den Ordner `w_Aloft` vollständig auf Deinen PC herunter. Das ist die Welt Deines Servers. Am sichersten ist es, den kompletten Ordner zu übertragen, damit Dir kein Teil des Spielstands fehlt.
 
 5. **Server starten**\
    Starte Deinen Server wieder.

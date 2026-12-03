@@ -6,7 +6,7 @@ description: "Disable the death penalty on a Palworld server"
 tags: []
 date: "2026-02-28"
 visibility: "public"
-updated: "2026-07-16"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["palworld"]
 author: "EmeraldHost Team"
@@ -19,7 +19,28 @@ sort: 20
 related: ["gameserver/palworld/change-xp-rate", "gameserver/palworld/create-backup", "gameserver/palworld/download-savegame", "gameserver/palworld/edit-server-config"]
 ---
 
-You can configure what players lose when they die.
+You can set what players lose on death. In the dashboard, the setting is called **Death penalty**.
+
+## Change the death penalty in the Config Editor
+
+1. **Open the Config Editor**\
+   Open your server's dashboard and click **Config Editor** in the left sidebar.
+
+2. **Find the setting**\
+   On the left under **Settings**, click the **Gameplay** category. There you find the **Death penalty** setting. Alternatively, search for "Death penalty" in the search field at the top, or in **Expert mode** for the key `DeathPenalty`.
+
+3. **Change the value**\
+   Choose what players drop on death. The default is **Items**. The **Unsaved changes** bar appears at the bottom.
+
+4. **Review and save**\
+   Click **Review and save**. If your server is running, the **Save changes** dialog opens.
+
+5. **Choose how to save**\
+   Under **When saving**, choose either **Restart** or **Keep stopped** and confirm with **Stop, save and start** or **Stop and save**. **No restart** is not possible here, because the server overwrites `PalWorldSettings.ini` when it stops.
+
+If your server is already stopped, there is no dialog: the change is saved directly and applies on the next start. You can find more in [How to use the Config Editor](/tutorials/gameserver/use-config-editor).
+
+## Change the death penalty via SFTP
 
 > [!WARNING]
 > Make sure your server is stopped before editing the config file. Changes to the `PalWorldSettings.ini` will otherwise be overwritten by the game.
@@ -38,23 +59,23 @@ You can configure what players lose when they die.
    ```
 
 4. **Adjust death penalty**\
-   Find the parameter `DeathPenalty` and set the desired value:
+   All settings are in a single `OptionSettings=(...)` line. Find the following entry in it and change only the value:
 
    ```text
    DeathPenalty=None
    ```
 
 5. **Start the server**\
-   Start your server.
+   Save the file and start your server.
 
 **Available values:**
 
-| Value | Description |
-|-------|-------------|
-| `None` | No loss on death |
-| `Item` | Lose items only |
-| `ItemAndEquipment` | Lose items and equipment |
-| `All` | Lose everything (items, equipment, and Pals) |
+| Choice in the Config Editor | Value in the file | Description |
+|-----------------------------|-------------------|-------------|
+| **Nothing** | `None` | No loss on death |
+| **Items** | `Item` | Lose items only (default) |
+| **Items and equipment** | `ItemAndEquipment` | Lose items and equipment |
+| **Everything including Pals** | `All` | Lose everything (items, equipment and the Pals in the team) |
 
 > [!NOTE]
-> As of the 1.0 release, the default value is `Item` – the server defaults were aligned with the single-player Normal difficulty. Servers created before 1.0 keep the value set in their config (previous default: `All`).
+> Since the 1.0 release, the default value is `Item`; the server defaults were aligned with the Normal difficulty of single player. On servers created before 1.0, the value entered in the config still applies (previous default: `All`).

@@ -6,6 +6,7 @@ description: "Spieler auf einem Arma 3 Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-3"]
 author: "EmeraldHost Team"
@@ -75,37 +76,31 @@ Spieler kannst Du auf zwei Wegen entfernen: direkt im Spiel über die Chat-Konso
 Über RCON verwaltest Du Spieler von Deinem PC aus, ohne selbst im Spiel zu sein. RCON läuft bei Arma 3 ausschließlich über BattlEye.
 
 > [!IMPORTANT]
-> RCON funktioniert nur, wenn BattlEye auf Deinem Server aktiv ist. Steht in der `server.cfg` `BattlEye = 0;`, lässt sich RCON nicht verwenden.
+> RCON funktioniert nur, wenn BattlEye auf Deinem Server aktiv ist. Nach der Installation ist BattlEye eingeschaltet.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
 
-2. **BattlEye aktivieren**\
-   Öffne per [SFTP](/tutorials/gameserver/establish-sftp-connection) die Datei `/server.cfg` und stelle sicher, dass dort folgender Wert steht:
+2. **Config-Editor öffnen**\
+   Navigiere in der Verwaltung zum **Config-Editor**.
 
-   ```text
-   BattlEye = 1;
-   ```
+3. **BattlEye prüfen**\
+   Stelle sicher, dass im Bereich **Sicherheit und Mods** der Schalter **BattlEye** eingeschaltet ist.
 
-3. **Port festlegen**\
-   RCON läuft über den BattlEye-Port Deines Servers – das ist der **Game Port + 4**. Welche Ports Deinem Server zugewiesen sind, siehst Du in der **Verwaltung**. Steht dieser Port bei Dir nicht zur Verfügung, weise Deinem Server dort einen zusätzlichen Port zu und verwende diesen.
+4. **RCON-Passwort setzen**\
+   Wechsle in den **Expertenmodus** und trage im Bereich **Server** im Feld **RCON-Passwort** ein Passwort ein. Erlaubt sind nur Buchstaben und Zahlen. Bleibt das Feld leer, ist RCON ausgeschaltet.
 
-4. **BattlEye-Konfiguration anlegen**\
-   Wechsle per SFTP in den `battleye`-Ordner Deines Servers und lege dort die Datei `beserver_x64.cfg` an – oder öffne sie, falls sie bereits existiert. Trage folgende zwei Zeilen ein:
+5. **RCON-Port ablesen**\
+   Im Feld **RCON-Port** darunter siehst Du den Port, über den RCON-Tools Deinen Server erreichen. Er wird automatisch vergeben und lässt sich nicht ändern.
 
-   ```text
-   RConPassword deinRconPasswort
-   RConPort deinRconPort
-   ```
+6. **Server starten**\
+   Speichere die Einstellungen und starte Deinen Server.
 
-   > [!NOTE]
-   > BattlEye legt den Ordner beim ersten Start mit aktivem BattlEye automatisch an, standardmäßig im Serverprofil-Verzeichnis – also unter `/serverprofile/battleye`. Findest Du ihn nicht, starte Deinen Server einmal mit `BattlEye = 1;` und stoppe ihn anschließend wieder. Startet Dein Server mit der 32-Bit-Binary, heißt die Datei `beserver.cfg` statt `beserver_x64.cfg`.
-
-5. **Server starten**\
-   Speichere die Änderungen und starte Deinen Server.
-
-6. **Mit RCON verbinden**\
+7. **Mit RCON verbinden**\
    Verbinde Dich mit einem RCON-Tool wie [BattleWarden](https://battlewarden.net/) und trage die IP-Adresse Deines Servers, den RCON-Port sowie das RCON-Passwort ein.
+
+> [!NOTE]
+> RCON-Passwort und RCON-Port schreibt die Verwaltung bei jedem Start in die Dateien `beserver.cfg` und `beserver_x64.cfg` im Ordner `battleye/launch`. Änderst Du diese Einträge direkt in den Dateien, hat das keine Wirkung.
 
 ## RCON-Befehle
 

@@ -6,6 +6,7 @@ description: "Third-Person-Ansicht auf einem DayZ Server aktivieren oder deaktiv
 tags: []
 date: "2026-04-08"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -27,10 +28,10 @@ Du kannst die Third-Person-Ansicht über die Verwaltung aktivieren oder deaktivi
    Navigiere zum **Config-Editor**.
 
 3. **Third Person umschalten**\
-   Aktiviere oder deaktiviere die Option **Third Person deaktivieren**:
+   Schalte im Bereich **Spieler und Sicht** den Schalter **Nur Ego-Perspektive** ein oder aus:
 
-   - **Aktiviert**: Spieler können nur die First-Person-Ansicht nutzen
-   - **Deaktiviert**: Spieler können zwischen First- und Third-Person-Ansicht wechseln
+   - **Eingeschaltet**: Spieler können nur die First-Person-Ansicht nutzen
+   - **Ausgeschaltet**: Spieler können zwischen First- und Third-Person-Ansicht wechseln
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

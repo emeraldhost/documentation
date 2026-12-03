@@ -6,6 +6,7 @@ description: "Savegame auf einem Frozen Flame Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["frozen-flame"]
 author: "EmeraldHost Team"
@@ -55,7 +56,7 @@ Der komplette Spielstand eines Frozen Flame Servers liegt im Ordner `SaveGames`.
    Starte Deinen Server. Der neue Spielstand wird nun geladen.
 
 > [!WARNING]
-> Ein Spielstand gehört immer zu dem Spielmodus, in dem er entstanden ist. Übertrage deshalb nur Spielstände zwischen Servern, die denselben Spielmodus laden – also **Cataclysm** auf **Cataclysm** beziehungsweise **Campaign** auf **Campaign**.
+> Ein Spielstand gehört immer zu dem Spielmodus, in dem er entstanden ist. Übertrage deshalb nur Spielstände zwischen Servern, die denselben Spielmodus laden – also **Cataclysm** auf **Cataclysm** beziehungsweise **Kampagne** auf **Kampagne**. Welchen Spielmodus Dein Server lädt, legst Du im **Config-Editor** im Feld **Spielmodus** fest.
 
 > [!TIP]
 > Am zuverlässigsten funktioniert der Wechsel zwischen zwei Spielständen, die beide von einem Dedicated Server stammen – zum Beispiel beim Umzug auf einen anderen Server. Wie Du Deinen bisherigen Stand sicherst, steht unter [Savegame herunterladen](/tutorials/gameserver/frozen-flame/download-savegame).

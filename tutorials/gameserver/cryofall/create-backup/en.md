@@ -6,7 +6,7 @@ description: "Create a backup of a CryoFall server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["cryofall"]
 author: "EmeraldHost Team"
@@ -42,12 +42,12 @@ You can find the exact process for creating, managing and restoring a backup in 
 
 ## CryoFall's internal saves
 
-CryoFall also keeps its own copies of the world. Two related settings are available in the **dashboard** of your server:
+CryoFall also keeps its own copies of the world. Two related settings are available in the **dashboard** of your server in the **Config Editor**:
 
 | Setting | Meaning |
 |---------|---------|
-| **Autosave Interval** | Interval in minutes at which the world is saved automatically |
-| **Auto Backups Count** | Number of saved states the server keeps |
+| **Auto save every** | Interval in minutes at which the world is saved automatically (`1` to `1440`, default `30`) |
+| **Kept backups** | Number of older saved states the server keeps before it deletes the oldest ones (`3` to `100`, default `3`) |
 
 > [!IMPORTANT]
 > These internal copies live on the same server as your world. They help you with a corrupted save, but they are no replacement for a real backup. Additionally download especially important states to your PC.

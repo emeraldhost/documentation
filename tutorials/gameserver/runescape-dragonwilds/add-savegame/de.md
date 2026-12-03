@@ -6,6 +6,7 @@ description: "Savegame auf einen RuneScape Dragonwilds Server hochladen"
 tags: []
 date: "2026-04-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["runescape-dragonwilds"]
 author: "EmeraldHost Team"
@@ -33,6 +34,9 @@ Dein lokales Savegame findest Du auf Deinem PC unter:
 
 Die Welt-Datei hat die Endung `.sav`.
 
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung unter **Spielstände**: Dort lädst Du die `.sav`-Datei über **Hochladen** hoch, auch als ZIP-Archiv.
+
 ## Savegame hochladen
 
 1. **Server stoppen**\
@@ -48,11 +52,14 @@ Die Welt-Datei hat die Endung `.sav`.
    /RSDragonwilds/Saved/SaveGames/
    ```
 
-4. **Welt-Namen eintragen**\
-   Öffne den **Config-Editor** in der Verwaltung und trage den Dateinamen Deines Savegames (ohne `.sav`) im Feld **Server Name** ein.
+4. **Andere Spielstände entfernen**\
+   Der Server lädt beim Start immer die zuletzt gespeicherte `.sav`-Datei in diesem Verzeichnis. Liegen dort weitere `.sav`-Dateien, lade sie auf Deinen PC herunter und lösche sie aus dem Verzeichnis, siehe [Andere Welt laden](/tutorials/gameserver/runescape-dragonwilds/reset-world#andere-welt-laden).
 
-5. **Server starten**\
+5. **Weltnamen eintragen (optional)**\
+   Öffne den **Config-Editor** in der Verwaltung und trage im Bereich **Allgemein** im Feld **Weltname** den Dateinamen Deines Savegames (ohne `.sav`) ein. So stimmt der Name in der Verwaltung mit der geladenen Welt überein.
+
+6. **Server starten**\
    Starte Deinen Server.
 
 > [!WARNING]
-> Durch das Hochladen wird der bestehende Spielstand auf dem Server überschrieben.
+> Liegt auf dem Server bereits eine `.sav`-Datei mit demselben Namen, wird sie durch das Hochladen überschrieben.

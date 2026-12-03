@@ -6,6 +6,7 @@ description: "Spieler auf einem Minecraft Endstone Edition Server kicken und ban
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -24,6 +25,9 @@ Spieler entfernst Du über Befehle – entweder in der Konsole Deines Servers od
 
 > [!NOTE]
 > In der Konsole Deines Servers gibst Du Befehle ohne führenden `/` ein. Im Spiel-Chat schreibst Du sie mit `/`.
+
+> [!TIP]
+> Ohne Befehle geht es auf der Seite **Spieler** Deiner Verwaltung: Über **Spieler kicken** trennst Du einen Spieler vom Server, in den Listen **Gebannt** und **Gebannte IP-Adressen** fügst Du Banns hinzu oder hebst sie wieder auf. Die Änderungen wirken sofort, ein Neustart ist nicht nötig.
 
 ## Spieler kicken
 
@@ -118,7 +122,7 @@ Beide Dateien sind JSON-Listen. Ein Eintrag enthält unter anderem folgende Feld
 
 ## Allowlist statt Bann-Liste
 
-Möchtest Du Deinen Server nur für bestimmte Spieler öffnen, statt einzelne Spieler auszusperren, nutze die Allowlist des Bedrock-Servers. Sie liegt als Datei `allowlist.json` im Hauptordner Deines Servers.
+Möchtest Du Deinen Server nur für bestimmte Spieler öffnen, statt einzelne Spieler auszusperren, nutze die Allowlist des Bedrock-Servers. Sie liegt als Datei `allowlist.json` im Hauptordner Deines Servers. Ein- und ausschalten kannst Du sie in der Verwaltung im **Config-Editor** mit dem Schalter **Allowlist** im Bereich **Spieler und Zugang**, die Einträge pflegst Du auf der Seite **Spieler** in der Liste **Allowlist**.
 
 > [!TIP]
 > Wie Du die Allowlist einrichtest, erfährst Du unter [Allowlist aktivieren](/tutorials/gameserver/minecraft-bedrock/enable-allowlist).

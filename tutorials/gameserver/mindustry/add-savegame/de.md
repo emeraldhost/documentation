@@ -6,6 +6,7 @@ description: "Savegame auf einem Mindustry Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["mindustry"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/mindustry/add-admin", "gameserver/mindustry/add-mods", "ga
 Ein Spielstand ist in Mindustry eine einzelne Datei mit der Endung `.msav`. Dein Server liest sie aus dem Ordner `/config/saves/`.
 
 > [!NOTE]
-> Es gibt **kein Feld für einen Weltnamen** in einer Konfiguration. Der sogenannte Slot ist schlicht der Dateiname ohne die Endung `.msav`. Die Datei `meinewelt.msav` lädst Du also mit dem Befehl `load meinewelt`.
+> Der sogenannte Slot ist schlicht der Dateiname ohne die Endung `.msav`. Die Datei `meinewelt.msav` lädst Du also mit dem Befehl `load meinewelt`. Damit Dein Server sie bei jedem Start lädt, trägst Du den Slot im **Config-Editor** im Feld **Welt-Slot** ein, siehe [Spielstand automatisch beim Start laden](#spielstand-automatisch-beim-start-laden).
 
 ## Savegame hochladen
 
@@ -45,7 +46,7 @@ Ein Spielstand ist in Mindustry eine einzelne Datei mit der Endung `.msav`. Dein
    Lade Deine `.msav`-Datei direkt in diesen Ordner hoch. Lege keine Unterordner an – der Server liest ausschließlich Dateien, die direkt im Ordner liegen.
 
    > [!TIP]
-   > Verwende einen kurzen Dateinamen ohne Leerzeichen, zum Beispiel `meinewelt.msav`. Diesen Namen gibst Du später ohne Endung als Slot an.
+   > Verwende einen kurzen Dateinamen nur aus Buchstaben, Zahlen, `_` und `-`, zum Beispiel `meinewelt.msav`. Diesen Namen gibst Du später ohne Endung als Slot an. Andere Zeichen nimmt das Feld **Welt-Slot** im **Config-Editor** nicht an.
 
 5. **Server starten**\
    Starte Deinen Server über die Verwaltung.
@@ -79,17 +80,25 @@ Ein Spielstand ist in Mindustry eine einzelne Datei mit der Endung `.msav`. Dein
 
 ## Spielstand automatisch beim Start laden
 
-Damit Dein Server nach einem Neustart selbstständig denselben Spielstand lädt, hinterlegst Du einen Startbefehl in der **Konsole**:
+Damit Dein Server nach einem Neustart selbstständig denselben Spielstand lädt, trägst Du den Slot im **Config-Editor** ein:
 
-```text
-config startCommands load meinewelt
-```
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-> [!WARNING]
-> Setze den Befehl **nicht** in Anführungszeichen. Mindustry übernimmt alles hinter dem Einstellungsnamen wortwörtlich – Anführungszeichen würden mitgespeichert und der Startbefehl beim nächsten Start ins Leere laufen.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
+
+3. **Slot eintragen**\
+   Trage im Feld **Welt-Slot** den Namen Deines Spielstands ohne die Endung `.msav` ein, zum Beispiel `meinewelt`.
+
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 > [!NOTE]
-> Mehrere Startbefehle trennst Du durch ein Komma, zum Beispiel `config startCommands load meinewelt,pause off`. Die Einstellung wird sofort gespeichert und gilt ab dem nächsten Serverstart.
+> Gibt es zum eingetragenen Slot eine Datei in `/config/saves/`, lädt Dein Server diesen Spielstand bei jedem Start. Ist das Feld leer oder fehlt die Datei, startet er stattdessen die Karte aus dem Feld **Karte** als neue Partie.
+
+> [!IMPORTANT]
+> Beim Stoppen speichert Dein Server die laufende Partie nicht. Sichere Deinen Fortschritt vor einem Neustart in der **Konsole** mit `save meinewelt`, sonst lädt der Server beim nächsten Start den zuletzt gespeicherten Stand.
 
 ## Lokalen Spielstand finden
 
@@ -145,3 +154,6 @@ Karten sind kein Spielstand, sondern ein eigener Dateityp – sie liegen in eine
 
 > [!WARNING]
 > Startest Du eine Karte mit `host`, beginnt eine neue Partie. Dein bisheriger Fortschritt bleibt nur erhalten, wenn Du ihn vorher mit `save <Slotname>` gesichert hast.
+
+> [!NOTE]
+> Im Feld **Karte** im **Config-Editor** kannst Du nur die mitgelieferten Karten auswählen. Eine eigene Karte startest Du deshalb über die Konsole. Damit Dein Server nach einem Neustart mit dieser Partie weitermacht, speichere sie mit `save <Slotname>` und trage den Slot im Feld **Welt-Slot** ein, wie unter [Spielstand automatisch beim Start laden](#spielstand-automatisch-beim-start-laden) beschrieben.

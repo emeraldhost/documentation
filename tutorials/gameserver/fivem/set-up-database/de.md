@@ -6,6 +6,7 @@ description: "MySQL Datenbank für einen FiveM Server anlegen und korrekt anbind
 tags: []
 date: "2026-08-07"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -25,16 +26,15 @@ Wir empfehlen **oxmysql**. Die Resource wird aktiv gepflegt und ersetzt die vera
 ## Datenbank anlegen
 
 1. **Datenbank erstellen**\
-   Lege in der Verwaltung unter **Datenbanken** über das **Plus-Symbol** eine neue Datenbank an. Die ausführliche Anleitung dazu findest Du unter [Datenbank erstellen](/tutorials/gameserver/create-database).
+   Lege in der Verwaltung unter **Datenbanken** über **Datenbank erstellen** eine neue Datenbank an. Die ausführliche Anleitung dazu findest Du unter [Datenbank erstellen](/tutorials/gameserver/create-database).
 
 2. **Zugangsdaten ablesen**\
-   Klicke neben Deiner Datenbank auf das **Augen-Symbol**. Du brauchst gleich diese Werte:
+   Die Zugangsdaten stehen in der Tabelle auf der Seite **Datenbanken**. Du brauchst gleich diese Werte:
 
-   - **Datenbank Host** (z.B. `db1.cgn1.emeraldhost.de`)
-   - **Datenbank Port** (Standard: `3306`)
-   - **Datenbank Benutzername**
-   - **Datenbank Passwort**
-   - **Datenbank Name**
+   - **Datenbank-Host**: Host und Port, getrennt durch einen Doppelpunkt (z.B. `db1.cgn1.emeraldhost.de:3306`)
+   - **Benutzername**
+   - **Passwort**: verdeckt, über das Augen-Symbol blendest Du es ein
+   - **Datenbankname**
 
 > [!IMPORTANT]
 > Teile Deine Datenbank-Zugangsdaten niemals mit anderen Personen und poste sie nicht in Screenshots, Konsolen-Logs oder Support-Tickets von Drittanbietern. Wer die Zugangsdaten hat, kann alle Daten Deines Servers auslesen und löschen.
@@ -72,7 +72,7 @@ Der Connection String bündelt alle Zugangsdaten in einer Zeile. oxmysql liest i
    Öffne die `server.cfg`, die Dein Server verwendet. Welche das ist, hängt von Deinem txAdmin Setup ab – die Übersicht dazu findest Du unter [Port einstellen](/tutorials/gameserver/fivem/set-port).
 
 2. **Connection String setzen**\
-   Trage folgende Zeile ein und ersetze die Platzhalter durch Deine Zugangsdaten aus dem Augen-Symbol:
+   Trage folgende Zeile ein und ersetze die Platzhalter durch Deine Zugangsdaten von der Seite **Datenbanken**:
 
    ```text
    set mysql_connection_string "mysql://BENUTZERNAME:PASSWORT@HOST:PORT/DATENBANKNAME"
@@ -104,7 +104,7 @@ Der Connection String bündelt alle Zugangsdaten in einer Zeile. oxmysql liest i
    Speichere die `server.cfg` und starte Deinen Server über die Verwaltung.
 
 > [!NOTE]
-> Beim Serverstart schreibt die Verwaltung einige Zeilen der `server.cfg` automatisch neu, unter anderem `endpoint_add_tcp`, `endpoint_add_udp`, `sv_hostname`, `set sv_licenseKey`, `set steam_webApiKey` und `sv_maxclients`. Deine Zeilen `set mysql_connection_string` und `ensure oxmysql` bleiben davon unberührt und gehen nicht verloren.
+> Beim Serverstart schreibt die Verwaltung einige Zeilen der `server.cfg` im Hauptverzeichnis automatisch neu, unter anderem `endpoint_add_tcp`, `endpoint_add_udp`, `sv_hostname`, `set sv_licenseKey`, `set steam_webApiKey` und `sv_maxclients`. Deine Zeilen `set mysql_connection_string` und `ensure oxmysql` bleiben davon unberührt und gehen nicht verloren.
 
 ## Verbindung prüfen
 
@@ -122,7 +122,7 @@ Schlägt die Verbindung fehl, gibt oxmysql stattdessen eine Meldung in dieser Fo
 Unable to establish a connection to the database (FEHLERCODE)!
 ```
 
-Prüfe in diesem Fall Benutzername, Passwort, Host, Port und Datenbankname noch einmal über das Augen-Symbol in der Verwaltung.
+Prüfe in diesem Fall Benutzername, Passwort, Host, Port und Datenbankname noch einmal auf der Seite **Datenbanken** in der Verwaltung.
 
 ## Sonderzeichen im Passwort
 
@@ -133,7 +133,7 @@ Je nach verwendetem Format sind bestimmte Sonderzeichen reserviert oder werden n
 ```
 
 > [!TIP]
-> Enthält Dein generiertes Passwort eines dieser Zeichen, lass Dir in der Verwaltung über **Neues Passwort generieren** ein neues Passwort erstellen, bis es frei von diesen Zeichen ist. Alternativ kannst Du auf das jeweils andere Connection-String-Format wechseln.
+> Enthält Dein generiertes Passwort eines dieser Zeichen, lass Dir in der Verwaltung über **Passwort ändern** im Menü (**…**) der Datenbank ein neues Passwort erstellen, bis es frei von diesen Zeichen ist. Alternativ kannst Du auf das jeweils andere Connection-String-Format wechseln.
 
 > [!WARNING]
 > Kodiere das Passwort nicht (also z.B. nicht `%40` statt `@`). oxmysql löst solche Kodierungen nicht auf und übergibt sie unverändert an die Datenbank – die Anmeldung schlägt dann ebenfalls fehl.

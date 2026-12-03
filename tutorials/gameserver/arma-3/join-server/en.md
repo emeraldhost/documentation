@@ -6,7 +6,7 @@ description: "Join an Arma 3 server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-3"]
 author: "EmeraldHost Team"
@@ -93,9 +93,11 @@ Mods your server loads through `-serverMod=` run server-side only. As a player y
 > | Game Port + 1 | Query Port – Steam and the server browser query the server through this one |
 > | Game Port + 2 | Steam port |
 > | Game Port + 3 | Reserved VON port – currently not in use |
-> | Game Port + 4 | BattlEye – RCON runs through this one as well |
+> | Game Port + 4 | BattlEye |
 >
 > The concrete values for your server are shown in the **dashboard**. All of these ports are reserved for your server.
+>
+> RCON runs through a separate port that EmeraldHost assigns to your server. You can see it in the **Config Editor** in the **RCON port** field once you switch to **Expert mode** – see [Kick & Ban Players](/tutorials/gameserver/arma-3/kick-ban-players).
 
 > [!WARNING]
 > **Server not found**\

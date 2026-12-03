@@ -6,6 +6,7 @@ description: "Change the world modifiers on a Valheim server"
 tags: []
 date: "2026-09-24"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -17,10 +18,35 @@ short_title: "Change World Modifiers"
 sort: 18
 related: ["gameserver/valheim/add-admin", "gameserver/valheim/reset-world", "gameserver/valheim/add-savegame", "gameserver/valheim/restore-automatic-backup"]
 ---
-World modifiers let you adjust the difficulty of your world, for example the strength of enemies, the penalty on death, the amount of resources, the frequency of raids or the rules for portals. The modifiers are stored in the world itself. You can change them directly in-game via the console, or prepare a world locally with the modifiers you want and upload it to your server.
+World modifiers let you adjust the difficulty of your world, for example the strength of enemies, the penalty on death, the amount of resources, the frequency of raids or the rules for portals. The modifiers are stored in the world itself. You can set them via the start parameters in the dashboard, change them directly in-game via the console, or prepare a world locally with the modifiers you want and upload it to your server.
 
 > [!NOTE]
 > Create a [backup](/tutorials/gameserver/valheim/create-backup) before making changes so you can always return to the previous state.
+
+## Set modifiers via the start parameters
+
+Valheim also accepts world modifiers as start parameters. You enter them in the dashboard without opening the game.
+
+1. **Open dashboard**\
+   Open the dashboard of your server and navigate to the **Config Editor**.
+
+2. **Open Expert mode**\
+   Switch to **Expert mode**. Only there do you see the **Additional start parameters** field in the **Server** section.
+
+3. **Enter parameters**\
+   Enter the desired parameters in the **Additional start parameters** field, for example:
+
+   ```text
+   -preset hard -modifier raids none
+   ```
+
+   With `-preset` you choose a preset, with `-modifier <modifier> <value>` you change a single modifier. You find the names of the presets and modifiers in the tables further below.
+
+4. **Restart the server**\
+   Save the setting and restart your server. The parameters apply after the restart.
+
+> [!NOTE]
+> The **Additional start parameters** field is meant for all other start parameters. Do not enter parameters there that the dashboard already sets with its own fields, such as server name, password, world name or port.
 
 ## Change modifiers in-game via the console
 
@@ -103,7 +129,7 @@ This way you set the modifiers in the game's world modifiers menu. It also offer
    Start the world locally once and leave it again so that all world files are created.
 
 4. **Upload the world**\
-   Upload the world to your server and enter its name in the **World Name** field, as described in [Add Savegame](/tutorials/gameserver/valheim/add-savegame).
+   Upload the world to your server and enter its name in the **World name** field, as described in [Add Savegame](/tutorials/gameserver/valheim/add-savegame).
 
 5. **Start the server**\
    Start your server. It loads the world with the selected modifiers.

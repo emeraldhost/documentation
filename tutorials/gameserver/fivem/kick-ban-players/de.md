@@ -6,6 +6,7 @@ description: "Spieler auf einem FiveM Server kicken und bannen"
 tags: []
 date: "2026-08-07"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/fivem/import-database", "gameserver/fivem/join-server", "g
 Für die Moderation Deines FiveM Servers hast Du zwei Wege: die **txAdmin-Weboberfläche** und die **Server-Konsole**. In txAdmin kickst, verwarnst und bannst Du Spieler per Klick und kannst Bans später wieder aufheben. Über die Konsole kannst Du Spieler ausschließlich kicken – einen eingebauten Ban-Befehl bringt FXServer nicht mit.
 
 > [!NOTE]
-> Ob txAdmin läuft, steuerst Du in der Verwaltung über das Feld **txAdmin** (`1` = aktiv, `0` = deaktiviert). Beim Serverstart gibt txAdmin die Adresse seiner Weboberfläche in der Konsole aus. Wie Du txAdmin einrichtest, steht unter [txAdmin aktivieren](/tutorials/gameserver/fivem/enable-txadmin).
+> Ob txAdmin läuft, steuerst Du in der Verwaltung im **Config-Editor** über den Schalter **txAdmin** in der Gruppe **Server und txAdmin**. Beim Serverstart gibt txAdmin die Adresse seiner Weboberfläche in der Konsole aus. Wie Du txAdmin einrichtest, steht unter [txAdmin aktivieren](/tutorials/gameserver/fivem/enable-txadmin).
 
 ## Spieler in txAdmin finden
 
@@ -107,7 +108,7 @@ Für die Moderation Deines FiveM Servers hast Du zwei Wege: die **txAdmin-Webobe
 ## Spieler über die Server-Konsole kicken
 
 > [!NOTE]
-> Welche Konsole Du brauchst, hängt vom Feld **txAdmin** ab: Steht es auf `1`, steuert txAdmin den eigentlichen Serverprozess – gib Deine Befehle dann in der **Live Console** ein, die Du in txAdmin in der linken Seitenleiste findest. Steht es auf `0`, startet Dein Server direkt mit `+exec server.cfg` und Du nutzt die Konsole in der Verwaltung.
+> Welche Konsole Du brauchst, hängt vom Schalter **txAdmin** im **Config-Editor** ab: Ist er eingeschaltet, steuert txAdmin den eigentlichen Serverprozess – gib Deine Befehle dann in der **Live Console** ein, die Du in txAdmin in der linken Seitenleiste findest. Ist er ausgeschaltet, startet Dein Server direkt mit der `server.cfg` im Hauptverzeichnis und Du nutzt die Konsole in der Verwaltung.
 
 > [!WARNING]
 > In der Konsole werden Befehle **ohne** vorangestellten Schrägstrich eingegeben.

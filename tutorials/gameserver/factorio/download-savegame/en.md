@@ -6,6 +6,7 @@ description: "Download a savegame from a Factorio server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["factorio"]
 author: "EmeraldHost Team"
@@ -44,7 +45,7 @@ You can download your server's save to your PC at any time – for example as an
 
 > [!TIP]
 > **Which file is the right one?**\
-> You can tell which save is loaded from the **Save Name** field in the **Config Editor** of the dashboard. If it contains `gamesave`, for example, you need the file `gamesave.zip`.
+> You can tell which save is loaded from the **Save** field in the **Config Editor** of the dashboard. If it contains `gamesave`, for example, you need the file `gamesave.zip`.
 
 > [!NOTE]
 > **Autosaves**\

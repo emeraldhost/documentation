@@ -6,7 +6,7 @@ description: "Step-by-step instructions on how to change the name of your Aloft 
 tags: []
 date: "2025-10-09"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["aloft"]
 author: "EmeraldHost Team"
@@ -20,22 +20,19 @@ related: ["gameserver/aloft/add-savegame", "gameserver/aloft/change-number-of-is
 ---
 
 > [!NOTE]
-> The server name is important to find your Aloft server in the public server list.
+> The server name is important for finding your Aloft server in the public server list.
 
-1. **Open dashboard**\
-   Open your dashboard and select your Aloft server.
+1. **Open the Config Editor**\
+   Open the dashboard of your Aloft server and click **Config Editor** in the left sidebar.
 
-2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
+2. **Find the server name**\
+   On the left under **Settings**, click the **General** category. There you find the **Server name** field.
 
-3. **Find server name**\
-   Scroll down to "Server Name".
+3. **Change the name**\
+   Change the name to the server name you want, at most 100 characters.
 
-4. **Change name**\
-   Change the name to the desired server name.
-
-5. **Restart server**\
-   Restart your server so that the changes are applied.
+4. **Review and save**\
+   Click **Review and save**. If your server is running, choose **Restart** under **When saving** in the **Save changes** dialog and confirm with **Stop, save and start**.
 
 > [!WARNING]
-> The server name must not contain spaces.
+> The server name must not contain spaces. Only letters, numbers, `_` and `-` are allowed.

@@ -6,6 +6,7 @@ description: "Add a savegame to an Abiotic Factor server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["abiotic-factor"]
 author: "EmeraldHost Team"
@@ -75,7 +76,7 @@ In Abiotic Factor a savegame is always a **complete world folder**, not a single
 
    > [!TIP]
    > **Alternative via the world name**\
-   > Instead of renaming the folder you can also tell the server which folder to load. The start parameter for that is `-WorldSaveName=<foldername>`. If your dashboard offers a field for the world name, simply enter the name of your uploaded folder there.
+   > Instead of renaming the folder you can also tell the server which folder to load: in the dashboard, open the **Config Editor**, click the **World** category on the left under **Settings** and enter the name of your uploaded folder in the **Save name** field. Only letters, digits, `_` and `-` are allowed. If your folder name contains other characters, e.g. spaces, rename the folder accordingly first.
 
 7. **Start the server**\
    Start your server. On startup it now loads your uploaded savegame.
@@ -91,4 +92,4 @@ In Abiotic Factor a savegame is always a **complete world folder**, not a single
 > /AbioticFactor/Saved/SaveGames/Server/Worlds/Cascade/SandboxSettings.ini
 > ```
 >
-> So it is transferred automatically when you upload the complete world folder. The start parameter `-SandboxIniPath=` can move the file elsewhere – if you cannot find it in the world folder, also check directly under `/AbioticFactor/Saved/`.
+> So it is transferred automatically when you upload the complete world folder. You then change most of these settings in the **Config Editor** in the **World**, **Enemies** and **Players and items** categories. It always edits the `SandboxSettings.ini` of the world entered under **Save name**.

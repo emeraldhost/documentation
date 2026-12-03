@@ -6,7 +6,7 @@ description: "Add an admin on a Valheim server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
-updated: "2026-09-24"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -19,18 +19,34 @@ sort: 1
 related: ["gameserver/valheim/download-savegame", "gameserver/valheim/install-bepinex", "gameserver/valheim/add-mods", "gameserver/valheim/add-savegame"]
 ---
 
-You can add admins via the `adminlist.txt` file. Each admin is identified by their player ID.
+Admins may use commands like `kick` and `ban` in game on your Valheim server. The server stores them in the file `adminlist.txt`, and each admin is identified by their player ID. The easiest way to add admins is the **Players** page of your dashboard.
 
 ## Find the Player ID
 
-The player ID has the format `[Platform]_[ID]`, e.g. `V_76561198012345678`. For Steam players, the part after `V_` is the SteamID64. You can find the ID in two ways:
+The player ID has the format `[Platform]_[ID]`. For Steam players, this is `Steam_` followed by the [SteamID64](/tutorials/gameserver/steamid64-find-out), the 17 digit number in their Steam profile link, e.g. `Steam_76561198012345678`. You can find the ID in two ways:
 
 - In the in-game player list, which you open with `F2` while the player is on the server.
 - In the server log, i.e. in the console of your dashboard, when the player connects. Without crossplay, the log shows only the SteamID64 without a prefix for Steam players.
 
-This applies to all platforms, including crossplay players on Xbox, PlayStation 5 or Nintendo Switch 2.
+Crossplay players on Xbox, PlayStation 5 or Nintendo Switch 2 do not have a SteamID64. For them you always need the ID from the player list or the server log.
 
-## Add the Admin
+## Add an Admin on the Players Page
+
+1. **Open the Players page**\
+   Open your server's dashboard and click **Players** in the left sidebar.
+
+2. **Add the player**\
+   Click **Add player** at the top and enter the SteamID64, the Steam profile link or the ID from the player list in the **Player ID** field.
+
+3. **Choose the list**\
+   Under **Where to?**, choose the list **Admins** and confirm.
+
+4. **Restart the server**\
+   Valheim only reads the list on start. Restart your server so the new admin gets their rights.
+
+To learn how the page works in detail, see [Manage players](/tutorials/gameserver/manage-players).
+
+## Add an Admin via SFTP
 
 1. **Stop the server**\
    Stop your server via the dashboard.
@@ -51,15 +67,15 @@ This applies to all platforms, including crossplay players on Xbox, PlayStation 
    Enter the player ID of the player who should become admin. Add one ID per line and copy it exactly as it appears in the player list (`F2`) or in the server log, including the prefix and upper and lower case:
 
    ```text
-   V_76561198012345678
-   V_76561198087654321
+   Steam_76561198012345678
+   Steam_76561198087654321
    ```
 
 5. **Start the server**\
    Save the file and start your server.
 
 > [!NOTE]
-> For Steam players, older entries still work, i.e. the form `Steam_76561198012345678` or the plain [SteamID64](/tutorials/gameserver/steamid64-find-out). Crossplay players do not have a SteamID64, so for them you always need the ID from the player list or the server log.
+> For Steam players, the plain [SteamID64](/tutorials/gameserver/steamid64-find-out) without a prefix works too. Lines starting with `//` are comments and are ignored.
 
 > [!NOTE]
-> The safest way to apply changes to `adminlist.txt` is to restart your server.
+> Changes to the admin list apply after the next restart of your server.

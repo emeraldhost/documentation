@@ -6,6 +6,7 @@ description: "Add a savegame to a Factorio server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["factorio"]
 author: "EmeraldHost Team"
@@ -33,7 +34,7 @@ You can transfer a local save to your server to continue playing with an existin
    > On Linux the saves are located in `~/.factorio/saves`, on macOS in `~/Library/Application Support/factorio/saves`.
 
 2. **Select the save**\
-   Pick the desired `.zip` file, e.g. `MyFactory.zip`. Avoid spaces in the file name and use underscores instead, e.g. `My_Factory.zip`.
+   Pick the desired `.zip` file, e.g. `MyFactory.zip`. The name may only contain letters without accents, digits, `_` and `-`. So replace spaces with underscores before uploading, e.g. `My_Factory.zip`.
 
 ## Upload and apply the savegame
 
@@ -51,16 +52,19 @@ You can transfer a local save to your server to continue playing with an existin
    ```
 
 4. **Set the save name**\
-   Open the dashboard, navigate to the **Config Editor** and enter the file name of your save in the **Save Name** field – **without** the `.zip` extension (e.g. `My_Factory` for `My_Factory.zip`).
+   Open the dashboard, navigate to the **Config Editor** and enter the file name of your save in the **Save** field of the **General** group – **without** the `.zip` extension (e.g. `My_Factory` for `My_Factory.zip`). Only letters without accents, digits, `_` and `-` are allowed.
 
 5. **Start the server**\
    Save the settings and start your server.
 
 > [!WARNING]
-> Do not rename the uploaded file – instead adjust the **Save Name** to match the existing file name. This avoids errors caused by mismatching names inside the zip file.
+> Do not rename the uploaded file – instead adjust the **Save** field to match the existing file name. This avoids errors caused by mismatching names inside the zip file.
 
 > [!IMPORTANT]
-> If the server does not find a file matching the configured **Save Name** in the `saves` folder, it automatically generates a **new, empty world** with that name on startup. Double-check the spelling, including upper and lower case.
+> If the server does not find a file matching the name in the **Save** field in the `saves` folder, it automatically generates a **new, empty world** with that name on startup. Double-check the spelling, including upper and lower case.
+
+> [!TIP]
+> Alternatively, you can upload the `.zip` file in the dashboard on the **Saves** page via **Upload**. There you can also set the save as the standard the server loads on start.
 
 > [!WARNING]
 > **Versions**\

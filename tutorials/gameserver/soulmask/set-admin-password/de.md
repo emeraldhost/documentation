@@ -6,6 +6,7 @@ description: "Admin Passwort auf einem Soulmask Server setzen"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ Du kannst ein Admin Passwort festlegen, mit dem sich Spieler im Spiel als Admin 
    Navigiere zum **Config-Editor**.
 
 3. **Admin Passwort setzen**\
-   Trage das gewünschte Admin Passwort ein und speichere die Einstellung.
+   Trage im Bereich **Allgemein** im Feld **Admin-Passwort** das gewünschte Passwort ein und speichere die Einstellung. Leerzeichen sowie die Zeichen `"`, Komma und `)` sind nicht erlaubt.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

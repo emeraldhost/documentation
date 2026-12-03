@@ -6,7 +6,7 @@ description: "Mods auf einem Project Zomboid Server hinzufügen"
 tags: []
 date: "2025-11-03"
 visibility: "public"
-updated: "2026-04-10"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["project-zomboid"]
 author: "EmeraldHost Team"
@@ -38,37 +38,31 @@ Du kannst Steam Workshop Mods auf Deinem Server installieren, um das Spielerlebn
 
 ## Mods zum Server hinzufügen
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor** und öffne den Bereich **Mods und Karten**.
 
-3. **Config öffnen**\
-   Öffne die Datei `ProjectZomboid.ini` unter:
+3. **Workshop-IDs eintragen**\
+   Trage im Feld **Workshop-IDs** jede Workshop-ID als eigenen Eintrag ein.
 
-   ```text
-   /.cache/Server/ProjectZomboid.ini
-   ```
-
-4. **Mods eintragen**\
-   Füge die Mod-IDs und Workshop-IDs hinzu, getrennt durch `;`:
-
-   ```ini
-   Mods=ModID1;ModID2;ModID3
-   WorkshopItems=WorkshopID1;WorkshopID2;WorkshopID3
-   ```
+4. **Mod-IDs eintragen**\
+   Trage im Feld **Mod-IDs** die passenden Mod-IDs ein, ebenfalls jede als eigenen Eintrag.
 
    > [!TIP]
-   > **Beispiel**
-   >
-   > ```ini
-   > Mods=jiggasGreenfireMelee;tsarslib
-   > WorkshopItems=2392709985;2392987599
-   > ```
+   > **Beispiel**\
+   > Workshop-IDs: `2392709985` und `2392987599`\
+   > Mod-IDs: `jiggasGreenfireMelee` und `tsarslib`
 
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server. Die Mods werden beim Start automatisch heruntergeladen.
+5. **Speichern und neu starten**\
+   Klicke auf **Prüfen und speichern** und wähle **Neu starten**. Die Mods werden beim Start automatisch heruntergeladen.
+
+> [!NOTE]
+> Die beiden Felder schreiben die Einträge `WorkshopItems=` und `Mods=` in die Datei `/.cache/Server/ProjectZomboid.ini`. Project Zomboid schreibt diese Datei beim Beenden selbst zurück. Deshalb stoppt der **Config-Editor** den Server vor dem Speichern.
+
+> [!TIP]
+> Bringt ein Mod eine eigene Karte mit, trage ihren Namen im Feld **Karten** im selben Bereich ein, und zwar vor `Muldraugh, KY`. Sonst wird die Karte nicht geladen.
 
 > [!IMPORTANT]
 > Alle Spieler müssen die **gleichen Mods** über den Steam Workshop abonniert haben, um dem Server beitreten zu können.

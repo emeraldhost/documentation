@@ -6,6 +6,7 @@ description: "Kick and ban players on a Minecraft Endstone Edition server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -24,6 +25,9 @@ You remove players with commands – either in the console of your server or in 
 
 > [!NOTE]
 > In the console of your server you enter commands without a leading `/`. In the in-game chat you write them with `/`.
+
+> [!TIP]
+> Without commands, use the **Players** page of your dashboard: via **Kick player** you disconnect a player from the server, and in the **Banned** and **Banned IP addresses** lists you add bans or lift them again. The changes apply immediately, no restart is needed.
 
 ## Kick a player
 
@@ -118,7 +122,7 @@ Both files are JSON lists. An entry contains fields such as:
 
 ## Allowlist instead of a ban list
 
-If you want to open your server only to specific players instead of banning individuals, use the allowlist of the Bedrock server. It is stored as the file `allowlist.json` in the main folder of your server.
+If you want to open your server only to specific players instead of banning individuals, use the allowlist of the Bedrock server. It is stored as the file `allowlist.json` in the main folder of your server. You turn it on or off in the dashboard in the **Config Editor** with the **Allowlist** switch in the **Players and access** section, and you manage the entries on the **Players** page in the **Allowlist** list.
 
 > [!TIP]
 > To learn how to set up the allowlist, see [Enable Allowlist](/tutorials/gameserver/minecraft-bedrock/enable-allowlist).

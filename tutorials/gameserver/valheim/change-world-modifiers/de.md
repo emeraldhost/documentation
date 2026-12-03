@@ -6,6 +6,7 @@ description: "Welt-Modifikatoren auf einem Valheim Server ändern"
 tags: []
 date: "2026-09-24"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -17,10 +18,35 @@ short_title: "Welt-Modifikatoren ändern"
 sort: 18
 related: ["gameserver/valheim/add-admin", "gameserver/valheim/reset-world", "gameserver/valheim/add-savegame", "gameserver/valheim/restore-automatic-backup"]
 ---
-Mit den Welt-Modifikatoren passt Du den Schwierigkeitsgrad Deiner Welt an, zum Beispiel die Stärke der Gegner, die Strafe beim Tod, die Menge an Ressourcen, die Häufigkeit von Überfällen oder die Regeln für Portale. Die Modifikatoren werden in der Welt selbst gespeichert. Du kannst sie direkt im Spiel über die Konsole ändern oder eine Welt lokal mit den gewünschten Modifikatoren vorbereiten und auf Deinen Server hochladen.
+Mit den Welt-Modifikatoren passt Du den Schwierigkeitsgrad Deiner Welt an, zum Beispiel die Stärke der Gegner, die Strafe beim Tod, die Menge an Ressourcen, die Häufigkeit von Überfällen oder die Regeln für Portale. Die Modifikatoren werden in der Welt selbst gespeichert. Du kannst sie über die Startparameter in der Verwaltung festlegen, direkt im Spiel über die Konsole ändern oder eine Welt lokal mit den gewünschten Modifikatoren vorbereiten und auf Deinen Server hochladen.
 
 > [!NOTE]
 > Erstelle vor dem Ändern ein [Backup](/tutorials/gameserver/valheim/create-backup), damit Du jederzeit zum vorherigen Stand zurückkehren kannst.
+
+## Modifikatoren über die Startparameter festlegen
+
+Valheim nimmt Welt-Modifikatoren auch als Startparameter an. Diese trägst Du in der Verwaltung ein, ohne das Spiel zu öffnen.
+
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers und navigiere zum **Config-Editor**.
+
+2. **Expertenmodus öffnen**\
+   Wechsle in den **Expertenmodus**. Erst dort siehst Du im Bereich **Server** das Feld **Zusätzliche Startparameter**.
+
+3. **Parameter eintragen**\
+   Trage die gewünschten Parameter in das Feld **Zusätzliche Startparameter** ein, zum Beispiel:
+
+   ```text
+   -preset hard -modifier raids none
+   ```
+
+   Mit `-preset` wählst Du ein Preset, mit `-modifier <Modifikator> <Wert>` änderst Du einen einzelnen Modifikator. Die Namen der Presets und Modifikatoren findest Du in den Tabellen weiter unten.
+
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu. Die Parameter gelten nach dem Neustart.
+
+> [!NOTE]
+> Das Feld **Zusätzliche Startparameter** ist für alle weiteren Startparameter gedacht. Trage dort keine Parameter ein, die die Verwaltung schon über eigene Felder setzt, wie Servername, Passwort, Weltname oder Port.
 
 ## Modifikatoren im Spiel per Konsole ändern
 
@@ -103,7 +129,7 @@ Auf diesem Weg legst Du die Modifikatoren im Menü der Welt-Modifikatoren des Sp
    Starte die Welt einmal lokal und verlasse sie wieder, damit alle Weltdateien angelegt werden.
 
 4. **Welt hochladen**\
-   Lade die Welt auf Deinen Server hoch und trage ihren Namen im Feld **Welt Name** ein, wie in [Savegame hinzufügen](/tutorials/gameserver/valheim/add-savegame) beschrieben.
+   Lade die Welt auf Deinen Server hoch und trage ihren Namen im Feld **Weltname** ein, wie in [Savegame hinzufügen](/tutorials/gameserver/valheim/add-savegame) beschrieben.
 
 5. **Server starten**\
    Starte Deinen Server. Er lädt die Welt mit den gewählten Modifikatoren.

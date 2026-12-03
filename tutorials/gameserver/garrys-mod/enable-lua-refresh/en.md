@@ -6,6 +6,7 @@ description: "Enable and disable Lua Refresh (Auto Refresh) on a Garry's Mod ser
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -17,7 +18,7 @@ short_title: "Enable Lua Refresh"
 sort: 16
 related: ["gameserver/garrys-mod/install-darkrp", "gameserver/garrys-mod/add-mods", "gameserver/garrys-mod/change-tickrate", "gameserver/garrys-mod/configure-server"]
 ---
-With **Lua Refresh** (called "Auto Refresh" in Garry's Mod) your server automatically reloads changed Lua files as soon as they are saved on the server. This lets you see changes to your addons right away without restarting the server. On our servers Lua Refresh is **disabled** by default.
+With **Lua refresh** (called "Auto Refresh" in Garry's Mod) your server automatically reloads changed Lua files as soon as they are saved on the server. This lets you see changes to your addons right away without restarting the server. On our servers Lua Refresh is **disabled** by default.
 
 ## Enable Lua Refresh
 
@@ -25,10 +26,10 @@ With **Lua Refresh** (called "Auto Refresh" in Garry's Mod) your server automati
    Open the dashboard of your server.
 
 2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
+   Navigate to the **Config Editor** and switch to **Expert mode**. You only see the **Lua refresh** setting there.
 
 3. **Turn on Lua Refresh**\
-   Enable the **Lua Refresh** setting.
+   Enable the **Lua refresh** setting.
 
 4. **Restart the server**\
    Save the setting and restart your server.
@@ -43,7 +44,7 @@ If you now edit a Lua file via [SFTP](/tutorials/gameserver/establish-sftp-conne
 > ```
 
 > [!NOTE]
-> When **Lua Refresh** is turned off, the server starts with the parameter `-disableluarefresh`, which disables Auto Refresh. Changed Lua files are then no longer reloaded automatically.
+> When **Lua refresh** is turned off, the server starts with the parameter `-disableluarefresh`, which disables Auto Refresh. Changed Lua files are then no longer reloaded automatically.
 
 ## Disable Lua Refresh for live operation
 
@@ -53,10 +54,10 @@ We recommend turning on Lua Refresh only while you are working on your addons. A
    Open the dashboard of your server.
 
 2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
+   Navigate to the **Config Editor** and switch to **Expert mode**. You only see the **Lua refresh** setting there.
 
 3. **Turn off Lua Refresh**\
-   Disable the **Lua Refresh** setting.
+   Disable the **Lua refresh** setting.
 
 4. **Restart the server**\
    Save the setting and restart your server.

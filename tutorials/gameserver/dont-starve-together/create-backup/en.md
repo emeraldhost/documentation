@@ -6,7 +6,7 @@ description: "Create a backup of a Don’t Starve Together server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dont-starve-together"]
 author: "EmeraldHost Team"
@@ -26,7 +26,7 @@ Regular backups of your Don’t Starve Together server protect you from data los
 - Before updating the server version
 - Before installing or removing mods
 - Before major changes to the world or configuration
-- Before enabling the caves or regenerating the world
+- Before regenerating the world
 - At regular intervals so you always have a safe state to return to
 
 ## Create a backup

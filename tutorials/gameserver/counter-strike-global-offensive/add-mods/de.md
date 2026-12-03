@@ -6,7 +6,7 @@ description: "Mods und Plugins auf einem Counter-Strike Global Offensive Server 
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["counter-strike-global-offensive"]
 author: "EmeraldHost Team"
@@ -26,6 +26,10 @@ Plugins laufen auf einem Counter-Strike Global Offensive Server über **Metamod:
 
 > [!IMPORTANT]
 > Verwende bei beiden die Reihe **1.12**. Metamod:Source in der Version **2.0** ist für Source 2 und damit ausschließlich für Counter-Strike 2 gedacht – auf einem Counter-Strike Global Offensive Server funktioniert sie nicht.
+
+> [!NOTE]
+> **Bereits vorinstalliert**\
+> Metamod:Source und SourceMod der Reihe 1.12 sind bei der Installation Deines Servers bereits dabei, eine Neuinstallation spielt sie erneut auf. Die beiden folgenden Abschnitte brauchst Du nur, wenn Du eine neuere Version einspielen oder eine entfernte Installation wiederherstellen möchtest. Für Plugins kannst Du direkt bei [Plugins installieren](#plugins-installieren) weitermachen.
 
 > [!NOTE]
 > Deine Mitspieler müssen nichts installieren. Plugins werden ausschließlich serverseitig ausgeführt, es sind keine Downloads auf Spielerseite nötig.
@@ -99,6 +103,9 @@ Plugins laufen auf einem Counter-Strike Global Offensive Server über **Metamod:
 
 ## Eigene Maps hinzufügen
 
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung unter **Welten**: Dort lädst Du eine Map als `.bsp`- oder `.zip`-Datei hoch und aktivierst sie. Dein Server startet dann mit dieser Map, das entspricht dem Feld **Startkarte** im **Config-Editor**.
+
 1. **Map herunterladen**\
    Lade die gewünschte Map herunter. Maps liegen als `.bsp`-Datei vor, teilweise zusammen mit weiteren Dateien wie Sounds oder Modellen.
 
@@ -116,7 +123,7 @@ Plugins laufen auf einem Counter-Strike Global Offensive Server über **Metamod:
    Starte Deinen Server. Mit `changelevel <Mapname>` in der Serverkonsole wechselst Du auf die neue Map.
 
 > [!WARNING]
-> Eigene Maps liegen nur auf dem Server. Deine Mitspieler benötigen die Map ebenfalls, sonst können sie nicht beitreten. Damit sie automatisch heruntergeladen wird, richtest Du FastDL ein.
+> Eigene Maps liegen nur auf dem Server. Deine Mitspieler benötigen die Map ebenfalls. Ist im **Config-Editor** im **Expertenmodus** der Schalter **Downloads vom Server** an (Standard), laden sie die Map beim Verbinden direkt vom Server, das dauert aber. Schneller geht es mit FastDL.
 
 ## FastDL einrichten
 
@@ -129,18 +136,16 @@ Plugins laufen auf einem Counter-Strike Global Offensive Server über **Metamod:
    Komprimiere die Dateien auf dem Webspace im `.bz2`-Format. Aus `de_beispiel.bsp` wird so `de_beispiel.bsp.bz2`.
 
 3. **Download-Adresse eintragen**\
-   Öffne per [SFTP](/tutorials/gameserver/establish-sftp-connection) folgende Datei und trage die Adresse Deines FastDL-Ordners ein:
+   Öffne in der Verwaltung den **Config-Editor**, schalte den **Expertenmodus** ein und trage im Bereich **Sicherheit** im Feld **FastDL-URL** die Adresse Deines FastDL-Ordners ein, zum Beispiel:
 
    ```text
-   /csgo/cfg/server.cfg
+   https://emerald.game/fastdl/
    ```
 
-   ```text
-   sv_downloadurl "https://emerald.game/fastdl/"
-   ```
+   Der Config-Editor schreibt sie als `sv_downloadurl` in die `/csgo/cfg/server.cfg`.
 
 4. **Server starten**\
-   Speichere die Datei und starte Deinen Server neu.
+   Klicke auf **Prüfen und speichern** und wähle **Neu starten**.
 
 > [!NOTE]
 > Die Dateien müssen auf dem Server **und** auf dem Webspace liegen. Der Server lädt die Map selbst aus `/csgo/maps/`, Deine Mitspieler holen sie sich über die FastDL-Adresse.

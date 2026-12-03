@@ -6,6 +6,7 @@ description: "Set server password on a V Rising server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ related: ["gameserver/v-rising/enable-server-list", "gameserver/v-rising/fix-eos
    Navigate to the **Config Editor**.
 
 3. **Set server password**\
-   Enter the desired password in the **Server Password** field.
+   Under **General**, enter the desired password in the **Server password** field (up to 64 characters).
 
 4. **Restart the server**\
    Save the setting and restart your server.

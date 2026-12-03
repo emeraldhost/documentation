@@ -6,7 +6,7 @@ description: "Step-by-step instructions on how to add a world to your Terraria t
 tags: []
 date: "2023-10-15"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria-tmodloader"]
 author: "EmeraldHost Team"
@@ -21,8 +21,7 @@ related: ["gameserver/terraria-tmodloader/add-mods", "gameserver/terraria-tmodlo
 
 ## Requirements
 
-- Access to the server folder (either via an SFTP connection or direct access to the server files)
-  - You can find the SFTP access data in the overview of your game server.
+- An [SFTP connection](/tutorials/gameserver/establish-sftp-connection) to your server
 
 ## Steps
 
@@ -33,12 +32,12 @@ related: ["gameserver/terraria-tmodloader/add-mods", "gameserver/terraria-tmodlo
    Search for the corresponding Terraria world file on your computer (left side).
 
 3. **Transfer World Data**\
-   Select the folder "Worlds" on the server side (right side).
+   Select the folder `/saves/Worlds` on the server side (right side). Upload the `.wld` file and, if present, the `.twld` file with the same name.
    Simply drag your local world file to the right area (server side) or right-click on it and select "Upload".
    Wait until the world has been transferred to the server.
 
 4. **Select Uploaded World**\
-   Go to the **Config Editor** in your server's dashboard and select your newly uploaded world.
+   Go to the **Config Editor** in your server's dashboard and enter the file name of your world without `.wld` in the **World name** field in the **World** section. Up to 20 characters made of letters, digits, `_` and `-` are allowed. Save the setting.
 
 5. **Restart Server**\
    Restart the server and check that your world is loading correctly.

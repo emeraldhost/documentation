@@ -6,6 +6,7 @@ description: "Spieler auf einem 7 Days to Die Server kicken und bannen"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["7-days-to-die"]
 author: "EmeraldHost Team"
@@ -64,7 +65,7 @@ Du kannst Spieler per Konsolenbefehl oder über die Datei `serveradmin.xml` kick
    Öffne die Datei `serveradmin.xml` im Verzeichnis:
 
    ```text
-   /Saves/serveradmin.xml
+   /.local/share/7DaysToDie/Saves/serveradmin.xml
    ```
 
 4. **Spieler zur Blacklist hinzufügen**\

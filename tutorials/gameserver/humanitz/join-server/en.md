@@ -6,7 +6,7 @@ description: "Join a HumanitZ server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["humanitz"]
 author: "EmeraldHost Team"
@@ -74,25 +74,21 @@ Alternatively you can look for your server in the list:
 
 ## Server is not listed
 
-If your server does not show up in the list, the direct connection via **IP Connect** helps in most cases. In addition there is a setting in the configuration file `GameServerSettings.ini` that decides whether your server is found publicly:
+If your server does not show up in the list, the direct connection via **IP Connect** helps in most cases. In addition there is a setting in the **Config Editor** that decides whether your server is found publicly:
 
 > [!WARNING]
-> **Do not change the SearchID**\
-> The following value is located in the `[Host Settings]` section:
+> **Do not change the search ID**\
+> In the **Config Editor** you find the **Search ID** field in **Expert mode** in the **Server** section (the `SearchID` value in `GameServerSettings.ini`). The default is:
 >
-> ```ini
-> SearchID="HumanitZ_Dedicated"
+> ```text
+> HumanitZ_Dedicated
 > ```
 >
-> This value has to stay unchanged. If you enter anything else here, your server does **not** appear in the default server list – it can then only be found if players search for exactly that SearchID.
+> This value has to stay unchanged. If you enter anything else here, your server does **not** appear in the default server list – it can then only be found if players search for exactly that search ID.
 
 > [!TIP]
 > **No ping in the server browser**\
-> The ping of your server is only shown in the server list when RCON is enabled. To do that, set the following in the `[Host Settings]` section:
->
-> ```ini
-> RCONEnabled=true
-> ```
+> The ping of your server is only shown in the server list when RCON is enabled. You turn on RCON in the **Config Editor** in **Expert mode** in the **Server** section with the **RCON** switch. It is on after installation.
 >
 > How to set up RCON completely is described in [Kick & Ban Players](/tutorials/gameserver/humanitz/kick-ban-players).
 
@@ -106,6 +102,8 @@ If your server does not show up in the list, the direct connection via **IP Conn
 > | Game Port | UDP | Game traffic – players connect through it |
 > | Query Port | UDP | Server query for the server list |
 > | RCON port | TCP | Remote control of the server, e.g. for kicking and banning |
+>
+> EmeraldHost assigns the query port and the RCON port automatically. You can also see them in the **Config Editor** in **Expert mode** in the **Server** section in the **Query port** and **RCON port** fields, you cannot change them.
 
 > [!TIP]
 > To get admin rights on your server, follow the guide [Add Admin](/tutorials/gameserver/humanitz/add-admin).

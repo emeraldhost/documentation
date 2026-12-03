@@ -6,6 +6,7 @@ description: "Add an admin to a HumanitZ server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["humanitz"]
 author: "EmeraldHost Team"
@@ -18,43 +19,27 @@ sort: 1
 related: ["gameserver/humanitz/add-savegame", "gameserver/humanitz/create-backup", "gameserver/humanitz/download-savegame", "gameserver/humanitz/join-server"]
 ---
 
-HumanitZ works with an **admin password**: you store it in the configuration file of your server, and whoever enters it in the game with a chat command gets admin rights. There is currently no working admin list based on SteamIDs.
+HumanitZ works with an **admin password**: you set it in the **Config Editor** of your dashboard, and whoever enters it in the game with a chat command gets admin rights. There is currently no working admin list based on SteamIDs.
 
 > [!WARNING]
 > Everyone who knows the admin password has full admin rights on your server. Only share it with people you trust and use a different password than your server and RCON password.
 
-> [!NOTE]
-> **Project folder**\
-> All paths in this guide start with the project folder `HumanitZServer`. If your server still runs a version older than HumanitZ 1.0, that folder is called `TSSGame` instead. Check via SFTP which of the two folders exists on your server and adjust the paths accordingly.
-
 ## Set the admin password
 
-1. **Stop the server**\
-   Stop your server via the dashboard. The configuration file is only read on server start.
+1. **Open dashboard**\
+   Open the dashboard of your server.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-3. **Open the configuration file**\
-   Open the following file:
+3. **Enter the password**\
+   In the **General** section, enter the password you want in the **Admin password** field. Spaces and the characters `"` and `\` are not allowed.
 
-   ```text
-   /HumanitZServer/GameServerSettings.ini
-   ```
+4. **Restart the server**\
+   Save the setting and restart your server.
 
-4. **Enter the password**\
-   Enter the admin password you want in the `[Host Settings]` section:
-
-   ```ini
-   [Host Settings]
-   AdminPass="YourAdminPassword"
-   ```
-
-5. **Start the server**\
-   Save the file and start your server.
-
-> [!NOTE]
-> If the dashboard of your server offers a dedicated field for the admin password, prefer that field – values from the dashboard can be written back into the configuration file on start.
+> [!IMPORTANT]
+> On every server start the dashboard writes the value of the **Admin password** field as `AdminPass` into the file `/HumanitZServer/GameServerSettings.ini`. If you change `AdminPass` directly in the file, your entry is overwritten on the next start. Therefore always change the password in the **Config Editor**.
 
 ## Unlock admin rights in the game
 
@@ -90,7 +75,7 @@ HumanitZ works with an **admin password**: you store it in the configuration fil
 | `/Shutdown <seconds>` | Shuts the server down after the given time |
 
 > [!WARNING]
-> `/Shutdown` terminates the server process. Whether your server starts up again automatically afterwards depends on the settings in the dashboard – if in doubt, start it manually there.
+> `/Shutdown` terminates the server process. Afterwards check in the dashboard whether your server is running and start it there if needed.
 
 ## AdminList.txt
 
@@ -101,7 +86,7 @@ The project folder can additionally contain a file `AdminList.txt` with one Stea
 ```
 
 > [!IMPORTANT]
-> According to the official documentation this file **currently has no function** – it is explicitly marked as not working there. Therefore grant admin rights exclusively through `AdminPass` and `/AdminAccess`.
+> According to the official documentation this file **currently has no function** – it is explicitly marked as not working there. Therefore grant admin rights exclusively through the **admin password** and `/AdminAccess`.
 
 > [!TIP]
 > Here you can find a guide on how to find a [SteamID64](/tutorials/gameserver/steamid64-find-out). The IDs of players who already joined your server can also be found in the file `/HumanitZServer/PlayerIDMapped.txt`, which maps the ID to the player name.

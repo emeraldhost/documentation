@@ -6,7 +6,7 @@ description: "Einem GTA San Andreas Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["gta-samp"]
 author: "EmeraldHost Team"
@@ -71,37 +71,22 @@ Ein ungültiger Spielername ist der häufigste Grund, warum ein Beitritt scheite
 
 ## Server erscheint nicht in der Serverliste
 
-Ob Dein Server öffentlich sichtbar ist, steuerst Du über zwei Einstellungen. Du erreichst sie per [SFTP](/tutorials/gameserver/establish-sftp-connection) in der Konfigurationsdatei Deines Servers.
+Ob Dein Server in der öffentlichen Serverliste (Masterlist) steht, legst Du in der Verwaltung im **Config-Editor** fest. Nach der Installation ist das ausgeschaltet.
 
-**open.mp – `config.json`:**
+1. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Servers und navigiere zum **Config-Editor**.
 
-```json
-{
-    "announce": true,
-    "enable_query": true
-}
-```
+2. **Serverliste einschalten**\
+   Schalte im Bereich **Allgemein** den Schalter **In der Serverliste eintragen** ein. Ausgeschaltet treten Spieler nur über IP-Adresse und Port bei.
 
-**SA-MP – `server.cfg`:**
-
-```text
-announce 1
-query 1
-```
-
-| Einstellung | Bedeutung |
-|-------------|-----------|
-| `announce` | Meldet den Server an der öffentlichen Serverliste (Masterlist) an |
-| `enable_query` bzw. `query` | Legt fest, ob Serverinformationen im Serverbrowser angezeigt werden – `enable_query` in der `config.json`, `query` in der `server.cfg` |
-
-> [!TIP]
-> Bearbeitest Du die `config.json`, prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit Dein Server die Konfiguration nicht mehr einlesen kann.
+3. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 > [!NOTE]
-> Zusätzlich erscheinen im Serverbrowser die Werte `name` beziehungsweise `hostname`, `language`, `mapname` und `gamemodetext` sowie `weburl` aus Deiner Konfiguration. Die Verbindung über IP-Adresse und Port funktioniert auch dann, wenn Dein Server nicht in der öffentlichen Liste steht.
+> In der Serverliste erscheinen außerdem diese Angaben aus dem **Config-Editor**: **Servername**, **Sprache** und **Webseite** sowie im **Expertenmodus** **Kartenname in der Serverliste** und **Spielmodus in der Serverliste**. Die Verbindung über IP-Adresse und Port funktioniert auch dann, wenn Dein Server nicht in der öffentlichen Liste steht.
 
 > [!IMPORTANT]
-> Ändere den Port nicht selbst in der Konfigurationsdatei. Der Port wird Deinem Server über das Panel zugewiesen – trägst Du dort einen anderen Wert ein, ist Dein Server nicht mehr erreichbar.
+> Ändere den Port und den Eintrag `query` nicht selbst in der `server.cfg`. Den Port setzt die Verwaltung bei jedem Start, und mit `query 0` zeigt der Serverbrowser keine Informationen zu Deinem Server an.
 
 ## Spiel startet nicht oder verbindet nicht
 

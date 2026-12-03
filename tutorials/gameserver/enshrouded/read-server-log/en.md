@@ -6,6 +6,7 @@ description: "Read the server log of an Enshrouded server"
 tags: []
 date: "2026-08-13"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["enshrouded"]
 author: "EmeraldHost Team"
@@ -34,7 +35,7 @@ There are two ways to access the log: live in the console of the dashboard, or a
    Read the messages from top to bottom. Pay close attention to the lines shortly before a crash or a failed join – that is usually where the cause shows up.
 
 > [!NOTE]
-> The console shows the output of the running server process. If you want to look up an incident from further back, use the log file instead.
+> The console shows the output of the running server process. If you want to read through an incident at your own pace or send it to support, use the log file instead.
 
 ## Download the log file
 
@@ -48,7 +49,7 @@ There are two ways to access the log: live in the console of the dashboard, or a
    Download the file `enshrouded_server.log` to your PC. It contains the same output you also see in the console.
 
 > [!TIP]
-> Enshrouded archives older logs in the `logs/backup` subfolder. Look there if you are after an incident from further back – if the folder is not there, only the current log is available. That is why it is best to download the file right after a problem occurs, so the output for the incident is safe in any case.
+> Every time your server starts, `enshrouded_server.log` is deleted and created anew. The log of the previous run is gone afterwards. So download the file right after a problem occurs, before you restart the server. If you turned on the Enshrouded Mod Loader, it writes its own log as `<date>.eml.log` into the same folder, see [Install Mods](/tutorials/gameserver/enshrouded/install-mods).
 
 ## Understanding common messages
 

@@ -6,6 +6,7 @@ description: "Team Balance auf einem Squad 44 Server erzwingen"
 tags: []
 date: "2026-04-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["squad-44"]
 author: "EmeraldHost Team"
@@ -26,10 +27,10 @@ Mit dieser Einstellung sorgt der Server automatisch dafür, dass die Teams gleic
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Team Balance erzwingen anpassen**\
-   Setze das Feld **Team Balance erzwingen** auf den gewünschten Wert:
-   - `true` – Team Balance erzwingen ist aktiviert
-   - `false` – Team Balance erzwingen ist deaktiviert
+3. **Teams ausgleichen anpassen**\
+   Stelle im Bereich **Teams** den Schalter **Teams ausgleichen** ein:
+   - Eingeschaltet (Standard): Der Server gleicht die Teams automatisch aus, wenn eine Seite deutlich mehr Spieler hat
+   - Ausgeschaltet: Die Teams werden nicht automatisch ausgeglichen
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

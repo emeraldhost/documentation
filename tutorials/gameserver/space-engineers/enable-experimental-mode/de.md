@@ -6,7 +6,7 @@ description: "Experimental Modus auf einem Space Engineers Server aktivieren"
 tags: []
 date: "2026-07-08"
 visibility: "public"
-updated: "2026-09-27"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -28,7 +28,7 @@ Der Experimental Modus schaltet erweiterte und experimentelle Funktionen frei. F
    Navigiere zum **Config-Editor**.
 
 3. **Experimental Modus aktivieren**\
-   Setze die Einstellung **Experimental Modus** auf `true`, um ihn zu aktivieren, oder auf `false`, um ihn zu deaktivieren.
+   Wechsle im Config-Editor in den **Expertenmodus**. Schalte im Bereich **Server** den Schalter **Experimenteller Modus** ein, um ihn zu aktivieren, oder aus, um ihn zu deaktivieren.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu, damit die Änderung übernommen wird.
@@ -40,12 +40,12 @@ Der Experimental Modus schaltet erweiterte und experimentelle Funktionen frei. F
 
 Beim Laden der Welt prüft der Server Deine Einstellungen. Trifft einer der folgenden Punkte zu, schaltet er den Experimental Modus automatisch ein:
 
-- **Ingame Skripte** steht im **Config-Editor** auf `true` (siehe [Ingame Skripte erlauben](/tutorials/gameserver/space-engineers/enable-ingame-scripts)).
+- Der Schalter **Skripte im Spiel** ist im **Config-Editor** eingeschaltet (siehe [Ingame Skripte erlauben](/tutorials/gameserver/space-engineers/enable-ingame-scripts)).
 - **Maximale Spieler** steht im **Config-Editor** auf mehr als `16`.
 - Eine Welt-Einstellung in `Sandbox_config.sbc` erzwingt ihn, zum Beispiel `SyncDistance` über `3000`, `TotalPCU` über `600000` oder `BlockLimitsEnabled` auf `NONE`. Die vollständige Liste findest Du unter [Erzwungener Experimental Modus](/tutorials/gameserver/space-engineers/change-world-settings#erzwungener-experimental-modus).
 
 > [!WARNING]
-> Solange einer dieser Punkte zutrifft, kannst Du den Experimental Modus nicht abschalten. Steht **Experimental Modus** auf `false`, schaltet der Server ihn beim Laden trotzdem wieder ein. Soll Dein Server ohne Experimental Modus laufen, ändere zuerst die Einstellungen, die ihn erzwingen.
+> Solange einer dieser Punkte zutrifft, kannst Du den Experimental Modus nicht abschalten. Ist **Experimenteller Modus** ausgeschaltet, schaltet der Server ihn beim Laden trotzdem wieder ein. Soll Dein Server ohne Experimental Modus laufen, ändere zuerst die Einstellungen, die ihn erzwingen.
 
 Ob der Experimental Modus aktiv ist und welche Einstellung ihn erzwingt, zeigt die Server-Konsole beim Laden der Welt, zum Beispiel:
 

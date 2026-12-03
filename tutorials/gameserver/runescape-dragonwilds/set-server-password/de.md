@@ -6,6 +6,7 @@ description: "Server Passwort auf einem RuneScape Dragonwilds Server setzen"
 tags: []
 date: "2026-04-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["runescape-dragonwilds"]
 author: "EmeraldHost Team"
@@ -24,8 +25,8 @@ related: ["gameserver/runescape-dragonwilds/set-admin-password", "gameserver/run
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Server Passwort setzen**\
-   Trage das gewünschte Passwort im Feld **Server Passwort** ein.
+3. **Server-Passwort setzen**\
+   Trage im Bereich **Allgemein** das gewünschte Passwort im Feld **Server-Passwort** ein. Leerzeichen und die Zeichen `"`, `` ` ``, `#`, `;` und `\` sind nicht erlaubt. Lässt Du das Feld leer, kann jeder beitreten.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

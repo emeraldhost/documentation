@@ -6,6 +6,7 @@ description: "Add an admin on a The Cenozoic Era server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-cenozoic-era"]
 author: "EmeraldHost Team"
@@ -42,7 +43,7 @@ On your The Cenozoic Era server you grant admin rights through the configuration
    ```
 
 4. **Enter the player**\
-   Add the Steam NetID of the player who should become an owner behind `Owners=`.
+   Add the SteamID64 of the player who should become an owner behind `Owners=`. This is the 17 digit number in their Steam profile link.
 
 5. **Add more owners**\
    For every additional owner you add another line with `Owners=`. The entry may be repeated as often as you need owners.
@@ -51,7 +52,7 @@ On your The Cenozoic Era server you grant admin rights through the configuration
    Save the file and start your server. The file is read at startup – without a restart the change has no effect.
 
 > [!NOTE]
-> According to the comment in the `Game.ini` you enter a **Steam NetID** at `Owners=`. An owner then has access to the commands and a highlighted name color in the game.
+> According to the comment in the `Game.ini` you enter a **Steam NetID** at `Owners=`, which is the SteamID64 of the player. An owner then has access to the commands and a highlighted name color in the game.
 
 > [!WARNING]
 > **Only `Owners=` is documented**\
@@ -59,7 +60,7 @@ On your The Cenozoic Era server you grant admin rights through the configuration
 
 ## Name colors of the roles
 
-The "Colors" section of the `Game.ini` defines the color each role is displayed in inside the game. The values are given as hex sRGB:
+The "Colors" section of the `Game.ini` defines the color each role is displayed in inside the game. The values are given as hex sRGB in RRGGBBAA format. In the **Config Editor** you find them in **Expert mode** in the **Name colours** section:
 
 | Entry | Role | Default value |
 |-------|------|---------------|
@@ -119,7 +120,7 @@ Clear, Partly Cloudy, Cloudy, Overcast, Foggy, Light Rain, Rain, Storm
 | `-2` | Unfreeze the time of day again |
 
 > [!WARNING]
-> Some values in the `Game.ini` are overwritten from the **Config Editor** in your **dashboard** on every server start. Change those values there instead of in the file – otherwise your changes are gone again after the next start.
+> Some values in the `Game.ini` are overwritten from the **Config Editor** in your **dashboard** on every server start: **Server name**, **Welcome message**, **Map**, **Game mode**, **Growth: seconds per tick**, **Logout wait time** and **Name tags for everyone**. Change these values there instead of in the file – otherwise your changes are gone again after the next start.
 
 > [!NOTE]
 > The configuration folder is called `WindowsServer` on your Linux server as well. The Cenozoic Era only ships a Windows server binary, which runs on Linux servers through a compatibility layer. A folder named `LinuxServer` does not exist.

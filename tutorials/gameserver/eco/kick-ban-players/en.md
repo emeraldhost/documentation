@@ -6,7 +6,7 @@ description: "Kick and ban players on an Eco server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["eco"]
 author: "EmeraldHost Team"
@@ -100,7 +100,7 @@ Short form: `/unban`
 
 ## Manage the lists via the configuration file
 
-Bans and mutes can also be set directly in the configuration without being in the game:
+Bans and mutes can also be set directly in the configuration without being in the game. The easiest way to maintain banned players is the **Players** page in the dashboard, in the **Banned players** tab, effective after the next restart (see [Manage players](/tutorials/gameserver/manage-players)). In the file, the lists are located here:
 
 ```text
 /Configs/Users.eco
@@ -123,12 +123,14 @@ Bans and mutes can also be set directly in the configuration without being in th
 
    ```json
    "BlackList": {
-     "System.String": {
-       "$type": "System.Collections.Generic.List`1[[System.String, System.Private.CoreLib]], System.Private.CoreLib",
-       "$values": [
-         "76561198012345678",
-         "76561198087654321"
-       ]
+     "Collection": {
+       "System.String": {
+         "$type": "System.Collections.Generic.List`1[[System.String, System.Private.CoreLib]], System.Private.CoreLib",
+         "$values": [
+           "76561198012345678",
+           "76561198087654321"
+         ]
+       }
      }
    }
    ```
@@ -147,4 +149,4 @@ Bans and mutes can also be set directly in the configuration without being in th
 
 > [!NOTE]
 > **Whitelist**\
-> `Users.eco` also contains a `WhiteList`. According to the official documentation it is **not an access restriction**: users on the whitelist simply do not need to enter a server password in order to connect. To lock out individual players, use the `BlackList`.
+> `Users.eco` also contains a `WhiteList`, the **Whitelist** tab on the **Players** page in the dashboard. If it is not empty, only the listed players may join. To lock out individual players, use the `BlackList`.

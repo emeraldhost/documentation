@@ -6,7 +6,7 @@ description: "Admin auf einem Factorio Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["factorio"]
 author: "EmeraldHost Team"
@@ -89,4 +89,4 @@ Admins dürfen auf Deinem Server Befehle wie `/kick`, `/ban` oder `/config` ausf
 | `/admins` | Alle Admins anzeigen |
 
 > [!NOTE]
-> Standardmäßig ist auf einem Factorio-Server `allow_commands` auf `admins-only` gesetzt. Befehle können also nur Admins ausführen.
+> Standardmäßig ist auf einem Factorio-Server `allow_commands` auf `admins-only` gesetzt. Lua-Befehle wie `/c` können also nur Admins ausführen. Ändern kannst Du das im **Config-Editor** im Feld **Konsolenbefehle** in der Gruppe **Spiel**.

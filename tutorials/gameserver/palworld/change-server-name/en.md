@@ -6,6 +6,7 @@ description: "Change the server name of a Palworld server"
 tags: []
 date: "2026-02-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["palworld"]
 author: "EmeraldHost Team"
@@ -20,17 +21,17 @@ related: ["gameserver/palworld/change-pal-spawn-rate", "gameserver/palworld/chan
 
 You can change the display name of your server that is shown in the server list.
 
-1. **Open dashboard**\
-   Open the dashboard of your server.
+1. **Open the Config Editor**\
+   Open your server's dashboard and click **Config Editor** in the left sidebar.
 
-2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
+2. **Find the server name**\
+   On the left under **Settings**, click the **General** category. There you find the **Server name** field.
 
-3. **Change server name**\
-   Enter the desired name and save the setting.
+3. **Change the server name**\
+   Enter the name you want, at most 64 characters. In the same section you can also change the **Server description** that players see in the server list.
 
-4. **Restart the server**\
-   Restart your server for the change to take effect.
+4. **Review and save**\
+   Click **Review and save**. If your server is running, choose **Restart** under **When saving** in the **Save changes** dialog and confirm with **Stop, save and start**.
 
 > [!WARNING]
-> Do not set the server name directly in the `PalWorldSettings.ini`, as it will be overwritten by the dashboard on the next server start.
+> Do not set the server name directly in the `PalWorldSettings.ini`, as it will be overwritten by the dashboard on the next server start. The same applies to the server description.

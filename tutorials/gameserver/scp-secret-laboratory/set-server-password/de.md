@@ -6,6 +6,7 @@ description: "Zugang zu einem SCP: Secret Laboratory Server ohne eingebautes Ser
 tags: []
 date: "2026-10-02"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -26,14 +27,17 @@ SCP: Secret Laboratory hat kein eingebautes Server-Passwort. In keiner Konfigura
 
 Die Whitelist ist der eigentliche Ersatz für ein Server-Passwort: Nur Spieler, deren ID Du einträgst, können beitreten. Alle anderen werden abgewiesen.
 
-1. **Game Port herausfinden**\
-   Öffne die Verwaltung Deines Servers und notiere Dir den Game Port aus der **Übersicht**.
-
-2. **Server stoppen**\
+1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
 
-3. **Per SFTP verbinden**\
+2. **Per SFTP verbinden**\
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+
+3. **Spieler eintragen**\
+   Trage in der Datei `/.config/SCP Secret Laboratory/config/<Port>/UserIDWhitelist.txt` jeden erlaubten Spieler in eine eigene Zeile ein, Steam-Spieler im Format `SteamID64@steam`, Discord-Nutzer im Format `DiscordID@discord`.
+
+   > [!TIP]
+   > Trage auch Deine eigene ID ein, sonst sperrst Du Dich selbst aus.
 
 4. **Whitelist aktivieren**\
    Setze in der Datei `/.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt` den Eintrag `enable_whitelist` auf `true`:
@@ -42,21 +46,11 @@ Die Whitelist ist der eigentliche Ersatz für ein Server-Passwort: Nur Spieler, 
    enable_whitelist: true
    ```
 
-5. **Spieler eintragen**\
-   Trage in der Datei `/.config/SCP Secret Laboratory/config/<Port>/UserIDWhitelist.txt` jede erlaubte ID in eine eigene Zeile ein, z.B.:
-
-   ```text
-   76561198000000001@steam
-   ```
-
-   > [!TIP]
-   > Trage auch Deine eigene ID ein, sonst sperrst Du Dich selbst aus.
-
-6. **Server starten**\
-   Speichere beide Dateien und starte Deinen Server über die Verwaltung.
+5. **Server starten**\
+   Speichere die Dateien und starte Deinen Server über die Verwaltung.
 
    > [!NOTE]
-   > Spätere Änderungen an der Whitelist werden erst nach einem Neustart des Servers übernommen.
+   > Spätere Änderungen an der `UserIDWhitelist.txt` übernimmt Dein Server nach einem Neustart oder sofort mit dem Konsolenbefehl `config reload`.
 
 Alle Details, z.B. zu Discord-IDs und Kommentaren in der Liste, findest Du in der Anleitung [Whitelist einrichten](/tutorials/gameserver/scp-secret-laboratory/set-up-whitelist).
 

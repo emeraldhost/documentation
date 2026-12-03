@@ -6,6 +6,7 @@ description: "Enable the karma system on a Barotrauma server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -18,33 +19,19 @@ sort: 14
 related: ["gameserver/barotrauma/enable-server-list", "gameserver/barotrauma/join-server", "gameserver/barotrauma/enable-traitors", "gameserver/barotrauma/kick-ban-players"]
 ---
 
-The karma system penalizes players who grief or damage their teammates. Players who harm others lose karma, which can result in automatic kicks or bans.
+The karma system punishes griefing automatically, for example hurting crewmates or sabotaging the submarine. It is turned off after installation.
 
-> [!WARNING]
-> Make sure your server is stopped before editing the config file.
+1. **Open dashboard**\
+   Open the dashboard of your server.
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+3. **Turn on the karma system**\
+   In the **Moderation** section, turn on the **Karma system** switch.
 
-3. **Open serversettings.xml**\
-   Open the file `serversettings.xml` at:
-
-   ```text
-   /serversettings.xml
-   ```
-
-4. **Enable karma**\
-   Find the `KarmaEnabled` setting and set it to `true`:
-
-   ```xml
-   KarmaEnabled="true"
-   ```
-
-5. **Start the server**\
-   Save the file and start your server.
+4. **Restart the server**\
+   Save the setting and restart your server.
 
 > [!NOTE]
-> When karma is enabled, players start with a default karma value. Friendly fire, sabotage, and other harmful actions reduce a player's karma. If it drops too low, the server may automatically kick or ban them.
+> The karma system lowers a player's karma value for harmful behavior such as teamkills, sabotage or damaging equipment. If the value drops below a certain threshold, the player is kicked automatically.

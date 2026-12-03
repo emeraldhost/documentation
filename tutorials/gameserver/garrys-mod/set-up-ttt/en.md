@@ -6,6 +6,7 @@ description: "Set up Trouble in Terrorist Town (TTT) on a Garry's Mod server"
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ You can recognize TTT maps by the `ttt_` prefix in their name. Your server's def
    Search for `ttt_` in the [Steam Workshop for Garry's Mod](https://steamcommunity.com/app/4000/workshop/) to find TTT maps. One very popular map, for example, is [ttt_minecraft_b5](https://steamcommunity.com/sharedfiles/filedetails/?id=159321088) with the ID `159321088`.
 
 2. **Add the map to the collection**\
-   Add the map to your server's Workshop collection. How to create a collection and enter it in the **Workshop ID** field is explained in the guide [Add mods](/tutorials/gameserver/garrys-mod/add-mods).
+   Add the map to your server's Workshop collection. How to create a collection and enter it in the **Workshop collection** field is explained in the guide [Add mods](/tutorials/gameserver/garrys-mod/add-mods).
 
    > [!NOTE]
    > If the current map is in your server's collection, players download it automatically when they join. A Workshop map that is not in the collection is neither present on the server nor distributed to the players.
@@ -54,7 +55,7 @@ You can recognize TTT maps by the `ttt_` prefix in their name. Your server's def
    > In the game the gamemode is called "Trouble in Terrorist Town", but its folder name is `terrortown`. Only the folder name works in the **Gamemode** field.
 
 4. **Enter the map**\
-   Enter the name of your TTT map in the **Map** field, for example:
+   Enter the name of your TTT map in the **Start map** field, for example:
 
    ```text
    ttt_minecraft_b5
@@ -159,7 +160,7 @@ TTT changes the map by itself. At the end of every round the gamemode checks whe
 Which map is loaded next is determined by the server's map rotation. TTT has no built-in map vote. If you want to decide yourself which maps are up for selection and let your players vote on the next map, use an addon such as [MapVote](#set-up-a-map-vote-with-mapvote).
 
 > [!NOTE]
-> After a restart your server always starts again with the map from the **Map** field in the **Config Editor**.
+> After a restart your server always starts again with the map from the **Start map** field in the **Config Editor**.
 
 ## Set up a map vote with MapVote
 

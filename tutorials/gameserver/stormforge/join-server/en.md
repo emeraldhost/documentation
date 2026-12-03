@@ -6,6 +6,7 @@ description: "Join your Stormforge server via Direct IP using the IP address, Ga
 tags: []
 date: "2026-11-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["stormforge"]
 author: "EmeraldHost Team"
@@ -62,9 +63,9 @@ If joining does not work, check these points:
 
 - **Server started**: Check in the **dashboard** whether your server is running and fully started.
 - **Address**: Enter the IP address and the Game Port exactly as they are displayed in the **dashboard**, and always include the port.
-- **Password**: The password has to match the value of the **Server Passwort** (server password) field in the **Config Editor** exactly.
+- **Password**: The password has to match the value of the **Server password** field in the **Config Editor** exactly.
 - **Game version**: The game and the server have to be on the same version. The version of your game is shown in the main menu.
 
 > [!TIP]
 > **Different versions**\
-> Restart your server so that it installs the current version, and let Steam update your game. This requires the **Auto Update** field in the **Config Editor** to be set to `1`. You can read more in [Control Automatic Updates](/tutorials/gameserver/stormforge/control-automatic-updates).
+> Restart your server so that it installs the current version, and let Steam update your game. This requires the **Automatic updates** switch in the **Config Editor** to be on. You can read more in [Control Automatic Updates](/tutorials/gameserver/stormforge/control-automatic-updates).

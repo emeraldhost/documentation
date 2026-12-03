@@ -6,6 +6,7 @@ description: "Enable whitelist on a 7 Days to Die server"
 tags: []
 date: "2026-03-18"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["7-days-to-die"]
 author: "EmeraldHost Team"
@@ -35,7 +36,7 @@ With the whitelist you can restrict access to your server to specific players.
    Open the file `serveradmin.xml` in the directory:
 
    ```text
-   /Saves/serveradmin.xml
+   /.local/share/7DaysToDie/Saves/serveradmin.xml
    ```
 
 4. **Add players to whitelist**\
@@ -60,6 +61,6 @@ If you are already an admin, you can also manage the whitelist in-game. Press `F
 
 | Command | Description |
 |---------|-------------|
-| `whitelist add <SteamID64>` | Add a player to the whitelist |
-| `whitelist remove <SteamID64>` | Remove a player from the whitelist |
+| `whitelist add Steam_<SteamID64>` | Add a player to the whitelist |
+| `whitelist remove Steam_<SteamID64>` | Remove a player from the whitelist |
 | `whitelist list` | Show all players on the whitelist |

@@ -6,6 +6,7 @@ description: "Admin auf einem VEIN Server hinzufügen"
 tags: []
 date: "2026-03-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["vein"]
 author: "EmeraldHost Team"
@@ -18,10 +19,12 @@ sort: 1
 related: ["gameserver/vein/add-savegame", "gameserver/vein/create-backup", "gameserver/vein/download-savegame", "gameserver/vein/enable-whitelist"]
 ---
 
-Du kannst Admins und Super-Admins über die `Game.ini` hinzufügen.
+Admins und Super-Admins trägst Du per SFTP in der `Game.ini` ein.
 
 > [!TIP]
 > Hier findest Du eine Anleitung, wie Du Deine [SteamID64](/tutorials/gameserver/steamid64-find-out) herausfindest.
+
+## Per SFTP in der Game.ini
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -37,19 +40,19 @@ Du kannst Admins und Super-Admins über die `Game.ini` hinzufügen.
    ```
 
 4. **Admin hinzufügen**\
-   Füge den Abschnitt `[/Script/Vein.VeinGameSession]` hinzu (falls nicht vorhanden) und trage die SteamID64 ein:
+   Im Abschnitt `[/Script/Vein.VeinGameSession]` steht nach der Installation die Zeile `AdminSteamIDs=1234` als Platzhalter. Ersetze `1234` durch die SteamID64:
 
    ```ini
    [/Script/Vein.VeinGameSession]
    AdminSteamIDs=76561198012345678
    ```
 
-   Für mehrere Admins füge jede SteamID64 in einer neuen Zeile hinzu:
+   Für mehrere Admins schreibst Du jede weitere SteamID64 in eine neue Zeile mit einem `+` am Anfang. Ohne das `+` zählt nur die letzte Zeile:
 
    ```ini
    [/Script/Vein.VeinGameSession]
    AdminSteamIDs=76561198012345678
-   AdminSteamIDs=76561198087654321
+   +AdminSteamIDs=76561198087654321
    ```
 
 5. **Server starten**\
@@ -57,7 +60,7 @@ Du kannst Admins und Super-Admins über die `Game.ini` hinzufügen.
 
 ## Super-Admin hinzufügen
 
-Super-Admins haben erweiterte Rechte. Nutze dafür `SuperAdminSteamIDs` statt `AdminSteamIDs`:
+Super-Admins dürfen zusätzlich andere Spieler zu Admins ernennen. Nutze dafür `SuperAdminSteamIDs` statt `AdminSteamIDs`. Auch hier steht nach der Installation der Platzhalter `SuperAdminSteamIDs=1234`, den Du ersetzt:
 
 ```ini
 [/Script/Vein.VeinGameSession]

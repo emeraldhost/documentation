@@ -6,6 +6,7 @@ description: "Kick and ban players on an s&box server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["sbox"]
 author: "EmeraldHost Team"
@@ -18,12 +19,12 @@ sort: 6
 related: ["gameserver/sbox/change-gamemode", "gameserver/sbox/change-map", "gameserver/sbox/create-backup", "gameserver/sbox/join-server"]
 ---
 
-You remove players through the **server console** in the dashboard of your server. In the official sandbox mode, players with the `admin` claim can additionally kick and ban directly in the game – see [Add Admin](/tutorials/gameserver/sbox/add-admin).
+You remove players through the **Console** in the dashboard of your server. In the official sandbox mode, players with the `admin` claim can additionally kick and ban directly in the game – see [Add Admin](/tutorials/gameserver/sbox/add-admin).
 
 ## Use commands in the server console
 
-1. **Open the server console**\
-   Open the dashboard of your server and switch to the **server console**.
+1. **Open the console**\
+   Open the dashboard of your server and switch to the **Console**.
 
 2. **List the players**\
    Display the connected players and their SteamID64:

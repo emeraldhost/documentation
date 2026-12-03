@@ -6,6 +6,7 @@ description: "Maximale Spieleranzahl auf einem Conan Exiles Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["conan-exiles"]
 author: "EmeraldHost Team"
@@ -25,7 +26,10 @@ related: ["gameserver/conan-exiles/add-savegame", "gameserver/conan-exiles/chang
    Navigiere zum **Config-Editor**.
 
 3. **Spieleranzahl anpassen**\
-   Trage die gewünschte Anzahl im Feld **Maximale Spieler** ein.
+   Trage die gewünschte Anzahl im Feld **Maximale Spieler** ein. Erlaubt sind Werte von 1 bis 70, Standard ist 40.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
+
+> [!NOTE]
+> Der Wert wird bei jedem Start an den Server übergeben und überschreibt den Eintrag `MaxPlayers` in der `Game.ini`. Eine Änderung direkt in der Datei hat deshalb keine Wirkung.

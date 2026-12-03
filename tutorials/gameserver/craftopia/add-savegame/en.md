@@ -6,6 +6,7 @@ description: "Add a savegame to a Craftopia server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["craftopia"]
 author: "EmeraldHost Team"
@@ -21,17 +22,17 @@ related: ["gameserver/craftopia/create-backup", "gameserver/craftopia/download-s
 The worlds of your Craftopia server are stored in the folder `DedicatedServerSave` in the main directory of your server – the same place where the `ServerSetting.ini` is stored. The actual world files are located in its subfolder `Worlds`.
 
 > [!IMPORTANT]
-> In addition to uploading the file you have to enter the **world name** in the `ServerSetting.ini`. If the name does not match the uploaded world, the server will simply create a new, empty world on startup.
+> In addition to uploading the file you have to enter the name of the world in the dashboard in the **Config Editor** in the **World name** field. If the name does not match the uploaded world, the server will simply create a new, empty world on startup.
 
 ## Where is the data stored?
 
 | Path on the server | Content |
 |--------------------|---------|
 | `/DedicatedServerSave/Worlds/` | The world files of your server |
-| `/ServerSetting.ini` | Server settings, including the world name |
+| `/ServerSetting.ini` | Server settings, including the world name, which the dashboard writes from the Config Editor on every start |
 
 > [!NOTE]
-> Where the save is stored is controlled by the value `savePath` in the `[Save]` section of the `ServerSetting.ini`. By default it is set to `DedicatedServerSave/`. If you changed the value, the folder you entered applies instead.
+> Where the save is stored is controlled by the value `savePath` in the `[Save]` section of the `ServerSetting.ini`. After the installation it is set to `/home/container/DedicatedServerSave/`, which is the `DedicatedServerSave` folder in the main directory of your server. If you changed the value, the folder you entered applies instead.
 
 ## Find your local savegame
 
@@ -49,7 +50,7 @@ The worlds of your Craftopia server are stored in the folder `DedicatedServerSav
    > `PPSave` is the save format used since the Seamless update. The folder `Save` next to it contains old saves from before that update – those cannot be transferred to a current server.
 
 3. **Note down the world name**\
-   Remember the name of the world you want to transfer – exactly as it is shown in the game. You will need it for the `ServerSetting.ini` in a moment.
+   Remember the name of the world you want to transfer – exactly as it is shown in the game. You will need it for the **World name** field in the Config Editor in a moment.
 
 ## Upload the savegame
 
@@ -76,26 +77,24 @@ The worlds of your Craftopia server are stored in the folder `DedicatedServerSav
    Upload the file of your world from your local `PPSave\Worlds` folder into `/DedicatedServerSave/Worlds/`.
 
    > [!NOTE]
-   > The `Worlds` folder can hold several worlds next to each other. The server loads the world whose name is entered in the `ServerSetting.ini`.
+   > The `Worlds` folder can hold several worlds next to each other. The server loads the world whose name is entered in the **World name** field.
 
 6. **Enter the world name**\
-   Open the file `/ServerSetting.ini` and enter the name of your world in the `[GameWorld]` section at the value `name`:
+   Open the **Config Editor** in the dashboard and enter the name of your world in the **World name** field. The name may be 28 characters long at most. Save the setting.
 
-   ```ini
-   [GameWorld]
-   name=MyWorld
-   ```
+   > [!NOTE]
+   > On every start the dashboard writes the world name as `name` into the `[GameWorld]` section of the `ServerSetting.ini`. A name you enter directly in the file is overwritten.
 
 7. **Start the server**\
-   Save all changes and start your server. Your uploaded world is now loaded on startup.
+   Start your server. Your uploaded world is now loaded on startup.
 
 > [!CAUTION]
 > **The world name has to match exactly**\
 > Upper and lower case as well as spaces have to match exactly. If the server cannot find a world under the name you entered, it silently creates a new one – your uploaded world then stays on the disk but is never loaded.
 
 > [!WARNING]
-> **Always make changes in the ServerSetting.ini**\
-> Only make your changes in the `ServerSetting.ini`. A `DefaultServerSetting.ini` next to it is just the template shipped with the server and is not used as your configuration.
+> **Settings in the Config Editor or in the ServerSetting.ini**\
+> Always change the world name in the **Config Editor**. Further settings such as difficulty, game mode or maximum players are there as well and end up in the `ServerSetting.ini`. A `DefaultServerSetting.ini` next to it is just the template shipped with the server and is not used as your configuration.
 
 > [!WARNING]
 > **Transferring a single player world**\

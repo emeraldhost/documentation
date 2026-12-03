@@ -6,7 +6,7 @@ description: "Backup eines No Love Lost Servers erstellen"
 tags: []
 date: "2026-07-31"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-love-lost"]
 author: "EmeraldHost Team"
@@ -24,7 +24,7 @@ Ein Backup Deines No Love Lost Servers sichert die Serverdateien und die Install
 ## Wann solltest Du ein Backup erstellen?
 
 - Vor Updates der Server-Version
-- Vor Änderungen an den Startparametern Deines Servers
+- Vor Änderungen an den Einstellungen im **Config-Editor**
 - Vor einer Neuinstallation der Serverdateien
 - In regelmäßigen Abständen, damit Du jederzeit einen sicheren Stand hast
 
@@ -36,7 +36,7 @@ Den genauen Ablauf zum Erstellen, Verwalten und Wiederherstellen eines Backups f
 > Stoppe Deinen Server, bevor Du ein Backup erstellst oder wiederherstellst. So ist sichergestellt, dass währenddessen keine Dateien geschrieben werden und das Backup vollständig ist.
 
 > [!NOTE]
-> No Love Lost legt auf dem Server keine Konfigurationsdatei an – der Server wird ausschließlich über seine Startparameter gesteuert. Ein Backup sichert deshalb vor allem die Serverinstallation und die Spieldateien.
+> No Love Lost legt auf dem Server keine Konfigurationsdatei an – Servername, Server-Passwort und maximale Spieleranzahl stellst Du im **Config-Editor** ein, die Verwaltung übergibt sie bei jedem Start an den Server. Ein Backup sichert deshalb vor allem die Serverinstallation und die Spieldateien.
 
 > [!TIP]
 > Sperre wichtige Backups (z.B. vor größeren Änderungen), damit sie nicht durch automatische Backups überschrieben werden. Lade besonders wichtige Backups zusätzlich auf Deinen PC herunter, falls Dein Backup-Limit erreicht wird.

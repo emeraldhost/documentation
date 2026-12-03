@@ -6,7 +6,7 @@ description: "Change the world border (worldborder) on a Minecraft Java Edition 
 tags: []
 date: "2026-05-15"
 visibility: "public"
-updated: "2026-08-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -86,3 +86,10 @@ Example – set the center to coordinates `100, -200`:
 
 > [!TIP]
 > The world border is saved automatically and persists across server restarts. It is set per world – in Paper/Spigot multi-world setups, each world has its own border.
+
+## World border in the Config Editor
+
+In addition, the **Config Editor** of your dashboard has the **World border** setting in the **World** section. It only appears once you switch to **Expert mode**. It is stored as `max-world-size` in the `server.properties` and sets the **radius** in blocks, measured from the world center (`1` to `29999984`, default `29999984`). The world border set by command cannot grow beyond this limit.
+
+> [!NOTE]
+> Your server only reads the `server.properties` on start. If it is running, the Config Editor stops it to save. You can find more in [Use the Config Editor](/tutorials/gameserver/use-config-editor).

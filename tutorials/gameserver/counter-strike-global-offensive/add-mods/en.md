@@ -6,7 +6,7 @@ description: "Add mods and plugins to a Counter-Strike Global Offensive server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["counter-strike-global-offensive"]
 author: "EmeraldHost Team"
@@ -26,6 +26,10 @@ Plugins on a Counter-Strike Global Offensive server run through **Metamod:Source
 
 > [!IMPORTANT]
 > Use the **1.12** branch for both. Metamod:Source version **2.0** is built for Source 2 and therefore only for Counter-Strike 2 – it does not work on a Counter-Strike Global Offensive server.
+
+> [!NOTE]
+> **Already pre-installed**\
+> Metamod:Source and SourceMod of the 1.12 branch are already included with the installation of your server, and a reinstall sets them up again. You only need the next two sections if you want to install a newer version or restore a removed installation. For plugins, you can continue directly with [Install plugins](#install-plugins).
 
 > [!NOTE]
 > Your players do not have to install anything. Plugins are executed server-side only, no downloads are required on the player's side.
@@ -99,6 +103,9 @@ Plugins on a Counter-Strike Global Offensive server run through **Metamod:Source
 
 ## Add custom maps
 
+> [!TIP]
+> Without SFTP, open **Worlds** in the dashboard: there you upload a map as a `.bsp` or `.zip` file and activate it. Your server then starts on that map, which matches the **Start map** field in the **Config Editor**.
+
 1. **Download the map**\
    Download the map you want. Maps come as a `.bsp` file, sometimes together with additional files such as sounds or models.
 
@@ -116,7 +123,7 @@ Plugins on a Counter-Strike Global Offensive server run through **Metamod:Source
    Start your server. Use `changelevel <map name>` in the server console to switch to the new map.
 
 > [!WARNING]
-> Custom maps only exist on the server. Your players need the map as well, otherwise they cannot join. Set up FastDL so it is downloaded automatically.
+> Custom maps only exist on the server. Your players need the map as well. If the **Downloads from the server** switch is on in the **Config Editor** in **Expert mode** (default), they download the map directly from the server when connecting, but that takes a while. FastDL is faster.
 
 ## Set up FastDL
 
@@ -129,18 +136,16 @@ With FastDL your players automatically download custom maps and additional files
    Compress the files on the web space in the `.bz2` format. `de_example.bsp` becomes `de_example.bsp.bz2`.
 
 3. **Add the download address**\
-   Open the following file via [SFTP](/tutorials/gameserver/establish-sftp-connection) and add the address of your FastDL folder:
+   In the dashboard, open the **Config Editor**, turn on **Expert mode** and enter the address of your FastDL folder in the **FastDL URL** field in the **Security** section, for example:
 
    ```text
-   /csgo/cfg/server.cfg
+   https://emerald.game/fastdl/
    ```
 
-   ```text
-   sv_downloadurl "https://emerald.game/fastdl/"
-   ```
+   The Config Editor writes it as `sv_downloadurl` to `/csgo/cfg/server.cfg`.
 
 4. **Start the server**\
-   Save the file and restart your server.
+   Click **Review and save** and choose **Restart**.
 
 > [!NOTE]
 > The files have to exist on the server **and** on the web space. The server loads the map itself from `/csgo/maps/`, your players fetch it through the FastDL address.

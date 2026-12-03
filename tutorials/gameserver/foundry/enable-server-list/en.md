@@ -6,6 +6,7 @@ description: "Enable the server list on a FOUNDRY server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["foundry"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 7
 related: ["gameserver/foundry/change-world-seed", "gameserver/foundry/create-backup", "gameserver/foundry/join-server", "gameserver/foundry/pause-server-when-empty"]
 ---
 
-When the server list is enabled, your server is listed in the Steam server browser and can be found publicly.
+When **Listed in the Steam server browser** is on, your server is listed in the public Steam server list and can be found there. It is on by default.
 
 1. **Open dashboard**\
    Open the dashboard of your server.
@@ -26,11 +27,11 @@ When the server list is enabled, your server is listed in the Steam server brows
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Enable server list**\
-   Enable the **Serverliste** toggle and save the setting.
+3. **Turn on Listed in the Steam server browser**\
+   In the **General** group, turn on the **Listed in the Steam server browser** switch and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.
 
 > [!NOTE]
-> When enabled, your server appears in the Steam server browser and can be found by other players there.
+> If you turn the option off, your server no longer shows up in the Steam server list. Players then need your server's address to join, see [Join Server](/tutorials/gameserver/foundry/join-server).

@@ -6,7 +6,7 @@ description: "Admins auf einem Euro Truck Simulator 2 Server hinzufügen"
 tags: []
 date: "2023-10-15"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["euro-truck-simulator-2"]
 author: "EmeraldHost Team"
@@ -22,14 +22,14 @@ related: ["gameserver/euro-truck-simulator-2/add-mods", "gameserver/euro-truck-s
 ## Voraussetzungen
 
 - Zugang zum Server-Ordner (entweder über eine SFTP-Verbindung oder direkten Zugang zu den Server-Dateien)
-  - Die SFTP-Zugangsdaten findest Du in der Übersicht Deines Gameservers.
+  - Die SFTP-Zugangsdaten findest Du in der Verwaltung Deines Gameservers im **Datei-Browser**.
 - Steam64_ID der Benutzer, die als Admins hinzugefügt werden sollen
 - Texteditor (wie Notepad, Notepad++, Windows Editor oder Visual Studio Code)
 
 ## Schritte
 
 1. **Konfigurationsdatei suchen**\
-   Stelle eine SFTP-Verbindung zu Deinem Server her.
+   Stoppe Deinen Server über die Verwaltung und stelle eine SFTP-Verbindung zu Deinem Server her. Der Server schreibt die `server_config.sii` beim Stoppen neu, Änderungen bei laufendem Server gehen deshalb verloren.
    - Navigiere zum Pfad „`.local/share/Euro Truck Simulator 2`“.
 
 2. **Konfigurationsdatei bearbeiten**\
@@ -52,6 +52,6 @@ related: ["gameserver/euro-truck-simulator-2/add-mods", "gameserver/euro-truck-s
 
 4. **Änderungen speichern**\
    Speichere die Änderungen an der Konfigurationsdatei und schließe den Texteditor.
-   - Starte den Server neu über die Verwaltung.
+   - Starte den Server über die Verwaltung.
 
 Das war's! Mit diesen Schritten solltest Du in der Lage sein, neue Admins auf Deinem Euro Truck Simulator 2 Server hinzuzufügen. Viel Spaß beim Spielen.

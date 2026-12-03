@@ -6,7 +6,7 @@ description: "Change the server description and server links on a The Bus server
 tags: []
 date: "2026-10-05"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-bus"]
 author: "EmeraldHost Team"
@@ -62,4 +62,4 @@ On your The Bus server you can set a **server description** and **server links**
    Save the file and start your server again.
 
 > [!NOTE]
-> TML Studios does not officially document the structure of this entry. The keys `serverDescription`, `description` and `externalLinks` and the possible `type` values come from a community source. If the entry looks different in your file, keep the structure from your file and only change the texts and links.
+> TML Studios does not officially document the structure of this entry. The keys `serverDescription`, `description` and `externalLinks` are already in the file, empty, after the installation; the possible `type` values come from a community source. If the entry looks different in your file, keep the structure from your file and only change the texts and links.

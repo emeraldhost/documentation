@@ -6,6 +6,7 @@ description: "Add an admin to a DayZ server"
 tags: []
 date: "2026-04-08"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -29,7 +30,7 @@ You can log in as admin on your server by setting an admin password in the dashb
    Navigate to the **Config Editor**.
 
 3. **Set admin password**\
-   Enter your desired password in the **Admin Password** field.
+   Enter your desired password in the **Admin password** field in the **General** section.
 
 4. **Restart the server**\
    Save the setting and restart your server.

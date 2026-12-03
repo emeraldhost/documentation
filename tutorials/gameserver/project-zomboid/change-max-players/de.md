@@ -6,6 +6,7 @@ description: "Maximale Spieleranzahl auf einem Project Zomboid Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["project-zomboid"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ related: ["gameserver/project-zomboid/add-mods", "gameserver/project-zomboid/add
    Navigiere zum **Config-Editor**.
 
 3. **Spieleranzahl anpassen**\
-   Trage die gewünschte Anzahl im Feld **Maximale Spieler** ein.
+   Trage im Bereich **Allgemein** die gewünschte Anzahl im Feld **Maximale Spieler** ein (`1` bis `100`).
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

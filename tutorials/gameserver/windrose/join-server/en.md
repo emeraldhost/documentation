@@ -6,7 +6,7 @@ description: "Join a Windrose server"
 tags: []
 date: "2026-04-14"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["windrose"]
 author: "EmeraldHost Team"
@@ -45,7 +45,7 @@ To join your server, you need the [invite code](/tutorials/gameserver/windrose/s
    If the server has a password, enter it to join.
 
 > [!NOTE]
-> You can find your invite code in the dashboard in the **Config Editor** or in the file `/R5/ServerDescription.json`. The code is case-sensitive – pay attention to correct capitalization when entering it.
+> You can find your invite code in the dashboard in the **Config Editor** in the **Invite code** field in the **Connection** section. If you have not entered a code of your own there, the automatically generated code is stored in the file `/R5/ServerDescription.json`. The code is case-sensitive – pay attention to correct capitalization when entering it.
 
 ## Via direct connection (IP address)
 

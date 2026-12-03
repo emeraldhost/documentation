@@ -6,6 +6,7 @@ description: "Restore an automatic backup on a Space Engineers server and change
 tags: []
 date: "2026-09-27"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -38,7 +39,7 @@ Each backup folder contains a copy of all files located directly in `/config/Sav
 
 The server does not include subfolders such as `Storage`, where some mods keep their data.
 
-Your server creates a new backup as soon as it has successfully saved the world. It saves automatically at the interval set in the **Automatic Backup Interval** field in the **Config Editor** of the dashboard (default: every `5` minutes). The newest backup therefore always matches the most recently saved state of your world.
+Your server creates a new backup as soon as it has successfully saved the world. It saves automatically at the interval set in the **Save every** field in the **Config Editor** of the dashboard (default: every `5` minutes). The newest backup therefore always matches the most recently saved state of your world.
 
 > [!NOTE]
 > With the default values, your server keeps only the last 5 backups and deletes the oldest one with every new backup. The automatic backups therefore only reach back about 25 minutes of server uptime. For older states you need a [dashboard backup](/tutorials/gameserver/create-backup). To learn how to keep more automatic backups, see [Change the number of backups](#change-the-number-of-backups).
@@ -82,7 +83,7 @@ Your server creates a new backup as soon as it has successfully saved the world.
 > [!NOTE]
 > In the file browser of the dashboard, you can also move the files in step 7 directly from the backup folder to `/config/Saves/World/` instead of downloading and uploading them again. However, the chosen backup no longer exists afterwards. You can then delete the empty backup folder.
 
-The backup also brings back the world settings and the mod list from `Sandbox_config.sbc` as they were at the time of the backup. If you have added mods since then, add them again (see [Add mods](/tutorials/gameserver/space-engineers/add-mods)). The dashboard writes the values from its **Config Editor**, for example **Game Mode** and **Max Players**, into the world on every start anyway. Admins and banned players you entered in the `/config/SpaceEngineers-Dedicated.cfg` file (see [Add admins](/tutorials/gameserver/space-engineers/add-admins) and [Kick and ban players](/tutorials/gameserver/space-engineers/kick-ban-players)) are stored outside the world folder and stay unchanged. Ranks you assigned directly in the game via **Promote**, on the other hand, are stored in the world. After the restore, they match the state of the backup again.
+The backup also brings back the world settings and the mod list from `Sandbox_config.sbc` as they were at the time of the backup. If you have added mods since then, add them again (see [Add mods](/tutorials/gameserver/space-engineers/add-mods)). The dashboard writes the values from its **Config Editor**, for example **Game mode** and **Maximum players**, into the world on every start anyway. Admins and banned players you entered in the `/config/SpaceEngineers-Dedicated.cfg` file (see [Add admins](/tutorials/gameserver/space-engineers/add-admins) and [Kick and ban players](/tutorials/gameserver/space-engineers/kick-ban-players)) are stored outside the world folder and stay unchanged. Ranks you assigned directly in the game via **Promote**, on the other hand, are stored in the world. After the restore, they match the state of the backup again.
 
 > [!TIP]
 > As soon as your server is running again, it creates a new backup every time it saves and deletes the oldest ones in the process. If you want to try several backups one after another, download the entire `Backup` folder to your PC first.
@@ -119,7 +120,7 @@ The number of automatic backups your server keeps is set by the `MaxBackupSaves`
 6. **Start the server**\
    Save the file and start your server. If the line `Sandbox world configuration file found, overriding checkpoint settings.` appears in the console while the world is loading, the server has applied your `Sandbox_config.sbc`.
 
-You can roughly estimate how far back the backups reach: number of backups × **Automatic Backup Interval**. With `12` backups and the default interval of `5` minutes, the backups reach back about one hour. A longer interval also extends this period, but the server then saves less often (see [Set up automatic backups](/tutorials/gameserver/space-engineers/configure-automatic-backups)).
+You can roughly estimate how far back the backups reach: number of backups × **Save every**. With `12` backups and the default interval of `5` minutes, the backups reach back about one hour. A longer interval also extends this period, but the server then saves less often (see [Set up automatic backups](/tutorials/gameserver/space-engineers/configure-automatic-backups)).
 
 > [!WARNING]
 > If you set `MaxBackupSaves` to `0`, the server no longer creates automatic backups and deletes the entire `Backup` folder with all existing backups the next time it saves.

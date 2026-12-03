@@ -6,7 +6,7 @@ description: "Einem Soldat Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soldat"]
 author: "EmeraldHost Team"
@@ -24,7 +24,7 @@ Auf Deinen Soldat Server kommst Du auf zwei Wegen: über den **Serverbrowser** i
 ## Verbindungsdaten finden
 
 > [!IMPORTANT]
-> Für die Verbindung benötigst Du die **IP-Adresse** und den **Game Port** Deines Servers. Beides findest Du in der **Verwaltung** Deines Servers. Hat Dein Server ein Spielpasswort, brauchst Du zusätzlich dieses.
+> Für die Verbindung benötigst Du die **IP-Adresse** und den **Game Port** Deines Servers. Beides findest Du in der **Verwaltung** Deines Servers in der Kopfzeile unter dem Namen Deines Servers und in der **Übersicht**. Hat Dein Server ein Spielpasswort, brauchst Du zusätzlich dieses. Du findest es in der Verwaltung im **Config-Editor** in der Kategorie **Allgemein** im Feld **Server-Passwort**.
 
 ## Direkt über die IP verbinden
 
@@ -60,10 +60,10 @@ Die Direktverbindung ist der zuverlässigste Weg auf Deinen Server, weil sie una
    Klicke auf **Request Servers**. Soldat lädt daraufhin die Liste der Internet- und LAN-Server.
 
 3. **Server auswählen**\
-   Suche Deinen Server anhand seines Namens in der Liste und verbinde Dich.
+   Suche Deinen Server anhand seines Namens in der Liste und verbinde Dich. Den Namen legst Du im **Config-Editor** im Feld **Servername** fest.
 
 > [!WARNING]
-> Im Serverbrowser erscheint Dein Server nur, wenn er sich in der Lobby registriert. Wie Du das einstellst, steht weiter unten unter [Server in der Serverliste anzeigen](#server-in-der-serverliste-anzeigen). Findest Du Deinen Server nicht, nutze die Direktverbindung – sie funktioniert immer.
+> Im Serverbrowser erscheint Dein Server nur, wenn er sich in der Lobby registriert. Mehr dazu steht weiter unten unter [Server in der Serverliste anzeigen](#server-in-der-serverliste-anzeigen). Findest Du Deinen Server nicht, nutze die Direktverbindung – sie funktioniert immer.
 
 ## Über eine Verknüpfung oder die Kommandozeile
 
@@ -88,41 +88,26 @@ Soldat kann sich beim Start direkt mit einem Server verbinden. Das eignet sich g
 
 ## Server in der Serverliste anzeigen
 
-Damit Dein Server im Serverbrowser auftaucht, muss er sich bei der Lobby anmelden. Wie Du das einstellst, hängt von Deiner Serverversion ab.
-
-> [!NOTE]
-> **Zwei Serverversionen**\
-> Für Soldat gibt es zwei Serverversionen mit unterschiedlicher Konfiguration. Welche bei Dir läuft, erkennst Du im Dateimanager beziehungsweise per [SFTP](/tutorials/gameserver/establish-sftp-connection):
->
-> | Datei im Hauptverzeichnis | Version |
-> |---------------------------|---------|
-> | `soldat.ini` und `server.ini` | klassischer Soldat-Server |
-> | `configs/server.cfg` | OpenSoldat |
+Damit Dein Server im Serverbrowser auftaucht, muss er sich bei der Lobby anmelden. Das regelt die Einstellung `Lobby_Register` im Abschnitt `[NETWORK]` der `soldat.ini`. In der Standarddatei steht sie bereits auf `1`. Taucht Dein Server nicht in der Liste auf, prüfe den Wert:
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
 
-2. **Konfiguration öffnen**\
-   Öffne per [SFTP](/tutorials/gameserver/establish-sftp-connection) die Konfigurationsdatei Deiner Serverversion.
+2. **soldat.ini öffnen**\
+   Öffne per [SFTP](/tutorials/gameserver/establish-sftp-connection) die Datei `soldat.ini` im Hauptverzeichnis Deines Servers.
 
-3. **Lobby-Eintrag aktivieren**\
-   Klassischer Server – im Abschnitt `[NETWORK]` der `soldat.ini`:
+3. **Lobby-Eintrag prüfen**\
+   Im Abschnitt `[NETWORK]` muss stehen:
 
    ```text
    Lobby_Register=1
    ```
 
-   OpenSoldat – in der `configs/server.cfg`:
-
-   ```text
-   set sv_lobby 1
-   ```
-
 4. **Server starten**\
    Speichere die Datei und starte Deinen Server.
 
-> [!WARNING]
-> Die Lobby-Registrierung ist bei **beiden** Serverversionen standardmäßig deaktiviert. Ein frisch aufgesetzter Server ist also zunächst nur über die Direktverbindung erreichbar.
+> [!NOTE]
+> Den Eintrag `Lobby_IP` im selben Abschnitt schreibt die Verwaltung bei jedem Start selbst. Ändere ihn nicht, Deine Änderung würde beim nächsten Start überschrieben.
 
 ## Welche Ports nutzt Soldat?
 
@@ -135,7 +120,7 @@ Damit Dein Server im Serverbrowser auftaucht, muss er sich bei der Lobby anmelde
 > | **Game Port** | TCP | Remote-Admin-Konsole |
 > | **Game Port + 10** | TCP | Übertragung von Maps, Szenerie und Texturen an die Spieler |
 >
-> Einen separaten Query Port gibt es nicht. Welche Ports für Deinen Server gelten, siehst Du in der **Verwaltung**.
+> Einen separaten Query Port gibt es nicht. Welche Ports für Deinen Server gelten, siehst Du in der **Verwaltung**. Den Game Port trägt die Verwaltung bei jedem Start als `Port` in die `soldat.ini` ein, Du kannst ihn nicht ändern.
 
 > [!TIP]
 > Kommen Spieler auf den Server, laden aber Deine eigenen Karten nicht herunter, prüfe die Einstellung für Datei-Downloads. Mehr dazu unter [Mods hinzufügen](/tutorials/gameserver/soldat/add-mods).

@@ -6,6 +6,7 @@ description: "Einem Ground Branch Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["ground-branch"]
 author: "EmeraldHost Team"
@@ -40,7 +41,7 @@ Ground Branch bringt einen eigenen **Server Browser** mit. Darüber findest Du D
    Gib im Suchfeld (**Search servers…**) den Namen Deines Servers ein. Zusätzlich kannst Du über die Filter passwortgeschützte, volle oder leere Server sowie Server mit Mods ein- und ausblenden.
 
 5. **Server beitreten**\
-   Wähle Deinen Server aus der Liste aus und klicke auf **Connect**. Über **Spectate** trittst Du stattdessen als Zuschauer bei.
+   Wähle Deinen Server aus der Liste aus und klicke auf **Connect**. Über **Spectate** trittst Du stattdessen als Zuschauer bei. Das geht nur, wenn im **Config-Editor** im Feld **Zuschauerplätze** ein Wert über `0` steht. Nach der Installation steht dort `0`, Zuschauerplätze sind also abgeschaltet.
 
 > [!TIP]
 > Mit dem **Stern-Symbol** neben dem Servernamen legst Du Deinen Server als Favorit ab. Danach findest Du ihn jederzeit im Reiter **Favorites**, unabhängig davon, ob er gerade in der öffentlichen Liste auftaucht.
@@ -71,7 +72,7 @@ Taucht Dein Server in der Liste nicht auf, verbindest Du Dich direkt über die A
 
 ## Passwortgeschützter Server
 
-Ist für Deinen Server ein Passwort gesetzt, erscheint beim Beitritt der Dialog **Password required**. Trage dort das Serverpasswort ein, das Du in der Verwaltung hinterlegt hast.
+Ist für Deinen Server ein Passwort gesetzt, erscheint beim Beitritt der Dialog **Password required**. Trage dort das Passwort ein, das Du in der Verwaltung im **Config-Editor** im Feld **Server-Passwort** hinterlegt hast.
 
 ## Server mit Mods
 

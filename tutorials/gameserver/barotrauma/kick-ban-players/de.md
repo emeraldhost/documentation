@@ -6,6 +6,7 @@ description: "Spieler auf einem Barotrauma Server kicken und bannen"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -69,7 +70,7 @@ Ersetze `[name]` durch den Namen des gebannten Spielers.
 
 ## Banliste bearbeiten
 
-Du kannst die Banliste auch direkt über die Datei `banlist.txt` verwalten.
+Du kannst die Banliste auch direkt über die Datei `bannedplayers.xml` verwalten.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -77,11 +78,11 @@ Du kannst die Banliste auch direkt über die Datei `banlist.txt` verwalten.
 2. **Per SFTP verbinden**\
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
 
-3. **banlist.txt öffnen**\
-   Öffne die Datei `banlist.txt` unter:
+3. **bannedplayers.xml öffnen**\
+   Öffne die Datei `bannedplayers.xml` unter:
 
    ```text
-   /config/banlist.txt
+   /Data/bannedplayers.xml
    ```
 
 4. **Einträge bearbeiten**\

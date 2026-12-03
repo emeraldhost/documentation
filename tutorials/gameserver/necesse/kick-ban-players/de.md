@@ -6,6 +6,7 @@ description: "Spieler auf einem Necesse Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["necesse"]
 author: "EmeraldHost Team"
@@ -92,4 +93,4 @@ Zeigt alle gebannten Spieler an.
 ## Keine Whitelist
 
 > [!NOTE]
-> Necesse hat **keine Whitelist-Funktion**. Möchtest Du Deinen Server nur bestimmten Spielern zugänglich machen, schütze ihn mit einem Server-Passwort und gib dieses nur an die gewünschten Spieler weiter.
+> Necesse hat **keine Whitelist-Funktion**. Ein Server-Passwort kannst Du derzeit ebenfalls nicht selbst in der Verwaltung setzen. Unerwünschte Spieler sperrst Du deshalb mit `/ban` aus.

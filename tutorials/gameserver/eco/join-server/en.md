@@ -6,6 +6,7 @@ description: "Join an Eco server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["eco"]
 author: "EmeraldHost Team"
@@ -78,19 +79,18 @@ Adding the server by IP address is the most reliable way onto your server. Once 
 
 ## Server does not show up in the list
 
-For your server to appear in the public server list, it has to be published there. This is controlled in the file `/Configs/Network.eco`:
+For your server to appear in the public server list, it has to be published there. You set this in the dashboard in the **Config Editor** in the **Server list** section:
 
-| Setting | Meaning |
-|---------|---------|
-| **Public Server** | Defines whether the server is posted to the public server listings of Strange Loop Games |
-| **Server Category** | Category your server is listed under: `Beginner`, `Established`, `BeginnerHard` or `Strange` |
+| Field | Meaning |
+|-------|---------|
+| **Listed in the server list** | Switch: when on, your server registers in the public server list; when off, players can only connect directly with the address |
+| **Category** | Category under which players find your server at **New Game**: **None**, **Beginner**, **Established**, **Beginner, hard** or **Strange** |
 
 > [!NOTE]
-> **Mind the capitalisation**\
-> `Network.eco` is a JSON file. The category values are written exactly as shown above – `BeginnerHard` without a space and with a capital `B` and `H`. A differently spelled value is not recognised.
+> The dashboard writes both values into the `/Configs/Network.eco` file as `PublicServer` and `ServerCategory` on every start. Changing them directly in the file therefore has no effect.
 
 > [!WARNING]
-> Changes to the configuration files only take effect after a **restart of the server**. A server that has a password set usually does not show up in the public listing either.
+> Changes only take effect after a **restart of the server**. A server that has a password set usually does not show up in the public listing either.
 
 > [!TIP]
 > **Your server is still reachable**\

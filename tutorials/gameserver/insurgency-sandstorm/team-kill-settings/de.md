@@ -6,6 +6,7 @@ description: "Team-Kill-Einstellungen auf einem Insurgency: Sandstorm Server anp
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -20,6 +21,27 @@ related: ["gameserver/insurgency-sandstorm/set-map-cycle", "gameserver/insurgenc
 
 Mit den Team-Kill-Einstellungen legst Du fest, wie streng das Töten von Mitspielern bestraft wird. Niedrige Strafen erlauben riskantere Spielweisen, strengere Regeln schrecken absichtliches Team-Killing ab.
 
+## Im Config-Editor
+
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers und navigiere zum **Config-Editor**.
+
+2. **Werte anpassen**\
+   In der Gruppe **Kampf und Kommunikation** findest Du diese Felder:
+
+   | Feld | Standard | Beschreibung |
+   |------|----------|--------------|
+   | **Teamkills bis zum Kick** | `3` | Nach so vielen Teamkills wird ein Spieler automatisch gekickt. `0` schaltet das ab. |
+   | **Teambeschuss** | an | Wenn an, können Spieler ihre eigenen Teammitglieder verletzen |
+   | **Schaden bei Teambeschuss** | `0,2` | Wie viel Schaden Teambeschuss macht, `1` ist voller Schaden. Wirkt nur bei eingeschaltetem **Teambeschuss**. |
+
+3. **Speichern**\
+   Speichere die Einstellungen. Der **Config-Editor** stoppt Deinen Server dafür vorher.
+
+## Weitere Werte in der Game.ini
+
+Für die folgenden Werte gibt es kein eigenes Feld.
+
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
 
@@ -30,18 +52,16 @@ Mit den Team-Kill-Einstellungen legst Du fest, wie streng das Töten von Mitspie
    Die Datei `Game.ini` befindet sich im Verzeichnis `Insurgency/Saved/Config/LinuxServer/`. Öffne sie.
 
 4. **Einstellungen eintragen**\
-   Füge den folgenden Abschnitt hinzu und passe die gewünschten Werte an:
+   Ergänze im Abschnitt `[/Script/Insurgency.INSGameMode]` die gewünschten Werte. Fehlt der Abschnitt, füge ihn hinzu:
 
    ```ini
    [/Script/Insurgency.INSGameMode]
-   TeamKillLimit=3
    TeamKillGrace=0.2
    TeamKillReduceTime=90
    ```
 
    | Einstellung | Standard | Beschreibung |
    |-------------|----------|--------------|
-   | `TeamKillLimit` | `3` | Anzahl an Team-Kills, bevor ein Spieler gekickt wird |
    | `TeamKillGrace` | `0.2` | „Gnadenzeit“ in Sekunden zwischen Team-Kills – weitere Kills zählen in dieser Zeit nicht |
    | `TeamKillReduceTime` | `90` | Zeit in Sekunden, nach der der Team-Kill-Zähler eines Spielers um 1 sinkt |
 

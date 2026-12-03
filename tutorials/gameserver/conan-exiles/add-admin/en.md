@@ -6,6 +6,7 @@ description: "Add an admin on a Conan Exiles server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["conan-exiles"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ related: ["gameserver/conan-exiles/add-mods", "gameserver/conan-exiles/add-saveg
    Navigate to the **Config Editor**.
 
 3. **Set admin password**\
-   Enter the desired password in the **Admin Password** field.
+   Enter the desired password in the **Admin password** field. Spaces and the characters `"`, `\`, `#`, `;` and `` ` `` are not allowed.
 
 4. **Restart the server**\
    Save the setting and restart your server.

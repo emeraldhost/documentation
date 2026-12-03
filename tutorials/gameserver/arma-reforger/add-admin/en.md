@@ -6,7 +6,7 @@ description: "Add another admin to an Arma Reforger server"
 tags: []
 date: "2026-04-11"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-reforger"]
 author: "EmeraldHost Team"
@@ -19,39 +19,39 @@ sort: 1
 related: ["gameserver/arma-reforger/add-mods", "gameserver/arma-reforger/add-savegame", "gameserver/arma-reforger/become-admin", "gameserver/arma-reforger/download-savegame"]
 ---
 
-You can add other players as admins by entering their SteamID64 in the `config.json` file.
+You can add other players as permanent admins. You do this in the dashboard in the **Config Editor** in the **Admins without password** list. The list writes the `admins` entry in the `game` section of the `config.json`.
+
+You enter the player's IdentityId or SteamID64. The `#id` chat command in game and the server log show you the IdentityId. If the player plays via Steam, the SteamID64 works too.
 
 > [!TIP]
 > Here you can find a guide on how to find your [SteamID64](/tutorials/gameserver/steamid64-find-out).
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Open dashboard**\
+   Open the dashboard of your server.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor** and switch to the **Players and permissions** area.
 
-3. **Open config.json**\
-   Open the file `config.json` and find the `"admins"` entry in the `"game"` section.
+3. **Add admin**\
+   Enter the player's IdentityId or SteamID64 in the **Admins without password** list and click **Add**. For more admins, repeat this step. The list can contain at most 20 entries.
 
-4. **Add SteamID64 to the admins list**\
-   Enter the SteamID64 of the player who should become admin:
-
-   ```json
-   "game": {
-     "admins": [
-       "76561198012345678",
-       "76561198087654321"
-     ]
-   }
-   ```
-
-   Add one SteamID64 per entry. Make sure the entries are separated by commas.
-
-   > [!TIP]
-   > Check the file with a JSON formatter like [JSONLint](https://jsonlint.com/) after editing – a single missing or extra comma is enough to prevent the server from starting.
-
-5. **Start the server**\
-   Save the file and start your server.
+4. **Restart the server**\
+   Save the setting and restart your server.
 
 > [!NOTE]
-> Changes to `config.json` only take effect after a server restart. Players added here receive permanent admin rights and do not need to log in with a password.
+> The list only takes effect after a server restart. The players entered here get permanent admin rights and do not need the admin password for it.
+
+## Structure of the entry
+
+In the `config.json`, the list looks like this:
+
+```json
+"game": {
+  "admins": [
+    "76561198012345678",
+    "76561198087654321"
+  ]
+}
+```
+
+If you edit the `config.json` yourself via [SFTP](/tutorials/gameserver/establish-sftp-connection), stop your server first, separate the entries with commas and put each ID in quotation marks.

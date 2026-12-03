@@ -6,6 +6,7 @@ description: "Download a savegame from an Eco server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["eco"]
 author: "EmeraldHost Team"
@@ -75,3 +76,9 @@ You can download your server's save to your PC at any time – for example as an
 > [!NOTE]
 > **Regular backups**\
 > For automatic or regular backups you can also use the backup function: [Create backup](/tutorials/gameserver/eco/create-backup).
+
+> [!NOTE]
+> `Game` is the default name. If you entered a different name in the dashboard in the **Config Editor** in the **Save** field, the two files are named accordingly, for example `MyWorld.db` and `MyWorld.eco`.
+
+> [!TIP]
+> Without SFTP, use the **Worlds** page in the dashboard: there you download a save while the server is stopped. Learn more under [Manage worlds](/tutorials/gameserver/manage-worlds).

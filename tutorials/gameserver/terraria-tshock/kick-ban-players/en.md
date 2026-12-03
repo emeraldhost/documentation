@@ -6,6 +6,7 @@ description: "Kick and ban players on a Terraria tShock server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria-tshock"]
 author: "EmeraldHost Team"
@@ -180,4 +181,4 @@ The player stays on the server but can no longer write in the chat.
 
 > [!NOTE]
 > **Whitelist**\
-> If you want to open your server to specific players only, you can additionally use the tShock whitelist. It works with IP addresses: the command `whitelist <IP address>` adds an address to the file `/tshock/whitelist.txt`. The list only takes effect once you set the value `EnableWhitelist` to `true` in the file `/tshock/config.json`.
+> If you want to open your server to specific players only, you can additionally use the tShock whitelist. It works with IP addresses: the command `whitelist <IP address>` adds an address to the file `/tshock/whitelist.txt`. Alternatively, enter the addresses in the dashboard in the **Config Editor** under **Player lists** in the **Allowed IP addresses** list. The list only takes effect once you turn on the **Whitelist active** setting there. It sets the value `EnableWhitelist` in the file `/tshock/config.json` to `true`.

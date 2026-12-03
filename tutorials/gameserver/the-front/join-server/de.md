@@ -6,6 +6,7 @@ description: "Einem The Front Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-front"]
 author: "EmeraldHost Team"
@@ -38,7 +39,7 @@ Deinem The Front Server trittst Du über den Serverbrowser im Spiel bei. Dort su
    Gib den Namen Deines Servers in das Suchfeld oben rechts ein. Die Liste wird auf passende Treffer eingegrenzt.
 
    > [!TIP]
-   > Den Namen Deines Servers findest Du in der **Verwaltung**. Suche notfalls nur nach einem markanten Teil des Namens – die Suche filtert auch nach Teilbegriffen.
+   > Den Namen Deines Servers findest Du in der **Verwaltung** im **Config-Editor** im Feld **Servername**. Suche notfalls nur nach einem markanten Teil des Namens – die Suche filtert auch nach Teilbegriffen.
 
 5. **Server als Favorit markieren**\
    Klicke auf das Stern-Symbol links neben Deinem Server. Favorisierte Server stehen beim nächsten Aktualisieren der Liste ganz oben und Du musst nicht erneut suchen.
@@ -62,14 +63,14 @@ Deinem The Front Server trittst Du über den Serverbrowser im Spiel bei. Dort su
 
 > [!NOTE]
 > **Welche Ports nutzt The Front?**\
-> Ein The Front Server belegt vier Ports, die in der Regel direkt aufeinanderfolgend vergeben werden. Die konkreten Werte werden Deinem Server in der **Verwaltung** zugewiesen – verlass Dich immer auf die Zahlen, die dort stehen.
+> Ein The Front Server belegt vier Ports. Die konkreten Werte werden Deinem Server in der **Verwaltung** zugewiesen und lassen sich nicht ändern – verlass Dich immer auf die Zahlen, die dort stehen. Den Game Port siehst Du in der Adresse Deines Servers, die übrigen drei im **Config-Editor** im **Expertenmodus** im Bereich **Server**.
 >
 > | Port | Verwendung |
 > |------|-----------|
 > | **Game Port** | Der eigentliche Spielverkehr – darüber läuft Deine Verbindung zum Server |
-> | Beacon-Port | Game Port + 1, interne Abfragen des Spiels |
-> | **Query Port** | Game Port + 2, darüber meldet sich Dein Server in der Serverliste |
-> | Shutdown-Port | Game Port + 3, wird zum sauberen Beenden des Servers genutzt |
+> | **Query Port** | Feld **Query-Port**, darüber meldet sich Dein Server in der Serverliste |
+> | Beacon-Port | Feld **Beacon-Port**, Verbindungen vor dem Beitreten |
+> | Shutdown-Port | Feld **Shutdown-Port**, wird zum sauberen Beenden des Servers genutzt |
 >
 > Damit Dein Server gefunden wird, muss der **Query Port** erreichbar sein. Verbunden wirst Du anschließend über den **Game Port**.
 

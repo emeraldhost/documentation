@@ -6,7 +6,7 @@ description: "Join a Barotrauma server"
 tags: []
 date: "2026-04-09"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/barotrauma/download-savegame", "gameserver/barotrauma/enab
 ## Find connection details
 
 > [!WARNING]
-> To connect you need the **IP address** and the **Query Port** of your server. You can find the Query Port in the **Config Editor** of your server in the dashboard. Use the **Query Port**, not the Game Port!
+> To connect you need the **IP address** and the **Query Port** of your server. You can find the Query Port in the **Config Editor** of your dashboard in **Expert mode** in the **Query port** field. EmeraldHost sets this value, you cannot change it. Use the **Query Port**, not the Game Port!
 
 ## Via Steam server browser
 

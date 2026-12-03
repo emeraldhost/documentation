@@ -6,6 +6,7 @@ description: "Join a No Love Lost server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-love-lost"]
 author: "EmeraldHost Team"
@@ -41,7 +42,7 @@ Both ports are assigned automatically when your server is created and always dif
    Start your server in the **dashboard** and wait until it has fully booted. Only then is it reachable.
 
 2. **Check the server name**\
-   Look up the **server name** configured for your server in the dashboard. Your server appears in the game under exactly that name.
+   In the dashboard, open the **Config Editor** and check which name is entered in the **Server name** field in the **General** group. Your server appears in the game under exactly that name.
 
 3. **Start No Love Lost**\
    Launch No Love Lost via Steam on your PC.

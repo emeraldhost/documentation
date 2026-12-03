@@ -6,6 +6,7 @@ description: "Serverliste auf einem V Rising Server aktivieren oder deaktivieren
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -27,12 +28,15 @@ Du kannst einstellen, ob Dein Server in der Steam- und/oder Epic Games-Serverlis
    Navigiere zum **Config-Editor**.
 
 3. **Serverliste einstellen**\
-   Passe die folgenden Felder an:
+   Passe im Bereich **Server und Speichern** die folgenden Schalter an:
 
-   | Feld | Werte | Beschreibung |
-   |------|-------|-------------|
-   | **Steam Serverliste** | `true` / `false` | Server in der Steam-Serverliste anzeigen |
-   | **Epic Games Serverliste** | `true` / `false` | Server in der Epic Games-Serverliste anzeigen |
+   | Schalter | Beschreibung |
+   |----------|-------------|
+   | **In der Steam-Serverliste** | Eingeschaltet erscheint Dein Server in der Serverliste von Steam (Standard: an) |
+   | **In der Epic-Serverliste (Crossplay)** | Eingeschaltet erscheint Dein Server in der Epic-Serverliste, auch für Crossplay mit der PlayStation (Standard: an) |
 
 4. **Server neu starten**\
    Speichere die Einstellungen und starte Deinen Server neu.
+
+> [!TIP]
+> Mit dem Schalter **IP-Adresse verbergen** im selben Bereich blendest Du die IP-Adresse Deines Servers in der Serverliste aus. Den Schalter siehst Du erst, wenn Du im **Config-Editor** in den **Expertenmodus** wechselst.

@@ -6,6 +6,7 @@ description: "Kick and ban players on a Necesse server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["necesse"]
 author: "EmeraldHost Team"
@@ -92,4 +93,4 @@ Lists all banned players.
 ## No whitelist
 
 > [!NOTE]
-> Necesse has **no whitelist feature**. If you want to open your server only to specific players, protect it with a server password and share it only with the players you want.
+> Necesse has **no whitelist feature**. You currently cannot set a server password yourself in the dashboard either. You therefore keep unwanted players out with `/ban`.

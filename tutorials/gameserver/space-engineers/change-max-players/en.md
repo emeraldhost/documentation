@@ -6,6 +6,7 @@ description: "Change the maximum number of players on a Space Engineers server"
 tags: []
 date: "2026-07-08"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ This setting determines how many players can play on your server at the same tim
    Navigate to the **Config Editor**.
 
 3. **Change max players**\
-   Enter the desired number in the **Max Players** field and save the setting.
+   In the **General** section, enter the desired number in the **Maximum players** field (`1` to `64`, default: `10`) and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

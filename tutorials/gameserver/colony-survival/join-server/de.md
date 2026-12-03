@@ -6,6 +6,7 @@ description: "Einem Colony Survival Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["colony-survival"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/colony-survival/add-savegame", "gameserver/colony-survival
 Du verbindest Dich mit Deinem Colony Survival Server **nicht über IP-Adresse und Port**, sondern über den Serverbrowser im Spiel: Dort suchst Du nach dem **Namen Deines Servers** und trittst ihm per Klick bei.
 
 > [!IMPORTANT]
-> Das Wichtigste für den Beitritt ist ein **eindeutiger Servername**. Welchen Namen Dein Server trägt, siehst Du in der **Verwaltung**. Heißt Dein Server wie hunderte andere, findest Du ihn in der Liste kaum wieder.
+> Das Wichtigste für den Beitritt ist ein **eindeutiger Servername**. Den Namen legst Du in der **Verwaltung** im **Config-Editor** im Feld **Servername** fest. Heißt Dein Server wie hunderte andere, findest Du ihn in der Liste kaum wieder.
 
 ## Server im Spiel beitreten
 
@@ -48,7 +49,7 @@ Du verbindest Dich mit Deinem Colony Survival Server **nicht über IP-Adresse un
    Wähle Deinen Server aus und klicke auf **Join**.
 
 6. **Passwort eingeben**\
-   Ist für Deinen Server ein Passwort gesetzt, wirst Du jetzt danach gefragt.
+   Ist im **Config-Editor** im Feld **Server-Passwort** ein Passwort gesetzt, wirst Du jetzt danach gefragt. Leer gelassen ist Dein Server offen.
 
 > [!TIP]
 > Nach dem ersten Beitritt findest Du Deinen Server über den Reiter **History** wieder, ohne jedes Mal die komplette Serverliste durchsuchen zu müssen.
@@ -58,7 +59,7 @@ Du verbindest Dich mit Deinem Colony Survival Server **nicht über IP-Adresse un
 > [!NOTE]
 > Dein Server nutzt die Steam-Netzwerkanbindung: Er meldet sich damit beim Serverbrowser an, und auch der Verbindungsaufbau läuft anschließend über Steam. Deshalb gibst Du im Spiel weder eine IP-Adresse noch einen Port ein.
 >
-> **Game Port** und **Query Port** Deines Servers siehst Du in der **Verwaltung**. Für den normalen Beitritt brauchst Du sie nicht – sie werden im Hintergrund verwendet.
+> Den **Game Port** Deines Servers siehst Du in der **Verwaltung**. Für den normalen Beitritt brauchst Du ihn nicht – er wird im Hintergrund verwendet.
 
 > [!WARNING]
 > Ältere Anleitungen richten sich meist an selbst gehostete Server und erklären dort Portfreigaben im Router. Auf Deinem gemieteten Server ist das nicht nötig – die Ports sind bereits eingerichtet und stehen in der **Verwaltung**.

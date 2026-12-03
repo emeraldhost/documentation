@@ -6,6 +6,7 @@ description: "Add workshop maps to a Counter-Strike 2 server"
 tags: []
 date: "2026-04-03"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["counter-strike-2"]
 author: "EmeraldHost Team"
@@ -53,7 +54,7 @@ You can also load an entire collection of maps:
    Copy the collection ID from the URL.
 
 3. **Set startup parameters**\
-   In the dashboard in the **Config Editor**, enter the following in **Additional Startup Parameters**:
+   In the dashboard, switch to **Expert mode** in the **Config Editor** and enter the following in the **Additional start parameters** field in the **Server and SourceTV** section:
 
    ```text
    +host_workshop_collection COLLECTION_ID

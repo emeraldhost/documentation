@@ -6,6 +6,7 @@ description: "Prevent team change on a Squad 44 server"
 tags: []
 date: "2026-04-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["squad-44"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 9
 related: ["gameserver/squad-44/force-team-balance", "gameserver/squad-44/join-server", "gameserver/squad-44/record-demos", "gameserver/squad-44/set-server-password"]
 ---
 
-You can prevent players from changing teams once they have joined a side.
+You can prevent players from switching into the team that already has more players. If you want to forbid team changes completely, use [Allow Team Change](/tutorials/gameserver/squad-44/allow-team-change) instead.
 
 1. **Open dashboard**\
    Open the dashboard of your server.
@@ -26,10 +27,12 @@ You can prevent players from changing teams once they have joined a side.
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Adjust Prevent Team Change**\
-   Set the **Prevent Team Change** field to the desired value:
-   - `true` – prevent team change is enabled
-   - `false` – prevent team change is disabled
+3. **Adjust No change into the larger team**\
+   In the **Teams** section, set the **No change into the larger team** switch:
+   - On (default): players may not switch into the team that already has more players
+   - Off: players may also switch into the larger team
+
+   In the **Allowed team difference** field you set by how many players the teams may differ (`1` to `20`, default `3`). The field only applies when the switch is on.
 
 4. **Restart the server**\
    Save the setting and restart your server.

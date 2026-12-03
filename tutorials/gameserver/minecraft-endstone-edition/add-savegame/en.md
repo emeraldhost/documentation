@@ -6,6 +6,7 @@ description: "Add a savegame to a Minecraft Endstone Edition server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -17,10 +18,10 @@ sort: 3
 related: ["gameserver/minecraft-endstone-edition/add-admin", "gameserver/minecraft-endstone-edition/add-mods", "gameserver/minecraft-endstone-edition/create-backup", "gameserver/minecraft-endstone-edition/download-savegame"]
 ---
 
-On Endstone a savegame is always a **complete folder**, never a single file. All worlds are stored in the `worlds` folder in the main folder of your server. Which world gets loaded is decided by the `level-name` entry in the `server.properties` file.
+On Endstone a savegame is always a **complete folder**, never a single file. All worlds are stored in the `worlds` folder in the main folder of your server. Which world gets loaded is decided by the `level-name` entry in the `server.properties` file. You set this entry in the dashboard in the **Config Editor**, in the **World** section, in the **World name** field.
 
 > [!IMPORTANT]
-> Placing the world in the folder is **not** enough. Only the world entered under `level-name` is loaded. If the name does not match the folder name exactly, the server creates a brand new world instead.
+> Placing the world in the folder is **not** enough. Only the world entered in the **World name** field is loaded. If the name does not match the folder name exactly, the server creates a brand new world instead.
 
 > [!NOTE]
 > Endstone launches the official Bedrock Dedicated Server in the background. Existing Bedrock worlds therefore keep working unchanged – there is nothing to convert.
@@ -56,7 +57,10 @@ C:\Users\<username>\AppData\Local\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\
 > The subfolders are named after an internal world ID, not after the name you see in the game. You can find the readable name in the `levelname.txt` file inside each folder.
 
 > [!WARNING]
-> Always upload the world **unpacked** as a folder. The server cannot load a `.zip` or `.mcworld` file. To use a `.mcworld` file, rename it to `.zip`, extract it on your PC and upload the extracted folder.
+> Via SFTP, always upload the world **unpacked** as a folder, the server does not load a `.zip` or `.mcworld` file in the `worlds` folder. To use a `.mcworld` file, rename it to `.zip`, extract it on your PC and upload the extracted folder.
+
+> [!TIP]
+> It is easier on the **Worlds** page of your dashboard: via **Upload world** you upload a `.mcworld` or `.zip` file directly, and it is extracted on the server automatically. There you then also make it the loaded world via **Set as standard**.
 
 ## Upload the savegame
 
@@ -64,7 +68,7 @@ C:\Users\<username>\AppData\Local\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\
    Stop your server via the dashboard. While the server is running it constantly writes to the loaded world.
 
 2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection) or use the file browser in the dashboard.
+   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection). The file browser of the dashboard only uploads single files, not complete folders.
 
 3. **Open the directory**\
    In the main folder of your server, navigate to the following folder:
@@ -76,19 +80,11 @@ C:\Users\<username>\AppData\Local\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\
 4. **Upload the world folder**\
    Upload the complete folder of your world including all files it contains. Choose a folder name without spaces or special characters, for example `my_world`.
 
-5. **Open server.properties**\
-   In the main folder of your server, open the file:
-
-   ```text
-   server.properties
-   ```
+5. **Open the Config Editor**\
+   Open the **Config Editor** in the dashboard of your server.
 
 6. **Enter the world name**\
-   Look for the following entry and enter the folder name of your uploaded world:
-
-   ```text
-   level-name=my_world
-   ```
+   In the **World** section, enter the folder name of your uploaded world in the **World name** field, for example `my_world`. The value ends up as `level-name` in `server.properties`.
 
    > [!IMPORTANT]
    > The entry has to match the folder name **exactly**, including upper and lower case. `My_World` and `my_world` are two different worlds.
@@ -101,4 +97,4 @@ C:\Users\<username>\AppData\Local\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\
 
 ## Letting the server generate a new world
 
-If the folder entered under `level-name` does not exist, the server creates that world on startup. This is also the most common reason for an empty world showing up after an upload: in that case the `level-name` entry does not match the folder name.
+If the folder entered in the **World name** field does not exist, the server creates that world on startup. The previous world is kept. This is also the most common reason for an empty world showing up after an upload: in that case the **World name** does not match the folder name.

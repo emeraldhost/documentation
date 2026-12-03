@@ -6,7 +6,7 @@ description: "Backup eines HumanitZ Servers erstellen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["humanitz"]
 author: "EmeraldHost Team"
@@ -43,7 +43,7 @@ Den genauen Ablauf zum Erstellen, Verwalten und Wiederherstellen eines Backups f
 > Stoppe Deinen Server, bevor Du ein Backup erstellst oder wiederherstellst. HumanitZ speichert im laufenden Betrieb automatisch – eine Sicherung während des Betriebs kann einen unvollständigen Spielstand enthalten.
 
 > [!IMPORTANT]
-> Ein Backup ersetzt keinen Test: Ändere den Wert `SaveName` in der `GameServerSettings.ini` nur, wenn Du weißt, welche Datei geladen werden soll. Passt der Name zu keiner vorhandenen `.sav`-Datei, startet Dein Server mit einer neuen, leeren Welt.
+> Ein Backup ersetzt keinen Test: Ändere den Spielstand (im **Config-Editor** das Feld **Spielstand**, in der `GameServerSettings.ini` der Wert `SaveName`) nur, wenn Du weißt, welche Datei geladen werden soll. Passt der Name zu keiner vorhandenen `.sav`-Datei, startet Dein Server mit einer neuen, leeren Welt.
 
 > [!NOTE]
 > Seit EmeraldHost 2.0 kannst Du automatische Backups und Neustarts selbst in der Verwaltung unter **Geplante Aufgaben** einrichten, siehe [Geplante Aufgaben einrichten](/tutorials/gameserver/set-up-scheduled-tasks).

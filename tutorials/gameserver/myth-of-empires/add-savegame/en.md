@@ -6,6 +6,7 @@ description: "Add a savegame to a Myth of Empires server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["myth-of-empires"]
 author: "EmeraldHost Team"
@@ -26,6 +27,9 @@ Myth of Empires does **not** use a world name. A save is always the complete fol
 
 > [!TIP]
 > Create a [backup](/tutorials/gameserver/myth-of-empires/create-backup) of your current server save before uploading, in case you want to switch back later.
+
+> [!TIP]
+> Without SFTP, use the **Worlds** page of your dashboard: via **Upload** you replace the save with a `.zip` or `.tar.gz` archive of the `SaveGames` folder from your `Saved` folder, and it is extracted on the server automatically. The `Config` and `Logs` folders are not part of it and stay unchanged on the server.
 
 ## Upload the savegame
 
@@ -54,22 +58,22 @@ Myth of Empires does **not** use a world name. A save is always the complete fol
 5. **Upload Saved**\
    Upload your `Saved` folder with all of its subfolders and files into this directory. The folder has to be named exactly `Saved`.
 
-6. **Check the server ID**\
-   Compare the **server ID** of your server with the one of the server the save came from. Both have to match, otherwise your server does not find the uploaded save.
+6. **Check the server ID and the map**\
+   In the dashboard, compare the **Server ID in the cluster** field (**Cluster** section) and the **Map** field (**General** section) in the **Config Editor** with the values of the server the save came from. Both have to match, otherwise your server does not find the uploaded save and creates a new world.
 
 7. **Start the server**\
    Start your server. On startup it now loads your uploaded save.
 
 > [!CAUTION]
 > **Do not change the server ID**\
-> The save is stored under the **server ID** – there is no world name you could enter in a configuration. If you change the server ID, your server looks under a different ID and creates a completely new, empty world. The old save stays on the disk but is no longer loaded.
+> The save is stored under the **Server ID in the cluster** – there is no world name you could enter in a configuration. If you change the server ID or the **Map**, your server looks under a different ID and creates a completely new, empty world. The old save stays on the disk but is no longer loaded.
 
 > [!WARNING]
-> Always upload the complete `Saved` folder. Besides the world it also contains the player and building data as well as your server settings. If you mix files from different saves, world and player data no longer match.
+> Always upload the complete `Saved` folder. Besides the world it also contains the player and building data. If you mix files from different saves, world and player data no longer match.
 
 > [!NOTE]
-> The `Saved` folder also contains your server settings under `Config/WindowsServer/`. If you upload the folder in full, you overwrite the current settings of your server. The folder is called `WindowsServer` on your Linux server as well – Myth of Empires only ships a Windows server binary, which runs through a compatibility layer.
+> The settings of your server such as server name, map, PvP or admins are not stored in the `Saved` folder. They are passed to the server from the **Config Editor** on every start. An uploaded `Saved` folder therefore does not change them.
 
 > [!TIP]
 > **Reset the server**\
-> If you want to start over completely instead, stop the server, delete the `Saved` folder and start the server again. A fresh world is generated on the next start.
+> If you want to start over completely instead, stop the server, delete the `Saved` folder and start the server again. A fresh world is generated on the next start. Alternatively, use the **Reset** action on the **Worlds** page.

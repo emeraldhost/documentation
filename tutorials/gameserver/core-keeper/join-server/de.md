@@ -6,7 +6,7 @@ description: "Einem Core Keeper Server beitreten"
 tags: []
 date: "2026-04-09"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -24,7 +24,7 @@ Du kannst Deinem Core Keeper Server auf zwei Wegen beitreten: direkt über die *
 ## Verbindungsdaten finden
 
 > [!NOTE]
-> Die IP-Adresse und den Game Port Deines Servers findest Du in der **Verwaltung** Deines Servers unter der Übersicht. Die Game ID wird beim Start in der Server-Konsole ausgegeben.
+> Die IP-Adresse und den Game Port Deines Servers findest Du in der **Verwaltung** Deines Servers unter der Übersicht. Die Game ID wird beim Start in der **Konsole** ausgegeben. Du findest sie außerdem im **Config-Editor** im **Expertenmodus** in der Datei **Game-ID**, die der Server beim ersten Start anlegt.
 
 ## Über IP und Port (empfohlen)
 

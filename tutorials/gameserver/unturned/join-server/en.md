@@ -6,6 +6,7 @@ description: "Join an Unturned server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["unturned"]
 author: "EmeraldHost Team"
@@ -23,7 +24,7 @@ Unturned offers two reliable ways onto your server: a **direct connection** usin
 ## Find connection details
 
 > [!IMPORTANT]
-> You can find the IP address and the ports of your server in the **dashboard**. In the game you always enter the **Query Port** – not the Game Port. This is the most common reason why joining fails.
+> You can find the IP address and the port of your server in the **dashboard** in your server's address. Unturned calls this port the **Query Port**, and it is the one you enter in the game – not the Game Port. This is the most common reason why joining fails.
 
 ## Connect directly via IP
 
@@ -75,26 +76,13 @@ Servers without a GSLT are considered "anonymous" and are **not** listed in the 
    Stop your server via the dashboard.
 
 3. **Store the token**\
-   If there is a field for the login token in the **Config Editor** in the dashboard, enter it there. Otherwise connect via [SFTP](/tutorials/gameserver/establish-sftp-connection) and add the token as a command in `Commands.dat`:
-
-   ```text
-   /Servers/<ServerID>/Server/Commands.dat
-   ```
-
-   ```text
-   GSLT YOUR_TOKEN
-   ```
+   Enter the token in the dashboard in the **Config Editor** under **Server** in the **Game server login token** field.
 
    > [!NOTE]
-   > **Alternative**\
-   > You can also store the token in the file `/Servers/<ServerID>/Config.txt`. Look for the `Login_Token` entry in the `Browser` section and set your token as its value. Keep the notation that the file already uses.
+   > The dashboard passes the token to your server as a startup parameter on every start. A `GSLT` entry in `Commands.dat` therefore has no effect.
 
 4. **Start the server**\
    Save the change and start your server. It now appears in the internet server list.
-
-> [!NOTE]
-> **Where is my server folder?**\
-> `<ServerID>` is the name of the folder inside `/Servers/`. It is defined by the startup parameter of your server – connect via SFTP and check which folder is there. Usually there is exactly one.
 
 ## Which ports does Unturned use?
 
@@ -106,7 +94,7 @@ Servers without a GSLT are considered "anonymous" and are **not** listed in the 
 > | **Query Port** | Server queries and the server list – this is the port you enter in the game |
 > | **Game Port** | The in-game traffic itself. It is always exactly one port above the Query Port |
 >
-> Both ports are already open for your server. You can see which values apply to you in the **dashboard**.
+> In the **dashboard**, your server's address shows the Query Port.
 
 > [!WARNING]
 > **Server cannot be found**\

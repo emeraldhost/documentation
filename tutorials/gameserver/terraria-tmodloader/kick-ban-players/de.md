@@ -6,6 +6,7 @@ description: "Spieler auf einem Terraria tModLoader Server kicken und bannen"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria-tmodloader"]
 author: "EmeraldHost Team"
@@ -49,10 +50,13 @@ Es gibt keinen Konsolenbefehl zum Entbannen. Du musst die Banliste manuell bearb
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
 
 3. **banlist.txt bearbeiten**\
-   Öffne die Datei `banlist.txt` und entferne die Zeile mit dem Spielernamen.
+   Öffne die Datei `banlist.txt`. Jeder Bann besteht aus zwei Zeilen: `//<Name>` und darunter die IP-Adresse des Spielers. Entferne beide Zeilen.
 
 4. **Server starten**\
    Starte Deinen Server.
+
+> [!TIP]
+> Gebannte Spieler findest Du auch in der Verwaltung auf der Seite **Spieler** in der Liste **Gebannte IP-Adressen**. Dort entfernst Du einen Bann, während Dein Server gestoppt ist. Die Änderung gilt ab dem nächsten Start, siehe [Spieler verwalten](/tutorials/gameserver/manage-players).
 
 ## Alle Befehle
 

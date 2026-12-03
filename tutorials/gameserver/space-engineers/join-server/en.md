@@ -6,7 +6,7 @@ description: "Join a Space Engineers server"
 tags: []
 date: "2026-07-08"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -57,4 +57,4 @@ related: ["gameserver/space-engineers/enable-ingame-scripts", "gameserver/space-
 > The default Space Engineers port is `27016`. Your server may use a different port, however – always use the port shown in the dashboard.
 
 > [!TIP]
-> For your server to appear publicly in the **Servers** tab it must be running and set to public. Private servers can only be reached via **Direct Connect**.
+> For your server to appear publicly in the **Servers** tab, it must be running and **Who may join** in the **General** section of the **Config Editor** must be set to **Everyone** (default). With **Friends only**, **Nobody** or **Offline** you restrict who may join.

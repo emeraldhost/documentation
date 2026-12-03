@@ -6,6 +6,7 @@ description: "Add mods to a Don’t Starve Together server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dont-starve-together"]
 author: "EmeraldHost Team"
@@ -70,7 +71,7 @@ Don’t Starve Together comes with a full mod system for servers. You do not hav
 ## Enable mods in the world
 
 1. **Open the cluster folder**\
-   Navigate to the folder that contains the `cluster.ini` file. That is your cluster folder. Inside you will find the shard folders `Master` (overworld) and, if the caves are enabled, `Caves`.
+   Navigate to the `/DoNotStarveTogether/config/server/` folder. That is your cluster folder. Inside you will find the shard folders `Master` (overworld) and `Caves` (caves).
 
 2. **Open modoverrides.lua**\
    Open the `modoverrides.lua` file in the `Master` folder. If it does not exist yet, create it:
@@ -102,7 +103,10 @@ Don’t Starve Together comes with a full mod system for servers. You do not hav
    ```
 
 5. **Cover the caves**\
-   If the caves are enabled on your server, copy the same file to `<cluster folder>/Caves/modoverrides.lua` as well. Every shard has its own mod list.
+   Your server always starts the overworld and the caves. Therefore copy the same file to `<cluster folder>/Caves/modoverrides.lua` as well. Every shard has its own mod list.
+
+   > [!TIP]
+   > You can also edit both `modoverrides.lua` files directly in the dashboard: switch to **Expert mode** in the **Config Editor** and open the **Mods overworld** and **Mods caves** files.
 
 6. **Start the server**\
    Start your server. On startup it downloads the listed mods and enables them, so the first start can take a little longer.

@@ -6,6 +6,7 @@ description: "Server Namen auf einem Astroneer Server ändern"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["astroneer"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ Du kannst den Anzeigenamen Deines Servers ändern, der in der Serverliste angeze
    Navigiere zum **Config-Editor**.
 
 3. **Server Name ändern**\
-   Trage im Feld **Server Name** den gewünschten Namen ein und speichere die Einstellung.
+   Trage in der Gruppe **Allgemein** im Feld **Servername** den gewünschten Namen ein und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

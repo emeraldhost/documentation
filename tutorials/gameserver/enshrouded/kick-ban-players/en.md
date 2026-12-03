@@ -6,7 +6,7 @@ description: "Kick and ban players on an Enshrouded server"
 tags: []
 date: "2026-04-11"
 visibility: "public"
-updated: "2026-08-13"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["enshrouded"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/enshrouded/enable-voice-chat", "gameserver/enshrouded/join
 Enshrouded gives you two ways to remove a misbehaving player from your server: the **kick** and the **ban**. You do both in game, not in the dashboard. Since Update 7, a banned player is added to a persistent ban list and is automatically rejected on every further join attempt.
 
 > [!NOTE]
-> Only players in a group with the `canKickBan` permission may kick and ban. To learn how to set up such a group and get assigned to it when joining, see [Add Admin](/tutorials/gameserver/enshrouded/add-admin).
+> Only players in a role with the **Kick and ban** permission (`canKickBan`) may kick and ban. To learn how to set up such a role and get assigned to it when joining, see [Add Admin](/tutorials/gameserver/enshrouded/add-admin).
 
 ## Kick or ban?
 
@@ -36,7 +36,7 @@ Banning works both in peer-to-peer sessions and on dedicated servers like yours.
 ## Kick or ban a player
 
 1. **Join the server**\
-   Connect to your server as described under [Join Server](/tutorials/gameserver/enshrouded/join-server). Enter the password of a group that has the `canKickBan` permission.
+   Connect to your server as described under [Join Server](/tutorials/gameserver/enshrouded/join-server). Enter the password of a role that has the **Kick and ban** permission.
 
 2. **Open the player list**\
    Open the **Social** tab in the in-game menu. It shows every player currently in your world along with their permissions on the server.
@@ -65,10 +65,10 @@ The same window you use to add a player to the ban list also shows the full list
 
 ## Control access with passwords
 
-A ban targets individual players. Who can get onto your server at all, and with which permissions, is controlled by the group passwords in the `userGroups` section of the `enshrouded_server.json` file. Set a new password there and only players who know it can still get in. To learn how to change the passwords, see [Change Server Password](/tutorials/gameserver/enshrouded/change-server-password).
+A ban targets individual players. Who can get onto your server at all, and with which permissions, is controlled by the role passwords. You find them in the dashboard in the **Config Editor** in the **Roles and passwords** category. Set a new password there and only players who know it can still get in. To learn how to change the passwords, see [Change Server Password](/tutorials/gameserver/enshrouded/change-server-password).
 
 > [!IMPORTANT]
-> You cannot set a server password in the dashboard. In Enshrouded, passwords are assigned exclusively through the `userGroups` section of the `enshrouded_server.json`. Stop your server before editing the file – otherwise your change will be overwritten.
+> Enshrouded has no single server password. Passwords always belong to a role and are stored in the `userGroups` section of `enshrouded_server.json`. If you edit the file via SFTP instead of the **Config Editor**, stop your server first – otherwise your change will be overwritten.
 
 > [!TIP]
 > Changing a password locks out everyone who knew the old one. If you only want to get rid of a single player, the ban is the faster way.

@@ -6,6 +6,7 @@ description: "Spieler auf einem Myth of Empires Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["myth-of-empires"]
 author: "EmeraldHost Team"
@@ -48,13 +49,13 @@ Ein gekickter Spieler kann jederzeit wieder beitreten. Möchtest Du ihn dauerhaf
 
 ## Spieler bannen
 
-Zum Bannen gibt es **keinen Konsolenbefehl im Spiel**. Bans setzt Du über RCON ab:
+Zum Bannen gibt es **keinen Konsolenbefehl im Spiel**. Der Befehl dafür funktioniert nur über RCON:
 
 ```text
 PrivateServerAddBlockList <SteamID64>
 ```
 
-Der Spieler kann sich danach nicht mehr auf Deinem Server einloggen.
+Auf Deinem Server ist RCON nur vom Server selbst aus erreichbar, Du kannst den Befehl deshalb nicht von außen absetzen (siehe Abschnitt **RCON nutzen** unten).
 
 ## Bann aufheben
 
@@ -67,19 +68,12 @@ PrivateServerRemoveBlockList <SteamID64>
 
 ## RCON nutzen
 
-RCON ist eine Fernwartungsverbindung zu Deinem Server, über die Du Befehle absetzen kannst, ohne im Spiel zu sein. Myth of Empires nutzt dafür das Source-RCON-Protokoll – Du kannst also gängige RCON-Programme verwenden.
+RCON ist eine Fernwartungsverbindung, über die sich Befehle absetzen lassen, ohne im Spiel zu sein. RCON-Befehle werden **ohne** das vorangestellte `cheat` geschrieben.
 
-1. **Zugangsdaten klären**\
-   RCON muss auf Deinem Server aktiviert sein. Ob das der Fall ist und welcher Port sowie welcher Schlüssel gelten, siehst Du in der **Verwaltung**. Findest Du dort nichts, frag kurz per Support-Ticket nach.
+Auf Deinem Server nutzt der **Dienst zum sauberen Beenden** diese Verbindung, um die Welt vor dem Stoppen zu speichern. Sie ist nur vom Server selbst aus erreichbar. Mit einem RCON-Programm von Deinem PC aus kannst Du Dich deshalb nicht verbinden, und die mit **RCON** markierten Befehle in der Übersicht unten kannst Du nicht von außen absetzen.
 
-2. **Verbinden**\
-   Verbinde Dich mit Deinem RCON-Programm über die Adresse Deines Servers, den RCON-Port und den Schlüssel.
-
-3. **Befehl absetzen**\
-   Gib den gewünschten Befehl ein. RCON-Befehle werden **ohne** das vorangestellte `cheat` geschrieben.
-
-> [!IMPORTANT]
-> Der RCON-Schlüssel ist ein vollwertiges Serverpasswort. Ist noch ein einfacher Standardwert hinterlegt, ändere ihn unbedingt in einen eigenen, sicheren Schlüssel.
+> [!NOTE]
+> In der Verwaltung findest Du im **Config-Editor** im **Expertenmodus** im Bereich **Server** die Felder **Port des Beenden-Dienstes** (wird automatisch vergeben) und **Schlüssel des Beenden-Dienstes**. Der Schlüssel wird automatisch genutzt, Du musst dort nichts eintragen. Ein gespeicherter Schlüssel wird aus Sicherheitsgründen nicht angezeigt. Möchtest Du ihn ändern, trägst Du einen eigenen ein, speicherst und startest den Server neu. Leerzeichen sowie die Zeichen `"`, `\`, Komma und `)` sind nicht erlaubt.
 
 ## Befehle im Überblick
 
@@ -95,11 +89,11 @@ RCON ist eine Fernwartungsverbindung zu Deinem Server, über die Du Befehle abse
 
 > [!NOTE]
 > **Keine Ban-Datei**\
-> Myth of Empires legt keine Ban-Liste als Datei auf dem Server ab, die Du per SFTP bearbeiten könntest. Banns verwaltest Du ausschließlich über die oben genannten Befehle.
+> Myth of Empires legt keine Ban-Liste als Datei auf dem Server ab, die Du per SFTP bearbeiten könntest. Banns gibt es ausschließlich über die oben genannten RCON-Befehle.
 
 > [!NOTE]
 > **Keine zeitlich begrenzten Banns**\
 > Ein Bann gilt so lange, bis Du ihn wieder aufhebst. Eine Angabe einer Bann-Dauer ist nicht vorgesehen.
 
 > [!TIP]
-> Zusätzlich lässt sich Dein Server so einstellen, dass er VAC-gebannte Spieler automatisch aussperrt. Ob Deine Verwaltung dafür eine Option anbietet, siehst Du im **Config-Editor** – der zugehörige Startparameter lautet `-EnableVACBan=1`.
+> Dein Server startet immer mit dem Startparameter `-EnableVACBan=1`. Damit sperrt er VAC-gebannte Spieler automatisch aus, Du musst dafür nichts einstellen.

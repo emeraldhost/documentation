@@ -6,7 +6,7 @@ description: "Einen weiteren Admin auf einem Arma Reforger Server hinzufügen"
 tags: []
 date: "2026-04-11"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-reforger"]
 author: "EmeraldHost Team"
@@ -19,39 +19,39 @@ sort: 1
 related: ["gameserver/arma-reforger/add-mods", "gameserver/arma-reforger/add-savegame", "gameserver/arma-reforger/become-admin", "gameserver/arma-reforger/download-savegame"]
 ---
 
-Du kannst weitere Spieler als Admin hinzufügen, indem Du ihre SteamID64 in die `config.json` einträgst.
+Du kannst weitere Spieler dauerhaft als Admin hinzufügen. Das machst Du in der Verwaltung im **Config-Editor** in der Liste **Admins ohne Passwort**. Die Liste schreibt den Eintrag `admins` im Bereich `game` der `config.json`.
+
+Eingetragen wird die IdentityId oder die SteamID64 des Spielers. Die IdentityId zeigt Dir der Chat-Befehl `#id` im Spiel und das Server-Log. Spielt der Spieler über Steam, funktioniert auch die SteamID64.
 
 > [!TIP]
 > Hier findest Du eine Anleitung, wie Du Deine [SteamID64](/tutorials/gameserver/steamid64-find-out) herausfindest.
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor** und wechsle in den Bereich **Spieler und Rechte**.
 
-3. **config.json öffnen**\
-   Öffne die Datei `config.json` und suche den Eintrag `"admins"` im Bereich `"game"`.
+3. **Admin eintragen**\
+   Trage in der Liste **Admins ohne Passwort** die IdentityId oder die SteamID64 des Spielers ein und klicke auf **Hinzufügen**. Für mehrere Admins wiederholst Du diesen Schritt. Die Liste kann maximal 20 Einträge enthalten.
 
-4. **SteamID64 zur admins-Liste hinzufügen**\
-   Trage die SteamID64 des Spielers ein, der Admin werden soll:
-
-   ```json
-   "game": {
-     "admins": [
-       "76561198012345678",
-       "76561198087654321"
-     ]
-   }
-   ```
-
-   Füge pro Eintrag eine SteamID64 hinzu. Achte darauf, dass die Einträge durch Kommas getrennt sind.
-
-   > [!TIP]
-   > Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server nicht startet.
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 > [!NOTE]
-> Änderungen an der `config.json` werden erst nach einem Serverneustart wirksam. Die hier eingetragenen Spieler erhalten dauerhaft Admin-Rechte und müssen sich nicht per Passwort einloggen.
+> Die Liste wird erst nach einem Serverneustart wirksam. Die hier eingetragenen Spieler erhalten dauerhaft Admin-Rechte und brauchen dafür kein Admin-Passwort.
+
+## Aufbau des Eintrags
+
+In der `config.json` sieht die Liste so aus:
+
+```json
+"game": {
+  "admins": [
+    "76561198012345678",
+    "76561198087654321"
+  ]
+}
+```
+
+Bearbeitest Du die `config.json` selbst per [SFTP](/tutorials/gameserver/establish-sftp-connection), stoppe vorher Deinen Server, trenne die Einträge durch Kommas und setze jede ID in Anführungszeichen.

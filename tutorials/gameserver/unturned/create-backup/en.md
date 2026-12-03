@@ -6,7 +6,7 @@ description: "Create a backup of an Unturned server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["unturned"]
 author: "EmeraldHost Team"
@@ -31,8 +31,8 @@ Regular backups of your Unturned server protect you from data loss – whether d
 - At regular intervals so you always have a safe state to return to
 
 > [!CAUTION]
-> **Unturned does not save automatically**\
-> Unturned has **no built-in autosave feature**. Everything that happened since the last save is lost if the server is stopped abruptly. Always save first before creating a backup.
+> **Save first**\
+> Unturned only saves the world automatically at fixed intervals, every 30 minutes by default. Everything that happened since the last save is lost if the server is stopped abruptly. Always save first before creating a backup. When you stop your server via the dashboard, it saves first.
 
 ## Save before the backup
 

@@ -6,6 +6,7 @@ description: "Savegame von einem StarRupture Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["starrupture"]
 author: "EmeraldHost Team"
@@ -36,7 +37,7 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
    /StarRupture/Saved/SaveGames/
    ```
 
-   Öffne dort den Ordner mit dem Namen Deiner Session. Welche Session Dein Server verwendet, steht im Wert `SessionName` in der Datei `/DSSettings.txt`.
+   Öffne dort den Ordner mit dem Namen Deiner Session. Welche Session Dein Server verwendet, siehst Du in der Verwaltung im **Config-Editor** im Feld **Spielstand-Ordner** (in der Datei `/DSSettings.txt`: `SessionName`).
 
 4. **Dateien herunterladen**\
    Lade beide Dateien des Spielstands auf Deinen PC herunter:
@@ -60,7 +61,7 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 > /DSSettings.txt
 > ```
 >
-> Darin stehen unter anderem `SessionName`, `SaveGameName` und das Speicherintervall.
+> Darin stehen unter anderem `SessionName`, `SaveGameName` und das Speicherintervall. `SessionName` und das Speicherintervall schreibt die Verwaltung bei jedem Start aus dem **Config-Editor** neu in die Datei – übernimm diese Werte auf einem anderen Server deshalb im **Config-Editor**.
 
 > [!TIP]
 > **Spielstand wieder einspielen**\

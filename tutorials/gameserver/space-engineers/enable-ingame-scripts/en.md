@@ -6,7 +6,7 @@ description: "Allow in-game scripts on a Space Engineers server"
 tags: []
 date: "2026-07-08"
 visibility: "public"
-updated: "2026-09-27"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -28,13 +28,13 @@ This setting allows the execution of in-game scripts – the C# scripts in **Pro
    Navigate to the **Config Editor**.
 
 3. **Enable in-game scripts**\
-   Set the **In-Game Scripts** option to `true` to allow them, or to `false` to disallow them.
+   Switch to **Expert mode** in the Config Editor. In the **Server** section, turn the **In-game scripts** switch on to allow them, or off to disallow them.
 
 4. **Restart the server**\
    Save the setting and restart your server for the change to take effect.
 
 > [!NOTE]
-> If **In-Game Scripts** is set to `true`, the server automatically turns on [experimental mode](/tutorials/gameserver/space-engineers/enable-experimental-mode) when loading the world – even if it is set to `false` in the dashboard. So you do not need to enable it as well. As long as in-game scripts are allowed, however, you cannot turn it off either.
+> If **In-game scripts** is turned on, the server automatically turns on [experimental mode](/tutorials/gameserver/space-engineers/enable-experimental-mode) when loading the world – even if the **Experimental mode** switch in the Config Editor is off. So you do not need to enable it as well. As long as in-game scripts are allowed, however, you cannot turn it off either.
 
 > [!WARNING]
 > In-game scripts are **not mods**: they are not added to the mod list (see [Add Mods](/tutorials/gameserver/space-engineers/add-mods)) but are pasted directly into a Programmable Block in-game.

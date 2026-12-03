@@ -6,7 +6,7 @@ description: "Join a 7 Days to Die server"
 tags: []
 date: "2026-03-18"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["7-days-to-die"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/7-days-to-die/download-savegame", "gameserver/7-days-to-di
 ## Find connection details
 
 > [!NOTE]
-> You can find the IP address and port of your server in the **dashboard** of your server under the overview. The default port is `26900`.
+> You can find the IP address and port of your server in the **dashboard** of your server under the overview. Use exactly the port shown in the overview, it can differ from the game default `26900`.
 
 ## Via Steam server browser
 

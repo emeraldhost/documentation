@@ -6,7 +6,7 @@ description: "Create a backup of a The Forest server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-forest"]
 author: "EmeraldHost Team"
@@ -26,7 +26,7 @@ Regular backups of your The Forest server protect you from data loss – whether
 - Before updating the server version
 - Before major changes to the configuration
 - Before uploading a different savegame
-- Before changing the save slot or the Init Type
+- Before changing the save slot or the **On start** setting
 - At regular intervals so you always have a safe state to return to
 
 ## Create a backup

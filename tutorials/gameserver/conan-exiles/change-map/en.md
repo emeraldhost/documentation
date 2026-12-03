@@ -6,7 +6,7 @@ description: "Step-by-step instructions on how to change the map on your Conan E
 tags: []
 date: "2026-01-08"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["conan-exiles"]
 author: "EmeraldHost Team"
@@ -19,6 +19,11 @@ sort: 4
 related: ["gameserver/conan-exiles/add-mods", "gameserver/conan-exiles/add-savegame", "gameserver/conan-exiles/change-max-players", "gameserver/conan-exiles/change-server-community"]
 ---
 
+> [!IMPORTANT]
+> Since Conan Exiles Enhanced (the default version since 05.05.2026) there is exactly one world per server. The Isle of Siptah is part of the Exiled Lands, there is no separate Isle of Siptah map any more. On the current version you therefore do not need to and cannot change the map.
+
+The map choice below only applies to the old version of the game (Legacy). You switch to it by entering `conan-exiles-legacy` in the **Steam beta branch** field in the dashboard in the **Config Editor** in **Expert mode** and then reinstalling your server. If you leave the field empty and reinstall, you return to the regular version.
+
 > [!TIP]
 > You can also edit the files using an FTP program. Here you will find instructions on how to [establish an SFTP connection](/tutorials/gameserver/establish-sftp-connection).
 
@@ -26,6 +31,8 @@ related: ["gameserver/conan-exiles/add-mods", "gameserver/conan-exiles/add-saveg
 > When changing the map, all save data and buildings will be lost! Create a backup beforehand if you want to return to the old map later.
 
 ## Available Maps
+
+These maps are available in the old version (Legacy):
 
 | Map | Value |
 |-----|-------|

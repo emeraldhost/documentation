@@ -6,6 +6,7 @@ description: "Add bots on a Barotrauma server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -18,39 +19,27 @@ sort: 2
 related: ["gameserver/barotrauma/add-admin", "gameserver/barotrauma/add-custom-ranks", "gameserver/barotrauma/add-mods", "gameserver/barotrauma/add-savegame"]
 ---
 
-You can add bots to fill empty crew slots on your server. Bots act as AI-controlled crew members and take on roles that are not occupied by players.
+Bots play along as crew members and take on tasks such as steering the submarine or repairing damage. This is handy when only a few players are online.
 
-> [!WARNING]
-> Make sure your server is stopped before editing the config file.
+1. **Open dashboard**\
+   Open the dashboard of your server.
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+3. **Set the bot count**\
+   In the **Round and game mode** section, enter how many bots should play along in the **Bots** field (`0` to `16`, default `0`).
 
-3. **Open serversettings.xml**\
-   Open the file `serversettings.xml` at:
+4. **Choose the bot mode**\
+   In the **Bot mode** field directly below, choose how bots are spawned:
 
-   ```text
-   /serversettings.xml
-   ```
+   | Option | Description |
+   |--------|-------------|
+   | **Fixed number** (default) | Always as many bots as you entered play along |
+   | **Fill free slots** | Bots only replace missing players |
 
-4. **Set the bot count**\
-   Look for the following entries and adjust the values:
-
-   ```xml
-   BotCount="4"
-   MaxBotCount="8"
-   ```
-
-   | Setting | Description |
-   |---------|-------------|
-   | `BotCount` | Default number of bots added when a round starts |
-   | `MaxBotCount` | Maximum number of bots allowed on the server |
-
-5. **Start the server**\
-   Save the file and start your server.
+5. **Restart the server**\
+   Save the setting and restart your server.
 
 > [!NOTE]
-> Bots automatically fill empty crew slots up to the configured `BotCount`. As players join, bots are removed to make room. `MaxBotCount` limits how many bots can be present at once.
+> The upper limit for bots is `MaxBotCount` in the `serversettings.xml` file (`16` after installation). There is no field for it in the **Config Editor**. You change it while the server is stopped via [SFTP](/tutorials/gameserver/establish-sftp-connection) or in the **Config Editor** in **Expert mode** in the raw file.

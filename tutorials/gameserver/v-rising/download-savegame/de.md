@@ -6,6 +6,7 @@ description: "Savegame von einem V Rising Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -33,7 +34,7 @@ Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – 
    Wechsle in folgendes Verzeichnis:
 
    ```text
-   Saves/v1
+   save-data/Saves/v4
    ```
 
 4. **Savegame-Ordner herunterladen**\
@@ -43,7 +44,7 @@ Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – 
    Starte Deinen Server wieder.
 
 > [!TIP]
-> Im Verzeichnis `Saves/v1` liegt für jede Welt ein eigener Ordner. In der Regel findest Du dort nur einen Ordner – bei mehreren erkennst Du den aktiven Spielstand am neuesten Änderungsdatum.
+> Im Verzeichnis `save-data/Saves/v4` liegt für jeden Spielstand ein eigener Ordner. Welcher davon aktiv ist, siehst Du in der Verwaltung im **Config-Editor** im Bereich **Server und Speichern** im Feld **Name des Spielstands** (Standard: `world1`).
 
 > [!TIP]
 > **Spielstand wieder einspielen**\

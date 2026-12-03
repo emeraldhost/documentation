@@ -6,7 +6,7 @@ description: "Einem Fistful of Frags Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fistful-of-frags"]
 author: "EmeraldHost Team"
@@ -134,7 +134,7 @@ Damit Dein Server zuverlässig in der öffentlichen Serverliste geführt wird, e
    Speichere die Datei und starte Deinen Server.
 
 > [!NOTE]
-> Bietet die Verwaltung Deines Servers ein eigenes Feld für den **GSL Token**, kannst Du den Token auch dort eintragen. Jeder Server benötigt einen eigenen Token. Die Direktverbindung über IP und Port funktioniert auch ohne Token.
+> Ein eigenes Feld für den Token gibt es in der Verwaltung nicht, Du trägst ihn wie oben beschrieben in die `server.cfg` ein. Jeder Server benötigt einen eigenen Token. Die Direktverbindung über IP und Port funktioniert auch ohne Token.
 
 ## Weitere Einstellungen zur Sichtbarkeit
 
@@ -143,8 +143,8 @@ Diese Werte trägst Du in der `/fof/cfg/server.cfg` ein:
 | Einstellung | Bedeutung |
 |-------------|-----------|
 | `sv_lan 0` | Server ist öffentlich erreichbar und wird bei Steam angemeldet (`1` = nur LAN) |
-| `sv_region` | Region für den Serverbrowser (Standardwert `255` = weltweit) |
-| `sv_tags` | Eigene Schlagwörter, nach denen Spieler im Serverbrowser filtern können |
+| `sv_region` | Region für den Serverbrowser (Standardwert `255` = weltweit). Im **Config-Editor** stellst Du sie im Feld **Region** ein. |
+| `sv_tags` | Eigene Schlagwörter, nach denen Spieler im Serverbrowser filtern können. Im **Config-Editor** stellst Du sie im Feld **Server-Tags** ein. |
 | `sv_visiblemaxplayers` | Slotanzahl, die im Serverbrowser angezeigt wird |
 | `sv_steamgroup` | Gruppen-ID einer Steam-Gruppe, für die der Server hervorgehoben wird |
 

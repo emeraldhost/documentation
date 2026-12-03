@@ -6,6 +6,7 @@ description: "Set server password on a RuneScape Dragonwilds server"
 tags: []
 date: "2026-04-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["runescape-dragonwilds"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ related: ["gameserver/runescape-dragonwilds/set-admin-password", "gameserver/run
    Navigate to the **Config Editor**.
 
 3. **Set server password**\
-   Enter the desired password in the **Server Password** field.
+   In the **General** section, enter the desired password in the **Server password** field. Spaces and the characters `"`, `` ` ``, `#`, `;` and `\` are not allowed. If you leave the field empty, anyone can join.
 
 4. **Restart the server**\
    Save the setting and restart your server.

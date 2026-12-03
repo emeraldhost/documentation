@@ -6,6 +6,7 @@ description: "Spieler auf einem V Rising Server kicken und bannen"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 15
 related: ["gameserver/v-rising/enable-server-list", "gameserver/v-rising/fix-eos-notready-error", "gameserver/v-rising/join-server", "gameserver/v-rising/set-server-password"]
 ---
 
-Du kannst Spieler per Ingame-Konsolenbefehl oder über die `banlist.txt` kicken und bannen.
+Du kannst Spieler per Ingame-Konsolenbefehl kicken und bannen. Bannen kannst Du außerdem über die Bannliste `banlist.txt`, die Du im **Config-Editor** oder direkt als Datei bearbeitest.
 
 > [!NOTE]
 > Du benötigst Admin-Rechte, um Spieler zu kicken und zu bannen. Siehe [Admin hinzufügen](/tutorials/gameserver/v-rising/add-admin).
@@ -55,6 +56,20 @@ Du kannst Spieler per Ingame-Konsolenbefehl oder über die `banlist.txt` kicken 
    unban <Name>
    ```
 
+## Spieler im Config-Editor bannen
+
+1. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Servers und navigiere zum **Config-Editor**.
+
+2. **SteamID64 eintragen**\
+   Trage im Bereich **Spielerlisten** in der Liste **Gebannte Spieler** die SteamID64 des Spielers ein.
+
+3. **Server neu starten**\
+   Speichere die Änderung und starte Deinen Server neu, damit der Bann gilt.
+
+> [!NOTE]
+> Zeigt Dir der **Config-Editor** statt der Liste einen Hinweis auf die Spielerseite, pflegst Du die gebannten Spieler in der Verwaltung unter **Spieler**.
+
 ## Spieler über banlist.txt bannen (Alternative)
 
 Du kannst Spieler auch manuell über die Banliste bannen:
@@ -83,4 +98,4 @@ Du kannst Spieler auch manuell über die Banliste bannen:
 
 ## Spieler entbannen
 
-Verwende den Konsolenbefehl `unban <Name>` oder entferne die entsprechende SteamID64 aus der `banlist.txt` und starte den Server neu.
+Verwende den Konsolenbefehl `unban <Name>` oder entferne die entsprechende SteamID64 aus der Liste **Gebannte Spieler** im **Config-Editor** bzw. aus der `banlist.txt` und starte den Server neu.

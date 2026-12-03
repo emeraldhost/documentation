@@ -6,7 +6,7 @@ description: "Step-by-step instructions on how to add admins to your Aloft serve
 tags: []
 date: "2025-10-13"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["aloft"]
 author: "EmeraldHost Team"
@@ -19,23 +19,19 @@ sort: 2
 related: ["gameserver/aloft/activate-private-islands", "gameserver/aloft/add-savegame", "gameserver/aloft/change-number-of-islands", "gameserver/aloft/change-server-name"]
 ---
 
-> [!NOTE]
-> If you want to add multiple admins, you can simply separate the Steam64IDs with a space (e.g. `11111111111111111 22222222222222222`).
+In Aloft, you set admins by their SteamID64. This is a 17-digit number that starts with `7656119`. You can add up to 14 admins.
 
 > [!TIP]
 > Here you will find instructions on how to find out your [Steam64ID](/tutorials/gameserver/steamid64-find-out).
 
-1. **Open dashboard**\
-   Open your dashboard and select your Aloft server.
+1. **Open the Config Editor**\
+   Open the dashboard of your Aloft server and click **Config Editor** in the left sidebar.
 
-2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
+2. **Find admins**\
+   On the left under **Settings**, click the **General** category. There you find the **Admins** list.
 
-3. **Find admin field**\
-   Scroll down to "Admins".
+3. **Enter Steam64ID**\
+   Add your Steam64ID as a new entry to the list. For every further admin, add a separate entry.
 
-4. **Enter Steam64ID**\
-   Enter your Steam64ID in the field.
-
-5. **Restart server**\
-   Restart your server so that the changes are applied.
+4. **Review and save**\
+   Click **Review and save**. If your server is running, choose **Restart** under **When saving** in the **Save changes** dialog and confirm with **Stop, save and start**. The admins are passed on at startup and only take effect after a restart.

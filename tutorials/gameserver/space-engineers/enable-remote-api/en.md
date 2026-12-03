@@ -6,6 +6,7 @@ description: "Enable the Remote API on a Space Engineers server"
 tags: []
 date: "2026-07-08"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -27,10 +28,12 @@ The Remote API (VRage Remote API) allows your server to be managed remotely thro
    Navigate to the **Config Editor**.
 
 3. **Enable the Remote API**\
-   Set the **Remote API** option to `true` to enable it, or to `false` to disable it.
+   Switch to **Expert mode** in the Config Editor. In the **Server** section, turn the **Remote API** switch on to enable it, or off to disable it.
 
 4. **Restart the server**\
    Save the setting and restart your server for the change to take effect.
 
 > [!NOTE]
-> The port for the Remote API is already set automatically – you do not need to configure it yourself.
+> EmeraldHost sets the port for the Remote API for your server. You can see it in expert mode in the **Remote API port** field, but you cannot change it.
+>
+> The key that external tools need for access is in the `/config/SpaceEngineers-Dedicated.cfg` file in the `<RemoteSecurityKey>` entry. Your server gets its own random key during setup.

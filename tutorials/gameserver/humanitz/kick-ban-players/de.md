@@ -6,6 +6,7 @@ description: "Spieler auf einem HumanitZ Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["humanitz"]
 author: "EmeraldHost Team"
@@ -18,48 +19,36 @@ sort: 6
 related: ["gameserver/humanitz/add-savegame", "gameserver/humanitz/create-backup", "gameserver/humanitz/download-savegame", "gameserver/humanitz/join-server"]
 ---
 
-Kicken und Bannen läuft bei HumanitZ über **RCON**. Chat-Befehle dafür gibt es nicht – die entsprechenden Befehle sind ausschließlich RCON-Befehle. Du musst RCON also einmalig einrichten, bevor Du Spieler entfernen kannst.
-
-> [!NOTE]
-> **Projektordner**\
-> Alle Pfade in dieser Anleitung beginnen mit dem Projektordner `HumanitZServer`. Läuft Dein Server noch auf einer älteren Version vor HumanitZ 1.0, heißt dieser Ordner stattdessen `TSSGame`. Prüfe per SFTP, welcher der beiden Ordner bei Dir vorhanden ist, und passe die Pfade entsprechend an.
+Kicken und Bannen läuft bei HumanitZ über **RCON**. Chat-Befehle dafür gibt es nicht – die entsprechenden Befehle sind ausschließlich RCON-Befehle. RCON ist nach der Installation bereits eingeschaltet, Du musst nur noch ein eigenes RCON-Passwort festlegen.
 
 ## RCON einrichten
 
-1. **Port prüfen**\
-   RCON benötigt einen eigenen **TCP-Port**. Welcher Port dafür für Deinen Server zur Verfügung steht, siehst Du in der **Verwaltung** in der Port-Übersicht. Ist dort kein zusätzlicher Port hinterlegt, kannst Du einen über ein Support-Ticket anfragen.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor** und wechsle in den **Expertenmodus**.
 
-3. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+3. **RCON prüfen**\
+   Prüfe im Bereich **Server**, ob der Schalter **RCON** eingeschaltet ist. Nach der Installation ist das der Fall.
 
-4. **Konfigurationsdatei öffnen**\
-   Öffne folgende Datei:
+4. **RCON-Passwort festlegen**\
+   Trage im Feld **RCON-Passwort** ein eigenes, sicheres Passwort ein. Leerzeichen und die Zeichen `"` und `\` sind nicht erlaubt.
 
-   ```text
-   /HumanitZServer/GameServerSettings.ini
-   ```
+5. **RCON-Port ablesen**\
+   Im Feld **RCON-Port** siehst Du den Port, über den Du Dich verbindest. Diesen Port vergibt EmeraldHost automatisch, Du kannst ihn nicht ändern.
 
-5. **RCON aktivieren**\
-   Trage im Abschnitt `[Host Settings]` folgende Werte ein:
+6. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
-   ```ini
-   [Host Settings]
-   RCONEnabled=true
-   RConPort=<RCON-Port aus der Verwaltung>
-   RCONPass="DeinRconPasswort"
-   ```
-
-6. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+> [!IMPORTANT]
+> Bei jedem Serverstart schreibt die Verwaltung die Werte aus dem **Config-Editor** als `RCONEnabled`, `RConPort` und `RCONPass` in die Datei `/HumanitZServer/GameServerSettings.ini`. Änderst Du diese Einträge direkt in der Datei, werden sie beim nächsten Start überschrieben.
 
 > [!WARNING]
 > Behandle das RCON-Passwort wie ein Admin-Passwort: Wer es kennt, kann Deinen Server fernsteuern. Verwende ein eigenes, sicheres Passwort und teile es nur mit vertrauenswürdigen Personen.
 
 > [!TIP]
-> `RCONEnabled=true` solltest Du ohnehin gesetzt lassen: Nur mit aktiviertem RCON wird der Ping Deines Servers im Serverbrowser angezeigt.
+> Lass den Schalter **RCON** eingeschaltet: Nur mit aktiviertem RCON wird der Ping Deines Servers im Serverbrowser angezeigt, und nur dann speichert Dein Server die Welt, wenn Du ihn über die Verwaltung stoppst.
 
 ## Mit einem RCON-Tool verbinden
 
@@ -70,8 +59,8 @@ HumanitZ nutzt eine zu Valve kompatible RCON-Umsetzung. Du kannst daher jeden g�
 
 2. **Verbindungsdaten eingeben**
    - **Host:** die IP-Adresse Deines Servers (ohne Port)
-   - **Port:** der RCON-Port aus der Verwaltung
-   - **Passwort:** das Passwort aus `RCONPass`
+   - **Port:** der Port aus dem Feld **RCON-Port**
+   - **Passwort:** das Passwort aus dem Feld **RCON-Passwort**
 
 3. **Befehle ausführen**\
    Nach erfolgreicher Verbindung kannst Du die untenstehenden Befehle ausführen.
@@ -153,13 +142,7 @@ Darin steht eine Steam-ID pro Zeile. Existiert die Datei noch nicht, kannst Du s
 
 ## Global gebannte Spieler aussperren
 
-Im Abschnitt `[Host Settings]` kannst Du zusätzlich die globale Bannliste aktivieren:
-
-```ini
-UseGlobalBanList=true
-```
-
-Dein Server weist damit Spieler ab, die auf den offiziellen Servern gebannt wurden.
+Im **Config-Editor** findest Du im Bereich **Allgemein** den Schalter **Globale Sperrliste** (Wert `UseGlobalBanList`). Ist er eingeschaltet (Standard), weist Dein Server Spieler ab, die auf den offiziellen Servern gebannt wurden.
 
 ## Whitelist einrichten
 
@@ -180,7 +163,7 @@ Die zugelassenen Spieler trägst Du anschließend mit einer Steam-ID pro Zeile i
 
 > [!NOTE]
 > **Reservierte Slots**\
-> Mit `ReserveSlots=<Anzahl>` reservierst Du Plätze auf einem vollen Server. Die dafür berechtigten Spieler trägst Du mit einer Steam-ID pro Zeile in `/HumanitZServer/F_ReservedSlots.txt` ein.
+> Im **Config-Editor** legst Du im **Expertenmodus** im Bereich **Server** im Feld **Reservierte Plätze** (Wert `ReserveSlots`) fest, wie viele Plätze auf einem vollen Server frei bleiben. `0` schaltet das ab. Die dafür berechtigten Spieler trägst Du mit einer Steam-ID pro Zeile in `/HumanitZServer/F_ReservedSlots.txt` ein.
 
 ## Admin-Oberfläche im Spiel
 

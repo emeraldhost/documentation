@@ -6,7 +6,7 @@ description: "Einem Minecraft Endstone Edition Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -27,6 +27,9 @@ Endstone startet im Hintergrund den offiziellen Bedrock Dedicated Server. Du ver
 
 > [!IMPORTANT]
 > Der Server beantwortet Serverabfragen über denselben UDP-Port, auf dem auch das Spiel läuft. Einen getrennten Query Port zum Verbinden gibt es nicht – trägst Du einen anderen Port ein, kommst Du nicht auf den Server.
+
+> [!WARNING]
+> Ist im **Config-Editor** im Bereich **Spieler und Zugang** der Schalter **Allowlist** eingeschaltet, dürfen nur Spieler beitreten, die auf der Allowlist stehen. Alle anderen werden abgewiesen. Trage Dich und Deine Mitspieler dann auf der Seite **Spieler** in die Liste **Allowlist** ein oder schalte die **Allowlist** aus.
 
 ## Server im Spiel hinzufügen
 

@@ -6,6 +6,7 @@ description: "Spieler auf einem Citadel Forged with Fire Server kicken und banne
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["citadel-forged-with-fire"]
 author: "EmeraldHost Team"
@@ -43,7 +44,7 @@ Spieler entfernst Du auf Deinem Citadel Forged with Fire Server über Chat-Befeh
    Gib den gewünschten Befehl mit dem Spielernamen ein, zum Beispiel:
 
    ```text
-   /server_kick Merlin Regelverstoß
+   /server_kick Max Regelverstoß
    ```
 
 > [!NOTE]

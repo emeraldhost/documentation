@@ -6,7 +6,7 @@ description: "Admin auf einem GTA San Andreas Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["gta-samp"]
 author: "EmeraldHost Team"
@@ -19,48 +19,29 @@ sort: 1
 related: ["gameserver/gta-samp/add-mods", "gameserver/gta-samp/create-backup", "gameserver/gta-samp/join-server", "gameserver/gta-samp/kick-ban-players"]
 ---
 
-SA-MP und open.mp haben **kein Adminsystem mit Spieler-IDs**. Es gibt keine Admin-Datei, in die Du eine ID einträgst, und kein Rechtesystem mit mehreren Stufen. Die einzige eingebaute Administrationsfunktion ist **RCON** – wer das RCON-Passwort kennt, ist Admin.
+SA-MP hat **kein Adminsystem mit Spieler-IDs**. Es gibt keine Admin-Datei, in die Du eine ID einträgst, und kein Rechtesystem mit mehreren Stufen. Die einzige eingebaute Administrationsfunktion ist **RCON** – wer das RCON-Passwort kennt, ist Admin.
 
 > [!NOTE]
 > Abgestufte Adminrechte, Login über einen Account oder Befehle wie `/setadmin` kommen immer vom **Gamemode**, nicht vom Server. Wie Du dort Admins einträgst, steht in der Dokumentation des jeweiligen Gamemodes.
 
 ## RCON-Passwort setzen
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+Das RCON-Passwort schreibt die Verwaltung bei jedem Start in die `server.cfg` (Eintrag `rcon_password`). Änderst Du es direkt in der Datei, wird es beim nächsten Start wieder überschrieben. Du änderst es deshalb im **Config-Editor**.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers und navigiere zum **Config-Editor**.
 
-3. **Konfiguration öffnen**\
-   Öffne im Hauptverzeichnis Deines Servers die Konfigurationsdatei. Bei **open.mp** ist das `config.json`, bei **SA-MP** die `server.cfg`.
+2. **Expertenmodus öffnen**\
+   Wechsle in den **Expertenmodus**. Erst dort siehst Du im Bereich **Server** das Feld **RCON-Passwort**.
 
-4. **Passwort eintragen**
+3. **Passwort eintragen**\
+   Trage im Feld **RCON-Passwort** ein eigenes Passwort ein. Es darf höchstens 32 Zeichen lang sein und keine Leerzeichen enthalten.
 
-   **open.mp – `config.json`:**
-
-   ```json
-   {
-       "rcon": {
-           "password": "dein-sicheres-passwort"
-       }
-   }
-   ```
-
-   **SA-MP – `server.cfg`:**
-
-   ```text
-   rcon_password dein-sicheres-passwort
-   ```
-
-   > [!TIP]
-   > Bearbeitest Du die `config.json`, prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit Dein Server die Konfiguration nicht mehr einlesen kann.
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 > [!IMPORTANT]
-> Der Standardwert lautet `changeme`. Solange dieser Wert gesetzt ist, **startet Dein Server nicht**. Vergib deshalb immer ein eigenes Passwort.
+> Mit dem Wert `changeme` startet der SA-MP-Server nicht. Bei der Installation setzt die Verwaltung deshalb bereits ein Passwort ein. Vergib trotzdem ein eigenes, sicheres Passwort.
 
 > [!WARNING]
 > Das RCON-Passwort ist nicht das Serverpasswort. Mit dem RCON-Passwort erhält jeder die volle Kontrolle über Deinen Server – gib es nur an Personen weiter, denen Du vertraust, und verwende ein anderes Passwort als das Beitrittspasswort Deines Servers.
@@ -109,26 +90,13 @@ SA-MP und open.mp haben **kein Adminsystem mit Spieler-IDs**. Es gibt keine Admi
 
 Neben dem Weg über den Chat gibt es die externe Remote Console. Damit setzt Du RCON-Befehle ab, ohne im Spiel zu sein – die Befehle werden dort **ohne** das Präfix `/rcon` eingegeben.
 
-Ob dieser externe Zugang aktiv ist, steuern zwei Einstellungen:
-
-**open.mp – `config.json`:**
-
-```json
-{
-    "rcon": {
-        "enable": true
-    }
-}
-```
-
-**SA-MP – `server.cfg`:**
+Ob dieser externe Zugang aktiv ist, steuert der folgende Eintrag in der `server.cfg`, die Du per [SFTP](/tutorials/gameserver/establish-sftp-connection) oder im **Config-Editor** im **Expertenmodus** bearbeitest:
 
 ```text
 rcon 1
 ```
 
-> [!NOTE]
-> Bei open.mp steht `rcon.enable` standardmäßig auf `false` und wird nur beim Serverstart eingelesen. Da die Dokumentation nicht eindeutig trennt, ob diese Einstellung auch die Anmeldung im Spiel betrifft, solltest Du sie setzen und anschließend testen, ob `/rcon login` weiterhin funktioniert.
+Der Server liest den Eintrag nur beim Start. Starte Deinen Server nach einer Änderung neu.
 
 > [!WARNING]
 > Ein aktivierter externer RCON-Zugang ist aus dem Internet erreichbar. Nutze ihn nur mit einem starken Passwort und schalte ihn ab, wenn Du ihn nicht brauchst.

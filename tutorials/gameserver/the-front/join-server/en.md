@@ -6,6 +6,7 @@ description: "Join a The Front server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-front"]
 author: "EmeraldHost Team"
@@ -38,7 +39,7 @@ You join your The Front server through the in-game server browser. There you sea
    Type the name of your server into the search field in the top right corner. The list is filtered down to matching results.
 
    > [!TIP]
-   > You can find the name of your server in the **dashboard**. If needed, search for a distinctive part of the name only – the search also matches partial terms.
+   > You can find the name of your server in the **dashboard** in the **Config Editor** in the **Server name** field. If needed, search for a distinctive part of the name only – the search also matches partial terms.
 
 5. **Mark the server as a favorite**\
    Click the star icon to the left of your server. Favorite servers appear at the top the next time you refresh the list, so you do not have to search again.
@@ -62,14 +63,14 @@ You join your The Front server through the in-game server browser. There you sea
 
 > [!NOTE]
 > **Which ports does The Front use?**\
-> A The Front server occupies four ports that are usually assigned directly one after another. The actual values are assigned to your server in the **dashboard** – always rely on the numbers shown there.
+> A The Front server occupies four ports. The actual values are assigned to your server in the **dashboard** and cannot be changed – always rely on the numbers shown there. You see the Game Port in your server's address, the other three in the **Config Editor** in **Expert mode** under **Server**.
 >
 > | Port | Purpose |
 > |------|---------|
 > | **Game Port** | The actual game traffic – your connection to the server runs through it |
-> | Beacon port | Game Port + 1, internal queries of the game |
-> | **Query Port** | Game Port + 2, your server announces itself in the server list through it |
-> | Shutdown port | Game Port + 3, used to shut the server down cleanly |
+> | **Query Port** | **Query port** field, your server announces itself in the server list through it |
+> | Beacon port | **Beacon port** field, connections before joining |
+> | Shutdown port | **Shutdown port** field, used to shut the server down cleanly |
 >
 > For your server to be found, the **Query Port** has to be reachable. You are then connected through the **Game Port**.
 

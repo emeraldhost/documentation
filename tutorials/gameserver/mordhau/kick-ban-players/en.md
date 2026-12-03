@@ -6,6 +6,7 @@ description: "Kick and ban players on a Mordhau server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["mordhau"]
 author: "EmeraldHost Team"
@@ -25,45 +26,50 @@ You remove players from a Mordhau server through **RCON**. This lets you manage 
 
 ## Set up RCON
 
-1. **Assign a port**\
-   RCON needs a port of its own. Assign an additional port to your server in the **dashboard** and note the value.
+1. **Choose a port**\
+   RCON needs a port of its own. Open your server's dashboard and click **Network** in the left sidebar. In the **Free-to-use ports** section, choose a port and note it down. Do not use any port from the **Game ports** section, your server uses these itself.
 
    > [!NOTE]
-   > RCON in Mordhau runs over **TCP**, not UDP. The port is therefore different from the Game Port and the Query Port and has to be assigned separately.
+   > RCON in Mordhau runs over **TCP**, not UDP. The port is therefore different from the Game Port, the Query Port and the Beacon Port. If the **Free-to-use ports** section is missing, no free-to-use ports are allocated to your server. In that case, contact us via a [support ticket](/tutorials/general/create-support-ticket).
 
-2. **Stop the server**\
+2. **Set the RCON password**\
+   Navigate to the **Config Editor**, switch to **Expert mode** and enter a dedicated, secure password in the **RCON password** field. Spaces and the characters `"` and `\` are not allowed. Save the setting.
+
+   > [!NOTE]
+   > The dashboard writes the password into the `Game.ini` as `RconPassword` on every start. A value you enter directly in the file is overwritten.
+
+3. **Stop the server**\
    Stop your server via the **dashboard**.
 
    > [!WARNING]
    > Only edit the `Game.ini` while the server is stopped. Mordhau completely rewrites the file on shutdown – changes made while it is running are lost.
 
-3. **Connect via SFTP**\
+4. **Connect via SFTP**\
    Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
 
-4. **Open the Game.ini**\
+5. **Open the Game.ini**\
    Open the following file:
 
    ```text
    /Mordhau/Saved/Config/LinuxServer/Game.ini
    ```
 
-5. **Enable RCON**\
-   In the section `[/Script/Mordhau.MordhauGameSession]` enter your RCON password and the assigned port:
+6. **Enable RCON**\
+   In the section `[/Script/Mordhau.MordhauGameSession]` enter the port you chose:
 
    ```ini
    [/Script/Mordhau.MordhauGameSession]
-   RconPassword=ASecurePassword
    RconPort=YourRconPort
    RconTimeout=120.000000
    ```
 
    > [!IMPORTANT]
-   > If `RconPort` is set to `0`, RCON is disabled. Make sure to set a dedicated, secure RCON password as well – anyone who knows it has full control over your server.
+   > If `RconPort` is set to `0`, RCON is disabled. Anyone who knows the RCON password has full control over your server, so do not pass it on.
 
-6. **Start the server**\
+7. **Start the server**\
    Save the file and start your server.
 
-7. **Connect via RCON**\
+8. **Connect via RCON**\
    Connect with an RCON tool that supports the Source RCON protocol. Enter the IP address of your server, the RCON port and the RCON password there.
 
 ## List the players
@@ -151,4 +157,4 @@ With `mutelist` you get all currently muted players.
 > To learn how to grant permanent admin rights, see [Add Admin](/tutorials/gameserver/mordhau/add-admin).
 
 > [!NOTE]
-> The folder `LinuxServer` and the `Game.ini` are only created after your server has fully started once. If you cannot find the file, start your server once and stop it again.
+> The `Game.ini` is already created when your server is installed, at first with only a few entries. Mordhau writes the remaining entries into it once your server has been started and stopped again. If an entry you want to change is missing, start your server once and stop it again.

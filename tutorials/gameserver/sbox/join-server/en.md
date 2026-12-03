@@ -6,7 +6,7 @@ description: "Join an s&box server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["sbox"]
 author: "EmeraldHost Team"
@@ -76,10 +76,10 @@ There are three ways onto your server: through the in-game server browser, throu
 
 ## Connect via the lobby ID
 
-By default s&box routes connections through the Steam relay. The IP address of your server is not exposed in that case, which is why Facepunch themselves recommend using the lobby ID. It changes with every server start.
+Without further settings s&box routes connections through the Steam relay and does not expose the server's IP address, which is why Facepunch themselves recommend using the lobby ID. Your server at EmeraldHost additionally starts with direct connections enabled, so `connect` with the IP address and Game Port works as well. The lobby ID changes with every server start.
 
-1. **Open the server console**\
-   Open the dashboard of your server and switch to the **server console**.
+1. **Open the console**\
+   Open the dashboard of your server and switch to the **Console**.
 
 2. **Query the status**\
    Enter the following command:

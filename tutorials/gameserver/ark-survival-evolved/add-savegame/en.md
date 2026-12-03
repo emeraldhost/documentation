@@ -6,6 +6,7 @@ description: "Upload a savegame to an ARK Survival Evolved server"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["ark-survival-evolved"]
 author: "EmeraldHost Team"
@@ -51,3 +52,6 @@ You can find your ARK savegames on your PC at:
 
 4. **Start the server**\
    Start your server. Your savegame will now be loaded.
+
+> [!NOTE]
+> There is one save per map. The server loads the file that matches the map you selected in the **Config Editor** in the **Map** field, e.g. `TheIsland.ark` for The Island. Player and tribe data (`.arkprofile` and `.arktribe`) apply to all maps.

@@ -6,6 +6,7 @@ description: "Download a savegame from a Terraria server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria"]
 author: "EmeraldHost Team"
@@ -19,6 +20,21 @@ related: ["gameserver/terraria/add-savegame", "gameserver/terraria/create-backup
 ---
 
 You can download your server's world to your PC at any time – for example as an additional backup, to archive it, or to move it to another server.
+
+## Download the world in the dashboard
+
+1. **Open Worlds**\
+   Open your server's dashboard and click **Worlds** in the left sidebar.
+
+2. **Choose Download**\
+   In the menu (**…**) of the world you want, choose **Download**. The world with the status **Active** is the one your server loads.
+
+3. **Download**\
+   Follow the steps in the dialog. If your server is running, the dialog shows you whether the dashboard stops it briefly for a complete copy or whether the download holds the state of the last save.
+
+You can find more about the **Worlds** page under [Manage Worlds](/tutorials/gameserver/manage-worlds).
+
+## Download the world via SFTP
 
 > [!WARNING]
 > Stop your server before downloading the file. While the server is running it saves at regular intervals – otherwise you would download an incomplete or corrupted world.
@@ -44,7 +60,7 @@ You can download your server's world to your PC at any time – for example as a
 
 > [!TIP]
 > **Which file is the right one?**\
-> You can tell which world is loaded from the **World Name** field in the **Config Editor** of the dashboard. If it contains `MyWorld`, for example, you need the file `MyWorld.wld`.
+> You can tell which world is loaded from the **World name** field in the **World** category of the **Config Editor** in the dashboard. If it contains `MyWorld`, for example, you need the file `MyWorld.wld`.
 
 > [!NOTE]
 > **Backup files**\

@@ -6,7 +6,7 @@ description: "Backup eines Echoes of Elysium Servers erstellen"
 tags: []
 date: "2026-07-31"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["echoes-of-elysium"]
 author: "EmeraldHost Team"
@@ -44,14 +44,13 @@ Den genauen Ablauf zum Erstellen, Verwalten und Wiederherstellen eines Backups f
 
 ## Serverseitige Sicherungen
 
-Echoes of Elysium bringt zusätzlich eine eigene Sicherungsfunktion mit. In der **Verwaltung** findest Du im **Config-Editor** folgende Felder dafür:
+Echoes of Elysium legt zusätzlich bei jedem Speichern selbst eine Sicherung der Welt an. Die Sicherungen landen als `WorldSave-*.zip` im Ordner `Saves` innerhalb Deiner Welt unter `world/`. In der **Verwaltung** findest Du im **Config-Editor** im Bereich **Speichern und Backups** folgende Felder dafür:
 
 | Feld | Bedeutung |
 |------|-----------|
-| **Aktiviere Auto Server Backup** | Legt fest, ob der Server selbst Sicherungen anlegt (`true` oder `false`). |
-| **Backup Intervall** | Abstand zwischen zwei Sicherungen in Minuten. |
-| **Maximale Backups** | Anzahl der Sicherungen, die der Server aufbewahrt. |
-| **Speicherintervall** | Abstand in Minuten, in dem der Server die laufende Welt speichert. |
+| **Speichern alle** | Abstand in Minuten, in dem der Server die laufende Welt speichert und dabei eine Sicherung anlegt (`1` bis `1440`, Standard: `5`). |
+| **Anzahl der Backups begrenzen** | Schalter: eingeschaltet behält der Server nur die neuesten Sicherungen, ausgeschaltet behält das Spiel 15 Sicherungen. |
+| **Aufbewahrte Backups** | Wie viele Sicherungen der Server behält, ältere löscht er (`1` bis `100`, Standard: `5`). Das Feld erscheint erst, wenn **Anzahl der Backups begrenzen** eingeschaltet ist. |
 
 Nach einer Änderung startest Du Deinen Server neu, damit die neuen Werte übernommen werden.
 
@@ -59,7 +58,7 @@ Nach einer Änderung startest Du Deinen Server neu, damit die neuen Werte übern
 > Diese serverseitigen Sicherungen liegen auf demselben Server wie Deine Welt. Sie ersetzen kein vollständiges Backup über die Verwaltung – nutze für wichtige Stände immer zusätzlich die Backup-Funktion und lade sie auf Deinen PC herunter.
 
 > [!NOTE]
-> **Aktiviere Auto Server Backup** ist standardmäßig deaktiviert. Möchtest Du die serverseitigen Sicherungen nutzen, musst Du das Feld erst auf `true` setzen.
+> Einen eigenen Abstand für die Sicherungen gibt es nicht: Der Server sichert bei jedem Speichern, also im Abstand aus **Speichern alle**. **Anzahl der Backups begrenzen** ist standardmäßig ausgeschaltet.
 
 > [!NOTE]
 > Seit EmeraldHost 2.0 kannst Du automatische Backups und Neustarts selbst in der Verwaltung unter **Geplante Aufgaben** einrichten, siehe [Geplante Aufgaben einrichten](/tutorials/gameserver/set-up-scheduled-tasks).

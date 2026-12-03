@@ -6,7 +6,7 @@ description: "Join a Left 4 Dead server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["left-4-dead"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/left-4-dead/add-admin", "gameserver/left-4-dead/add-mods",
 Left 4 Dead is built around lobbies. The most reliable ways onto your own server are a **direct connection** through the game console or the **Steam favorites**.
 
 > [!IMPORTANT]
-> For players to be able to join directly, the line `sv_allow_lobby_connect_only "0"` has to be set in your `server.cfg`. The default value is `1` – in that case joining is only possible through a matchmaking lobby and every direct connection fails. How to set it is described below.
+> For players to be able to join directly, you have to turn off the **Lobby connect only** switch in the **Config Editor** (in the `server.cfg`: `sv_allow_lobby_connect_only 0`). By default it is turned on – in that case joining is only possible through a matchmaking lobby and every direct connection fails. How to set it is described below.
 
 ## Find connection details
 
@@ -36,31 +36,20 @@ Left 4 Dead is built around lobbies. The most reliable ways onto your own server
 
 You only have to do this once.
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Open the dashboard**\
+   Open the dashboard of your server.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-3. **Open server.cfg**\
-   Open the following file. If it does not exist yet, create it:
-
-   ```text
-   /left4dead/cfg/server.cfg
-   ```
-
-4. **Enable direct connections**\
-   Add the following line or set it to `0`:
-
-   ```text
-   sv_allow_lobby_connect_only "0"
-   ```
+3. **Enable direct connections**\
+   In the **Players and lobby** section, turn off the **Lobby connect only** switch. When you save, the **Config Editor** writes the value to the file `/left4dead/cfg/server.cfg` and creates the file if it does not exist yet.
 
    > [!NOTE]
-   > The engine describes the value as follows: if it is set to `1`, players may only join the server from a matchmaking lobby and may not connect directly.
+   > The switch controls the value `sv_allow_lobby_connect_only`. The engine describes it as follows: if it is set to `1`, players may only join the server from a matchmaking lobby and may not connect directly.
 
-5. **Start the server**\
-   Save the file and start your server.
+4. **Restart the server**\
+   Save the setting and restart your server.
 
 ## Enable the developer console in the game
 

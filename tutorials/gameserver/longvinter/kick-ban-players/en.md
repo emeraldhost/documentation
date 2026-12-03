@@ -6,6 +6,7 @@ description: "Kick and ban players on a Longvinter server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["longvinter"]
 author: "EmeraldHost Team"
@@ -63,4 +64,4 @@ You remove players from a Longvinter server through the **admin panel inside the
 > You kick and ban players exclusively through the admin panel. There are **no chat commands** and **no RCON** for it. The console in the dashboard does not accept game commands either – it only shows the server output. Circulating command lists containing entries such as `/kick`, `/ban` or `/announce` are not backed by any source and do not work. Other admin chat commands such as `/noclip` or `/give` do exist – but there is no way around the admin panel for removing players.
 
 > [!TIP]
-> If you want to keep your server restricted to certain players, set a server password in the **dashboard** and share it only with them. Keep in mind that the password may only contain letters and numbers.
+> If you want to keep your server restricted to certain players, set a password in the **Server password** field of the **Config Editor** in the dashboard and share it only with them. Keep in mind that the password may only contain letters and numbers.

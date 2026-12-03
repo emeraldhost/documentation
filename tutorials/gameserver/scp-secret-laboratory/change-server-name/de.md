@@ -6,6 +6,7 @@ description: "Servernamen auf einem SCP: Secret Laboratory Server ändern"
 tags: []
 date: "2026-10-02"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -17,44 +18,25 @@ short_title: "Servernamen ändern"
 sort: 18
 related: ["gameserver/scp-secret-laboratory/set-up-server-info", "gameserver/scp-secret-laboratory/get-server-verified", "gameserver/scp-secret-laboratory/edit-config-files", "gameserver/scp-secret-laboratory/change-max-players"]
 ---
-Der Servername ist der Name, unter dem Dein Server in der öffentlichen Serverliste von SCP: Secret Laboratory angezeigt wird. Du legst ihn über den Schlüssel `server_name` in der Datei `config_gameplay.txt` fest. Die Grundlagen zum Bearbeiten der Konfigurationsdateien findest Du in der Anleitung [Konfigurationsdateien bearbeiten](/tutorials/gameserver/scp-secret-laboratory/edit-config-files).
-
-> [!WARNING]
-> Der Pfad zur Konfigurationsdatei enthält den Game Port Deines Servers: `/.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt`. Ersetze `<Port>` durch den tatsächlichen Game Port Deines Servers. Den Game Port findest Du in der Verwaltung unter **Übersicht**.
+Der Servername ist der Name, unter dem Dein Server in der öffentlichen Serverliste von SCP: Secret Laboratory angezeigt wird. Du legst ihn in der Verwaltung im **Config-Editor** im Feld **Servername** fest. Das Feld schreibt den Schlüssel `server_name` in die Datei `config_gameplay.txt`.
 
 ## Servernamen ändern
 
-1. **Game Port herausfinden**\
-   Öffne die Verwaltung Deines Servers und notiere Dir den Game Port aus der **Übersicht**.
+1. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Servers und navigiere zum **Config-Editor**.
 
-2. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
-
-3. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
-
-4. **Konfigurationsdatei öffnen**\
-   Öffne folgende Datei – ersetze `<Port>` durch Deinen Game Port:
+2. **Servernamen eintragen**\
+   Ersetze im Bereich **Allgemein** im Feld **Servername** den Platzhalter `My Server Name` durch den gewünschten Namen Deines Servers, z.B.:
 
    ```text
-   /.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt
+   Emerald Community | Vanilla
    ```
 
-5. **Servernamen eintragen**\
-   Der Schlüssel `server_name` steht ganz oben in der Datei. Standardmäßig steht dort ein Platzhalter wie:
+3. **Speichern und neu starten**\
+   Klicke auf **Prüfen und speichern** und wähle **Neu starten**. Der neue Name wird nach dem Start übernommen.
 
-   ```text
-   server_name: My Server Name
-   ```
-
-   Ersetze den Platzhalter durch den gewünschten Namen Deines Servers, z.B.:
-
-   ```text
-   server_name: Emerald Community | Vanilla
-   ```
-
-6. **Server starten**\
-   Speichere die Datei und starte Deinen Server über die Verwaltung. Der neue Name wird nach dem Start übernommen.
+> [!TIP]
+> Alternativ änderst Du den Schlüssel `server_name` direkt in der Datei `/.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt` per SFTP. Ersetze `<Port>` durch den Game Port aus der **Übersicht** der Verwaltung. Wie das geht, zeigt [Konfigurationsdateien bearbeiten](/tutorials/gameserver/scp-secret-laboratory/edit-config-files).
 
 > [!NOTE]
 > In der öffentlichen Serverliste erscheint Dein Server – und damit sein Name – nur, wenn er von Northwood verifiziert ist. Ohne Verifizierung treten Spieler per Direct Connect bei, siehe [Server beitreten](/tutorials/gameserver/scp-secret-laboratory/join-server).
@@ -64,7 +46,7 @@ Der Servername ist der Name, unter dem Dein Server in der öffentlichen Serverli
 
 ## Titel der Spielerliste anpassen
 
-Direkt unter `server_name` stehen zwei weitere Schlüssel, die den Titel über der Spielerliste im Spiel steuern:
+Den Titel über der Spielerliste im Spiel stellst Du im **Config-Editor** im Feld **Titel der Spielerliste** ein. In der `config_gameplay.txt` stehen dafür direkt unter `server_name` zwei Schlüssel:
 
 ```text
 #default - uses server_name
@@ -81,7 +63,7 @@ Ein Beispiel für einen eigenen Titel:
 player_list_title: Emerald Community – Spielerliste
 ```
 
-Du änderst die Schlüssel genauso wie `server_name`: Server stoppen, Datei bearbeiten, Server über die Verwaltung starten.
+`player_list_title` änderst Du im Feld **Titel der Spielerliste**. Für `player_list_title_rate` gibt es kein eigenes Feld: Du findest den Schlüssel im **Config-Editor** im **Expertenmodus** unter **Weitere Einstellungen** oder änderst ihn per SFTP direkt in der Datei.
 
 > [!NOTE]
 > Der Schlüssel `report_server_name` weiter unten in der Datei hat nichts mit dem Namen in der Serverliste zu tun – er wird nur für Spieler-Meldungen über einen Discord-Webhook verwendet.

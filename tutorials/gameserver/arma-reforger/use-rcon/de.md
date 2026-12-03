@@ -6,7 +6,7 @@ description: "RCON auf einem Arma Reforger Server einrichten und verwenden"
 tags: []
 date: "2026-10-02"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-reforger"]
 author: "EmeraldHost Team"
@@ -50,7 +50,7 @@ Für die Verbindung benötigst Du drei Angaben:
   Die IP-Adresse Deines Servers (ohne Port), z.B. `169.254.169.254`.
 
 - <b>RCON-Port</b><br>
-  Den RCON-Port findest Du in der Verwaltung auf der Seite **Netzwerk** im Bereich **Spiel-Ports**. Der Port wird von uns festgelegt und kann nicht geändert werden.
+  Den RCON-Port findest Du in der Verwaltung auf der Seite **Netzwerk** im Bereich **Spiel-Ports**. Im **Config-Editor** siehst Du ihn im **Expertenmodus** im Bereich **Server** im Feld **RCON-Port**. Der Port wird von uns festgelegt und kann nicht geändert werden.
 
 - <b>Passwort</b><br>
   Das Passwort aus dem Feld **RCON-Passwort** im **Config-Editor** (im **Expertenmodus**).
@@ -60,12 +60,33 @@ Für die Verbindung benötigst Du drei Angaben:
 
 ## RCON-Berechtigungen festlegen
 
-Auf Deinem Server ist RCON standardmäßig auf die Berechtigung `monitor` eingestellt. Damit kannst Du nur Befehle ausführen, die den Zustand des Servers nicht verändern, z.B. `#players`. Möchtest Du über RCON auch Spieler kicken oder bannen, stellst Du die Berechtigung auf `admin` um.
+Auf Deinem Server ist RCON nach der Installation auf die Berechtigung `monitor` eingestellt. Damit kannst Du nur Befehle ausführen, die den Zustand des Servers nicht verändern, z.B. `#players`. Möchtest Du über RCON auch Spieler kicken oder bannen, stellst Du die Berechtigung auf `admin` um. Das machst Du im **Config-Editor** im Feld **RCON-Rechte**, das den Eintrag `permission` im Bereich `"rcon"` der `config.json` schreibt.
 
-| Berechtigung | Beschreibung |
-|--------------|--------------|
-| `admin` | Darf jeden Befehl ausführen |
-| `monitor` | Darf nur Befehle ausführen, die den Zustand des Servers nicht verändern |
+| Auswahl bei **RCON-Rechte** | Eintrag in der config.json | Beschreibung |
+|-----------------------------|----------------------------|--------------|
+| **Volle Rechte** | `admin` | Darf jeden Befehl ausführen |
+| **Nur lesen** | `monitor` | Darf nur Befehle ausführen, die den Zustand des Servers nicht verändern |
+
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
+
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
+
+3. **Berechtigung ändern**\
+   Wechsle in den **Expertenmodus** und wähle im Bereich **Sicherheit und RCON** im Feld **RCON-Rechte** die Option **Volle Rechte**.
+
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
+
+### Befehle mit blacklist und whitelist einschränken
+
+Im Bereich `"rcon"` kannst Du zusätzlich festlegen, welche Befehle über RCON erlaubt sind. Beide Einträge sind Listen von Befehlen und nach der Installation leer. Dafür gibt es kein Feld im **Config-Editor**, Du bearbeitest die Einträge direkt in der `config.json`.
+
+| Eintrag | Beschreibung |
+|---------|--------------|
+| `blacklist` | Befehle in dieser Liste können über RCON nicht ausgeführt werden |
+| `whitelist` | Enthält die Liste Befehle, dürfen über RCON nur diese ausgeführt werden |
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -76,18 +97,8 @@ Auf Deinem Server ist RCON standardmäßig auf die Berechtigung `monitor` einges
 3. **config.json öffnen**\
    Öffne die Datei `config.json` im Hauptverzeichnis Deines Servers und suche den Bereich `"rcon"`.
 
-4. **Berechtigung ändern**\
-   Ändere den Wert von `"permission"` von `"monitor"` auf `"admin"`:
-
-   ```json
-   "rcon": {
-     "permission": "admin",
-     "blacklist": [],
-     "whitelist": []
-   }
-   ```
-
-   Der Ausschnitt zeigt nur die relevanten Einträge. Lass die übrigen Einträge im Bereich `"rcon"` unverändert.
+4. **Listen anpassen**\
+   Trage die gewünschten Befehle in `"blacklist"` oder `"whitelist"` ein. Lass die übrigen Einträge im Bereich `"rcon"` unverändert.
 
    > [!TIP]
    > Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server nicht startet.
@@ -95,31 +106,9 @@ Auf Deinem Server ist RCON standardmäßig auf die Berechtigung `monitor` einges
 5. **Server starten**\
    Speichere die Datei und starte Deinen Server.
 
-### Befehle mit blacklist und whitelist einschränken
-
-Im Bereich `"rcon"` kannst Du zusätzlich festlegen, welche Befehle über RCON erlaubt sind. Beide Einträge sind Listen von Befehlen und standardmäßig leer. Auch diese Einträge bearbeitest Du per SFTP in der `config.json`, während Dein Server gestoppt ist.
-
-| Eintrag | Beschreibung |
-|---------|--------------|
-| `blacklist` | Befehle in dieser Liste können über RCON nicht ausgeführt werden |
-| `whitelist` | Enthält die Liste Befehle, dürfen über RCON nur diese ausgeführt werden |
-
-> [!TIP]
-> Prüfe die `config.json` auch hier nach dem Bearbeiten mit [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server nicht startet.
-
 ### Anzahl gleichzeitiger RCON-Verbindungen
 
-Mit dem optionalen Eintrag `"maxClients"` im Bereich `"rcon"` legst Du fest, wie viele RCON-Clients gleichzeitig verbunden sein dürfen. Erlaubt sind Werte von `1` bis `16`, Standard ist `16`. Du bearbeitest die `config.json` dafür genauso wie beim Ändern der Berechtigung: Server stoppen, Datei per SFTP anpassen, Server starten.
-
-```json
-"rcon": {
-  ...
-  "maxClients": 4
-}
-```
-
-> [!NOTE]
-> `...` steht für die bestehenden Einträge im Bereich `"rcon"`. Füge `"maxClients"` innerhalb dieses Bereichs hinzu und lösche die anderen Einträge dort nicht. Achte auf das Komma vor der neuen Zeile und prüfe die Datei anschließend mit [JSONLint](https://jsonlint.com/).
+Wie viele RCON-Clients gleichzeitig verbunden sein dürfen, legst Du im **Config-Editor** im **Expertenmodus** im Bereich **Sicherheit und RCON** im Feld **RCON-Verbindungen** fest. Erlaubt sind Werte von `1` bis `16`, Standard ist `16`. Das Feld schreibt den Eintrag `maxClients` im Bereich `"rcon"` der `config.json`. Speichere die Einstellung und starte Deinen Server neu.
 
 ## Mit RCON verbinden
 
@@ -159,4 +148,4 @@ Beispiele:
 > Die Befehle `#login`, `#logout`, `#roles` und `#id` sind nur für Spieler im Spiel gedacht und funktionieren über RCON nicht. Wie Du Dich im Spiel als Admin anmeldest, erfährst Du unter [Admin werden](/tutorials/gameserver/arma-reforger/become-admin). Wie Du Spieler direkt im Spiel kickst und bannst, zeigt Dir [Spieler kicken und bannen](/tutorials/gameserver/arma-reforger/kick-ban-players).
 
 > [!TIP]
-> Beende Deine RCON-Sitzung immer mit `@logout`. Schließt Du Dein RCON-Tool einfach, hält der Server die Verbindung noch eine Weile aufrecht, bis sie durch ein Timeout entfernt wird. In dieser Zeit belegt sie weiterhin einen der Plätze aus `"maxClients"`.
+> Beende Deine RCON-Sitzung immer mit `@logout`. Schließt Du Dein RCON-Tool einfach, hält der Server die Verbindung noch eine Weile aufrecht, bis sie durch ein Timeout entfernt wird. In dieser Zeit belegt sie weiterhin einen der Plätze aus **RCON-Verbindungen**.

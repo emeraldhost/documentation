@@ -6,6 +6,7 @@ description: "Welt Seed auf einem Core Keeper Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -25,10 +26,10 @@ related: ["gameserver/core-keeper/change-world-index", "gameserver/core-keeper/c
    Navigiere zum **Config-Editor**.
 
 3. **Welt Seed eintragen**\
-   Trage den gewünschten Seed im Feld **Welt Seed** ein.
+   Trage den gewünschten Seed (`0` bis `2147483647`) im Feld **Seed** im Bereich **Welt** ein. Mit `0` wählt der Server einen zufälligen Seed.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
 
 > [!NOTE]
-> Der Seed wird nur bei der Erstellung einer neuen Welt verwendet. Bei einer bestehenden Welt hat eine Änderung keine Auswirkung.
+> Der Seed wird nur bei der Erstellung einer neuen Welt verwendet. Bei einer bestehenden Welt hat eine Änderung keine Auswirkung. Für eine neue Welt trägst Du eine neue [Weltnummer](/tutorials/gameserver/core-keeper/change-world-index) ein.

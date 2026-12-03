@@ -6,6 +6,7 @@ description: "Join a Longvinter server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["longvinter"]
 author: "EmeraldHost Team"
@@ -74,7 +75,7 @@ If your server has a password, you will be asked for it when joining.
 > /Longvinter/Saved/Config/LinuxServer/Game.ini
 > ```
 >
-> Possible values are `EU`, `NA`, `SA`, `AS` and `AU`. First check whether your **dashboard** already offers a dedicated field for this. Stop your server before editing the file – see [Add Admin](/tutorials/gameserver/longvinter/add-admin).
+> Possible values are `EU`, `NA`, `SA`, `AS` and `AU`. The **Config Editor** has no field for it. Stop your server before you edit the file via [SFTP](/tutorials/gameserver/establish-sftp-connection). If the file is missing or empty after the stop, enter the value in the `Game.ini.backup` in the same folder: the `Game.ini` is restored from it on the next start.
 
 ## "Continue" takes you to the wrong server
 

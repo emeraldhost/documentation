@@ -2,10 +2,11 @@
 slug: "server-name-aendern"
 language: "de"
 title: "So änderst Du den Server Namen Deines Stormforge Servers"
-description: "Ändere den Namen Deines Stormforge Servers über das Feld Server Name im Config-Editor."
+description: "Ändere den Namen Deines Stormforge Servers über das Feld Servername im Config-Editor."
 tags: []
 date: "2026-11-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["stormforge"]
 author: "EmeraldHost Team"
@@ -26,11 +27,11 @@ Den Namen Deines Servers legst Du im **Config-Editor** fest. Auf einem neuen Ser
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Server Name ändern**\
-   Trage den gewünschten Namen im Feld **Server Name** ein und speichere die Einstellung. Der Name darf höchstens 64 Zeichen lang sein, und das Feld darf nicht leer bleiben.
+3. **Servername ändern**\
+   Trage im Bereich **Allgemein** den gewünschten Namen im Feld **Servername** ein und speichere die Einstellung. Der Name darf höchstens 64 Zeichen lang sein, und das Feld darf nicht leer bleiben.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.
 
 > [!NOTE]
-> Ändere den Namen immer im **Config-Editor**. Bei jedem Start wird der Wert aus dem Feld **Server Name** als `serverName` in die Datei `settings.json` geschrieben. Eine Änderung von Hand in der Datei wird dabei überschrieben.
+> Ändere den Namen immer im **Config-Editor**. Bei jedem Start wird der Wert aus dem Feld **Servername** als `serverName` in die Datei `settings.json` geschrieben. Eine Änderung von Hand in der Datei wird dabei überschrieben.

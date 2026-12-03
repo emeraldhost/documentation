@@ -6,6 +6,7 @@ description: "Server Namen auf einem Empyrion Server ändern"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["empyrion-galactic-survival"]
 author: "EmeraldHost Team"
@@ -26,8 +27,8 @@ Du kannst den Anzeigenamen Deines Servers ändern, der in der Serverliste angeze
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Server Name ändern**\
-   Trage den gewünschten Namen im Feld **Server Name** ein und speichere die Einstellung.
+3. **Servername ändern**\
+   Trage im Bereich **Allgemein** den gewünschten Namen im Feld **Servername** ein (höchstens 64 Zeichen) und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

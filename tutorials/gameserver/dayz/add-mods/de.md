@@ -6,7 +6,7 @@ description: "Mods auf einem DayZ Server installieren"
 tags: []
 date: "2026-01-22"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -44,7 +44,7 @@ Diese Methode ist am einfachsten und empfohlen für die meisten Nutzer.
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server und lade die `.html` Datei als `modlist.html` hoch.
 
 7. **Modlist konfigurieren**\
-   Gehe in Deiner Verwaltung zum **Config-Editor** und trage den Dateinamen bei **Modliste-Datei (Exportiert aus dem DayZ Launcher)** ein. Standardmäßig ist dort bereits `modlist.html` eingetragen.
+   Gehe in Deiner Verwaltung zum **Config-Editor** und trage den Dateinamen im Bereich **Mods** im Feld **Modliste aus dem Launcher** ein. Standardmäßig ist dort bereits `modlist.html` eingetragen.
 
 8. **Server starten**\
    Starte Deinen Server.
@@ -88,7 +88,7 @@ Diese Methode bietet mehr Kontrolle und ist nötig für Server-Side-Only Mods.
    ```
 
 > [!TIP]
-> Mods unter **Zusätzliche Mods** müssen auch von Spielern installiert werden. Mods unter **Mods** sind Server-Side Only und erfordern keine Installation durch Spieler.
+> Mods unter **Zusätzliche Mods** müssen auch von Spielern installiert werden. Mods, die nur der Server lädt, trägst Du im **Expertenmodus** im Feld **Nur serverseitige Mods** ein, ebenfalls mit Semikolon getrennt. Diese Mods müssen Spieler nicht installieren.
 
 10. **Server starten**\
     Starte Deinen Server.

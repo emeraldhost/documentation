@@ -6,7 +6,7 @@ description: "Einem Left 4 Dead 2 Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["left-4-dead-2"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/left-4-dead-2/add-admin", "gameserver/left-4-dead-2/add-mo
 Left 4 Dead 2 ist auf Lobbys ausgelegt. Auf einen eigenen Server kommst Du am zuverlässigsten über die **Direktverbindung** mit der Spielkonsole oder über die **Steam-Favoriten**.
 
 > [!IMPORTANT]
-> Damit Spieler direkt beitreten können, muss in der `server.cfg` die Zeile `sv_allow_lobby_connect_only "0"` gesetzt sein. Steht dort `1`, ist der Beitritt ausschließlich über eine Matchmaking-Lobby möglich und jede Direktverbindung schlägt fehl. Wie Du das einträgst, steht weiter unten.
+> Damit Spieler direkt beitreten können, muss im **Config-Editor** der Schalter **Nur über die Lobby beitreten** ausgeschaltet sein (in der `server.cfg`: `sv_allow_lobby_connect_only 0`). So ist Dein Server nach der Installation bereits eingestellt. Ist der Schalter eingeschaltet, ist der Beitritt ausschließlich über eine Matchmaking-Lobby möglich und jede Direktverbindung schlägt fehl. Wie Du das prüfst, steht weiter unten.
 
 ## Verbindungsdaten finden
 
@@ -34,33 +34,22 @@ Left 4 Dead 2 ist auf Lobbys ausgelegt. Auf einen eigenen Server kommst Du am zu
 
 ## Direktverbindung auf dem Server erlauben
 
-Diesen Schritt musst Du nur einmal erledigen.
+Bei der Installation wird die `server.cfg` mit der Zeile `sv_allow_lobby_connect_only 0` angelegt, Direktverbindungen sind also von Anfang an erlaubt. Hast Du die Einstellung geändert, stellst Du sie so zurück:
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-3. **server.cfg öffnen**\
-   Öffne folgende Datei. Existiert sie noch nicht, lege sie an:
-
-   ```text
-   /left4dead2/cfg/server.cfg
-   ```
-
-4. **Direktverbindung freigeben**\
-   Trage folgende Zeile ein beziehungsweise setze sie auf `0`:
-
-   ```text
-   sv_allow_lobby_connect_only "0"
-   ```
+3. **Direktverbindung freigeben**\
+   Schalte im Bereich **Spieler und Lobby** den Schalter **Nur über die Lobby beitreten** aus.
 
    > [!NOTE]
-   > Die Engine beschreibt den Wert so: Steht er auf `1`, dürfen Spieler dem Server nur aus einer Matchmaking-Lobby heraus beitreten und sich nicht direkt verbinden.
+   > Der Schalter steuert den Wert `sv_allow_lobby_connect_only` in der `server.cfg`. Die Engine beschreibt ihn so: Steht er auf `1`, dürfen Spieler dem Server nur aus einer Matchmaking-Lobby heraus beitreten und sich nicht direkt verbinden.
 
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 ## Entwicklerkonsole im Spiel aktivieren
 
@@ -115,4 +104,4 @@ Die Konsole ist in Left 4 Dead 2 standardmäßig deaktiviert.
 
 > [!NOTE]
 > **Server erscheint nicht in der öffentlichen Serverliste?**\
-> Ohne gültigen Steam Game Server Login Token (GSLT) wird Dein Server unter Umständen nicht in der öffentlichen Serverliste geführt und nutzt kein VAC. Einen Token erstellst Du unter [Steam Game Server Accounts](https://steamcommunity.com/dev/managegameservers) mit der App-ID `550`. Trage ihn anschließend in der **Verwaltung** Deines Servers im **Config-Editor** im Feld **GSL Token** ein und starte den Server neu. Jeder Server benötigt einen eigenen Token. Die Direktverbindung über IP und Port funktioniert auch ohne Token.
+> Die Direktverbindung über IP und Port und die Steam-Favoriten funktionieren auch dann. Damit Deine Freunde den Server leichter finden, kannst Du im **Config-Editor** im Bereich **Spieler und Lobby** im Feld **Steam-Gruppe (ID)** die ID Deiner Steam-Gruppe eintragen. Mitglieder sehen den Server dann bei den Gruppenservern.

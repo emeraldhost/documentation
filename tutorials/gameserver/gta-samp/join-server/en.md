@@ -6,7 +6,7 @@ description: "Join a GTA San Andreas server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["gta-samp"]
 author: "EmeraldHost Team"
@@ -71,37 +71,22 @@ An invalid player name is the most common reason why joining fails.
 
 ## Server does not show up in the server list
 
-Whether your server is publicly visible is controlled by two settings. You can reach them via [SFTP](/tutorials/gameserver/establish-sftp-connection) in the configuration file of your server.
+Whether your server is listed in the public server list (masterlist) is set in the dashboard in the **Config Editor**. After the installation it is switched off.
 
-**open.mp – `config.json`:**
+1. **Open the Config Editor**\
+   Open the dashboard of your server and navigate to the **Config Editor**.
 
-```json
-{
-    "announce": true,
-    "enable_query": true
-}
-```
+2. **Switch on the server list**\
+   In the **General** section, switch on the **Announce to the server list** toggle. When it is off, players only join via IP address and port.
 
-**SA-MP – `server.cfg`:**
-
-```text
-announce 1
-query 1
-```
-
-| Setting | Purpose |
-|---------|---------|
-| `announce` | Registers the server with the public server list (masterlist) |
-| `enable_query` or `query` | Defines whether server information is displayed in the server browser – `enable_query` in `config.json`, `query` in `server.cfg` |
-
-> [!TIP]
-> If you edit `config.json`, check the file with a JSON formatter like [JSONLint](https://jsonlint.com/) after editing – a single missing or extra comma is enough to stop your server from reading the configuration.
+3. **Restart the server**\
+   Save the setting and restart your server.
 
 > [!NOTE]
-> The server browser additionally shows the values `name` or `hostname`, `language`, `mapname` and `gamemodetext` as well as `weburl` from your configuration. Connecting via IP address and port works even if your server is not listed publicly.
+> The server list also shows these values from the **Config Editor**: **Server name**, **Language** and **Website** as well as, in **Expert mode**, **Map name in the server list** and **Gamemode in the server list**. Connecting via IP address and port works even if your server is not listed publicly.
 
 > [!IMPORTANT]
-> Do not change the port in the configuration file yourself. The port is assigned to your server through the panel – entering a different value there makes your server unreachable.
+> Do not change the port or the `query` entry in `server.cfg` yourself. The dashboard sets the port on every start, and with `query 0` the server browser shows no information about your server.
 
 ## Game does not start or does not connect
 

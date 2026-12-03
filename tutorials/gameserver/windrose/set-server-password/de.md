@@ -6,6 +6,7 @@ description: "Server Passwort auf einem Windrose Server setzen"
 tags: []
 date: "2026-04-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["windrose"]
 author: "EmeraldHost Team"
@@ -27,13 +28,13 @@ Du kannst Deinen Server mit einem Passwort schützen, sodass nur Spieler mit dem
    Navigiere zum **Config-Editor**.
 
 3. **Passwortschutz aktivieren**\
-   Aktiviere den Schalter **Server Passwort geschützt**.
+   Schalte im Bereich **Allgemein** den Schalter **Passwortschutz** ein.
 
 4. **Passwort setzen**\
-   Trage das gewünschte Passwort im Feld **Server Passwort** ein und speichere die Einstellung.
+   Trage das gewünschte Passwort im Feld **Server-Passwort** ein und speichere die Einstellung. Das Passwort darf höchstens 64 Zeichen lang sein.
 
 5. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.
 
 > [!TIP]
-> Um das Passwort zu entfernen und den Server wieder öffentlich zu machen, deaktiviere den Schalter **Server Passwort geschützt** oder lasse das Passwort-Feld leer.
+> Um das Passwort zu entfernen und den Server wieder öffentlich zu machen, leere das Feld **Server-Passwort** und schalte **Passwortschutz** aus. Solange im Feld **Server-Passwort** ein Passwort steht, startet Dein Server mit Passwortschutz.

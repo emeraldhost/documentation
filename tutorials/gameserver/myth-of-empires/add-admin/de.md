@@ -6,6 +6,7 @@ description: "Admin auf einem Myth of Empires Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["myth-of-empires"]
 author: "EmeraldHost Team"
@@ -32,16 +33,13 @@ Admins – im Spiel **GM-Accounts** genannt – werden auf einem Myth of Empires
    Öffne die **Verwaltung** Deines Servers und wechsle zum **Config-Editor**.
 
 2. **SteamID64 eintragen**\
-   Trage Deine SteamID64 in das Feld für die Admin- beziehungsweise GM-Accounts ein. Bietet Deine Verwaltung nur ein Feld für zusätzliche Startparameter, ergänzt Du dort:
+   Trage Deine SteamID64 im Bereich **Allgemein** in das Feld **Admins (SteamID64)** ein. Mehrere Admins trennst Du mit einem Semikolon:
 
    ```text
-   -ServerAdminAccounts=76561198012345678;76561198087654321
+   76561198012345678;76561198087654321
    ```
 
-3. **GM-Accounts aktivieren**\
-   Prüfe, ob im **Config-Editor** zusätzlich ein Schalter für die GM-Accounts vorhanden ist (`bUseServerAdmin`). Ist er vorhanden, muss er aktiviert sein, sonst bleibt die Liste wirkungslos.
-
-4. **Server neu starten**\
+3. **Server neu starten**\
    Speichere die Änderung und starte Deinen Server neu. Die Admin-Liste wird nur beim Serverstart eingelesen.
 
 ## Adminbefehle im Spiel nutzen

@@ -6,6 +6,7 @@ description: "Savegame auf einem Icarus Server hinzufügen"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["icarus"]
 author: "EmeraldHost Team"
@@ -47,21 +48,14 @@ Du kannst einen lokalen Prospect auf Deinen Server übertragen, um mit einem bes
    Lade die Datei `<DeinProspect>.json` in folgendes Verzeichnis hoch:
 
    ```text
-   /ICARUS/Saved/PlayerData/DedicatedServer/Prospects/
+   /Icarus/Saved/PlayerData/DedicatedServer/Prospects/
    ```
 
-4. **ServerSettings.ini anpassen**\
-   Öffne folgende Datei:
+4. **Prospect auswählen**\
+   Öffne in der Verwaltung den **Config-Editor** und trage im Bereich **Prospektionen** im Feld **Prospektion laden** den Dateinamen Deines Prospects ohne `.json` ein, also `<DeinProspect>`. Speichere die Einstellung.
 
-   ```text
-   /ICARUS/Saved/Config/WindowsServer/ServerSettings.ini
-   ```
-
-   Passe den Wert von `LoadProspect` an den Dateinamen Deines Prospects an (ohne `.json`):
-
-   ```text
-   LoadProspect=<DeinProspect>
-   ```
+   > [!NOTE]
+   > Das Feld schreibt den Wert `LoadProspect` in die Datei `/Icarus/Saved/Config/WindowsServer/ServerSettings.ini`. Benenne die Prospect-Datei nicht um, sonst lädt Icarus sie nicht mehr.
 
 5. **Server starten**\
    Starte Deinen Server über die Verwaltung.

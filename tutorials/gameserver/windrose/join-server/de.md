@@ -6,7 +6,7 @@ description: "Einem Windrose Server beitreten"
 tags: []
 date: "2026-04-14"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["windrose"]
 author: "EmeraldHost Team"
@@ -45,7 +45,7 @@ Um Deinem Server beizutreten, benötigst Du den [Invite Code](/tutorials/gameser
    Falls der Server ein Passwort hat, gib dieses ein, um beizutreten.
 
 > [!NOTE]
-> Deinen Invite Code findest Du in der Verwaltung im **Config-Editor** oder in der Datei `/R5/ServerDescription.json`. Der Code unterscheidet zwischen Groß- und Kleinschreibung – achte beim Eingeben auf die korrekte Schreibweise.
+> Deinen Invite Code findest Du in der Verwaltung im **Config-Editor** im Bereich **Verbindung** im Feld **Einladungscode**. Hast Du dort keinen eigenen Code eingetragen, steht der automatisch erzeugte Code in der Datei `/R5/ServerDescription.json`. Der Code unterscheidet zwischen Groß- und Kleinschreibung – achte beim Eingeben auf die korrekte Schreibweise.
 
 ## Über die Direktverbindung (IP-Adresse)
 

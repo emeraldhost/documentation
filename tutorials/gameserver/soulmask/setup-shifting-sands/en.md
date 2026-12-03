@@ -6,7 +6,7 @@ description: "Set up Shifting Sands DLC on a Soulmask server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -19,97 +19,31 @@ sort: 16
 related: ["gameserver/soulmask/kick-ban-players", "gameserver/soulmask/set-admin-password", "gameserver/soulmask/set-server-password", "gameserver/soulmask/change-save-interval"]
 ---
 
-With the **Shifting Sands** DLC you can set up a server cluster that allows players to travel between the base map (Cloud Mist Forest) and the Shifting Sands map.
+Shifting Sands is the desert map from the DLC of the same name. On your server you set it as the map in the **Config Editor**.
 
 > [!WARNING]
-> For a cluster you need **two Soulmask servers** – one for each map. All players must own the **Shifting Sands DLC**.
+> For the Shifting Sands map all players need the **Shifting Sands DLC**.
 
-## Requirements
-
-- Two Soulmask servers with EmeraldHost
-- The Shifting Sands DLC for all players
-
-## Configure main server (Cloud Mist Forest)
+## Select Shifting Sands as the map
 
 1. **Open dashboard**\
-   Open the dashboard of your first server (base map).
+   Open the dashboard of your server.
 
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Set Server ID**\
-   Enter the following in the **[CROSS-MAP] SERVER ID** field:
+3. **Select map**\
+   In the **World and saving** section, select the **Shifting Sands** map in the **Map** field.
 
-   ```text
-   -serverid=1
-   ```
-
-4. **Set Broadcast Address**\
-   Enter the following in the **[CROSS-MAP] BROADCAST ADDRESS** field:
-
-   ```text
-   -mainserverport=20000
-   ```
-
-5. **Enable cross-server**\
-   Connect via [SFTP](/tutorials/gameserver/establish-sftp-connection) and edit the file:
-
-   ```text
-   /WS/Saved/GameplaySettings/GameXishu.json
-   ```
-
-   Set the value `KaiQiKuaFu` to `1`.
-
-6. **Start the server**\
-   Save the settings and start the main server.
-
-## Configure client server (Shifting Sands)
-
-1. **Open dashboard**\
-   Open the dashboard of your second server (Shifting Sands).
-
-2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
-
-3. **Set Server ID**\
-   Enter the following in the **[CROSS-MAP] SERVER ID** field:
-
-   ```text
-   -serverid=2
-   ```
-
-4. **Set Broadcast Address**\
-   Enter the following in the **[CROSS-MAP] BROADCAST ADDRESS** field:
-
-   ```text
-   -clientserverconnect=IP:Port
-   ```
-
-   Replace `IP:Port` with the IP address of the main server and the **Game Port + 4**.
-
-   > [!TIP]
-   > **Example**\
-   > If the main server's Game Port is `8778`:
-   >
-   > ```text
-   > -clientserverconnect=169.254.169.254:8782
-   > ```
-
-5. **Change map**\
-   Make sure the map is set to **DLC_Level01_Main** (Shifting Sands).
-
-6. **Enable cross-server**\
-   Also edit the `GameXishu.json` on this server via [SFTP](/tutorials/gameserver/establish-sftp-connection) and set `KaiQiKuaFu` to `1`.
-
-7. **Start the server**\
-   Save the settings and start the client server.
-
-## Travel between maps
-
-Players can use a portal terminal at the **mysterious island** in-game to switch between maps.
+4. **Restart the server**\
+   Save the setting and restart your server.
 
 > [!NOTE]
-> Only characters that are not the first created character can transfer between servers.
+> When you switch to Shifting Sands for the first time, the server starts a new world. The Cloud Mist Forest world is kept and loaded again when you switch the **Map** field back to **Cloud Mist Forest**. More on this in [Change map](/tutorials/gameserver/soulmask/change-map).
+
+## Cross-map cluster of two servers
+
+In a cross-map cluster, Cloud Mist Forest and Shifting Sands run at the same time on two servers, and players travel between both maps. This requires additional startup parameters for the server ID and the address of the main server.
 
 > [!IMPORTANT]
-> The main server must always be **started first** and **stopped last** to avoid connection errors.
+> You currently cannot set these startup parameters yourself in the dashboard, the **Config Editor** has no fields for them. You therefore cannot set up a cross-map cluster yourself at the moment. Every Soulmask server runs exactly one map, which you select in the **Map** field.

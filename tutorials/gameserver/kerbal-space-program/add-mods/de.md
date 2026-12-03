@@ -6,6 +6,7 @@ description: "Mods auf einem Kerbal Space Program Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["kerbal-space-program"]
 author: "EmeraldHost Team"
@@ -93,13 +94,13 @@ DarkMultiPlayer/Plugins/DarkMultiPlayer.dll=6a1c9a...
 
 ## Mod-Kontrolle einstellen
 
-Wie streng Dein Server prüft, steuert der Wert `modControl` in der Datei `/Config/Settings.txt`. Stoppe Deinen Server, bevor Du die Datei bearbeitest.
+Wie streng Dein Server prüft, stellst Du in der Verwaltung im **Config-Editor** ein. Wechsle dort in den **Expertenmodus** und wähle im Bereich **Universum** im Feld **Mod-Kontrolle** eine der folgenden Optionen. Das Feld schreibt den Wert `modControl` in die Datei `/Config/Settings.txt`.
 
-| Wert | Bedeutung |
-|------|-----------|
-| `ENABLED_STOP_INVALID_PART_SYNC` | Standard. Schiffe mit unerlaubten Bauteilen werden nicht mit den anderen Spielern synchronisiert. |
-| `ENABLED_STOP_INVALID_PART_LAUNCH` | Schiffe mit unerlaubten Bauteilen lassen sich gar nicht erst starten. |
-| `DISABLED` | Keine Prüfung. Jeder Spieler kann beliebige Mods verwenden. |
+| Auswahl (Wert) | Bedeutung |
+|----------------|-----------|
+| **Unbekannte Teile nicht synchronisieren** (`ENABLED_STOP_INVALID_PART_SYNC`) | Standard. Schiffe mit unerlaubten Bauteilen werden nicht mit den anderen Spielern synchronisiert. |
+| **Start mit unbekannten Teilen verhindern** (`ENABLED_STOP_INVALID_PART_LAUNCH`) | Schiffe mit unerlaubten Bauteilen lassen sich gar nicht erst starten. |
+| **Aus** (`DISABLED`) | Keine Prüfung. Jeder Spieler kann beliebige Mods verwenden. |
 
 > [!IMPORTANT]
 > Schalte die Mod-Kontrolle nur ab, wenn Du weißt, was Du tust. Ohne Prüfung landen Schiffe mit Bauteilen im Universum, die andere Spieler nicht laden können.
@@ -109,20 +110,20 @@ Wie streng Dein Server prüft, steuert der Wert `modControl` in der Datei `/Conf
 Optional kann Dein Server den Spielern die passenden Mods bereitstellen, damit nicht jeder sie einzeln zusammensuchen muss.
 
 1. **Modus wählen**\
-   Öffne die **Verwaltung**, wechsle zum **Config-Editor** und setze das Feld **Mod Pack Mode**:
+   Öffne die **Verwaltung**, wechsle zum **Config-Editor** und dort in den **Expertenmodus**. Wähle im Bereich **Server** im Feld **Modpack**:
 
-   | Wert | Bedeutung |
-   |------|-----------|
-   | `NONE` | Standard. Der Server verteilt keine Mods. |
-   | `CKAN` | Der Server schickt den Spielern eine CKAN-Datei mit der Mod-Liste. |
-   | `GAMEDATA` | Der Server schickt den Spielern die kompletten Mod-Dateien. |
+   | Auswahl | Bedeutung |
+   |---------|-----------|
+   | **Kein Modpack** | Standard. Der Server verteilt keine Mods. |
+   | **CKAN-Liste** | Der Server schickt den Spielern eine CKAN-Datei mit der Mod-Liste. |
+   | **GameData-Ordner** | Der Server schickt den Spielern die kompletten Mod-Dateien. |
 
 2. **Modpack hochladen**\
    Lade die Mods per [SFTP](/tutorials/gameserver/establish-sftp-connection) in das passende Verzeichnis:
 
    ```text
-   /Config/GameData/            (bei GAMEDATA)
-   /Config/DarkMultiPlayer.ckan (bei CKAN)
+   /Config/GameData/            (bei GameData-Ordner)
+   /Config/DarkMultiPlayer.ckan (bei CKAN-Liste)
    ```
 
    > [!TIP]
@@ -142,7 +143,7 @@ Optional kann Dein Server den Spielern die passenden Mods bereitstellen, damit n
    Zum Installieren benötigen die Spieler das Zusatzprogramm **DMP Modpack Updater** von [d-mp.org/downloads](https://d-mp.org/downloads). Kerbal Space Program muss dabei geschlossen sein – der Ordner `GameData` lässt sich im laufenden Spiel nicht verändern.
 
 > [!WARNING]
-> Die Werte **Mod Pack Mode**, **Warp Mode**, **Game Mode**, **Game Difficulty** und **Server Name** werden bei jedem Serverstart aus der Verwaltung in die `Settings.txt` geschrieben. Ändere sie deshalb ausschließlich in der **Verwaltung** – eine Änderung direkt in der Datei wird beim nächsten Start überschrieben.
+> Die Werte der Felder **Servername**, **Maximale Spieler**, **Spielmodus**, **Schwierigkeit**, **Zeitraffer** und **Modpack** werden bei jedem Serverstart aus der Verwaltung in die `Settings.txt` geschrieben, ebenso der Port. Ändere sie deshalb ausschließlich im **Config-Editor** – eine Änderung direkt in der Datei wird beim nächsten Start überschrieben.
 
 > [!NOTE]
 > Die Modpack-Verteilung ersetzt die `mod-control.txt` nicht. Sie sorgt nur dafür, dass die Spieler an die Dateien kommen – geprüft wird weiterhin über die Mod-Liste.

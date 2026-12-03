@@ -6,6 +6,7 @@ description: "Savegame auf einem HumanitZ Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["humanitz"]
 author: "EmeraldHost Team"
@@ -18,14 +19,10 @@ sort: 4
 related: ["gameserver/humanitz/add-admin", "gameserver/humanitz/create-backup", "gameserver/humanitz/download-savegame", "gameserver/humanitz/join-server"]
 ---
 
-Der Spielstand eines HumanitZ Servers liegt in einer einzelnen Datei nach dem Muster `Save_<Name>.sav`. Welchen Namen Dein Server lädt, bestimmt der Wert `SaveName` in der Konfigurationsdatei – Dateiname und Konfiguration müssen deshalb zusammenpassen.
+Der Spielstand eines HumanitZ Servers liegt in einer einzelnen Datei nach dem Muster `Save_<Name>.sav`. Welchen Namen Dein Server lädt, bestimmt im **Config-Editor** das Feld **Spielstand** (Wert `SaveName` in der Konfigurationsdatei) – Dateiname und Spielstand müssen deshalb zusammenpassen.
 
 > [!TIP]
 > Erstelle vor dem Hochladen ein [Backup](/tutorials/gameserver/humanitz/create-backup) Deines bisherigen Server-Spielstands, falls Du später zurückwechseln möchtest.
-
-> [!NOTE]
-> **Projektordner**\
-> Alle Pfade in dieser Anleitung beginnen mit dem Projektordner `HumanitZServer`. Läuft Dein Server noch auf einer älteren Version vor HumanitZ 1.0, heißt dieser Ordner stattdessen `TSSGame`. Prüfe per SFTP, welcher der beiden Ordner bei Dir vorhanden ist, und passe die Pfade entsprechend an.
 
 ## Dateien des Spielstands
 
@@ -57,27 +54,16 @@ Beide Dateien liegen im selben Ordner und gehören zusammen. Übertrage sie desh
 4. **Dateien hochladen**\
    Lade Deine `Save_<Name>.sav` und die zugehörige `Save_ClanData.sav` in dieses Verzeichnis hoch. Sind dort bereits Dateien mit demselben Namen vorhanden, überschreibst Du sie – sichere sie vorher, falls Du sie noch brauchst.
 
-5. **SaveName eintragen**\
-   Öffne folgende Datei:
-
-   ```text
-   /HumanitZServer/GameServerSettings.ini
-   ```
-
-   Trage im Abschnitt `[Host Settings]` den Namen Deines Spielstands ein – **ohne** das führende `Save_` und **ohne** die Endung `.sav`:
-
-   ```ini
-   [Host Settings]
-   SaveName="DedicatedSaveMP"
-   ```
+5. **Spielstand eintragen**\
+   Öffne in der Verwaltung den **Config-Editor** und trage im Bereich **Server** im Feld **Spielstand** den Namen Deines Spielstands ein – **ohne** das führende `Save_` und **ohne** die Endung `.sav`. Leerzeichen sind nicht erlaubt. Das Feld schreibt den Wert `SaveName` im Abschnitt `[Host Settings]` der Datei `/HumanitZServer/GameServerSettings.ini`.
 
    > [!TIP]
    > **Beispiel**
    >
-   > | Datei auf dem Server | Eintrag in der Konfiguration |
-   > |----------------------|------------------------------|
-   > | `Save_DedicatedSaveMP.sav` | `SaveName="DedicatedSaveMP"` |
-   > | `Save_MeineWelt.sav` | `SaveName="MeineWelt"` |
+   > | Datei auf dem Server | Eintrag im Feld **Spielstand** |
+   > |----------------------|--------------------------------|
+   > | `Save_DedicatedSaveMP.sav` | `DedicatedSaveMP` |
+   > | `Save_MeineWelt.sav` | `MeineWelt` |
 
 6. **Server starten**\
    Speichere alle Änderungen und starte Deinen Server. Beim Start wird jetzt Dein hochgeladener Spielstand geladen.

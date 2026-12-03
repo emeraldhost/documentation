@@ -6,6 +6,7 @@ description: "Einem Kerbal Space Program Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["kerbal-space-program"]
 author: "EmeraldHost Team"
@@ -45,6 +46,8 @@ Kerbal Space Program besitzt **keinen eingebauten Mehrspieler-Modus**. Dein Serv
 
 > [!WARNING]
 > Client und Server müssen dieselbe DMP-Version verwenden. Passt sie nicht zusammen, lehnt der Server die Verbindung mit der Meldung **Protocol mismatch** ab. Lade den Client deshalb immer erneut von d-mp.org herunter, wenn Dein Server aktualisiert wurde.
+>
+> Welche DMP-Version Dein Server nutzt, legst Du in der Verwaltung im **Config-Editor** im **Expertenmodus** im Feld **DarkMultiPlayer-Version** fest. Standard ist `latest`: Ist zusätzlich **Automatische Updates** eingeschaltet (Standard), installiert Dein Server beim Start die neueste Version. Trägst Du eine feste Version ein, zum Beispiel `0.3.8.5`, bleibt Dein Server auf diesem Stand.
 
 > [!NOTE]
 > Die aktuelle DMP-Version ist ausschließlich für **KSP 1.12.x** gebaut. Auf jeder anderen Spielversion schaltet sich die Mod selbst ab – im Hauptmenü erscheint dann kein DMP-Fenster, sondern eine Kompatibilitätswarnung von Kerbal Space Program.

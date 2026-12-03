@@ -6,7 +6,7 @@ description: "Backup eines Longvinter Servers erstellen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["longvinter"]
 author: "EmeraldHost Team"
@@ -44,12 +44,14 @@ Den genauen Ablauf zum Erstellen, Verwalten und Wiederherstellen eines Backups f
 
 > [!TIP]
 > **Serverseitige Sicherungen aktivieren**\
-> Longvinter kann zusätzlich selbst einmal täglich eine Sicherung des Spielstands anlegen. Dazu trägst Du bei gestopptem Server in der Datei `/Longvinter/Saved/Config/LinuxServer/Game.ini` folgenden Wert ein:
+> Longvinter kann zusätzlich bei jedem Speichern selbst eine Sicherung des Spielstands anlegen. Das braucht mehr Speicherplatz. Dazu setzt Du bei gestopptem Server in der Datei `/Longvinter/Saved/Config/LinuxServer/Game.ini` den vorhandenen Wert `SaveBackups` auf `true`:
 >
 > ```ini
-> [/Game/Blueprints/Server/GM_Longvinter.GM_Longvinter_C]
+> [/game/blueprints/server/gm_longvinter.gm_longvinter_c]
 > SaveBackups=true
 > ```
+>
+> Fehlt die Datei nach dem Stoppen oder ist sie leer, ändere den Wert in der `Game.ini.backup` im selben Ordner: Aus ihr wird die `Game.ini` beim nächsten Start wiederhergestellt.
 >
 > Diese Sicherungen liegen auf Deinem Server und ersetzen kein eigenes Backup – sie gehen zum Beispiel bei einem beschädigten Spielstandordner mit verloren.
 

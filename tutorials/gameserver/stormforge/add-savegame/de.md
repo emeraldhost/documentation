@@ -6,6 +6,7 @@ description: "Lade eine Stormforge Welt per SFTP auf Deinen Server hoch und lege
 tags: []
 date: "2026-11-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["stormforge"]
 author: "EmeraldHost Team"
@@ -73,6 +74,10 @@ Ein Stormforge Server speichert jede Welt in einem eigenen Ordner unter `/saves/
 > [!TIP]
 > **Zwischen Welten wechseln**\
 > In `/saves/Worlds/` können mehrere Welt-Ordner nebeneinander liegen. Geladen wird nur die Welt, deren ID in `worldPrefabID` steht. Um die Welt zu wechseln, stoppst Du den Server, trägst die ID der anderen Welt ein und startest ihn wieder.
+
+> [!TIP]
+> **Ohne SFTP**\
+> In der Verwaltung unter **Welten** lädst Du den Welt-Ordner als ZIP- oder tar.gz-Archiv über **Hochladen** hoch und legst dort auch fest, welche Welt Dein Server lädt. Packe den ganzen Ordner mit der ID als Namen in das Archiv und benenne ihn nicht um.
 
 > [!NOTE]
 > **Welt aus dem lokalen Spiel**\

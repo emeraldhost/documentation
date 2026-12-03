@@ -6,6 +6,7 @@ description: "Change maximum players and reserved slots on a Squad 44 server"
 tags: []
 date: "2026-04-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["squad-44"]
 author: "EmeraldHost Team"
@@ -27,12 +28,12 @@ You can adjust the maximum number of concurrent players as well as the number of
    Navigate to the **Config Editor**.
 
 3. **Adjust values**\
-   Enter the desired values in the following fields:
-   - **Maximum Players** – the maximum number of concurrent players.
-   - **Reserved Slots** – the number of slots reserved for admins and whitelisted players.
+   In the **General** section, enter the desired values in the following fields:
+   - **Maximum players**: the maximum number of concurrent players (`1` to `100`, default `60`).
+   - **Reserved slots**: the number of slots kept free for admins and players with a reservation (`0` to `100`, default `0`).
 
 4. **Restart the server**\
    Save the settings and restart your server.
 
 > [!NOTE]
-> Reserved slots are included in the total **Maximum Players** count. Example: 80 maximum players with 5 reserved slots means 75 regular players can join – the remaining 5 slots are available only to admins and whitelisted players.
+> Reserved slots are included in the total **Maximum players** count. Example: 80 maximum players with 5 reserved slots means 75 regular players can join, the remaining 5 slots are available only to admins and whitelisted players.

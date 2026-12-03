@@ -6,7 +6,7 @@ description: "Kick and ban players on a Counter-Strike Global Offensive server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["counter-strike-global-offensive"]
 author: "EmeraldHost Team"
@@ -19,7 +19,7 @@ sort: 5
 related: ["gameserver/counter-strike-global-offensive/add-admin", "gameserver/counter-strike-global-offensive/add-mods", "gameserver/counter-strike-global-offensive/create-backup", "gameserver/counter-strike-global-offensive/join-server"]
 ---
 
-You can remove players either through the **server console** in the dashboard or – if SourceMod is installed – directly in the game through the **SourceMod commands**.
+You can remove players either through the **server console** in the dashboard or directly in the game through the **SourceMod commands**. SourceMod is already pre-installed on your server.
 
 ## List the players
 
@@ -97,44 +97,29 @@ addip 0 169.254.169.254
 
 ## Enable RCON
 
-RCON lets you run the same commands from outside the dashboard.
+RCON lets you run the same commands from outside the dashboard. RCON is always active, you only set the password.
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Open the Config Editor**\
+   In the dashboard, open the **Config Editor** and turn on **Expert mode**.
 
-2. **Open server.cfg**\
-   Open the following file via [SFTP](/tutorials/gameserver/establish-sftp-connection):
+2. **Set a password**\
+   Enter a long, secure password in the **RCON password** field in the **Security** section. Spaces, `"` and `;` are not allowed, and the field must not be empty.
 
-   ```text
-   /csgo/cfg/server.cfg
-   ```
+3. **Restart the server**\
+   Click **Review and save** and choose **Restart**.
 
-3. **Set a password**\
-   Add the following line and choose a secure password:
-
-   ```text
-   rcon_password "your-password"
-   ```
-
-4. **Start the server**\
-   Save the file and start your server.
+> [!WARNING]
+> After the installation, the placeholder `BitteAendereMich` is set as the RCON password. Make sure to change it. The dashboard passes the password from the **RCON password** field to your server at startup. Do not add your own `rcon_password` line to `/csgo/cfg/server.cfg`, otherwise that line applies instead of the field.
 
 > [!NOTE]
 > RCON runs over the same port as the game – there is no separate RCON port. You then issue commands with `rcon <command>`.
-
-> [!TIP]
-> If you want to disable RCON again, set the password to an empty value:
->
-> ```text
-> rcon_password ""
-> ```
 
 > [!IMPORTANT]
 > Anyone who knows your RCON password has full control over your server. Do not share it and use a dedicated, long password.
 
 ## Commands through SourceMod
 
-With SourceMod installed you can manage players directly from within the game. How to set up SourceMod and give yourself admin rights is described under [Add Mods](/tutorials/gameserver/counter-strike-global-offensive/add-mods) and [Add Admin](/tutorials/gameserver/counter-strike-global-offensive/add-admin).
+With the pre-installed SourceMod you manage players directly from within the game. How to update SourceMod and give yourself admin rights is described under [Add Mods](/tutorials/gameserver/counter-strike-global-offensive/add-mods) and [Add Admin](/tutorials/gameserver/counter-strike-global-offensive/add-admin).
 
 | Command | Syntax | Required flag |
 |--------|--------|---------------|

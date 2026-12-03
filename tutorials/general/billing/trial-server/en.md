@@ -37,7 +37,7 @@ With a **trial server** you try out a game server for free for a limited trial t
    Choose the location your server should run in and the team. The package is fixed for the trial. You can move some sliders up to a limit, other settings are fixed ("This setting is fixed during the trial. Once the server is yours, you decide.").
 
 4. **Start the trial**\
-   The **Order Summary** shows the length of the trial time. Click **Try for free**. If you are not signed in, it says **Log in** instead.
+   The **Order Summary** shows the length of the trial time. The platform of your trial server is listed there as "Mid-range". You only choose it yourself when you convert the server, under **Performance Booster**, where the tiles are called "Standard" and "Performance". Click **Try for free**. If you are not signed in, it says **Log in** instead.
 
    ![Order summary of a trial server with a 24 hour trial, total price €0.00 instead of €6.00 and the "Try for free" button highlighted](images/04-test-starten.en.webp)
 

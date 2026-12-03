@@ -6,7 +6,7 @@ description: "Join a The Bus server"
 tags: []
 date: "2026-02-24"
 visibility: "public"
-updated: "2026-10-05"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-bus"]
 author: "EmeraldHost Team"
@@ -61,7 +61,7 @@ You can also find your server by its name in the public server list in the **Mul
    Navigate to the **Config Editor**.
 
 3. **Enable the server list**\
-   Set the **Server List** field to `1`. With `0`, your server is not shown in the public list.
+   Turn on **Listed in the server list**. When the switch is off, your server is not shown in the public list.
 
 4. **Save and restart**\
    Save the setting and restart your server.
@@ -70,4 +70,4 @@ You can also find your server by its name in the public server list in the **Mul
    Launch The Bus, open the **Multiplayer** menu and search for your server by its name. If a server password is set, enter it when joining.
 
 > [!NOTE]
-> You set the name of your server in the **Config Editor** in the **Server Name** field. You can find more information under [Configure Server](/tutorials/gameserver/the-bus/configure-server).
+> You set the name of your server in the **Config Editor** in the **Server name** field. You can find more information under [Configure Server](/tutorials/gameserver/the-bus/configure-server).

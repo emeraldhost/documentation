@@ -6,7 +6,7 @@ description: "Einem Quake Live Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["quake-live"]
 author: "EmeraldHost Team"
@@ -67,7 +67,7 @@ Die Konsole ist der zuverlässigste Weg auf Deinen Server.
 
 ## Auf einen passwortgeschützten Server verbinden
 
-Hast Du in der Verwaltung ein **Server Password** hinterlegt, musst Du es im Spiel setzen, bevor Du Dich verbindest.
+Hat Dein Server ein Passwort (Servervariable `g_password`), musst Du es im Spiel setzen, bevor Du Dich verbindest.
 
 1. **Passwort setzen**\
    Gib in der Konsole folgenden Befehl ein:
@@ -93,10 +93,10 @@ Hast Du in der Verwaltung ein **Server Password** hinterlegt, musst Du es im Spi
    Öffne im Hauptmenü die Serverliste.
 
 2. **Server suchen**\
-   Suche nach dem Namen, den Du in der Verwaltung als **Server Name** hinterlegt hast.
+   Suche nach dem Namen Deines Servers (Servervariable `sv_hostname`).
 
 > [!WARNING]
-> Damit Dein Server öffentlich gelistet wird, muss in der Verwaltung der **Server Type** auf `2` (Internet) stehen. `0` bedeutet Offline, `1` beschränkt den Server auf das lokale Netzwerk. Zusätzlich muss `sv_master "1"` gesetzt sein – nur dann meldet sich der Server beim Masterserver an und beantwortet Abfragen. Die Direktverbindung über die Konsole funktioniert unabhängig davon.
+> Damit Dein Server öffentlich gelistet wird, muss `sv_serverType` auf `2` (Internet) stehen. Mit diesem Wert startet die Verwaltung Deinen Server. `0` bedeutet Offline, `1` beschränkt den Server auf das lokale Netzwerk. Zusätzlich muss `sv_master "1"` gesetzt sein – nur dann meldet sich der Server beim Masterserver an und beantwortet Abfragen. Die Direktverbindung über die Konsole funktioniert unabhängig davon.
 
 > [!TIP]
 > Über die Servertags findest Du Deinen Server im Browser schneller wieder. Trage sie in `/baseq3/server.cfg` ein, zum Beispiel:

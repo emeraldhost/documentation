@@ -6,6 +6,7 @@ description: "Admin auf einem Kerbal Space Program Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["kerbal-space-program"]
 author: "EmeraldHost Team"
@@ -93,7 +94,7 @@ Alternativ trägst Du den Namen direkt in die Datei ein – zum Beispiel, wenn D
 | Modpack hochladen | Nur Admins dürfen mit `/upload` ein Modpack auf den Server laden, siehe [Mods hinzufügen](/tutorials/gameserver/kerbal-space-program/add-mods). |
 
 > [!NOTE]
-> Adminrechte geben Dir **keine** Sonderrechte an fremden Schiffen und keine besonderen Rechte beim Zeitraffer (Warp). Diese Bereiche regelt DarkMultiPlayer über eigene Berechtigungen bzw. den eingestellten **Warp Mode**.
+> Adminrechte geben Dir **keine** Sonderrechte an fremden Schiffen und keine besonderen Rechte beim Zeitraffer (Warp). Diese Bereiche regelt DarkMultiPlayer über eigene Berechtigungen bzw. die Einstellung **Zeitraffer** im **Config-Editor**.
 
 ## Befehle im Spiel nutzen
 

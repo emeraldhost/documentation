@@ -6,6 +6,7 @@ description: "Change game settings on a V Rising server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -18,10 +19,9 @@ sort: 6
 related: ["gameserver/v-rising/install-bepinex", "gameserver/v-rising/add-savegame", "gameserver/v-rising/change-save-interval", "gameserver/v-rising/change-server-description"]
 ---
 
-You can adjust the preset game settings via the dashboard. These determine the game mode and difficulty of your server.
+You set the game rules of your V Rising server in the dashboard in the **Config Editor**. You have two options: pick a ready-made V Rising preset or set the game rules yourself.
 
-> [!NOTE]
-> Some settings may no longer apply after the save file has been created for the first time. Leave the field empty if you are using an uploaded singleplayer save or a custom `ServerGameSettings.json` in the `~/save-data/Settings/` directory.
+## Choose a preset
 
 1. **Open dashboard**\
    Open the dashboard of your server.
@@ -29,30 +29,47 @@ You can adjust the preset game settings via the dashboard. These determine the g
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Select game settings**\
-   Enter the desired value in the **Preset Game Settings** field:
+3. **Select a preset**\
+   Under **General**, select the desired preset in the **Game rules preset** field:
 
-   | Value | Description |
-   |-------|-------------|
-   | `StandardPvE` | Standard PvE |
-   | `StandardPvE_Easy` | Standard PvE (Easy) |
-   | `StandardPvE_Hard` | Standard PvE (Hard) |
-   | `StandardPVP` | Standard PvP |
-   | `StandardPvP_Easy` | Standard PvP (Easy) |
-   | `StandardPvP_Hard` | Standard PvP (Hard) |
-   | `Level30PvE` | PvE up to Level 30 |
-   | `Level30PvP` | PvP up to Level 30 |
-   | `Level50PvE` | PvE up to Level 50 |
-   | `Level50PvP` | PvP up to Level 50 |
-   | `Level70PvE` | PvE up to Level 70 |
-   | `Level70PvP` | PvP up to Level 70 |
-   | `SoloPvP` | Solo PvP |
-   | `DuoPvP` | Duo PvP |
-   | `HardcorePvP` | Hardcore PvP |
-   | `Custom` | Custom settings |
+   | Option | Value in the file |
+   |--------|-------------------|
+   | **None (own game rules)** | empty (default) |
+   | **Standard PvP** | `StandardPVP` |
+   | **Standard PvP easy** | `StandardPvP_Easy` |
+   | **Standard PvP hard** | `StandardPvP_Hard` |
+   | **Standard PvE** | `StandardPvE` |
+   | **Standard PvE easy** | `StandardPvE_Easy` |
+   | **Standard PvE hard** | `StandardPvE_Hard` |
+   | **Duo PvP** | `DuoPvP` |
+   | **Solo PvP** | `SoloPvP` |
+   | **Hardcore PvP** | `HardcorePvP` |
+   | **Level 30 PvP** | `Level30PvP` |
+   | **Level 30 PvE** | `Level30PvE` |
+   | **Level 50 PvP** | `Level50PvP` |
+   | **Level 50 PvE** | `Level50PvE` |
+   | **Level 70 PvP** | `Level70PvP` |
+   | **Level 70 PvE** | `Level70PvE` |
+   | **Custom** | `Custom` |
 
 4. **Restart the server**\
    Save the setting and restart your server.
 
+> [!NOTE]
+> Some settings may no longer apply after the save file has been created for the first time.
+
+## Set your own game rules
+
+While a preset is selected, its game rules apply. Your own game rules only apply when the **Game rules preset** field is set to **None (own game rules)**. This also applies if you use your own `ServerGameSettings.json` in the `save-data/Settings` folder.
+
+1. **Turn off the preset**\
+   In the **Config Editor** under **General**, set the **Game rules preset** field to **None (own game rules)**.
+
+2. **Adjust the game rules**\
+   Adjust the desired values under **Game rules**, **PvP and sieges**, **Castles**, **Rates and costs**, **World and time**, **Vampire and enemy stats** and **PvP time windows**. The **Config Editor** writes them into the file `save-data/Settings/ServerGameSettings.json`.
+
+3. **Restart the server**\
+   Save the settings and restart your server.
+
 > [!TIP]
-> Choose `Custom` if you want to use your own settings via the `ServerGameSettings.json` in the `~/save-data/Settings/` directory.
+> Nested settings that the **Config Editor** does not offer as separate fields can be changed directly in the file `save-data/Settings/ServerGameSettings.json`. Stop your server first.

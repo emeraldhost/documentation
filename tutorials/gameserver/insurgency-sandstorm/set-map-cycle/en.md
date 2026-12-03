@@ -6,6 +6,7 @@ description: "Set up a map cycle on an Insurgency: Sandstorm server"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -48,13 +49,13 @@ With a map cycle your server automatically rotates through a list of scenarios (
 ## Step 2: Load the map cycle
 
 1. **Open the Config Editor**\
-   Open the **Config Editor** in the dashboard.
+   Open the **Config Editor** in the dashboard and switch to **Expert mode**.
 
 2. **Adjust the parameter**\
-   The **Additional Parameters** field defaults to `-Mods -Mapcycle=ppMapCycle`. Change the `-Mapcycle=` value to the name of your file (**without** `.txt`) and keep `-Mods` – only **one** `-Mapcycle=` may be active:
+   Enter the parameter `-MapCycle=` with the name of your file (**without** `.txt`) in the **Additional start parameters** field in the **Server and mods** group. The field is empty by default. If other parameters such as `-Mods` are already there, keep them and add `-MapCycle=` after them, separated by a space. Only **one** `-MapCycle=` may be active:
 
    ```text
-   -Mods -Mapcycle=MapCycle
+   -MapCycle=MapCycle
    ```
 
 3. **Start the server**\

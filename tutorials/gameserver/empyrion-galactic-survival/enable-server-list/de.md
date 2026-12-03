@@ -6,6 +6,7 @@ description: "Serverliste auf einem Empyrion Server aktivieren"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["empyrion-galactic-survival"]
 author: "EmeraldHost Team"
@@ -27,10 +28,10 @@ Du kannst festlegen, ob Dein Server öffentlich in der Serverliste angezeigt wir
    Navigiere zum **Config-Editor**.
 
 3. **Serverliste aktivieren**\
-   Aktiviere den Schalter bei **Serverliste** und speichere die Einstellung.
+   Schalte im Bereich **Allgemein** den Schalter **In der Serverliste** ein und speichere die Einstellung. Er ist standardmäßig eingeschaltet.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.
 
 > [!NOTE]
-> Wenn aktiviert, erscheint Dein Server im Steam-Serverbrowser.
+> Eingeschaltet erscheint Dein Server in der öffentlichen Serverliste. Ausgeschaltet verbinden sich Spieler nur direkt über die Adresse, siehe [Server beitreten](/tutorials/gameserver/empyrion-galactic-survival/join-server).

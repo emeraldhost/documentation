@@ -6,6 +6,7 @@ description: "Download a savegame from an Unturned server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["unturned"]
 author: "EmeraldHost Team"
@@ -22,7 +23,7 @@ In Unturned the save and the configuration live together in one folder under `/S
 
 > [!CAUTION]
 > **Save first**\
-> Unturned does **not** save automatically. If you download the files without saving first, all progress since the last save is missing.
+> Unturned only saves automatically at fixed intervals, every 30 minutes by default. If you download the files without saving first, all progress since the last save is missing. When you stop your server via the dashboard, it saves first.
 
 1. **Save the world**\
    Open the **console** in the dashboard and enter the following command:
@@ -60,7 +61,7 @@ In Unturned the save and the configuration live together in one folder under `/S
 |---------------|---------|
 | `Level/<MapName>/` | The world data: structures, vehicles and objects – one folder per map |
 | `Players/` | The player saves, one subfolder per player |
-| `Server/Commands.dat` | Your server commands and settings (map, password, player count) |
+| `Server/Commands.dat` | Your server commands and settings (e.g. map and player count). Server name, password and GSLT are passed by the dashboard from the **Config Editor** on start. |
 | `Server/Adminlist.dat` · `Server/Blacklist.dat` | Admin list and ban list |
 | `Config.txt` | Difficulty and advanced server settings |
 | `WorkshopDownloadConfig.json` | The list of your Workshop mods and maps |

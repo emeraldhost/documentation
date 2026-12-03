@@ -6,6 +6,7 @@ description: "Download a savegame from a Romestead server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -53,7 +54,7 @@ You can download your server's world to your PC at any time – for example as a
 
 > [!NOTE]
 > **Which world does my server load?**\
-> The world that is loaded on startup is defined in `config.json` in your server's main directory, in the `AutoStartWorldName` value.
+> You set the world that is loaded on startup in the dashboard in the **Config Editor** in the **World** section in the **World name** field (default: `romestead`). The dashboard writes the name into `config.json` as `AutoStartWorldName` on every start. The world is stored in the folder of the same name under `/saved_worlds/`.
 
 > [!WARNING]
 > Always download the folder in full. Individual files taken from it do not make a usable savegame.
@@ -75,3 +76,6 @@ You can download your server's world to your PC at any time – for example as a
 > [!NOTE]
 > **Regular backups**\
 > For automatic or regular backups you can also use the backup function: [Create backup](/tutorials/gameserver/romestead/create-backup).
+
+> [!TIP]
+> Without SFTP, use the **Worlds** page in the dashboard: there you download each world from `/saved_worlds/` individually. Learn more under [Manage worlds](/tutorials/gameserver/manage-worlds).

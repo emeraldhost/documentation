@@ -6,6 +6,7 @@ description: "Change map on a Counter-Strike 2 server"
 tags: []
 date: "2026-04-03"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["counter-strike-2"]
 author: "EmeraldHost Team"
@@ -27,10 +28,13 @@ related: ["gameserver/counter-strike-2/add-workshop-maps", "gameserver/counter-s
    Navigate to the **Config Editor**.
 
 3. **Select map**\
-   Select the desired map from the **Map** dropdown.
+   In the **General** section, select the desired map in the **Start map** field. The default is **Dust II**.
 
 4. **Restart the server**\
    Save the setting and restart your server.
+
+> [!TIP]
+> Alternatively, you pick the start map in the dashboard on the **Worlds** page: click the menu (**…**) in the row of the desired map and select **Set as standard** or **Switch now**. Learn more in [Manage Worlds and Saves](/tutorials/gameserver/manage-worlds).
 
 ## Available maps
 
@@ -42,11 +46,25 @@ related: ["gameserver/counter-strike-2/add-workshop-maps", "gameserver/counter-s
 | `de_nuke` | Defusal |
 | `de_overpass` | Defusal |
 | `de_ancient` | Defusal |
-| `de_vertigo` | Defusal |
+| `de_ancient_night` | Defusal |
 | `de_anubis` | Defusal |
+| `de_vertigo` | Defusal |
 | `de_train` | Defusal |
-| `cs_office` | Hostage |
+| `de_cache` | Defusal |
+| `de_boulder` | Defusal |
+| `de_debris` | Defusal |
+| `de_eldorado` | Defusal |
+| `de_fachwerk` | Defusal |
+| `de_poseidon` | Defusal |
 | `cs_italy` | Hostage |
+| `cs_office` | Hostage |
+| `cs_shelter` | Hostage |
+| `ar_baggage` | Arms Race |
+| `ar_pool_day` | Arms Race |
+| `ar_shoots` | Arms Race |
+| `ar_shoots_night` | Arms Race |
+
+You cannot select workshop maps as the start map. How to load them is described in [Add Workshop Maps](/tutorials/gameserver/counter-strike-2/add-workshop-maps).
 
 ## Change map via console
 

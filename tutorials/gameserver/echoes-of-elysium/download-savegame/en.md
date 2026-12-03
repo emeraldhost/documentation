@@ -6,6 +6,7 @@ description: "Download a savegame from an Echoes of Elysium server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["echoes-of-elysium"]
 author: "EmeraldHost Team"
@@ -55,3 +56,6 @@ You can download your server's save to your PC at any time – for example as an
 > [!NOTE]
 > **Regular backups**\
 > For automatic or regular backups you can also use the backup function: [Create backup](/tutorials/gameserver/echoes-of-elysium/create-backup).
+
+> [!TIP]
+> Without SFTP, use the **Worlds** page in the dashboard: there you download the `world` folder. Learn more under [Manage worlds](/tutorials/gameserver/manage-worlds).

@@ -6,7 +6,7 @@ description: "Einem Space Engineers Server beitreten"
 tags: []
 date: "2026-07-08"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -57,4 +57,4 @@ related: ["gameserver/space-engineers/enable-ingame-scripts", "gameserver/space-
 > Der Standard-Port von Space Engineers ist `27016`. Auf Deinem Server kann jedoch ein anderer Port vergeben sein – verwende immer den in der Verwaltung angezeigten Port.
 
 > [!TIP]
-> Damit Dein Server im Tab **Servers** öffentlich sichtbar ist, muss er laufen und auf öffentlich (public) gestellt sein. Private Server erreichst Du nur über die **Direktverbindung**.
+> Damit Dein Server im Tab **Servers** öffentlich sichtbar ist, muss er laufen und im **Config-Editor** im Bereich **Allgemein** bei **Wer beitreten darf** auf **Alle** stehen (Standard). Mit **Nur Freunde**, **Niemand** oder **Offline** schränkst Du ein, wer beitreten darf.

@@ -6,6 +6,7 @@ description: "Join a BATTALION Legacy server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["battalion-legacy"]
 author: "EmeraldHost Team"
@@ -32,7 +33,7 @@ BATTALION Legacy comes with a working in-game **server browser**. You find your 
 > | Port | Purpose |
 > |------|---------|
 > | **Game Port** | Carries the game data between the server and the players |
-> | **Query Port** | Your server registers with Steam through it and appears in the server browser |
+> | **Query Port** | Your server registers with Steam through it and appears in the server browser. Your players also connect to the server through this port |
 >
 > The values that apply to your server are shown in the **dashboard**. Both ports are assigned to your server automatically when it is created – you do not have to change them or open them manually.
 
@@ -45,7 +46,7 @@ BATTALION Legacy comes with a working in-game **server browser**. You find your 
    > The console entry `OnCreateSessionComplete` tells you that the session has been created and the server is ready.
 
 2. **Check the server name**\
-   Look up the **server name** stored for your server in the dashboard. Your server appears under exactly that name in the server browser.
+   Look up the **Server name** stored for your server in the dashboard in the **Config Editor** in the **General** category. Your server appears under exactly that name in the server browser.
 
 3. **Start BATTALION Legacy**\
    Launch the game through Steam on your PC and wait for the main menu to load.
@@ -64,14 +65,7 @@ BATTALION Legacy comes with a working in-game **server browser**. You find your 
 
 > [!NOTE]
 > **Connecting directly via IP**\
-> There is no field for an IP address in the game menu. The official server documentation of BATTALION 1944, the predecessor of BATTALION Legacy, lists the console command `connect <IP>:<Game Port>`. Whether it still works in the current build is not documented – how to enable the console is described in [Add Admin](/tutorials/gameserver/battalion-legacy/add-admin).
-
-## Square bracket after the server name
-
-> [!WARNING]
-> If your server appears in the list with a square bracket at the end of its name – `My Server` becomes `My Server]` – this is a known issue with the way the name is passed on and not a typo in your settings. It has no effect on how your server runs.
->
-> For that reason, search the server browser for a distinctive part of the name **without** the appended character.
+> There is no field for an IP address in the game menu. The official server documentation of BATTALION 1944, the predecessor of BATTALION Legacy, lists the console command `connect`. Your players connect through the **Query Port**, so the command is `connect <IP>:<Query Port>`. Whether it still works in the current build is not documented – how to enable the console is described in [Add Admin](/tutorials/gameserver/battalion-legacy/add-admin).
 
 ## Your server does not appear in the list
 

@@ -6,6 +6,7 @@ description: "Savegame auf einem Windrose Server hinzufügen"
 tags: []
 date: "2026-04-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["windrose"]
 author: "EmeraldHost Team"
@@ -33,11 +34,11 @@ Du kannst einen lokalen Spielstand auf Deinen Server übertragen, um mit einer b
    Öffne Deinen SteamID-Ordner und navigiere dort zu:
 
    ```text
-   RocksDB\<GameVersion>\Worlds\
+   RocksDB_v2\<GameVersion>\Worlds\
    ```
 
 3. **Welt-Ordner identifizieren**\
-   Dort findest Du einen Ordner mit einer alphanumerischen Zeichenkette als Namen – der `<WorldID>`. Diese entspricht der Island ID Deiner Welt.
+   Dort findest Du einen Ordner, dessen Name aus 32 Zeichen besteht, nämlich Ziffern und den Buchstaben A bis F – der `<WorldID>`. Diese entspricht der Island ID Deiner Welt.
 
 ## Savegame hochladen und anwenden
 
@@ -51,13 +52,13 @@ Du kannst einen lokalen Spielstand auf Deinen Server übertragen, um mit einer b
    Lade den kompletten `<WorldID>`-Ordner in folgendes Verzeichnis hoch:
 
    ```text
-   /R5/Saved/SaveProfiles/Default/RocksDB/<GameVersion>/Worlds/
+   /R5/Saved/SaveProfiles/Default/RocksDB_v2/<GameVersion>/Worlds/
    ```
 
    Der Platzhalter `<GameVersion>` muss auf dem Server genauso heißen wie lokal.
 
 4. **Island ID setzen**\
-   Damit der Server die hochgeladene Welt lädt, setze die [Island ID](/tutorials/gameserver/windrose/set-island-id) auf den Namen des `<WorldID>`-Ordners.
+   Damit der Server die hochgeladene Welt lädt, trage in der Verwaltung im **Config-Editor** im **Expertenmodus** im Feld **Insel-ID** den Namen des `<WorldID>`-Ordners ein, siehe [Island ID setzen](/tutorials/gameserver/windrose/set-island-id).
 
 5. **Server starten**\
    Starte Deinen Server.

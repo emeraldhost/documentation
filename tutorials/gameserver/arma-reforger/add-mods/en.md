@@ -6,7 +6,7 @@ description: "Install mods on an Arma Reforger server"
 tags: []
 date: "2026-02-22"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-reforger"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/arma-reforger/add-admin", "gameserver/arma-reforger/add-sa
 Mods in Arma Reforger are distributed via the integrated Workshop. To use mods on your server, you need to add their mod data to the `config.json` file.
 
 > [!NOTE]
-> All players joining the server must have the same mods installed. Mods can be downloaded via the in-game Workshop.
+> If the **Mods are required** switch (in **Expert mode**) is on in the **Config Editor**, all players must have loaded the server's mods to join. It is on by default. Single mods can set this differently in the mod list. Mods can be downloaded via the in-game Workshop.
 
 ## Step 1: Find Mod Data
 

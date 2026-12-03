@@ -6,6 +6,7 @@ description: "Add a savegame to an Icarus server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["icarus"]
 author: "EmeraldHost Team"
@@ -47,21 +48,14 @@ You can transfer a local prospect to your server to continue playing with an exi
    Upload the `<YourProspect>.json` file to the following directory:
 
    ```text
-   /ICARUS/Saved/PlayerData/DedicatedServer/Prospects/
+   /Icarus/Saved/PlayerData/DedicatedServer/Prospects/
    ```
 
-4. **Adjust ServerSettings.ini**\
-   Open the following file:
+4. **Select the prospect**\
+   Open the **Config Editor** in the dashboard and enter the file name of your prospect without `.json`, that is `<YourProspect>`, in the **Load prospect** field in the **Prospects** section. Save the setting.
 
-   ```text
-   /ICARUS/Saved/Config/WindowsServer/ServerSettings.ini
-   ```
-
-   Set the value of `LoadProspect` to the file name of your prospect (without `.json`):
-
-   ```text
-   LoadProspect=<YourProspect>
-   ```
+   > [!NOTE]
+   > The field writes the `LoadProspect` value into the file `/Icarus/Saved/Config/WindowsServer/ServerSettings.ini`. Do not rename the prospect file, otherwise Icarus no longer loads it.
 
 5. **Start the server**\
    Start your server via the dashboard.

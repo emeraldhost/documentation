@@ -6,7 +6,7 @@ description: "Step-by-step instructions on how to delete a world on your Minecra
 tags: []
 date: "2025-09-09"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-bedrock"]
 author: "EmeraldHost Team"
@@ -32,7 +32,7 @@ related: ["gameserver/minecraft-bedrock/change-world-seed", "gameserver/minecraf
    Find the `worlds` folder in the main directory.
 
 4. **Delete world**\
-   Delete the `Bedrock level` folder.
+   Delete the folder of your world. It has the same name as the value in the **World name** field in the **Config Editor**, `Bedrock level` by default.
 
 5. **Restart server**\
    Restart your server. A new world will then be generated automatically.

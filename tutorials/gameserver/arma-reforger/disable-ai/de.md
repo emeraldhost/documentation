@@ -17,86 +17,57 @@ short_title: "KI deaktivieren"
 sort: 19
 related: ["gameserver/arma-reforger/improve-performance", "gameserver/arma-reforger/configure-server", "gameserver/arma-reforger/change-scenario-settings", "gameserver/arma-reforger/set-up-game-master"]
 ---
-Über den Bereich `"operating"` in der `config.json` kannst Du die KI auf Deinem Server komplett abschalten oder eine Obergrenze für die Anzahl der KI-Einheiten festlegen. Das ist z.B. sinnvoll für reine PvP-Server oder um die Serverleistung zu schonen.
+In der Verwaltung kannst Du im **Config-Editor** die KI auf Deinem Server komplett abschalten oder eine Obergrenze für die Anzahl der KI-Einheiten festlegen. Das ist z.B. sinnvoll für reine PvP-Server oder um die Serverleistung zu schonen.
 
 > [!NOTE]
-> Der Bereich `"operating"` ist in der `config.json` Deines Servers standardmäßig nicht vorhanden. Du legst ihn einmalig selbst an. Die Verwaltung überschreibt diesen Bereich beim Serverstart nicht, Deine Einstellungen bleiben also erhalten.
+> Die Felder **KI aus** und **KI-Limit** schreiben die Einträge `disableAI` und `aiLimit` im Bereich `"operating"` der `config.json`. Dieser Bereich steht nach der Installation bereits in der Datei. Die Verwaltung überschreibt ihn beim Serverstart nicht, Deine Einstellungen bleiben also erhalten.
 
 ## Verfügbare Optionen
 
-| Option | Standardwert | Beschreibung |
-|--------|--------------|--------------|
-| `disableAI` | `false` | Bei `true` wird die KI auf dem Server komplett deaktiviert. |
-| `aiLimit` | `-1` | Maximale Anzahl an KI-Einheiten. Ist die Grenze erreicht, kann kein System weitere KI spawnen. Negative Werte werden ignoriert, es gilt dann keine Grenze. |
+| Feld im Config-Editor | Eintrag in der config.json | Nach der Installation | Beschreibung |
+|-----------------------|----------------------------|-----------------------|--------------|
+| **KI aus** | `disableAI` | ausgeschaltet (`false`) | Eingeschaltet wird die KI auf dem Server komplett deaktiviert. |
+| **KI-Limit** | `aiLimit` | `-1` | Maximale Anzahl an KI-Einheiten (`-1` bis `10000`). Ist die Grenze erreicht, kann kein System weitere KI spawnen. `-1` bedeutet keine Grenze. |
+
+Beide Felder findest Du im **Config-Editor** im Bereich **Betrieb und Leistung**.
 
 ## KI komplett deaktivieren
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-3. **config.json öffnen**\
-   Öffne die Datei `config.json` im Hauptverzeichnis Deines Servers.
+3. **KI ausschalten**\
+   Schalte im Bereich **Betrieb und Leistung** den Schalter **KI aus** ein.
 
-4. **operating-Bereich hinzufügen**\
-   Füge nach dem Bereich `"game"` den neuen Bereich `"operating"` hinzu. Setze dafür hinter die schließende Klammer von `"game"` ein Komma:
-
-   ```json
-   {
-     "game": {
-       ...
-     },
-     "operating": {
-       "disableAI": true
-     }
-   }
-   ```
-
-   Der Bereich `"operating"` steht auf derselben Ebene wie `"game"` und nicht innerhalb davon. `...` steht hier für Deine bestehenden Einstellungen im Bereich `"game"`, die Du unverändert lässt.
-
-   > [!TIP]
-   > Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server nicht startet.
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 > [!WARNING]
-> Mit `"disableAI": true` wird die KI-Funktionalität auf dem Server vollständig abgeschaltet. Szenarien, in denen KI-Gegner oder KI-Trupps vorkommen (z.B. Combat Ops oder Conflict mit KI-Trupps), funktionieren dann nicht mehr wie vorgesehen. Wähle die vollständige Deaktivierung nur, wenn Dein Szenario ohne KI auskommt.
+> Mit dem Schalter **KI aus** wird die KI-Funktionalität auf dem Server vollständig abgeschaltet. Szenarien, in denen KI-Gegner oder KI-Trupps vorkommen (z.B. Combat Ops oder Conflict mit KI-Trupps), funktionieren dann nicht mehr wie vorgesehen. Wähle die vollständige Deaktivierung nur, wenn Dein Szenario ohne KI auskommt.
 
 ## Anzahl der KI-Einheiten begrenzen
 
 Statt die KI komplett abzuschalten, kannst Du auch eine Obergrenze festlegen. Das hilft vor allem bei Leistungsproblemen durch zu viele KI-Einheiten. Die Grenze gilt für alle Systeme, die KI spawnen – damit z.B. auch für KI, die ein [Game Master](/tutorials/gameserver/arma-reforger/set-up-game-master) platziert.
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-3. **config.json öffnen**\
-   Öffne die Datei `config.json` im Hauptverzeichnis Deines Servers.
+3. **KI-Limit eintragen**\
+   Trage im Bereich **Betrieb und Leistung** im Feld **KI-Limit** die gewünschte Höchstzahl ein, z.B. `60`.
 
-4. **aiLimit eintragen**\
-   Füge im Bereich `"operating"` den Eintrag `"aiLimit"` mit der gewünschten Höchstzahl hinzu. Gibt es den Bereich noch nicht, legst Du ihn wie oben beschrieben nach `"game"` an:
+   Ist der Schalter **KI aus** eingeschaltet, schalte ihn aus – sonst bleibt die KI komplett deaktiviert und die Grenze hat keine Wirkung.
 
-   ```json
-   "operating": {
-     "aiLimit": 60
-   }
-   ```
-
-   Hast Du zuvor `"disableAI": true` eingetragen, setze den Wert auf `false` oder entferne den Eintrag – sonst bleibt die KI komplett deaktiviert und die Grenze hat keine Wirkung. Mehrere Einträge innerhalb von `"operating"` trennst Du mit einem Komma. Hinter dem letzten Eintrag steht kein Komma.
-
-   > [!TIP]
-   > Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server nicht startet.
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 > [!NOTE]
-> Um die Begrenzung wieder aufzuheben, setzt Du `"aiLimit"` auf `-1` oder entfernst den Eintrag. Spielerlimits pro Fraktion legst Du über den Bereich `missionHeader` fest – siehe [Szenario-Einstellungen ändern](/tutorials/gameserver/arma-reforger/change-scenario-settings).
+> Um die Begrenzung wieder aufzuheben, trägst Du im Feld **KI-Limit** wieder `-1` ein. Spielerlimits pro Fraktion legst Du über den Bereich `missionHeader` fest – siehe [Szenario-Einstellungen ändern](/tutorials/gameserver/arma-reforger/change-scenario-settings).
 
 > [!TIP]
-> Weitere Tipps für eine bessere Serverleistung findest Du in der Anleitung [Performance verbessern](/tutorials/gameserver/arma-reforger/improve-performance). Einen Überblick über alle Einstellungen der `config.json` bekommst Du unter [Server konfigurieren](/tutorials/gameserver/arma-reforger/configure-server).
+> Weitere Tipps für eine bessere Serverleistung findest Du in der Anleitung [Performance verbessern](/tutorials/gameserver/arma-reforger/improve-performance). Einen Überblick über alle Einstellungen bekommst Du unter [Server konfigurieren](/tutorials/gameserver/arma-reforger/configure-server).

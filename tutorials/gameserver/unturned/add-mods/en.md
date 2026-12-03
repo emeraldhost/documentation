@@ -6,7 +6,7 @@ description: "Add mods to an Unturned server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["unturned"]
 author: "EmeraldHost Team"
@@ -38,6 +38,8 @@ Unturned comes with its own download system for the Steam Workshop: you add the 
    > In the URL `https://steamcommunity.com/sharedfiles/filedetails/?id=2136497468` the file ID is `2136497468`.
 
 ## Add mods to the server
+
+The easiest way is to enter the file IDs in the dashboard in the **Config Editor** under **Workshop** in the **Workshop IDs** list, one ID per entry, and restart your server. The **Config Editor** writes them into the `File_IDs` section of the file `WorkshopDownloadConfig.json`. Alternatively, edit the file yourself:
 
 1. **Stop the server**\
    Stop your server via the dashboard.
@@ -81,7 +83,7 @@ A map from the Workshop needs two entries: the file ID so it gets downloaded, an
    Add the file ID of the map to `WorkshopDownloadConfig.json` as described above.
 
 2. **Select the map**\
-   Open the following file:
+   In the dashboard, enter the name of the map in the **Map** field in the **Config Editor** under **Map and gameplay**, e.g. `Elver` (default: `PEI`). Alternatively, open the following file:
 
    ```text
    /Servers/<ServerID>/Server/Commands.dat

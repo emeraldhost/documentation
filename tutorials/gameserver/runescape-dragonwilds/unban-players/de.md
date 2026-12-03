@@ -6,6 +6,7 @@ description: "Spieler auf einem RuneScape Dragonwilds Server entbannen"
 tags: []
 date: "2026-09-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["runescape-dragonwilds"]
 author: "EmeraldHost Team"
@@ -26,7 +27,7 @@ Auf Deinem Server gibt es zwei Rollen mit unterschiedlichen Rechten:
 | Rolle | Voraussetzung | Bannen (online) | Bannen (offline) | Entbannen |
 |-------|---------------|-----------------|------------------|-----------|
 | Owner | Player ID stimmt mit der [Owner ID](/tutorials/gameserver/runescape-dragonwilds/set-owner-id) in der Verwaltung überein | Ja | Ja | Ja |
-| Admin | Hat das [Admin Passwort](/tutorials/gameserver/runescape-dragonwilds/set-admin-password) im Server Management eingegeben | Ja (nur normale Spieler) | Nein | Nein |
+| Admin | Hat das [Admin-Passwort](/tutorials/gameserver/runescape-dragonwilds/set-admin-password) im Server Management eingegeben | Ja (nur normale Spieler) | Nein | Nein |
 
 ## Spieler entbannen
 
@@ -37,7 +38,7 @@ Auf Deinem Server gibt es zwei Rollen mit unterschiedlichen Rechten:
    Drücke die Pause-Taste, um das Menü zu öffnen.
 
 3. **Server Management öffnen**\
-   Navigiere zu **Settings** und wähle **Server Management** aus. Gib das Admin Passwort ein, falls Du dazu aufgefordert wirst.
+   Navigiere zu **Settings** und wähle **Server Management** aus. Gib das Admin-Passwort ein, falls Du dazu aufgefordert wirst.
 
 4. **Spieler entbannen**\
    Wähle den Spieler in der Liste der gebannten Spieler aus und wähle die Option zum Entbannen. Der Spieler kann Deinem Server danach wieder beitreten.
@@ -50,4 +51,4 @@ Auf Deinem Server gibt es zwei Rollen mit unterschiedlichen Rechten:
 
 > [!TIP]
 > **Admin-Rechte entziehen**\
-> Admin-Rechte sind nicht an einzelne Spieler gebunden, sondern gelten für alle, die das Admin Passwort eingegeben haben – so lange, bis es geändert wird. Um allen bisherigen Admins die Rechte zu entziehen, ändere das [Admin Passwort](/tutorials/gameserver/runescape-dragonwilds/set-admin-password) in der Verwaltung und starte Deinen Server neu.
+> Admin-Rechte sind nicht an einzelne Spieler gebunden, sondern gelten für alle, die das Admin-Passwort eingegeben haben, und zwar so lange, bis es geändert wird. Um allen bisherigen Admins die Rechte zu entziehen, ändere das [Admin-Passwort](/tutorials/gameserver/runescape-dragonwilds/set-admin-password) in der Verwaltung und starte Deinen Server neu.

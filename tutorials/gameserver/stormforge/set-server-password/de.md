@@ -2,10 +2,11 @@
 slug: "server-passwort-setzen"
 language: "de"
 title: "So setzt Du ein Passwort auf Deinem Stormforge Server"
-description: "Schütze Deinen Stormforge Server über das Feld Server Passwort im Config-Editor mit einem Passwort."
+description: "Schütze Deinen Stormforge Server über das Feld Server-Passwort im Config-Editor mit einem Passwort."
 tags: []
 date: "2026-11-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["stormforge"]
 author: "EmeraldHost Team"
@@ -29,7 +30,7 @@ Du kannst Deinen Server mit einem Passwort schützen, sodass nur Spieler mit dem
    Navigiere zum **Config-Editor**.
 
 3. **Passwort setzen**\
-   Trage im Feld **Server Passwort** das gewünschte Passwort ein und speichere die Einstellung.
+   Trage im Bereich **Allgemein** im Feld **Server-Passwort** das gewünschte Passwort ein und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.
@@ -41,11 +42,11 @@ Du kannst Deinen Server mit einem Passwort schützen, sodass nur Spieler mit dem
 Gib das Passwort an Deine Mitspieler weiter. Beim Beitritt tragen sie es im Spiel im Feld **Server Password** ein. Den ganzen Ablauf findest Du in [Server beitreten](/tutorials/gameserver/stormforge/join-server).
 
 > [!NOTE]
-> Ändere das Passwort immer im **Config-Editor**. Bei jedem Start wird der Wert aus dem Feld **Server Passwort** als `password` in die Datei `settings.json` geschrieben. Eine Änderung von Hand in der Datei wird dabei überschrieben.
+> Ändere das Passwort immer im **Config-Editor**. Bei jedem Start wird der Wert aus dem Feld **Server-Passwort** als `password` in die Datei `settings.json` geschrieben. Eine Änderung von Hand in der Datei wird dabei überschrieben.
 
 ## Passwort entfernen
 
-Leere das Feld **Server Passwort**, speichere die Einstellung und starte Deinen Server neu. Ein leeres Feld bedeutet: kein Passwort.
+Leere das Feld **Server-Passwort**, speichere die Einstellung und starte Deinen Server neu. Ein leeres Feld bedeutet: kein Passwort.
 
 ## Jemanden aussperren
 

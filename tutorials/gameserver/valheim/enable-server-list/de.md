@@ -6,6 +6,7 @@ description: "Serverliste auf einem Valheim Server aktivieren oder deaktivieren"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -27,12 +28,15 @@ Du kannst einstellen, ob Dein Server in der öffentlichen Serverliste angezeigt 
    Navigiere zum **Config-Editor**.
 
 3. **Serverliste einstellen**\
-   Trage im Feld **Serverliste** den gewünschten Wert ein:
+   Schalte im Bereich **Allgemein** den Schalter **In der Serverliste** ein oder aus:
 
-   | Wert | Beschreibung |
-   |------|-------------|
-   | `1` | Server wird in der öffentlichen Serverliste angezeigt |
-   | `0` | Server wird nicht in der Serverliste angezeigt |
+   | Schalter | Beschreibung |
+   |----------|-------------|
+   | eingeschaltet (Standard) | Dein Server erscheint in der öffentlichen Serverliste |
+   | ausgeschaltet | Dein Server erscheint nicht in der Serverliste, Spieler treten nur über die IP-Adresse bei |
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
+
+> [!TIP]
+> Wie Spieler über die IP-Adresse beitreten, erfährst Du unter [Server beitreten](/tutorials/gameserver/valheim/join-server).

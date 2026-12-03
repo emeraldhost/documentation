@@ -6,6 +6,7 @@ description: "Add mods to a Necesse server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["necesse"]
 author: "EmeraldHost Team"
@@ -29,7 +30,7 @@ In Necesse, mods are individual **`.jar` files**. Your server loads them from a 
 
 > [!CAUTION]
 > **Mind the start parameter**\
-> Necesse only reads the `mods` folder if the startup command of your server contains the parameter `-mod ./mods`. After the restart, check in the console whether your mods are listed. If they are missing, we are happy to add the parameter for you free of charge – just open a support ticket.
+> Necesse only reads the `mods` folder if the startup command of your server contains the parameter `-mod ./mods`. The startup command of your server does not contain this parameter, and you cannot add it yourself in the dashboard. After the restart, check in the console whether your mods are listed. If they are missing, open a support ticket.
 
 ## Obtain the mod file
 
@@ -92,7 +93,7 @@ In Necesse, mods are individual **`.jar` files**. Your server loads them from a 
 
 > [!WARNING]
 > **Mods are not loaded**\
-> If your mod does not show up in the console after the restart, first check the spelling and the location of the file: it has to sit directly in `/mods/` and end in `.jar`. If no mod is detected at all, the start parameter `-mod ./mods` is usually missing – contact us via a support ticket for that.
+> If your mod does not show up in the console after the restart, first check the spelling and the location of the file: it has to sit directly in `/mods/` and end in `.jar`. If no mod is detected at all, this is usually due to the missing start parameter `-mod ./mods`, which you cannot set yourself – contact us via a support ticket for that.
 
 > [!NOTE]
 > After a game update, mods can become incompatible and prevent the server from starting. In that case update your mods or temporarily remove them from the `/mods/` folder.

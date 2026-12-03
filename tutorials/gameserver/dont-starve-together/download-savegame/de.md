@@ -6,6 +6,7 @@ description: "Savegame von einem Don’t Starve Together Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dont-starve-together"]
 author: "EmeraldHost Team"
@@ -30,7 +31,7 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server oder nutze den Datei-Browser in der Verwaltung.
 
 3. **Cluster-Ordner öffnen**\
-   Wechsle in den Ordner, in dem die Datei `cluster.ini` liegt. Das ist Dein Cluster-Ordner. Darin findest Du die Shard-Ordner `Master` (Oberwelt) und, falls die Höhlen aktiv sind, `Caves`.
+   Wechsle in den Ordner `/DoNotStarveTogether/config/server/`. Das ist Dein Cluster-Ordner. Darin findest Du die Shard-Ordner `Master` (Oberwelt) und `Caves` (Höhlen).
 
 4. **Spielstand herunterladen**\
    Lade den kompletten Ordner `save` herunter:
@@ -40,7 +41,7 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
    ```
 
 5. **Höhlen herunterladen**\
-   Sind die Höhlen auf Deinem Server aktiv, lade zusätzlich diesen Ordner herunter:
+   Dein Server startet immer Oberwelt und Höhlen. Lade deshalb zusätzlich diesen Ordner herunter:
 
    ```text
    <Cluster-Ordner>/Caves/save/
@@ -54,7 +55,7 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 
 > [!WARNING]
 > **Oberwelt und Höhlen gehören zusammen**\
-> Nutzt Dein Server die Höhlen, sichere immer beide `save`-Ordner gemeinsam. Spielst Du später nur einen der beiden Stände wieder ein, passen Oberwelt und Höhlen nicht mehr zueinander.
+> Sichere immer beide `save`-Ordner gemeinsam. Spielst Du später nur einen der beiden Stände wieder ein, passen Oberwelt und Höhlen nicht mehr zueinander.
 
 > [!TIP]
 > **Spielstand wieder einspielen**\
@@ -63,3 +64,6 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 > [!NOTE]
 > **Regelmäßige Sicherungen**\
 > Für automatische bzw. regelmäßige Sicherungen kannst Du auch die Backup-Funktion nutzen: [Backup erstellen](/tutorials/gameserver/dont-starve-together/create-backup).
+
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung auf der Seite **Welten**: Dort lädst Du den Spielstand herunter, Oberwelt und Höhlen immer zusammen. Mehr dazu unter [Welten verwalten](/tutorials/gameserver/manage-worlds).

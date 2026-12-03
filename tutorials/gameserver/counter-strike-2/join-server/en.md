@@ -6,7 +6,7 @@ description: "Join a Counter-Strike 2 server"
 tags: []
 date: "2026-04-03"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["counter-strike-2"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/counter-strike-2/change-map", "gameserver/counter-strike-2
 ## Find connection details
 
 > [!NOTE]
-> You can find the IP address and port of your server in the **dashboard** of your server under the overview. If a server password is set, you will be asked for it when joining.
+> You can find the IP address and port of your server in the **dashboard** of your server under the overview. If a password is set in the **Server password** field in the **Config Editor**, you will be asked for it when joining.
 
 ## Via Steam server browser
 
@@ -58,6 +58,9 @@ related: ["gameserver/counter-strike-2/change-map", "gameserver/counter-strike-2
 
 3. **Open Internet tab**\
    Select the **Internet** tab and use the filter to search for the name of your server.
+
+   > [!NOTE]
+   > Your server only shows up in the public server list if you have entered a token in the **Steam server token** field in the **Config Editor**, see [Configure Server](/tutorials/gameserver/counter-strike-2/configure-server).
 
 4. **Join the server**\
    Select your server from the list and click **Connect**.

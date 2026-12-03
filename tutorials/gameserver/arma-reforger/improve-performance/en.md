@@ -83,56 +83,49 @@ With the **Log FPS every** field, your server regularly writes a line with perfo
 
 ## Adjust view distances in config.json
 
-Under `gameProperties` in `config.json`, you define the view distances of your server. Lower values for `serverMaxViewDistance` and `networkViewDistance` can reduce the load on your server, as fewer objects are transferred to the players. Keep in mind that objects outside the `networkViewDistance` are not transferred to the players.
+You set the view distances of your server in the **Config Editor** in the **Gameplay and view** area. The fields write the matching entries under `gameProperties` in `config.json`. Lower values for **Maximum view distance** and **Network view distance** can reduce the load on your server, as fewer objects are transferred to the players. Keep in mind that objects outside the **Network view distance** are not transferred to the players.
 
-| Entry | Range | EmeraldHost default | Description |
-| ----- | ----- | ------------------- | ----------- |
-| `serverMaxViewDistance` | 500 – 10000 | `2500` | Maximum view distance on the server |
-| `networkViewDistance` | 500 – 5000 | `1000` | Maximum range in which objects are transferred to the players over the network |
-| `serverMinGrassDistance` | 0 or 50 – 150 | `50` | Minimum grass distance in meters that is forced on the players. With `0`, no distance is forced. |
+| Field in the Config Editor | Entry in the config.json | Range | After the installation | Description |
+| -------------------------- | ------------------------ | ----- | ---------------------- | ----------- |
+| **Maximum view distance** | `serverMaxViewDistance` | 500 – 10000 | `500` | Maximum view distance on the server in meters |
+| **Network view distance** (Expert mode) | `networkViewDistance` | 500 – 5000 | `1000` | Maximum range in meters in which objects are transferred to the players over the network |
+| **Minimum grass distance** (Expert mode) | `serverMinGrassDistance` | 0 or 50 – 150 | `50` | Minimum grass distance in meters that is forced on the players. With `0`, no distance is forced. |
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Open dashboard**\
+   Open the dashboard of your server.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-3. **Open config.json**\
-   Open the file `config.json` in the root directory and find the `"gameProperties"` section inside `"game"`.
+3. **Adjust values**\
+   Enter the desired values in the **Gameplay and view** area. You only see the **Network view distance** and **Minimum grass distance** fields once you switch to **Expert mode**.
 
-4. **Adjust values**\
-   Adjust the desired values:
-
-   ```json
-   "gameProperties": {
-     "serverMaxViewDistance": 2000,
-     "serverMinGrassDistance": 50,
-     "networkViewDistance": 1000,
-     ...
-   }
-   ```
-
-   `...` stands for the remaining unchanged entries. Only change the numbers and leave the other entries in `"gameProperties"` unchanged.
-
-   > [!TIP]
-   > Check the file with a JSON formatter like [JSONLint](https://jsonlint.com/) after editing – a single missing or extra comma is enough to prevent the server from starting.
-
-5. **Start the server**\
-   Save the file and start your server.
+4. **Restart the server**\
+   Save the setting and restart your server.
 
 ## Limit the number of AI units
 
-Many AI units significantly increase the load on your server. With the `aiLimit` entry in the `"operating"` section, you set an upper limit. Once it is reached, no further AI units can be spawned. By default, no limit is set.
+Many AI units significantly increase the load on your server. With the **AI limit** field in the **Config Editor** in the **Operation and performance** area, you set an upper limit. Once it is reached, no further AI units can be spawned. After the installation, the field is set to `-1`, so no limit is set.
 
 > [!TIP]
-> You can find out how to add `aiLimit` or disable the AI completely under [Disable or Limit AI](/tutorials/gameserver/arma-reforger/disable-ai).
+> You can find out how to set the **AI limit** or disable the AI completely under [Disable or Limit AI](/tutorials/gameserver/arma-reforger/disable-ai).
 
 ## Disable navmesh streaming (optional)
 
-The AI uses a so-called navmesh to move across the map. By default, the server loads this navmesh piece by piece. If you disable streaming, the server loads the entire navmesh into memory. This provides slightly better server performance and faster reactions of moving AI units.
+The AI uses a so-called navmesh to move across the map. When navmesh streaming is active, the server loads this navmesh piece by piece. When it is disabled, the server loads the entire navmesh into memory. This provides slightly better server performance and faster reactions of moving AI units, but needs more memory.
+
+This is controlled by the `disableNavmeshStreaming` entry in the `"operating"` section of `config.json`. There is no field for it in the **Config Editor**. After the installation, the file contains `"disableNavmeshStreaming": []`, so navmesh streaming is already disabled for all navmeshes on your server.
+
+| Value | Effect |
+| ----- | ------ |
+| Entry not present | Navmesh streaming is active |
+| `[]` | Navmesh streaming is disabled for all navmeshes (after the installation) |
+| `["Soldiers", "BTRlike"]` | Navmesh streaming is only disabled for the listed navmeshes |
 
 > [!WARNING]
-> This setting is meant for advanced users. Depending on the map, your server needs up to several hundred MB more memory. Afterwards, check whether your server has enough memory, e.g. with the `Mem` value of the [performance statistics](#values-of-the-performance-statistics).
+> Depending on the map, your server needs up to several hundred MB more memory without navmesh streaming. Check whether your server has enough memory, e.g. with the `Mem` value of the [performance statistics](#values-of-the-performance-statistics).
+
+This is how you change the entry, e.g. if memory runs short:
 
 1. **Stop the server**\
    Stop your server via the dashboard.
@@ -141,27 +134,20 @@ The AI uses a so-called navmesh to move across the map. By default, the server l
    Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
 
 3. **Open config.json**\
-   Open the file `config.json` in the root directory.
+   Open the file `config.json` in the root directory and find the `"operating"` section.
 
-4. **Disable navmesh streaming**\
-   Add the `"operating"` section at the top level after the `"game"` section. To do this, put a comma after the closing bracket of `"game"`:
+4. **Adjust the entry**\
+   To enable navmesh streaming again, remove the line `"disableNavmeshStreaming": []`. If the entry is not the last one in the `"operating"` section, remove the comma at the end of the line with it. If it is the last entry, remove the comma at the end of the entry before it instead. To disable streaming only for certain navmeshes, enter their names in the brackets:
 
    ```json
-   "game": {
-     ...
-   },
    "operating": {
-     "disableNavmeshStreaming": []
+     ...
+     "disableNavmeshStreaming": ["Soldiers", "BTRlike"],
+     ...
    }
    ```
 
-   `...` stands for the remaining unchanged entries. If the `"operating"` section already exists, only add the line `"disableNavmeshStreaming": []` there.
-
-   | Value | Effect |
-   | ----- | ------ |
-   | Entry not present | Navmesh streaming is active (default) |
-   | `[]` | Navmesh streaming is disabled for all navmeshes |
-   | `["Soldiers", "BTRlike"]` | Navmesh streaming is only disabled for the listed navmeshes |
+   `...` stands for the remaining unchanged entries in the `"operating"` section.
 
    > [!TIP]
    > Check the file with a JSON formatter like [JSONLint](https://jsonlint.com/) after editing – a single missing or extra comma is enough to prevent the server from starting.
@@ -170,7 +156,7 @@ The AI uses a so-called navmesh to move across the map. By default, the server l
    Save the file and start your server.
 
 > [!NOTE]
-> To enable navmesh streaming again, stop your server and remove the `"disableNavmeshStreaming"` line from `config.json`. If another entry comes before it in the `"operating"` section, also remove the comma at the end of that entry. Then check the file with [JSONLint](https://jsonlint.com/).
+> If the entry is missing in your `config.json` and you want to disable navmesh streaming, add the line `"disableNavmeshStreaming": []` to the `"operating"` section. If there is no `"operating"` section yet, create it at the top level after the `"game"` section and put a comma after the closing bracket of `"game"`.
 
 ## Reduce mods
 

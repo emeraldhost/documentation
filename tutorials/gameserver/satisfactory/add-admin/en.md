@@ -6,6 +6,7 @@ description: "Add an admin to a Satisfactory server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["satisfactory"]
 author: "EmeraldHost Team"
@@ -79,7 +80,7 @@ You change the server name as well as the admin and server password on the **Ser
 > If you no longer know the admin password, you can reset the server:
 >
 > 1. Stop the server via the dashboard.
-> 2. Connect via [SFTP](/tutorials/gameserver/establish-sftp-connection) and open the directory `/.config/Epic/FactoryGame/Saved/SaveGames/`.
+> 2. Connect via [SFTP](/tutorials/gameserver/establish-sftp-connection) and open the directory `/.config/Epic/FactoryGame/Saved/SaveGames/server/`.
 > 3. Delete the file starting with `ServerSettings.` that contains the Game Port of your server in its name.
 > 4. Start the server. It now counts as unclaimed again and can be claimed anew.
 >

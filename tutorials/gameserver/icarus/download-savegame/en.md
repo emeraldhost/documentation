@@ -6,6 +6,7 @@ description: "Download a savegame from an Icarus server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["icarus"]
 author: "EmeraldHost Team"
@@ -33,7 +34,7 @@ You can download your server's prospect to your PC at any time, for example as a
    Navigate to the following directory:
 
    ```text
-   /ICARUS/Saved/PlayerData/DedicatedServer/Prospects/
+   /Icarus/Saved/PlayerData/DedicatedServer/Prospects/
    ```
 
 4. **Download the prospect file**\
@@ -43,13 +44,7 @@ You can download your server's prospect to your PC at any time, for example as a
    Start your server again.
 
 > [!TIP]
-> You can see which prospect is currently loaded in the following file:
->
-> ```text
-> /ICARUS/Saved/Config/WindowsServer/ServerSettings.ini
-> ```
->
-> The `LoadProspect=` parameter contains the file name of your prospect (without `.json`).
+> You can see which prospect is loaded on start in the dashboard in the **Config Editor**, in the **Load prospect** field in the **Prospects** section. It contains the file name of your prospect without `.json`. If the field is empty and the **Resume last prospect** switch is on (default), the server resumes the prospect played last. Its name is shown in the **Last played prospect** field in **Expert mode**.
 
 > [!TIP]
 > **Restoring the savegame**\

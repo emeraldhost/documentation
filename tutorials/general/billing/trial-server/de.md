@@ -37,9 +37,9 @@ Mit einem **Test-Server** probierst Du einen Gameserver für eine begrenzte Test
    Wähle den Standort, an dem Dein Server laufen soll, und das Team. Das Paket ist beim Test fest vorgegeben. Einige Regler kannst Du bis zu einer Grenze verschieben, andere Einstellungen stehen fest („Diese Einstellung steht beim Test fest. Sobald der Server Dir gehört, entscheidest Du selbst.“).
 
 4. **Test starten**\
-   In der **Bestellübersicht** siehst Du die Dauer der Testzeit. Klicke auf **Kostenlos testen**. Bist Du nicht angemeldet, steht dort **Anmelden**.
+   In der **Bestellübersicht** siehst Du die Dauer der Testzeit. Die Plattform Deines Test-Servers steht dort als „Mittelklasse“. Erst beim Umwandeln wählst Du sie unter **Performance Booster** selbst, dort heißen die Kacheln „Standard“ und „Performance“. Klicke auf **Kostenlos testen**. Bist Du nicht angemeldet, steht dort **Anmelden**.
 
-   ![Bestellübersicht eines Test-Servers mit 24 Stunden Testzeit, Gesamtpreis 0,00 € und markiertem Button „Kostenlos testen“](images/04-test-starten.webp)
+   ![Bestellübersicht eines Test-Servers mit der Plattform „Mittelklasse“, 24 Stunden Testzeit, Gesamtpreis 0,00 € und markiertem Button „Kostenlos testen“](images/04-test-starten.webp)
 
 5. **Server öffnen**\
    Es erscheint „Dein Test-Server wird jetzt eingerichtet. Du findest ihn gleich in Deiner Übersicht.“ Öffne danach in der linken Seitenleiste das **Dashboard**, dort erscheint Dein Test-Server.
@@ -85,7 +85,7 @@ Den Dialog **Test-Server umwandeln** öffnest Du auf mehreren Wegen:
 1. **Ausstattung wählen**\
    Wähle im Schritt **Ausstattung**, wie Dein Server ausgestattet sein soll, und darunter den **Standort**. Den Speicherplatz kannst Du nicht kleiner wählen, als Deine Dateien gerade belegen. Klicke auf **Weiter**.
 
-   ![Dialog „Test-Server umwandeln“ im Schritt „Ausstattung“ mit der gewählten Kachel „Standard“ (Aufpreis „Keiner“) unter „Performance Booster“ (1), daneben „Performance“ mit dem Aufpreis + 6,00 €](images/06-ausstattung-waehlen.webp)
+   ![Dialog „Test-Server umwandeln“ im Schritt „Ausstattung“ mit der Schrittliste links und der gewählten Kachel „Standard“ (Aufpreis „Keiner“) unter „Performance Booster“ (1), daneben „Performance“ mit dem Aufpreis + 6,00 €](images/06-ausstattung-waehlen.webp)
 
 2. **Laufzeit wählen**\
    Wähle im Schritt **Laufzeit**, wie lange Dein Server laufen soll. Die bezahlte Laufzeit beginnt, sobald Dein Server umgewandelt ist. Klicke auf **Weiter**.

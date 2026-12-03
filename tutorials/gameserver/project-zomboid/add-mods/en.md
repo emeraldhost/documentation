@@ -6,7 +6,7 @@ description: "Add mods to a Project Zomboid server"
 tags: []
 date: "2025-11-03"
 visibility: "public"
-updated: "2026-04-10"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["project-zomboid"]
 author: "EmeraldHost Team"
@@ -38,37 +38,31 @@ You can install Steam Workshop mods on your server to enhance the gameplay exper
 
 ## Add mods to the server
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Open dashboard**\
+   Open the dashboard of your server.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor** and open the **Mods and maps** section.
 
-3. **Open config**\
-   Open the file `ProjectZomboid.ini` at:
+3. **Enter Workshop IDs**\
+   Enter every Workshop ID as a separate entry in the **Workshop IDs** field.
 
-   ```text
-   /.cache/Server/ProjectZomboid.ini
-   ```
-
-4. **Add mods**\
-   Add the Mod IDs and Workshop IDs, separated by `;`:
-
-   ```ini
-   Mods=ModID1;ModID2;ModID3
-   WorkshopItems=WorkshopID1;WorkshopID2;WorkshopID3
-   ```
+4. **Enter Mod IDs**\
+   Enter the matching Mod IDs in the **Mod IDs** field, also each as a separate entry.
 
    > [!TIP]
-   > **Example**
-   >
-   > ```ini
-   > Mods=jiggasGreenfireMelee;tsarslib
-   > WorkshopItems=2392709985;2392987599
-   > ```
+   > **Example**\
+   > Workshop IDs: `2392709985` and `2392987599`\
+   > Mod IDs: `jiggasGreenfireMelee` and `tsarslib`
 
-5. **Start the server**\
-   Save the file and start your server. The mods will be downloaded automatically on startup.
+5. **Save and restart**\
+   Click **Review and save** and choose **Restart**. The mods will be downloaded automatically on startup.
+
+> [!NOTE]
+> The two fields write the entries `WorkshopItems=` and `Mods=` into the file `/.cache/Server/ProjectZomboid.ini`. Project Zomboid writes this file back itself when it shuts down. That is why the **Config Editor** stops the server before saving.
+
+> [!TIP]
+> If a mod comes with its own map, enter its name in the **Maps** field in the same section, before `Muldraugh, KY`. Otherwise the map is not loaded.
 
 > [!IMPORTANT]
 > All players must **subscribe to the same mods** via the Steam Workshop to be able to join the server.

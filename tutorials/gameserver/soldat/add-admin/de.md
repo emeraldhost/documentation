@@ -6,7 +6,7 @@ description: "Admin auf einem Soldat Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soldat"]
 author: "EmeraldHost Team"
@@ -24,51 +24,28 @@ Adminrechte funktionieren auf einem Soldat Server über zwei Mechanismen: über 
 > [!NOTE]
 > Soldat identifiziert Admins über die **IP-Adresse**, nicht über eine Steam-ID oder eine Spieler-UUID. Für die dauerhafte Adminliste brauchst Du daher die IP-Adresse des jeweiligen Spielers.
 
-> [!NOTE]
-> **Zwei Serverversionen**\
-> Für Soldat gibt es zwei Serverversionen mit unterschiedlicher Konfiguration. Welche bei Dir läuft, erkennst Du im Dateimanager beziehungsweise per [SFTP](/tutorials/gameserver/establish-sftp-connection):
->
-> | Datei im Hauptverzeichnis | Version |
-> |---------------------------|---------|
-> | `soldat.ini` und `server.ini` | klassischer Soldat-Server |
-> | `configs/server.cfg` | OpenSoldat |
->
-> Die Anleitung nennt jeweils beide Varianten.
-
 ## Adminpasswort setzen
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-3. **Konfiguration öffnen**\
-   Klassischer Server: öffne die `soldat.ini` und wechsle in den Abschnitt `[NETWORK]`.
+3. **Passwort eintragen**\
+   Trage in der Kategorie **Allgemein** im Feld **Admin-Passwort** Dein Adminpasswort ein. Das Passwort darf höchstens 64 Zeichen lang sein und keine Leerzeichen sowie keines der Zeichen `"`, `` ` ``, `#`, `;` und `\` enthalten.
 
-   OpenSoldat: öffne die Datei `configs/server.cfg`.
-
-4. **Passwort eintragen**\
-   Klassischer Server:
-
-   ```text
-   Admin_Password=DeinAdminPasswort
-   ```
-
-   OpenSoldat:
-
-   ```text
-   set sv_adminpassword DeinAdminPasswort
-   ```
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 > [!IMPORTANT]
-> Beim klassischen Soldat-Server ist `Admin_Password` ein Pflichtfeld: Ist es leer, **startet der Server nicht**. Das Passwort unterscheidet außerdem Groß- und Kleinschreibung.
+> Nach der Installation ist ein Standard-Adminpasswort eingetragen. Ersetze es durch ein eigenes, bevor Du Deinen Server weitergibst. Das Feld **Admin-Passwort** darf nicht leer sein, und das Passwort unterscheidet Groß- und Kleinschreibung.
+
+> [!NOTE]
+> Die Verwaltung schreibt das Adminpasswort bei jedem Start als `Admin_Password` in den Abschnitt `[NETWORK]` der `soldat.ini`. Änderst Du `Admin_Password` direkt in der Datei, wird der Wert beim nächsten Start überschrieben.
 
 > [!WARNING]
-> Das Adminpasswort ist nicht das Spielpasswort. Das Spielpasswort (`Game_Password` beziehungsweise `sv_password`) regelt nur, wer überhaupt auf den Server darf. Wer das Adminpasswort kennt, hat die volle Kontrolle über Deinen Server – gib es nur an Personen weiter, denen Du vertraust.
+> Das Adminpasswort ist nicht das Spielpasswort. Das Spielpasswort (Feld **Server-Passwort** im **Config-Editor**) regelt nur, wer überhaupt auf den Server darf. Wer das Adminpasswort kennt, hat die volle Kontrolle über Deinen Server – gib es nur an Personen weiter, denen Du vertraust.
 
 ## Als Admin im Spiel anmelden
 
@@ -151,28 +128,17 @@ Dauerhafte Admins werden in der Datei `remote.txt` im Hauptverzeichnis Deines Se
 
 ## Remote-Admin-Konsole
 
-Soldat bringt eine Remote-Admin-Konsole mit, über die Du dieselben Befehle von außerhalb des Spiels ausführen kannst. Sie läuft über **TCP auf demselben Port wie das Spiel** – also über Deinen Game Port.
-
-| Einstellung (klassisch, `server.ini`) | Einstellung (OpenSoldat) | Bedeutung |
-|---------------------------------------|--------------------------|-----------|
-| `MaxAdminConnections` | `net_maxadminconnections` | Maximale Anzahl gleichzeitiger Admin-Verbindungen |
-| – | `net_adminip` | IP-Adresse, an die der Admin-Port gebunden wird |
-| – | `net_rcon_limit` / `net_rcon_burst` | Begrenzung der Verbindungsversuche pro Sekunde |
+Soldat bringt eine Remote-Admin-Konsole mit, über die Du dieselben Befehle von außerhalb des Spiels ausführen kannst. Sie läuft über **TCP auf demselben Port wie das Spiel** – also über Deinen Game Port. Wie viele Admins gleichzeitig verbunden sein dürfen, legt die Einstellung `MaxAdminConnections` in der `server.ini` fest.
 
 > [!IMPORTANT]
-> Ohne gesetztes Adminpasswort kann sich niemand an der Remote-Konsole anmelden. Umgekehrt gilt: Wer Dein Adminpasswort kennt, kann Deinen Server vollständig fernsteuern – wähle ein langes, eindeutiges Passwort und nutze im Zweifel die Konsole in Deiner **Verwaltung**.
+> Wer Dein Adminpasswort kennt, kann Deinen Server vollständig fernsteuern – wähle ein langes, eindeutiges Passwort und nutze im Zweifel die Konsole in Deiner **Verwaltung**.
 
 ## Admins einschränken
 
-Damit angemeldete Admins bestimmte Befehle nicht ausführen können, gibt es den gesperrten Modus.
-
-| Serverversion | Aktivierung | Wirkung |
-|---------------|-------------|---------|
-| klassischer Server | Startparameter `-lock 1` | Admins können `/loadcon`, `/password` und `/maxplayers` nicht mehr verwenden |
-| OpenSoldat | `set sv_lockedmode 1` in der `configs/server.cfg` | Admins können `/loadcon` nicht mehr verwenden |
+Damit angemeldete Admins bestimmte Befehle nicht ausführen können, kennt Soldat einen gesperrten Modus. Er wird über den Startparameter `-lock 1` aktiviert. Admins können dann `/loadcon`, `/password` und `/maxplayers` nicht mehr verwenden.
 
 > [!NOTE]
-> Startparameter des Servers kannst Du nicht selbst ändern. Möchtest Du den gesperrten Modus auf dem klassischen Server nutzen, wende Dich an den Support.
+> Die Startparameter Deines Servers legt EmeraldHost fest, Du kannst sie nicht selbst ändern. Den gesperrten Modus kannst Du deshalb nicht selbst einschalten.
 
 ## Wichtige Adminbefehle
 
@@ -199,8 +165,8 @@ Damit angemeldete Admins bestimmte Befehle nicht ausführen können, gibt es den
 > [!NOTE]
 > Die Team-ID hängt direkt am Befehl, es steht also kein Leerzeichen dazwischen. Der Botname ist der Dateiname des Bots ohne Pfad und ohne Endung und unterscheidet Groß- und Kleinschreibung.
 
-> [!WARNING]
-> `/gamemode`, `/friendlyfire` und `/respawntime` gibt es nur beim **klassischen** Server. Bei **OpenSoldat** stellst Du diese Werte stattdessen über die passenden Optionen der `configs/server.cfg` ein, zum Beispiel `sv_gamemode` oder `sv_friendlyfire`.
+> [!TIP]
+> Spielmodus, Friendly Fire und Respawnzeit stellst Du dauerhaft im **Config-Editor** in der Kategorie **Spielmodus und Regeln** ein (Felder **Spielmodus**, **Friendly Fire** und **Respawnzeit (Ticks)**). Sie gelten dann bei jedem Start.
 
 > [!TIP]
 > Wie Du Spieler als Admin vom Server entfernst, erfährst Du unter [Spieler kicken & bannen](/tutorials/gameserver/soldat/kick-ban-players).

@@ -6,6 +6,7 @@ description: "Kick and ban players on a HumanitZ server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["humanitz"]
 author: "EmeraldHost Team"
@@ -18,48 +19,36 @@ sort: 6
 related: ["gameserver/humanitz/add-savegame", "gameserver/humanitz/create-backup", "gameserver/humanitz/download-savegame", "gameserver/humanitz/join-server"]
 ---
 
-Kicking and banning in HumanitZ works through **RCON**. There are no chat commands for it – the matching commands are RCON commands only. So you have to set up RCON once before you can remove players.
-
-> [!NOTE]
-> **Project folder**\
-> All paths in this guide start with the project folder `HumanitZServer`. If your server still runs a version older than HumanitZ 1.0, that folder is called `TSSGame` instead. Check via SFTP which of the two folders exists on your server and adjust the paths accordingly.
+Kicking and banning in HumanitZ works through **RCON**. There are no chat commands for it – the matching commands are RCON commands only. RCON is already turned on after installation, you only have to set your own RCON password.
 
 ## Set up RCON
 
-1. **Check the port**\
-   RCON requires its own **TCP port**. You can see which port is available for your server in the **dashboard** in the port overview. If no additional port is assigned there, you can request one via a support ticket.
+1. **Open dashboard**\
+   Open the dashboard of your server.
 
-2. **Stop the server**\
-   Stop your server via the dashboard.
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor** and switch to **Expert mode**.
 
-3. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+3. **Check RCON**\
+   In the **Server** section, check that the **RCON** switch is on. This is the case after installation.
 
-4. **Open the configuration file**\
-   Open the following file:
+4. **Set the RCON password**\
+   Enter your own secure password in the **RCON password** field. Spaces and the characters `"` and `\` are not allowed.
 
-   ```text
-   /HumanitZServer/GameServerSettings.ini
-   ```
+5. **Look up the RCON port**\
+   The **RCON port** field shows the port you connect to. EmeraldHost assigns this port automatically, you cannot change it.
 
-5. **Enable RCON**\
-   Enter the following values in the `[Host Settings]` section:
+6. **Restart the server**\
+   Save the setting and restart your server.
 
-   ```ini
-   [Host Settings]
-   RCONEnabled=true
-   RConPort=<RCON port from the dashboard>
-   RCONPass="YourRconPassword"
-   ```
-
-6. **Start the server**\
-   Save the file and start your server.
+> [!IMPORTANT]
+> On every server start the dashboard writes the values from the **Config Editor** as `RCONEnabled`, `RConPort` and `RCONPass` into the file `/HumanitZServer/GameServerSettings.ini`. If you change these entries directly in the file, they are overwritten on the next start.
 
 > [!WARNING]
 > Treat the RCON password like an admin password: anyone who knows it can remotely control your server. Use a separate, secure password and only share it with people you trust.
 
 > [!TIP]
-> You should keep `RCONEnabled=true` set anyway: only with RCON enabled is the ping of your server shown in the server browser.
+> Keep the **RCON** switch on: only with RCON enabled is the ping of your server shown in the server browser, and only then does your server save the world when you stop it via the dashboard.
 
 ## Connect with an RCON tool
 
@@ -70,8 +59,8 @@ HumanitZ uses an RCON implementation compatible with Valve's. You can therefore 
 
 2. **Enter the connection details**
    - **Host:** the IP address of your server (without port)
-   - **Port:** the RCON port from the dashboard
-   - **Password:** the password from `RCONPass`
+   - **Port:** the port from the **RCON port** field
+   - **Password:** the password from the **RCON password** field
 
 3. **Run commands**\
    Once connected you can run the commands listed below.
@@ -153,13 +142,7 @@ It contains one Steam ID per line. If the file does not exist yet, you can creat
 
 ## Block globally banned players
 
-In the `[Host Settings]` section you can additionally enable the global ban list:
-
-```ini
-UseGlobalBanList=true
-```
-
-Your server then rejects players who were banned on the official servers.
+In the **Config Editor** you find the **Global ban list** switch in the **General** section (the `UseGlobalBanList` value). If it is on (default), your server rejects players who were banned on the official servers.
 
 ## Set up a whitelist
 
@@ -180,7 +163,7 @@ You then enter the allowed players with one Steam ID per line into the following
 
 > [!NOTE]
 > **Reserved slots**\
-> With `ReserveSlots=<number>` you reserve slots on a full server. The players entitled to them are entered with one Steam ID per line into `/HumanitZServer/F_ReservedSlots.txt`.
+> In **Expert mode** of the **Config Editor**, the **Reserved slots** field in the **Server** section (the `ReserveSlots` value) sets how many slots stay free on a full server. `0` turns this off. The players entitled to them are entered with one Steam ID per line into `/HumanitZServer/F_ReservedSlots.txt`.
 
 ## Admin interface in the game
 

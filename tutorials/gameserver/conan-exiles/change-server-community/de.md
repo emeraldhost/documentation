@@ -6,6 +6,7 @@ description: "Server Community auf einem Conan Exiles Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["conan-exiles"]
 author: "EmeraldHost Team"
@@ -20,22 +21,36 @@ related: ["gameserver/conan-exiles/change-map", "gameserver/conan-exiles/change-
 
 Die Community wirkt sich darauf aus, wie Dein Server in der Serverliste gefiltert wird. Wähle eine Community, damit Spieler einen Server finden, der ihrem Spielstil entspricht.
 
-1. **Verwaltung öffnen**\
-   Öffne die Verwaltung Deines Servers.
+Die Community stellst Du in der Datei `ServerSettings.ini` ein. Im **Config-Editor** gibt es dafür kein eigenes Feld.
 
-2. **Config-Editor öffnen**\
-   Navigiere zum **Config-Editor**.
+> [!TIP]
+> Du kannst die Datei auch mit einem FTP-Programm bearbeiten. Hier findest Du eine Anleitung, wie Du eine [SFTP-Verbindung herstellst](/tutorials/gameserver/establish-sftp-connection).
 
-3. **Community auswählen**\
-   Trage im Feld **Server Community** den gewünschten Wert ein:
+1. **Server stoppen**\
+   Stoppe Deinen Server über die Verwaltung. Der Server schreibt seine Einstellungen beim Herunterfahren in die Datei zurück, eine Änderung bei laufendem Server ginge dabei verloren.
 
-   | Wert | Beschreibung |
+2. **Datei öffnen**\
+   Öffne im **Datei-Browser** die Datei `ServerSettings.ini`.
+   - Pfad: `ConanSandbox/Saved/Config/WindowsServer/ServerSettings.ini`
+
+   Die Datei entsteht beim ersten Start Deines Servers.
+
+3. **Community eintragen**\
+   Setze im Abschnitt `[ServerSettings]` den Eintrag `ServerCommunity` auf den gewünschten Wert. Fehlt der Eintrag, füge ihn hinzu:
+
+   ```ini
+   [ServerSettings]
+   ServerCommunity=1
+   ```
+
+   | Wert | Community |
    |------|-------------|
-   | `Purist` | Standard-Spielerlebnis (Standard) |
-   | `Relaxed` | Entspanntes Spielerlebnis |
-   | `HardCore` | Herausforderndes Spielerlebnis |
-   | `RolePlaying` | Rollenspiel-fokussiert |
-   | `Experimental` | Experimentelle Einstellungen |
+   | `0` | Keine (Standard) |
+   | `1` | Purist |
+   | `2` | Relaxed (entspannt) |
+   | `3` | Hardcore |
+   | `4` | Role Playing (Rollenspiel) |
+   | `5` | Experimental (experimentell) |
 
-4. **Server neu starten**\
-   Speichere die Einstellung und starte Deinen Server neu.
+4. **Server starten**\
+   Speichere die Datei und starte Deinen Server.

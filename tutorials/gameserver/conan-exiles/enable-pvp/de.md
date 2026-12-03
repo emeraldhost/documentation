@@ -6,6 +6,7 @@ description: "PvP auf einem Conan Exiles Server aktivieren oder deaktivieren"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["conan-exiles"]
 author: "EmeraldHost Team"
@@ -25,12 +26,15 @@ related: ["gameserver/conan-exiles/download-savegame", "gameserver/conan-exiles/
    Navigiere zum **Config-Editor**.
 
 3. **PvP einstellen**\
-   Trage im Feld **PvP** den gewünschten Wert ein:
+   Stelle im Bereich **PvP und Raids** den Schalter **PvP** ein:
 
-   | Wert | Beschreibung |
+   | Schalter | Beschreibung |
    |------|-------------|
-   | `true` | PvP aktiviert – Spieler können sich gegenseitig angreifen |
-   | `false` | PvP deaktiviert – Spieler können sich nicht angreifen (PvE) |
+   | **An** | PvP aktiviert – Spieler können sich gegenseitig angreifen (Standard) |
+   | **Aus** | PvP deaktiviert – Spieler können sich nicht angreifen (PvE) |
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
+
+> [!NOTE]
+> Der Schalter wird bei jedem Start in den Eintrag `PVPEnabled` der `ServerSettings.ini` geschrieben. Eine Änderung direkt in der Datei hat deshalb keine Wirkung.

@@ -6,7 +6,7 @@ description: "Join a SCUM server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scum"]
 author: "EmeraldHost Team"
@@ -19,12 +19,12 @@ sort: 5
 related: ["gameserver/scum/add-savegame", "gameserver/scum/create-backup", "gameserver/scum/download-savegame", "gameserver/scum/kick-ban-players"]
 ---
 
-To connect, SCUM does **not** use the Game Port but the query port. That port is always **two ports above** the Game Port of your server. This is the most common reason why joining fails.
+To connect, SCUM does **not** use the Game Port but a separate connect port. That port is always **two ports above** the Game Port of your server. This is the most common reason why joining fails.
 
 ## Find connection details
 
 > [!IMPORTANT]
-> To connect you need the **IP address** and the **port** of your server. You can find both in the **dashboard** of your server. Always add **+2** to the port shown there before entering it in the game.
+> To connect you need the **IP address** and the **connect port** of your server. You can find the IP address in the **dashboard** of your server. The **Config Editor** shows the connect port in the **Server** section in the **Connect port** field. Alternatively, add **+2** to the Game Port from the dashboard.
 
 > [!TIP]
 > **Example**
@@ -76,10 +76,10 @@ You can also store your server permanently in Steam:
    Open Steam, click on **View** in the top left and select **Game Servers**.
 
 2. **Add the server**\
-   Click on the **Favorites** tab, then on **+** at the bottom right and enter the IP address together with the query port:
+   Click on the **Favorites** tab, then on **+** at the bottom right and enter the IP address together with the query port. The query port is **three ports above** the Game Port. You see it in the **Config Editor** in **Expert mode** in the **Query port** field:
 
    ```text
-   169.254.169.254:7779
+   169.254.169.254:7780
    ```
 
 3. **Join**\
@@ -93,8 +93,8 @@ You can also store your server permanently in Steam:
 > | Port | Protocol | Purpose |
 > |------|----------|---------|
 > | `7777` | UDP | Game port |
-> | `7778` | UDP | Raw UDP |
-> | `7779` | UDP | Query port – players and the Steam server browser connect through this one |
-> | `7777` | TCP | RCON |
+> | `7778` | UDP | SCUM ping service |
+> | `7779` | TCP | Connect port – players connect through this one |
+> | `7780` | UDP | Query port – server lists such as the Steam server browser query your server through this one |
 >
 > That is why you always enter the Game Port **+2** in the game.

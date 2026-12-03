@@ -6,6 +6,7 @@ description: "Serverliste auf einem Project Zomboid Server aktivieren oder deakt
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["project-zomboid"]
 author: "EmeraldHost Team"
@@ -27,12 +28,12 @@ Du kannst einstellen, ob Dein Server in der öffentlichen Serverliste angezeigt 
    Navigiere zum **Config-Editor**.
 
 3. **Serverliste einstellen**\
-   Trage im Feld **Serverliste** den gewünschten Wert ein:
+   Stelle im Bereich **Allgemein** den Schalter **In der Serverliste anzeigen** ein:
 
-   | Wert | Beschreibung |
+   | Schalter | Beschreibung |
    |------|-------------|
-   | `true` | Server wird in der öffentlichen Serverliste angezeigt |
-   | `false` | Server wird nicht in der Serverliste angezeigt (nur per Direct Connect erreichbar) |
+   | Eingeschaltet (Standard) | Server wird in der öffentlichen Serverliste angezeigt |
+   | Ausgeschaltet | Server wird nicht in der Serverliste angezeigt. Spieler treten nur noch über die IP-Adresse und den Port bei, siehe [Server beitreten](/tutorials/gameserver/project-zomboid/join-server). |
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

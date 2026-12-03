@@ -6,6 +6,7 @@ description: "Savegame auf einem Abiotic Factor Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["abiotic-factor"]
 author: "EmeraldHost Team"
@@ -75,7 +76,7 @@ Ein Spielstand ist in Abiotic Factor immer ein **kompletter Weltordner**, keine 
 
    > [!TIP]
    > **Alternative über den Weltnamen**\
-   > Statt den Ordner umzubenennen, kannst Du dem Server auch sagen, welchen Ordner er laden soll. Dafür gibt es den Startparameter `-WorldSaveName=<Ordnername>`. Bietet Deine Verwaltung ein Feld für den Weltnamen an, trägst Du dort einfach den Namen Deines hochgeladenen Ordners ein.
+   > Statt den Ordner umzubenennen, kannst Du dem Server auch sagen, welchen Ordner er laden soll: Öffne in der Verwaltung den **Config-Editor**, klicke links unter **Einstellungen** auf die Kategorie **Welt** und trage im Feld **Name des Spielstands** den Namen Deines hochgeladenen Ordners ein. Erlaubt sind nur Buchstaben, Zahlen, `_` und `-`. Enthält Dein Ordnername andere Zeichen, z.B. Leerzeichen, benenne den Ordner vorher passend um.
 
 7. **Server starten**\
    Starte Deinen Server. Beim Start wird jetzt Dein hochgeladener Spielstand geladen.
@@ -91,4 +92,4 @@ Ein Spielstand ist in Abiotic Factor immer ein **kompletter Weltordner**, keine 
 > /AbioticFactor/Saved/SaveGames/Server/Worlds/Cascade/SandboxSettings.ini
 > ```
 >
-> Lädst Du den kompletten Weltordner hoch, wird sie also automatisch mit übertragen. Über den Startparameter `-SandboxIniPath=` lässt sich der Ort der Datei verlegen – findest Du sie nicht im Weltordner, schau zusätzlich direkt unter `/AbioticFactor/Saved/` nach.
+> Lädst Du den kompletten Weltordner hoch, wird sie also automatisch mit übertragen. Die meisten dieser Einstellungen änderst Du anschließend im **Config-Editor** in den Kategorien **Welt**, **Gegner** und **Spieler und Gegenstände**. Er bearbeitet immer die `SandboxSettings.ini` der Welt, die unter **Name des Spielstands** eingetragen ist.

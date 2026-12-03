@@ -6,6 +6,7 @@ description: "Savegame von einem Longvinter Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["longvinter"]
 author: "EmeraldHost Team"
@@ -47,11 +48,13 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 
 > [!TIP]
 > **Konfiguration mitsichern**\
-> Möchtest Du auch Deine Servereinstellungen und Admins sichern, lade zusätzlich folgende Datei herunter:
+> Möchtest Du auch Deine Servereinstellungen sichern, lade zusätzlich folgende Datei herunter:
 >
 > ```text
 > /Longvinter/Saved/Config/LinuxServer/Game.ini
 > ```
+>
+> Fehlt die Datei nach dem Stoppen oder ist sie leer, lade stattdessen die `Game.ini.backup` aus demselben Ordner herunter: Aus ihr wird die `Game.ini` beim nächsten Start wiederhergestellt. Servername, Passwort, Admins und die übrigen Werte aus dem **Config-Editor** schreibt die Verwaltung bei jedem Start neu in die Datei – notiere sie Dir deshalb im **Config-Editor**.
 
 > [!WARNING]
 > Spielstände von Longvinter können mehrere Gigabyte groß werden. Nutze für den Download einen SFTP-Client wie FileZilla oder WinSCP – über den Dateimanager im Browser brechen große Übertragungen leichter ab.

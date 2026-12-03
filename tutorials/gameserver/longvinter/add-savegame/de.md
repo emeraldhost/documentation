@@ -6,6 +6,7 @@ description: "Savegame auf einem Longvinter Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["longvinter"]
 author: "EmeraldHost Team"
@@ -73,4 +74,4 @@ Longvinter legt im Ordner `SaveGames` mehrere `.sav`-Dateien ab, die zusammengeh
 > /Longvinter/Saved/Config/LinuxServer/Game.ini
 > ```
 >
-> Wenn Du auch Deine Einstellungen und Admins mitnehmen möchtest, übertrage diese Datei zusätzlich – siehe [Admin hinzufügen](/tutorials/gameserver/longvinter/add-admin).
+> Servername, Server-Passwort, die Nachricht auf den Schildern, Webseite, maximale Spieler, Admins, PvP, Zeltverfall und Zelte pro Spieler schreibt die Verwaltung bei jedem Start aus dem **Config-Editor** in diese Datei. Diese Werte, auch Deine Admins, überträgst Du deshalb im **Config-Editor** – siehe [Admin hinzufügen](/tutorials/gameserver/longvinter/add-admin). Alle übrigen Einstellungen nimmst Du mit, indem Du die Datei zusätzlich überträgst.

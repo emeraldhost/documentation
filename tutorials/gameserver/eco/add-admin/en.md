@@ -6,7 +6,7 @@ description: "Add an admin to an Eco server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["eco"]
 author: "EmeraldHost Team"
@@ -19,7 +19,7 @@ sort: 1
 related: ["gameserver/eco/add-mods", "gameserver/eco/add-savegame", "gameserver/eco/create-backup", "gameserver/eco/download-savegame"]
 ---
 
-Admins on an Eco server are entered in the file `/Configs/Users.eco`. Everyone listed there is allowed to use the admin chat commands of the server.
+Admins on an Eco server are entered in the file `/Configs/Users.eco`. Everyone listed there is allowed to use the admin chat commands of the server. The easiest way is to add them in the dashboard on the **Players** page in the **Admins** tab, there with the SteamID64. The dashboard writes them into `Users.eco`, and the change takes effect after the next restart. To learn how the page works, see [Manage players](/tutorials/gameserver/manage-players).
 
 > [!IMPORTANT]
 > What you enter is always an **ID** – either the player's **SLG ID** or their **SteamID64**. A plain user name does not work.
@@ -60,23 +60,25 @@ The server shows you your SLG ID directly in the game:
 
    > [!NOTE]
    > **File does not exist?**\
-   > For every configuration, `/Configs/` also contains a file ending in `.eco.template`. This template only holds the default values and is not read by the server. If `Users.eco` is missing, copy `Users.eco.template` and rename the copy to `Users.eco`.
+   > The server creates `Users.eco` on its first start. For every configuration, `/Configs/` also contains a file ending in `.eco.template`. This template only holds the default values and is not read by the server. If `Users.eco` is missing, copy `Users.eco.template` and rename the copy to `Users.eco`.
 
 4. **Enter the ID**\
    Look for the `Admins` section and add the ID inside `$values`:
 
    ```json
    "Admins": {
-     "System.String": {
-       "$type": "System.Collections.Generic.List`1[[System.String, System.Private.CoreLib]], System.Private.CoreLib",
-       "$values": [
-         "76561198012345678"
-       ]
+     "Collection": {
+       "System.String": {
+         "$type": "System.Collections.Generic.List`1[[System.String, System.Private.CoreLib]], System.Private.CoreLib",
+         "$values": [
+           "76561198012345678"
+         ]
+       }
      }
    }
    ```
 
-   The `$type` line already exists in your file – leave it unchanged and only add the IDs under `$values`. Depending on the server version it can look different from the example.
+   The `$type` line already exists in your file – leave it unchanged and only add the IDs under `$values`. Depending on the server version it can look different from the example. Older server versions also have no `Collection` level; there, `System.String` sits directly under `Admins`.
 
    Multiple admins are listed one below the other, separated by commas – there is **no** comma after the last entry:
 
@@ -95,7 +97,7 @@ The server shows you your SLG ID directly in the game:
 
 > [!NOTE]
 > **First admin**\
-> The first admin can only be added through the file. The chat commands for granting admin rights require admin rights themselves.
+> You add the first admin via the **Players** page in the dashboard or through the file. The chat commands for granting admin rights require admin rights themselves.
 
 ## Grant admin rights in the game
 

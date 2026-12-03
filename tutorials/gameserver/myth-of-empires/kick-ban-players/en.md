@@ -6,6 +6,7 @@ description: "Kick and ban players on a Myth of Empires server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["myth-of-empires"]
 author: "EmeraldHost Team"
@@ -48,13 +49,13 @@ A kicked player can rejoin at any time. If you want to block them permanently, y
 
 ## Ban a player
 
-There is **no in-game console command** for banning. You issue bans through RCON:
+There is **no in-game console command** for banning. The command for it only works through RCON:
 
 ```text
 PrivateServerAddBlockList <SteamID64>
 ```
 
-The player can no longer log in to your server afterwards.
+On your server RCON can only be reached from the server itself, so you cannot issue the command from outside (see the **Use RCON** section below).
 
 ## Remove a ban
 
@@ -67,19 +68,12 @@ PrivateServerRemoveBlockList <SteamID64>
 
 ## Use RCON
 
-RCON is a remote administration connection to your server that lets you issue commands without being in the game. Myth of Empires uses the Source RCON protocol, so you can use common RCON tools.
+RCON is a remote administration connection that lets you issue commands without being in the game. RCON commands are written **without** the leading `cheat`.
 
-1. **Get the connection details**\
-   RCON has to be enabled on your server. Whether that is the case and which port and key apply is shown in the **dashboard**. If you cannot find it there, simply ask via a support ticket.
+On your server the **Shutdown service** uses this connection to save the world before the server stops. It can only be reached from the server itself. You therefore cannot connect with an RCON tool from your PC, and you cannot issue the commands marked **RCON** in the overview below from outside.
 
-2. **Connect**\
-   Connect with your RCON tool using your server's address, the RCON port and the key.
-
-3. **Issue a command**\
-   Enter the desired command. RCON commands are written **without** the leading `cheat`.
-
-> [!IMPORTANT]
-> The RCON key is a full server password. If a simple default value is still set, make sure to change it to a key of your own.
+> [!NOTE]
+> In the dashboard, the **Config Editor** shows the fields **Shutdown service port** (assigned automatically) and **Shutdown service key** in **Expert mode** in the **Server** section. The key is used automatically, you do not have to enter anything there. For security reasons a saved key is not shown. If you want to change it, enter a key of your own, save and restart the server. Spaces and the characters `"`, `\`, comma and `)` are not allowed.
 
 ## Command overview
 
@@ -95,11 +89,11 @@ RCON is a remote administration connection to your server that lets you issue co
 
 > [!NOTE]
 > **No ban file**\
-> Myth of Empires does not store a ban list as a file on the server that you could edit via SFTP. Bans are managed exclusively through the commands listed above.
+> Myth of Empires does not store a ban list as a file on the server that you could edit via SFTP. Bans exist exclusively through the RCON commands listed above.
 
 > [!NOTE]
 > **No timed bans**\
 > A ban lasts until you remove it again. There is no option to specify a ban duration.
 
 > [!TIP]
-> Your server can additionally be set to automatically block VAC-banned players. Whether your dashboard offers an option for this is shown in the **Config Editor** – the corresponding startup parameter is `-EnableVACBan=1`.
+> Your server always starts with the startup parameter `-EnableVACBan=1`. It therefore blocks VAC-banned players automatically, you do not have to set anything for this.

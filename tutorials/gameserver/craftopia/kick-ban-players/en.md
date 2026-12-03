@@ -6,6 +6,7 @@ description: "Kick and ban players on a Craftopia server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["craftopia"]
 author: "EmeraldHost Team"
@@ -109,4 +110,4 @@ Use the IP address exactly as `banlist` shows it.
 ## No whitelist
 
 > [!WARNING]
-> Craftopia has **no whitelist feature**. If you want to open your server only to specific players, set a server password and share it with those players only. Keep in mind that the password in Craftopia is a plain number with a maximum of eight digits.
+> Craftopia has **no whitelist feature**. If you want to open your server only to specific players, set a server password in the **Config Editor** (**Require password** and **Server password**) and share it with those players only. Keep in mind that the password in Craftopia is a plain number with a maximum of eight digits.

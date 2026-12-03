@@ -6,6 +6,7 @@ description: "Change the tickrate of a Garry's Mod server"
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ The **tickrate** defines how often per second your server calculates and updates
 
 ## Which tickrate makes sense?
 
-According to the [Garry's Mod Wiki](https://wiki.facepunch.com/gmod/Command_Line_Parameters), the recommended range is between **30 and 128**, and the engine's default value is **66.6666**. On your server, the tickrate is set to **22** by default, and you can enter a maximum of **100** in the Config Editor.
+According to the [Garry's Mod Wiki](https://wiki.facepunch.com/gmod/Command_Line_Parameters), the recommended range is between **30 and 128**, and the engine's default value is **66.6666**. On your server, the tickrate is set to **22** by default, and in the Config Editor you can enter a value from **10** to **100**.
 
 The default value of 22 is below the recommended range, so physics and hit registration feel less smooth. For most servers, **33** or **66** is the better choice. As a guideline:
 
@@ -39,10 +40,10 @@ The default value of 22 is below the recommended range, so physics and hit regis
    Open the dashboard of your server.
 
 2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
+   Navigate to the **Config Editor** and switch to **Expert mode**. You only see the **Tick rate** field there.
 
 3. **Enter the tickrate**\
-   Enter the desired value in the **Tickrate** field, e.g., `33`. The server then starts with the parameter:
+   Enter the desired value in the **Tick rate** field, e.g., `33`. The server then starts with the parameter:
 
    ```text
    -tickrate 33

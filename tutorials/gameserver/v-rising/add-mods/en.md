@@ -6,6 +6,7 @@ description: "Add mods to a V Rising server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -18,29 +19,12 @@ sort: 2
 related: ["gameserver/v-rising/add-admin", "gameserver/v-rising/download-savegame", "gameserver/v-rising/install-bepinex", "gameserver/v-rising/add-savegame"]
 ---
 
-V Rising mods are based on the **BepInEx** framework. You need to install BepInEx first before you can add mods. See [Install BepInEx](/tutorials/gameserver/v-rising/install-bepinex).
-
-> [!WARNING]
-> Stop your server before adding mods. After a game update, mods may be incompatible and cause crashes.
-
-1. **Download mods**\
-   Download the desired mods from [Thunderstore](https://thunderstore.io/c/v-rising/) or [Nexus Mods](https://www.nexusmods.com/vrising).
-
-2. **Stop the server**\
-   Stop your server via the dashboard.
-
-3. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
-
-4. **Upload mod files**\
-   Extract the mod and upload the `.dll` file(s) to the following directory:
-
-   ```text
-   /BepInEx/plugins/
-   ```
-
-5. **Start the server**\
-   Start your server.
+V Rising mods are based on the mod framework **BepInEx**. You can find mods on [Thunderstore](https://thunderstore.io/c/v-rising/) or [Nexus Mods](https://www.nexusmods.com/vrising), for example.
 
 > [!IMPORTANT]
-> All players must have the **same mods** installed locally to join the server.
+> Your V Rising server starts without BepInEx. If you upload BepInEx and mods (e.g. `.dll` files in the `BepInEx/plugins` folder) via SFTP, the files stay on the server, but the server does not load them on start. You therefore cannot use mods on your V Rising server at the moment.
+
+You can find more on this under [Install BepInEx](/tutorials/gameserver/v-rising/install-bepinex).
+
+> [!TIP]
+> If you have questions about mods on your V Rising server, open a [support ticket](https://emeraldhost.de/en/support).

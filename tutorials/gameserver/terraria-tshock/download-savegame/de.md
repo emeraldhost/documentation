@@ -6,6 +6,7 @@ description: "Savegame von einem Terraria tShock Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria-tshock"]
 author: "EmeraldHost Team"
@@ -46,13 +47,13 @@ Du kannst die Welt Deines Servers jederzeit auf Deinen PC herunterladen – zum 
 
 > [!TIP]
 > **Welche Datei ist die richtige?**\
-> Welche Welt geladen wird, erkennst Du am Feld **World Name** im **Config-Editor** der Verwaltung. Steht dort z.B. `MeineWelt`, benötigst Du die Datei `MeineWelt.wld`.
+> Welche Welt geladen wird, erkennst Du am Feld **Weltname** im **Config-Editor** der Verwaltung (Bereich **Welt und Backups**, Standard: `world`). Steht dort z.B. `MeineWelt`, benötigst Du die Datei `MeineWelt.wld`.
 
 ## Weitere Daten, die zum Spielstand gehören
 
 | Pfad | Inhalt |
 |------|--------|
-| `/<World Name>.wld` | Die Welt selbst – Gelände, Bauten, Truhen, NPCs |
+| `/<Weltname>.wld` | Die Welt selbst – Gelände, Bauten, Truhen, NPCs |
 | `/tshock/tshock.sqlite` | Accounts, Gruppen, Banns und – bei aktivierten Server Side Characters – die Charakterdaten der Spieler |
 | `/tshock/config.json` | Die Servereinstellungen von tShock |
 | `/tshock/backups/` | Die automatischen Weltsicherungen von tShock |

@@ -6,6 +6,7 @@ description: "Savegame von einem Citadel Forged with Fire Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["citadel-forged-with-fire"]
 author: "EmeraldHost Team"
@@ -22,6 +23,9 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 
 > [!WARNING]
 > Stoppe Deinen Server, bevor Du die Dateien herunterlädst. Dein Server speichert im laufenden Betrieb automatisch – lädst Du währenddessen herunter, kann der Spielstand unvollständig sein.
+
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung unter **Welten**: Dort lädst Du den Spielstand über **Herunterladen** auf Deinen PC.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -54,7 +58,7 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 > Möchtest Du auch Deine Servereinstellungen sichern, lade zusätzlich folgenden Ordner herunter:
 >
 > ```text
-> /Config/
+> /Citadel/Saved/Config/WindowsServer/
 > ```
 >
 > Dort liegt unter anderem die `Game.ini` mit Deinen Servereinstellungen.

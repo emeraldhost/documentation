@@ -6,7 +6,7 @@ description: "Add a savegame to a Minecraft PocketMine Edition server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-pocketmine"]
 author: "EmeraldHost Team"
@@ -19,10 +19,10 @@ sort: 3
 related: ["gameserver/minecraft-pocketmine/add-admin", "gameserver/minecraft-pocketmine/add-mods", "gameserver/minecraft-pocketmine/create-backup", "gameserver/minecraft-pocketmine/download-savegame"]
 ---
 
-With PocketMine-MP a save is always a **complete folder** and never a single file. All worlds are stored in the `worlds` folder in the main folder of your server. Which world gets loaded is decided by the `level-name` entry in the `server.properties` file.
+With PocketMine-MP a save is always a **complete folder** and never a single file. All worlds are stored in the `worlds` folder in the main folder of your server. Which world gets loaded is decided by the `level-name` entry in the `server.properties` file. You set this entry in the dashboard in the **Config Editor**, in the **World** section, in the **World name** field.
 
 > [!IMPORTANT]
-> Just placing a world in the folder is **not** enough. PocketMine-MP only loads the world that is set under `level-name`. If the name does not match the folder name, the server generates a completely new world instead.
+> Just placing a world in the folder is **not** enough. PocketMine-MP only loads the world that is set in the **World name** field. If the name does not match the folder name, the server generates a completely new world instead.
 
 ## Structure of a world folder
 
@@ -66,13 +66,16 @@ If you want to transfer a world from your Minecraft Bedrock client, you can find
 > [!WARNING]
 > PocketMine-MP **cannot** load `.mcworld` files directly. Rename the file from `.mcworld` to `.zip`, extract it on your PC and upload the extracted folder.
 
+> [!TIP]
+> Without SFTP, use the **Worlds** page of your dashboard: via **Upload world** you upload a world as a `.zip` or `.tar.gz` archive, and it is extracted on the server automatically. Rename a `.mcworld` file to `.zip` first. Via **Set as standard** you then make it the loaded world there.
+
 ## Upload the savegame
 
 1. **Stop the server**\
    Stop your server via the dashboard. While the server is running it constantly writes to the loaded world.
 
 2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection) or use the file browser in the dashboard.
+   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection). The file browser of the dashboard only uploads single files, not complete folders.
 
 3. **Open the directory**\
    In the main folder of your server, navigate to the following folder:
@@ -84,22 +87,11 @@ If you want to transfer a world from your Minecraft Bedrock client, you can find
 4. **Upload the world folder**\
    Upload the complete folder of your world with all files it contains. Use a folder name without spaces or special characters, for example `my_world`.
 
-5. **Open server.properties**\
-   In the main folder of your server, open the file:
-
-   ```text
-   server.properties
-   ```
+5. **Open the Config Editor**\
+   Open the **Config Editor** in the dashboard of your server.
 
 6. **Enter the world name**\
-   Look for the following entry and set it to the folder name of your uploaded world:
-
-   ```text
-   level-name=my_world
-   ```
-
-   > [!NOTE]
-   > The world name cannot be changed through a field in the dashboard. You only set it here in `server.properties`.
+   In the **World** section, enter the folder name of your uploaded world in the **World name** field, for example `my_world`. The value ends up as `level-name` in `server.properties`.
 
 7. **Start the server**\
    Save the change and start your server. On startup your uploaded world is now loaded.
@@ -122,14 +114,14 @@ If you want to transfer a world from your Minecraft Bedrock client, you can find
 
 ## Let the server generate a new world
 
-If the folder set under `level-name` does not exist, PocketMine-MP creates the world on startup. This is controlled by the following entries in `server.properties`:
+If the folder set in the **World name** field does not exist, PocketMine-MP creates the world on startup. This is controlled by the following entries in `server.properties`:
 
-| Entry | Meaning |
-|-------|---------|
-| `level-name` | Folder name of the world |
-| `level-seed` | Seed of the new world |
-| `level-type` | Generator used to create the world |
-| `generator-settings` | Additional settings for the generator |
+| Entry | Field in the Config Editor (**World** section) | Meaning |
+|-------|------------------------------------------------|---------|
+| `level-name` | **World name** | Folder name of the world |
+| `level-seed` | **Seed** | Seed of the new world |
+| `level-type` | **World type** (**Default** or **Flat**) | Generator used to create the world |
+| `generator-settings` | no field, only in the file | Additional settings for the generator |
 
 ## Manage multiple worlds
 

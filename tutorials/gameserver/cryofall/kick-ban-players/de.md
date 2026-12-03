@@ -6,6 +6,7 @@ description: "Spieler auf einem CryoFall Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["cryofall"]
 author: "EmeraldHost Team"
@@ -137,6 +138,8 @@ CryoFall kennt kein Serverpasswort. Möchtest Du Deinen Server privat halten, nu
    ```text
    /mod.whiteList.enabled 1
    ```
+
+   Alternativ schaltest Du die Whitelist in der Verwaltung im **Config-Editor** mit dem Schalter **Whitelist** ein.
 
 3. **Liste prüfen**\
    Kontrolliere das Ergebnis:

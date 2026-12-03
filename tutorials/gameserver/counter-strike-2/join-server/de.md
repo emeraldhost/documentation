@@ -6,7 +6,7 @@ description: "Einem Counter-Strike 2 Server beitreten"
 tags: []
 date: "2026-04-03"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["counter-strike-2"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/counter-strike-2/change-map", "gameserver/counter-strike-2
 ## Verbindungsdaten finden
 
 > [!NOTE]
-> Die IP-Adresse und den Port Deines Servers findest Du in der **Verwaltung** Deines Servers unter der Übersicht. Falls ein Server Passwort gesetzt ist, wirst Du beim Beitreten danach gefragt.
+> Die IP-Adresse und den Port Deines Servers findest Du in der **Verwaltung** Deines Servers unter der Übersicht. Falls im **Config-Editor** im Feld **Server-Passwort** ein Passwort gesetzt ist, wirst Du beim Beitreten danach gefragt.
 
 ## Über den Steam-Server-Browser
 
@@ -58,6 +58,9 @@ related: ["gameserver/counter-strike-2/change-map", "gameserver/counter-strike-2
 
 3. **Internet-Tab öffnen**\
    Wähle den Tab **Internet** und nutze den Filter, um nach dem Namen Deines Servers zu suchen.
+
+   > [!NOTE]
+   > In der öffentlichen Serverliste erscheint Dein Server nur, wenn Du im **Config-Editor** im Feld **Steam-Server-Token** einen Token eingetragen hast, siehe [Server konfigurieren](/tutorials/gameserver/counter-strike-2/configure-server).
 
 4. **Server beitreten**\
    Wähle Deinen Server aus der Liste und klicke auf **Verbinden**.

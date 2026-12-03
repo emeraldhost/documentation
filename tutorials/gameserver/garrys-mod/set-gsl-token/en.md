@@ -6,6 +6,7 @@ description: "Set the GSL Token (Steam Game Server Login Token) on a Garry's Mod
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -62,7 +63,7 @@ To create a token, your Steam account must meet the following requirements:
    Navigate to the **Config Editor**.
 
 3. **Enter the token**\
-   Paste the token into the **Steam Account Token** field. The field expects exactly 32 characters made up of letters and digits. Your server then starts with the parameter:
+   Paste the token into the **Steam game server token** field. The field expects exactly 32 characters made up of letters and digits. Your server then starts with the parameter:
 
    ```text
    +sv_setsteamaccount EXAMPLETOKEN00000000000000000000
@@ -77,7 +78,7 @@ To create a token, your Steam account must meet the following requirements:
    Open the console in the dashboard of your server and watch the startup.
 
 2. **Check the startup**\
-   An invalid or expired token prevents the server from starting. If your server does not start, check the token in the **Steam Account Token** field for typos and spaces and compare it with the token in the list at [Steam Game Server Accounts](https://steamcommunity.com/dev/managegameservers).
+   An invalid or expired token prevents the server from starting. If your server does not start, check the token in the **Steam game server token** field for typos and spaces and compare it with the token in the list at [Steam Game Server Accounts](https://steamcommunity.com/dev/managegameservers).
 
 ## Renew the token
 
@@ -87,7 +88,7 @@ If your token has fallen into the wrong hands or no longer works, simply create 
    Open [https://steamcommunity.com/dev/managegameservers](https://steamcommunity.com/dev/managegameservers) again and select **Regenerate token** for the affected token. This invalidates the old token.
 
 2. **Enter the new token**\
-   Enter the new token in the **Steam Account Token** field as described above, save the setting and restart your server.
+   Enter the new token in the **Steam game server token** field as described above, save the setting and restart your server.
 
 > [!NOTE]
 > If you change the password of your Steam account or it is reset, all of your existing tokens become invalid. Tokens that no server logs in with for a long time also expire. In both cases, generate a new token and enter it in the dashboard again.

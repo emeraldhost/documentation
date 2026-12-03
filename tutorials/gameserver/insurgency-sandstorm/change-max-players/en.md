@@ -6,6 +6,7 @@ description: "Change maximum players on an Insurgency: Sandstorm server"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ related: ["gameserver/insurgency-sandstorm/change-gamemode-settings", "gameserve
    Navigate to the **Config Editor**.
 
 3. **Adjust player count**\
-   Enter the desired number in the **Maximum Players** field.
+   Enter the desired number in the **Maximum players** field in the **General** group (1 to 64).
 
 4. **Restart the server**\
    Save the setting and restart your server.

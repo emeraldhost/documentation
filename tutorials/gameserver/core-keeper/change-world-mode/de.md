@@ -6,6 +6,7 @@ description: "Welt Modus auf einem Core Keeper Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -24,13 +25,16 @@ related: ["gameserver/core-keeper/change-server-name", "gameserver/core-keeper/c
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Welt Modus eintragen**\
-   Trage im Feld **Welt Mode** den gewünschten Wert ein:
+3. **Welt Modus einstellen**\
+   Stelle im Bereich **Welt** den Schalter **Harter Modus** ein:
 
-   | Wert | Beschreibung |
+   | Schalter | Beschreibung |
    |------|-------------|
-   | `0` | Normaler Modus |
-   | `1` | Harter Modus |
+   | Ausgeschaltet (Standard) | Normaler Modus |
+   | Eingeschaltet | Harter Modus mit stärkeren Gegnern |
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
+
+> [!NOTE]
+> Der Modus gilt nur für eine neue Welt. Eine bestehende Welt behält ihren Modus. Für eine neue Welt trägst Du eine neue [Weltnummer](/tutorials/gameserver/core-keeper/change-world-index) ein.

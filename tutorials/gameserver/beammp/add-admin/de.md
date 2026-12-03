@@ -6,6 +6,7 @@ description: "Admin auf einem BeamMP Server hinzufügen"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["beammp"]
 author: "EmeraldHost Team"
@@ -32,10 +33,10 @@ BeamMP verfügt standardmäßig über kein integriertes Admin-System. Admins wer
    Lade ein Admin-Plugin aus dem BeamMP-Forum oder einer vertrauenswürdigen Quelle herunter.
 
 4. **Plugin hochladen**\
-   Lade das Plugin in das folgende Verzeichnis auf Deinem Server hoch:
+   Lade den Ordner des Plugins in das folgende Verzeichnis auf Deinem Server hoch. Jedes Plugin liegt dort in einem eigenen Unterordner:
 
    ```text
-   /Resources/Server/
+   /Resources/Server/<Plugin-Name>/
    ```
 
 5. **Plugin konfigurieren**\

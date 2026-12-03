@@ -6,6 +6,7 @@ description: "Spielmodus auf einem Barotrauma Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -25,13 +26,17 @@ related: ["gameserver/barotrauma/add-mods", "gameserver/barotrauma/add-savegame"
    Navigiere zum **Config-Editor**.
 
 3. **Spielmodus auswählen**\
-   Trage im Feld **Gamemode** den gewünschten Wert ein:
+   Wähle im Bereich **Runde und Spielmodus** im Feld **Spielmodus** den gewünschten Modus aus:
 
-   | Wert | Beschreibung |
-   |------|-------------|
-   | `Sandbox` | Freies Spielen ohne Einschränkungen |
-   | `Mission` | Einzelne Missionen spielen |
-   | `Campaign` | Kampagnen-Modus mit Fortschritt |
+   | Auswahl | Beschreibung |
+   |---------|-------------|
+   | **Sandbox** | Freies Erkunden ohne Einschränkungen (Standard) |
+   | **Mission** | Einzelne Missionen spielen |
+   | **PvP** | Zwei Crews treten gegeneinander an |
+   | **Kampagne** | Kampagnen-Modus mit Spielstand |
+
+   > [!TIP]
+   > Im selben Bereich legst Du unter **Auswahl des Spielmodus** fest, wer den Spielmodus für die nächste Runde wählt: der Host (**Manuell**), der Zufall (**Zufällig**) oder die Spieler per **Abstimmung**.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

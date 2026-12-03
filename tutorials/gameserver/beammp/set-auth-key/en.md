@@ -6,6 +6,7 @@ description: "Set authentication key on a BeamMP server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["beammp"]
 author: "EmeraldHost Team"
@@ -30,7 +31,7 @@ To start your BeamMP server, you need an **authentication key**.
    Navigate to the **Config Editor**.
 
 4. **Enter key**\
-   Enter the key in the **Authentication Key** field.
+   In the **General** section, enter the key in the **Auth key** field. The key consists only of letters, digits and `-`.
 
 5. **Restart the server**\
    Save the setting and restart your server.

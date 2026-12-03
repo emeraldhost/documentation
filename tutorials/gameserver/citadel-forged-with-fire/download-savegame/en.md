@@ -6,6 +6,7 @@ description: "Download a savegame from a Citadel Forged with Fire server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["citadel-forged-with-fire"]
 author: "EmeraldHost Team"
@@ -22,6 +23,9 @@ You can download your server's save to your PC at any time – for example as an
 
 > [!WARNING]
 > Stop your server before downloading the files. Your server saves automatically while running – if you download during operation, the save can be incomplete.
+
+> [!TIP]
+> Without SFTP, open **Worlds** in the dashboard: there you download the save to your PC with **Download**.
 
 1. **Stop the server**\
    Stop your server via the dashboard.
@@ -54,7 +58,7 @@ You can download your server's save to your PC at any time – for example as an
 > If you also want to save your server settings, download the following folder in addition:
 >
 > ```text
-> /Config/
+> /Citadel/Saved/Config/WindowsServer/
 > ```
 >
 > It contains, among others, the `Game.ini` with your server settings.

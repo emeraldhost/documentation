@@ -6,6 +6,7 @@ description: "Download a savegame from a Don’t Starve Together server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dont-starve-together"]
 author: "EmeraldHost Team"
@@ -30,7 +31,7 @@ You can download your server's save to your PC at any time – for example as an
    Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection) or use the file browser in the dashboard.
 
 3. **Open the cluster folder**\
-   Navigate to the folder that contains the `cluster.ini` file. That is your cluster folder. Inside you will find the shard folders `Master` (overworld) and, if the caves are enabled, `Caves`.
+   Navigate to the `/DoNotStarveTogether/config/server/` folder. That is your cluster folder. Inside you will find the shard folders `Master` (overworld) and `Caves` (caves).
 
 4. **Download the save**\
    Download the complete `save` folder:
@@ -40,7 +41,7 @@ You can download your server's save to your PC at any time – for example as an
    ```
 
 5. **Download the caves**\
-   If the caves are enabled on your server, also download this folder:
+   Your server always starts the overworld and the caves. Therefore also download this folder:
 
    ```text
    <cluster folder>/Caves/save/
@@ -54,7 +55,7 @@ You can download your server's save to your PC at any time – for example as an
 
 > [!WARNING]
 > **Overworld and caves belong together**\
-> If your server uses the caves, always back up both `save` folders together. If you later restore only one of them, the overworld and the caves will no longer match.
+> Always back up both `save` folders together. If you later restore only one of them, the overworld and the caves will no longer match.
 
 > [!TIP]
 > **Restoring the savegame**\
@@ -63,3 +64,6 @@ You can download your server's save to your PC at any time – for example as an
 > [!NOTE]
 > **Regular backups**\
 > For automatic or regular backups you can also use the backup function: [Create Backup](/tutorials/gameserver/dont-starve-together/create-backup).
+
+> [!TIP]
+> Without SFTP, use the **Worlds** page in the dashboard: there you download the save, the overworld and caves always together. Learn more under [Manage worlds](/tutorials/gameserver/manage-worlds).

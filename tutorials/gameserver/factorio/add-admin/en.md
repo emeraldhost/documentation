@@ -6,7 +6,7 @@ description: "Add an admin to a Factorio server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["factorio"]
 author: "EmeraldHost Team"
@@ -89,4 +89,4 @@ Open the server console and enter the following command:
 | `/admins` | List all admins |
 
 > [!NOTE]
-> By default `allow_commands` is set to `admins-only` on a Factorio server, so only admins can run commands.
+> By default `allow_commands` is set to `admins-only` on a Factorio server, so only admins can run Lua commands like `/c`. You change this in the **Config Editor** in the **Console commands** field in the **Gameplay** group.

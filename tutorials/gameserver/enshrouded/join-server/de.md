@@ -6,7 +6,7 @@ description: "Enshrouded Server beitreten und Passwort finden"
 tags: []
 date: "2025-06-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["enshrouded"]
 author: "EmeraldHost Team"
@@ -22,13 +22,15 @@ related: ["gameserver/enshrouded/enable-text-chat", "gameserver/enshrouded/enabl
 ## Verbindungsdaten finden
 
 > [!WARNING]
-> Für die Verbindung benötigst Du die **IP-Adresse** und den **Query Port** Deines Servers. Den Query Port findest Du im **Config-Editor** Deines Servers in der Verwaltung. Verwende **nicht** den Game Port, sondern den Query Port!
+> Für die Verbindung benötigst Du die **IP-Adresse** und den **Query Port** Deines Servers. Verwende **nicht** den Game Port, sondern den Query Port!
 
 Die Serveradresse setzt sich zusammen aus: `IP-Adresse:Query-Port` (z.B. `169.254.169.254:15637`)
 
+Die Adresse, die Dir die Verwaltung in der Kopfzeile unter dem Namen Deines Servers und in der **Übersicht** anzeigt, enthält bei Enshrouded bereits den Query Port. Zusätzlich findest Du den Query Port im **Config-Editor** im **Expertenmodus** in der Kategorie **Server** im Feld **Query-Port**. Ändern kannst Du ihn nicht.
+
 ## Server Passwort finden
 
-Das Server Passwort wird in der Datei `enshrouded_server.json` gespeichert (bei den Usergruppen). Du findest die Datei entweder über den **Datei-Browser** in der Verwaltung oder per [SFTP](/tutorials/gameserver/establish-sftp-connection).
+Ein einzelnes Server-Passwort gibt es bei Enshrouded nicht. Gib beim Beitreten das Passwort einer **Rolle** ein, z.B. der Rolle `Friend`. Die Passwörter findest Du in der Verwaltung im **Config-Editor** in der Kategorie **Rollen und Passwörter**. Wie Du sie änderst, liest Du unter [Server Passwort ändern](/tutorials/gameserver/enshrouded/change-server-password).
 
 ## Über den Servernamen suchen
 

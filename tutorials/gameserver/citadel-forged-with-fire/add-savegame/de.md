@@ -6,6 +6,7 @@ description: "Savegame auf einem Citadel Forged with Fire Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["citadel-forged-with-fire"]
 author: "EmeraldHost Team"
@@ -47,6 +48,9 @@ Möchtest Du einen Spielstand von Deinem PC übertragen, findest Du ihn im Insta
    Du benötigst den **gesamten Inhalt** dieses Ordners. Einzelne Dateien daraus ergeben keinen nutzbaren Spielstand.
 
 ## Savegame hochladen
+
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung unter **Welten**: Über **Hochladen** ersetzt Du den Spielstand Deines Servers durch ein ZIP- oder tar.gz-Archiv Deines Savegame-Ordners.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung. Solange der Server läuft, speichert er automatisch weiter und würde Deine hochgeladenen Dateien wieder überschreiben.

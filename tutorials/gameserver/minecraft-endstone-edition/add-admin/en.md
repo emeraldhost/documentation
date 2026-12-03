@@ -6,7 +6,7 @@ description: "Add an admin to a Minecraft Endstone Edition server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -28,14 +28,15 @@ Endstone does not come with an admin system of its own, it uses the operator lev
 | `member` | Default level – can build, mine and craft |
 | `operator` | Full admin rights including all admin commands |
 
+You set which level new players get when they join for the first time in the dashboard in the **Config Editor**, in the **Players and access** section, in the **Default player permission** field (default: **Member**).
+
 > [!IMPORTANT]
-> For commands to be usable **in the in-game chat**, the following entry has to be set in the `server.properties` file in the main folder of your server:
+> For commands to be usable **in the in-game chat**, turn on the **Allow cheats** switch in the dashboard in the **Config Editor** in the **Gameplay** section (default: off) and restart your server. The `allow-cheats` entry in `server.properties` is set from this switch on every start, so changing it directly in the file has no effect.
 >
-> ```text
-> allow-cheats=true
-> ```
->
-> If it is set to `false`, even a player with the operator level cannot run commands in the chat. In the console of your server the commands are available regardless of this setting.
+> If the switch is off, even a player with the operator level cannot run commands in the chat. In the console of your server the commands are available regardless of this setting.
+
+> [!TIP]
+> Without commands, use the **Players** page of your dashboard: in the **Operators** list you add players or remove them again.
 
 ## Add an admin via the console
 

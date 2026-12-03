@@ -6,6 +6,7 @@ description: "Enable seasonal events on a Core Keeper server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -24,10 +25,13 @@ By default, Core Keeper follows the real calendar for seasonal events. However, 
    Open the dashboard of your server.
 
 2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
+   Navigate to the **Config Editor** and switch to **Expert mode**. Only there do you see the **Additional start parameters** field.
+
+   > [!NOTE]
+   > Older packages with a fixed number of slots do not have the **Additional start parameters** field. There you cannot force an event.
 
 3. **Select event**\
-   Enter the following in the **Additional Startup Parameters**:
+   Enter the following in the **Additional start parameters** field in the **Server** section:
 
    ```text
    -season EVENTNAME

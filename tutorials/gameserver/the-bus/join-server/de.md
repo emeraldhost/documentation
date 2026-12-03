@@ -6,7 +6,7 @@ description: "Einem The Bus Server beitreten"
 tags: []
 date: "2026-02-24"
 visibility: "public"
-updated: "2026-10-05"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-bus"]
 author: "EmeraldHost Team"
@@ -61,7 +61,7 @@ Deinen Server kannst Du auch über seinen Namen in der öffentlichen Serverliste
    Navigiere zum **Config-Editor**.
 
 3. **Serverliste aktivieren**\
-   Setze das Feld **Serverliste** auf `1`. Mit `0` wird Dein Server nicht in der öffentlichen Liste angezeigt.
+   Schalte **In der Serverliste** ein. Ist der Schalter aus, wird Dein Server nicht in der öffentlichen Liste angezeigt.
 
 4. **Speichern und neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
@@ -70,4 +70,4 @@ Deinen Server kannst Du auch über seinen Namen in der öffentlichen Serverliste
    Starte The Bus, öffne das **Multiplayer**-Menü und suche Deinen Server anhand seines Namens. Ist ein Server-Passwort gesetzt, gibst Du es beim Beitreten ein.
 
 > [!NOTE]
-> Den Namen Deines Servers legst Du im **Config-Editor** im Feld **Server Name** fest. Mehr dazu findest Du unter [Server konfigurieren](/tutorials/gameserver/the-bus/configure-server).
+> Den Namen Deines Servers legst Du im **Config-Editor** im Feld **Servername** fest. Mehr dazu findest Du unter [Server konfigurieren](/tutorials/gameserver/the-bus/configure-server).

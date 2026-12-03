@@ -6,6 +6,7 @@ description: "Add mods and plugins to a No More Room in Hell server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-more-room-in-hell"]
 author: "EmeraldHost Team"
@@ -118,8 +119,13 @@ Plugins on a No More Room in Hell server run through **Metamod:Source** and **So
    /nmrih/maps/
    ```
 
+   If the map comes with a `.nav` file (navigation for the zombies) and, on objective maps, a `.nmo` file (the objectives), upload them with the same name to the same folder. Materials, models and sounds of the map go to the `/nmrih/` folder.
+
 4. **Load the map**\
    Start your server and switch to the new map in the server console with `changelevel <map name>`. The map name is entered without the `.bsp` extension.
+
+> [!TIP]
+> If your server should load the map on every start, enter its name (without `.bsp`) in the dashboard in the **Config Editor** in the **Start map** field. Alternatively, manage your maps in the dashboard under **Worlds**: there you upload `.bsp`, `.nav` and `.nmo` files or a `.zip` archive and set which map is loaded on start.
 
 > [!NOTE]
 > **Steam Workshop**\

@@ -158,22 +158,23 @@ These entries only work in Conflict scenarios. For the numeric entries, `-1` mea
 
 ## Saving and Automatic Saves
 
-You set how often the server saves the game state automatically with the `"persistence"` entry. It is also located inside `"gameProperties"`, but outside the `missionHeader`. Follow the steps under [How to Add the missionHeader](#how-to-add-the-missionheader): stop the server, edit `config.json` via SFTP, start the server.
+You set how often the server saves the game state automatically in the dashboard in the **Config Editor**, in the **Gameplay and view** area, with the **Auto save every** field. The field writes the `autoSaveInterval` entry in the `"persistence"` section, which is located inside `"gameProperties"`, but outside the `missionHeader`. After the installation, it is set to `5`.
+
+You set how many saves the server keeps with the `saveRetention` entry. There is no field for it in the **Config Editor**. Add it to the existing `"persistence"` section and follow the steps under [How to Add the missionHeader](#how-to-add-the-missionheader): stop the server, edit `config.json` via SFTP, start the server.
 
 ```json
-"gameProperties": {
-  "persistence": {
-    "autoSaveInterval": 15,
-    "saveRetention": 5
-  }
+"persistence": {
+  "autoSaveInterval": 5,
+  "saveRetention": 5,
+  ...
 }
 ```
 
-Leave the other entries in `"gameProperties"` unchanged.
+`...` stands for the other entries in the `"persistence"` section (`databases` and `storages`). Leave them and the other entries in `"gameProperties"` unchanged.
 
 | Entry | Description |
 |-------|-------------|
-| `autoSaveInterval` | Interval between automatic saves in minutes (`0` to `60`, default `10`, `0` = disabled) |
+| `autoSaveInterval` | Interval between automatic saves in minutes (`0` to `60`, `0` = disabled). You set it in the **Config Editor** with **Auto save every**. |
 | `saveRetention` | How many save points are kept for the current scenario (`1` to `128`, default `10`) |
 
 If you want to disable saving completely, set the `m_eSaveTypes` entry in the `missionHeader` to `0`:

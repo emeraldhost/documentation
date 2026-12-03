@@ -6,7 +6,7 @@ description: "Einem RAGE:MP Server beitreten"
 tags: []
 date: "2026-04-09"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["ragemp"]
 author: "EmeraldHost Team"
@@ -25,6 +25,9 @@ related: ["gameserver/ragemp/add-scripts", "gameserver/ragemp/create-backup"]
 > Die IP-Adresse und den Port Deines Servers findest Du in der **Verwaltung** Deines Servers unter der Übersicht.
 
 ## Über den Servernamen suchen
+
+> [!IMPORTANT]
+> In der Serverliste erscheint Dein Server nur, wenn in der Verwaltung im **Config-Editor** der Schalter **In der Serverliste** eingeschaltet ist. Den angezeigten Namen legst Du im Feld **Servername** fest. Speichere die Einstellung und starte Deinen Server neu.
 
 1. **RAGE Multiplayer starten**\
    Starte RAGE Multiplayer.

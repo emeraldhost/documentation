@@ -6,6 +6,7 @@ description: "Spieler auf einem Don’t Starve Together Server kicken und bannen
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dont-starve-together"]
 author: "EmeraldHost Team"
@@ -72,7 +73,7 @@ Don’t Starve Together bringt Kick- und Ban-Funktionen direkt mit. Du kannst si
 
 ## Bannliste bearbeiten
 
-Alle Banns werden in der Datei `blocklist.txt` im Cluster-Ordner gespeichert. Bannst Du einen Spieler im Spiel, wird seine Klei-User-ID automatisch dort ergänzt. Du kannst die Datei aber auch selbst bearbeiten.
+Alle Banns werden in der Datei `blocklist.txt` im Cluster-Ordner gespeichert. Bannst Du einen Spieler im Spiel, wird seine Klei-User-ID automatisch dort ergänzt. Am einfachsten pflegst Du die Liste in der Verwaltung auf der Seite **Spieler** im Tab **Gebannte Spieler**, siehe [Spieler verwalten](/tutorials/gameserver/manage-players). Du kannst die Datei aber auch selbst bearbeiten.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -81,7 +82,7 @@ Alle Banns werden in der Datei `blocklist.txt` im Cluster-Ordner gespeichert. Ba
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server oder nutze den Datei-Browser in der Verwaltung.
 
 3. **blocklist.txt öffnen**\
-   Wechsle in den Ordner, in dem die Datei `cluster.ini` liegt, und öffne dort die Datei:
+   Wechsle in den Cluster-Ordner `/DoNotStarveTogether/config/server/` und öffne dort die Datei:
 
    ```text
    <Cluster-Ordner>/blocklist.txt

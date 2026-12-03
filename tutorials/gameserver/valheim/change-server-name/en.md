@@ -6,6 +6,7 @@ description: "Change server name on a Valheim server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ related: ["gameserver/valheim/change-branch", "gameserver/valheim/change-backup-
    Navigate to the **Config Editor**.
 
 3. **Enter server name**\
-   Enter the desired name in the **Server Name** field.
+   Enter the desired name in the **Server name** field. The name may be at most 60 characters long. Players find your server under this name in the Valheim server list.
 
 4. **Restart the server**\
    Save the setting and restart your server.

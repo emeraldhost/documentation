@@ -6,6 +6,7 @@ description: "Download the savegame from an Aloft server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["aloft"]
 author: "EmeraldHost Team"
@@ -30,14 +31,14 @@ You can download your server's savegame to your PC at any time – for example a
    Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
 
 3. **Open the directory**\
-   Navigate to the following directory:
+   Navigate to the following directory. If there are several `Data` folders with a number, take the one with the highest number:
 
    ```text
-   /Aloft/Saved/SaveGames/
+   /.wine/drive_c/users/container/AppData/LocalLow/Astrolabe Interactive/Aloft/Data06/Saves/
    ```
 
 4. **Download the files**\
-   Download the savegame files from this directory to your PC. The safest approach is to transfer the entire contents of the folder so that no part of the savegame is missing.
+   Download the `w_Aloft` folder completely to your PC. This is your server's world. The safest approach is to transfer the entire folder so that no part of the savegame is missing.
 
 5. **Start the server**\
    Start your server again.

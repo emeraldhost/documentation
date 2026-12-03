@@ -6,7 +6,7 @@ description: "Schritt-für-Schritt-Anleitung, wie Du in Minecraft Bedrock Editio
 tags: []
 date: "2025-08-26"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-bedrock"]
 author: "EmeraldHost Team"
@@ -20,7 +20,10 @@ related: ["gameserver/minecraft-bedrock/increase-slots", "gameserver/minecraft-b
 ---
 
 > [!CAUTION]
-> Die Welt-Dateien dürfen kein Archiv wie z. B. `.zip` oder `.mcworld` sein. Entpacke die Welt vorher. Achte darauf, dass der Ordnername unverändert bleibt.
+> Lädst Du die Welt wie unten beschrieben per Datei-Browser oder SFTP hoch, dürfen die Welt-Dateien kein Archiv wie z. B. `.zip` oder `.mcworld` sein. Entpacke die Welt vorher. Achte darauf, dass der Ordnername unverändert bleibt.
+
+> [!TIP]
+> Eine Welt als `.mcworld`- oder `.zip`-Datei lädst Du in der Verwaltung auf der Seite **Welten** über **Hochladen** hoch. Dort wird sie automatisch entpackt.
 
 1. **Server stoppen**\
    Stoppe Deinen Minecraft Bedrock Edition Server.
@@ -31,18 +34,11 @@ related: ["gameserver/minecraft-bedrock/increase-slots", "gameserver/minecraft-b
 3. **Welt hochladen**\
    Lade Deine neue Welt in den Ordner `worlds` hoch.
 
-4. **Datei öffnen**\
-   Öffne die Datei `server.properties` im Hauptordner Deines Servers.
+4. **Config-Editor öffnen**\
+   Navigiere in der Verwaltung zum **Config-Editor**.
 
-5. **Eintrag suchen**\
-   Suche den folgenden Eintrag:
+5. **Weltname ändern**\
+   Trage in der Gruppe **Welt** im Feld **Weltname** den Ordnernamen Deiner hochgeladenen Welt ein (z. B. `Neue Welt`). Der Config-Editor schreibt ihn als `level-name` in die Datei `server.properties`.
 
-    ```text
-    level-name=Bedrock level
-    ```
-
-6. **Wert ändern**\
-   Ändere den Wert auf den Namen Deiner hochgeladenen Welt (z. B. `level-name=Neue Welt`).
-
-7. **Server neustarten**\
-   Speichere die Datei und starte Deinen Server neu.
+6. **Speichern und starten**\
+   Klicke auf **Prüfen und speichern** und starte Deinen Server.

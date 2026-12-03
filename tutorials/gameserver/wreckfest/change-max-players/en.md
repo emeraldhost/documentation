@@ -6,6 +6,7 @@ description: "Change maximum players on a Wreckfest server"
 tags: []
 date: "2026-06-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["wreckfest"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ related: ["gameserver/wreckfest/change-server-name", "gameserver/wreckfest/chang
    Navigate to the **Config Editor**.
 
 3. **Adjust player count**\
-   Enter the desired number in the **Maximum Players** field.
+   Enter the desired number in the **Maximum players** field.
 
 4. **Restart the server**\
    Save the setting and restart your server.

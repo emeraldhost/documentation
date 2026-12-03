@@ -6,6 +6,7 @@ description: "GSL Token auf einem Insurgency: Sandstorm Server setzen"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -23,7 +24,7 @@ Der GSL Token (Game Server Login Token) wird benötigt, damit Dein Server in der
 ## Token generieren
 
 1. **Steam Game Server Seite öffnen**\
-   Öffne [https://steamcommunity.com/dev/managegameservers\x{FDD0}0\x{FDD1} und melde Dich mit Deinem Steam-Konto an.
+   Öffne [https://steamcommunity.com/dev/managegameservers](https://steamcommunity.com/dev/managegameservers) und melde Dich mit Deinem Steam-Konto an.
 
 2. **Token erstellen**\
    Erstelle einen neuen Token mit der App-ID **581320** (Insurgency: Sandstorm) und kopiere ihn.
@@ -37,7 +38,7 @@ Der GSL Token (Game Server Login Token) wird benötigt, damit Dein Server in der
    Navigiere zum **Config-Editor**.
 
 3. **Token eintragen**\
-   Füge den Token im Feld **GSL Token** ein und speichere die Einstellung.
+   Füge den Token in der Gruppe **Server und Mods** im Feld **Steam-Gameserver-Token** ein und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

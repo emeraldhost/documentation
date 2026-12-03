@@ -6,6 +6,7 @@ description: "Add mods to a Counter-Strike 2 server"
 tags: []
 date: "2026-04-03"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["counter-strike-2"]
 author: "EmeraldHost Team"
@@ -50,6 +51,9 @@ To use plugins and mods on your CS2 server, you need **Metamod** and **CounterSt
    ```text
    Game	csgo/addons/metamod
    ```
+
+   > [!NOTE]
+   > Every CS2 update ships a new `gameinfo.gi` and removes this line. If Metamod is installed, your server adds the line again automatically after an update. When setting it up for the first time, you add it yourself.
 
 6. **Start the server**\
    Start your server. Verify with the console command `meta list` that Metamod has been loaded.

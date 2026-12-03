@@ -6,7 +6,7 @@ description: "Einem No More Room in Hell Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-more-room-in-hell"]
 author: "EmeraldHost Team"
@@ -130,7 +130,7 @@ Damit Dein Server dauerhaft in der öffentlichen Serverliste geführt wird, ben�
    Speichere die Datei und starte Deinen Server. In der Serverkonsole erscheint anschließend die Meldung `Assigned persistent gameserver Steam ID`.
 
 > [!NOTE]
-> Bietet die Verwaltung Deines Servers ein eigenes Feld für den **GSL Token**, kannst Du den Token auch dort eintragen. Jeder Server benötigt einen eigenen Token. Die Direktverbindung über IP und Port funktioniert auch ohne Token.
+> Für den Token gibt es in der Verwaltung kein eigenes Feld, trage ihn deshalb wie oben beschrieben in die `autoexec.cfg` ein. Jeder Server benötigt einen eigenen Token. Die Direktverbindung über IP und Port funktioniert auch ohne Token.
 
 ## Welche Ports nutzt No More Room in Hell?
 

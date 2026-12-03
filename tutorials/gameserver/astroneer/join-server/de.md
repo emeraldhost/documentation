@@ -6,7 +6,7 @@ description: "Einem Astroneer Server beitreten"
 tags: []
 date: "2026-04-15"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["astroneer"]
 author: "EmeraldHost Team"
@@ -49,17 +49,7 @@ Einige Clients – insbesondere unter Linux oder auf dem Steam Deck, gelegentlic
 
 ### Auf dem Server
 
-1. **Verwaltung öffnen**\
-   Öffne die Verwaltung Deines Servers.
-
-2. **Config-Editor öffnen**\
-   Navigiere zum **Config-Editor**.
-
-3. **Verschlüsselung deaktivieren**\
-   Aktiviere den Schalter **Deaktiviere Encryption**.
-
-4. **Server neu starten**\
-   Speichere die Einstellung und starte Deinen Server neu.
+Im **Config-Editor** gibt es derzeit keinen Schalter, mit dem Du die Verschlüsselung Deines Servers selbst abschaltest. Die Verwaltung schreibt die Einstellung `net.AllowEncryption` in der `Engine.ini` bei jedem Serverstart neu, eine Änderung direkt in der Datei hat deshalb keine Wirkung. Wende Dich an unseren Support, wenn Du die Verschlüsselung auf dem Server abschalten musst.
 
 ### Auf dem Client
 

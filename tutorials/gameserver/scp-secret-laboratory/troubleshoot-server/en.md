@@ -6,7 +6,7 @@ description: "Find and fix common problems on an SCP: Secret Laboratory server"
 tags: []
 date: "2026-10-02"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -24,7 +24,7 @@ If your server does not show up in the server list, players can no longer join a
 > Create a [backup](/tutorials/gameserver/scp-secret-laboratory/create-backup) before every change to your server. This way you can always return to the last working state.
 
 > [!NOTE]
-> For SCP: Secret Laboratory, nothing is set in the Config Editor of the dashboard – the entire configuration is done via files over SFTP. Where the files are located is shown in [Edit configuration files](/tutorials/gameserver/scp-secret-laboratory/edit-config-files).
+> You change the most important settings such as server name, maximum players, contact email and automatic updates in the **Config Editor** of the dashboard, everything else directly in the configuration files. Which fields exist and where the files are located is shown in [Edit configuration files](/tutorials/gameserver/scp-secret-laboratory/edit-config-files).
 
 ## Check the console first
 
@@ -58,33 +58,19 @@ Almost every problem leaves traces in the server output. The console in the dash
 
    Your server is then back on the list – in this case you do not need the following steps.
 
-3. **Find out the game port**\
-   Open the dashboard of your server and note the game port shown under **Overview**.
+3. **Open the Config Editor**\
+   Open the dashboard of your server and navigate to the **Config Editor**.
 
-4. **Stop the server**\
-   Stop your server via the dashboard.
+4. **Enter the contact email**\
+   In the **General** section, enter a valid email address in the **Contact email** field, e.g. `admin@emerald.game`. The field writes the `contact_email` key to `config_gameplay.txt`.
 
-5. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+5. **Check online_mode**\
+   Make sure that `online_mode` is set to `true` (default) in `config_gameplay.txt`. There is no field of its own for this key: you find it in **Expert mode** under **More settings**, or via [SFTP](/tutorials/gameserver/establish-sftp-connection) in the file `/.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt` (replace `<Port>` with your game port from the **Overview**).
 
-6. **Check contact_email and online_mode**\
-   Open the following file – replace `<Port>` with your game port:
+6. **Save and restart**\
+   Click **Review and save** and choose **Restart**.
 
-   ```text
-   /.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt
-   ```
-
-   Enter a valid email address for `contact_email` and make sure that `online_mode` is set to `true` (default):
-
-   ```text
-   contact_email: admin@emerald.game
-   online_mode: true
-   ```
-
-7. **Start the server**\
-   Save the file and start your server via the dashboard.
-
-8. **Apply for verification**\
+7. **Apply for verification**\
    If your server is not verified yet, follow the [Get server verified](/tutorials/gameserver/scp-secret-laboratory/get-server-verified) guide. `contact_email` has to be set for this – otherwise the server rejects the `!verify` command.
 
 > [!TIP]
@@ -99,7 +85,7 @@ Almost every problem leaves traces in the server output. The console in the dash
 **Solution:**
 
 1. **Restart the server**\
-   Restart your server via the dashboard. On every start, your server is automatically brought to the current version.
+   Restart your server via the dashboard. If the **Automatic updates** switch is turned on in the **Config Editor** (default), your server checks for a new version on every start and installs it. If you have turned the switch off, turn it back on or use **Update Server** in the dashboard.
 
 2. **Check plugins**\
    If you use EXILED or LabAPI plugins, check in the console after the update whether all plugins were loaded. After a game update, plugins are often temporarily incompatible – see [Plugins not loading](/tutorials/gameserver/scp-secret-laboratory/plugins-not-loading).

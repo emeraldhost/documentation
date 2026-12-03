@@ -6,7 +6,7 @@ description: "Kick and ban players on a Space Engineers server"
 tags: []
 date: "2026-07-08"
 visibility: "public"
-updated: "2026-09-27"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -52,7 +52,7 @@ You can also ban players permanently via the ban list.
    Open the file `/config/SpaceEngineers-Dedicated.cfg`.
 
 4. **Ban the player**\
-   Find the `<Banned>` section and add one line per player with the SteamID64:
+   Find the `<Banned>` section (if the list is empty, it shows `<Banned />`). If the section is missing, add it directly before the last line `</MyConfigDedicated>`. Add one line per player with the SteamID64:
 
    ```xml
    <Banned>

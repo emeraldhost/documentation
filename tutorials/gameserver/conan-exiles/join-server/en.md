@@ -6,7 +6,7 @@ description: "Join a Conan Exiles server"
 tags: []
 date: "2026-04-09"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["conan-exiles"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/conan-exiles/enable-battleye", "gameserver/conan-exiles/en
 ## Find connection details
 
 > [!WARNING]
-> To connect you need the **IP address** and the **Query Port** of your server. You can find the Query Port in the **Config Editor** of your server in the dashboard. Use the **Query Port**, not the Game Port!
+> To connect you need the **IP address** and the **Query Port** of your server. You can find the Query Port in the dashboard of your server in the **Config Editor** in **Expert mode** in the **Query port** field (**Server and RCON** section). Use the **Query Port**, not the Game Port!
 
 ## Via Steam server browser
 

@@ -51,34 +51,21 @@ Auf einem Game-Master-Server gelten folgende Regeln:
 - Die Rolle kann nicht weitergegeben werden, solange dieser Spieler verbunden ist.
 
 > [!WARNING]
-> Ist kein Game Master auf dem Server, erhält der erste Spieler, der beitritt, die Game-Master-Rolle – auch wenn Du als Admin eingetragen bist. Als eingetragener Admin hast Du aber jederzeit selbst Zugriff auf die Game-Master-Oberfläche. Möchtest Du verhindern, dass Fremde die Rolle übernehmen, tritt Deinem Server als Erster bei oder schütze ihn mit einem **Server Passwort** im **Config-Editor**, solange Du nicht online bist.
+> Ist kein Game Master auf dem Server, erhält der erste Spieler, der beitritt, die Game-Master-Rolle – auch wenn Du als Admin eingetragen bist. Als eingetragener Admin hast Du aber jederzeit selbst Zugriff auf die Game-Master-Oberfläche. Möchtest Du verhindern, dass Fremde die Rolle übernehmen, tritt Deinem Server als Erster bei oder schütze ihn mit einem **Server-Passwort** im **Config-Editor**, solange Du nicht online bist.
 
 ### Dich als Admin eintragen
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor** und wechsle in den Bereich **Spieler und Rechte**.
 
 3. **SteamID64 eintragen**\
-   Öffne die Datei `config.json` und trage Deine SteamID64 im Bereich `"game"` unter `"admins"` ein:
+   Trage in der Liste **Admins ohne Passwort** Deine SteamID64 oder Deine IdentityId ein und klicke auf **Hinzufügen**. Die Liste kann maximal 20 Einträge enthalten.
 
-   ```json
-   "game": {
-     "admins": [
-       "76561198000000001"
-     ]
-   }
-   ```
-
-   Die Liste kann maximal 20 Einträge enthalten.
-
-   > [!TIP]
-   > Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server nicht startet.
-
-4. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 > [!TIP]
 > Wie Du Deine SteamID64 findest, erfährst Du in der Anleitung [SteamID64 herausfinden](/tutorials/gameserver/steamid64-find-out). Weitere Details zu Admins findest Du unter [Admin hinzufügen](/tutorials/gameserver/arma-reforger/add-admin) und [Admin werden](/tutorials/gameserver/arma-reforger/become-admin).
@@ -91,7 +78,7 @@ Zusätzlich kannst Du Dich im Spiel als Server-Admin anmelden. Lege dafür in de
 #login DeinAdminPasswort
 ```
 
-Als Admin in der `config.json` eingetragene Spieler können sich auch ohne Passwort mit `#login` anmelden. Weitere Befehle findest Du in der Anleitung [Admin werden](/tutorials/gameserver/arma-reforger/become-admin).
+Spieler in der Liste **Admins ohne Passwort** können sich auch ohne Passwort mit `#login` anmelden. Weitere Befehle findest Du in der Anleitung [Admin werden](/tutorials/gameserver/arma-reforger/become-admin).
 
 ## Budgets
 
@@ -110,11 +97,11 @@ Erreicht ein Budget 100 %, kann der Game Master von diesem Typ nichts mehr platz
 > Über die Funktion **Clear Destroyed Entities** in der Werkzeugleiste des Game Masters entfernst Du alle getöteten Soldaten und zerstörten Fahrzeuge. Dadurch wird Budget frei, das sie noch belegen.
 
 > [!NOTE]
-> Zusätzlich kannst Du die Anzahl der KI-Einheiten auf Deinem Server mit dem Eintrag `aiLimit` im Bereich `"operating"` der `config.json` serverweit begrenzen. Ist dieses Limit erreicht, kann kein System weitere KI-Einheiten erzeugen – das betrifft auch Einheiten, die der Game Master platzieren möchte. Wie das geht, erfährst Du in der Anleitung [KI deaktivieren oder begrenzen](/tutorials/gameserver/arma-reforger/disable-ai).
+> Zusätzlich kannst Du die Anzahl der KI-Einheiten auf Deinem Server im **Config-Editor** mit dem Feld **KI-Limit** serverweit begrenzen. Ist dieses Limit erreicht, kann kein System weitere KI-Einheiten erzeugen – das betrifft auch Einheiten, die der Game Master platzieren möchte. Wie das geht, erfährst Du in der Anleitung [KI deaktivieren oder begrenzen](/tutorials/gameserver/arma-reforger/disable-ai).
 
 ## Game-Master-Sitzungen speichern
 
-Sofern das Szenario Speichern unterstützt, legt der Server automatisch Speicherstände an. Standardmäßig erstellt er alle 10 Minuten einen Speicherstand (`autoSaveInterval`) und behält die letzten 10 (`saveRetention`). Beide Werte kannst Du im optionalen Bereich `"persistence"` unter `"gameProperties"` in der `config.json` anpassen, wie in der Anleitung [Szenario-Einstellungen ändern](/tutorials/gameserver/arma-reforger/change-scenario-settings) beschrieben.
+Sofern das Szenario Speichern unterstützt, legt der Server automatisch Speicherstände an. Wie oft, stellst Du im **Config-Editor** im Bereich **Gameplay und Sicht** im Feld **Automatisch speichern alle** ein (Eintrag `autoSaveInterval`, nach der Installation alle 5 Minuten). Standardmäßig behält der Server die letzten 10 Speicherstände (`saveRetention`). Diesen Wert passt Du im Bereich `"persistence"` unter `"gameProperties"` in der `config.json` an, wie in der Anleitung [Szenario-Einstellungen ändern](/tutorials/gameserver/arma-reforger/change-scenario-settings) beschrieben.
 
 > [!TIP]
 > Wie Du einen Speicherstand sicherst oder auf den Server lädst, erfährst Du in den Anleitungen [Savegame herunterladen](/tutorials/gameserver/arma-reforger/download-savegame) und [Savegame hinzufügen](/tutorials/gameserver/arma-reforger/add-savegame). Erstelle vor größeren Änderungen zusätzlich ein [Backup](/tutorials/gameserver/arma-reforger/create-backup).

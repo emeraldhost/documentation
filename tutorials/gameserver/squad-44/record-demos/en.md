@@ -6,6 +6,7 @@ description: "Enable demo recording on a Squad 44 server"
 tags: []
 date: "2026-04-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["squad-44"]
 author: "EmeraldHost Team"
@@ -26,10 +27,10 @@ Demos are recordings of matches that you can review later or use to investigate 
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Adjust Record Demos**\
-   Set the **Record Demos** field to the desired value:
-   - `true` – demo recording is enabled
-   - `false` – demo recording is disabled
+3. **Adjust Record demos**\
+   In the **General** section, set the **Record demos** switch:
+   - On (default): demo recording is enabled
+   - Off: demo recording is disabled
 
 4. **Restart the server**\
    Save the setting and restart your server.

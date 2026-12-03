@@ -6,7 +6,7 @@ description: "Einem Terraria tShock Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria-tshock"]
 author: "EmeraldHost Team"
@@ -61,7 +61,7 @@ tShock läuft ausschließlich auf der Serverseite. Du verbindest Dich deshalb mi
 
 ## Anmelden auf dem Server
 
-Ein tShock-Server verlangt standardmäßig **keine Anmeldung** – Du kommst also ohne Account auf den Server und spielst wie auf einem normalen Terraria-Server.
+Ein tShock-Server verlangt standardmäßig **keine Anmeldung** – Du kommst also ohne Account auf den Server und spielst wie auf einem normalen Terraria-Server. Möchtest Du eine Anmeldung vorschreiben, schalte in der Verwaltung im **Config-Editor** im Bereich **Spieler und Anti-Cheat** die Einstellung **Anmeldung erforderlich** ein.
 
 Hast Du Dir einen Account angelegt, meldest Du Dich im Ingame-Chat an:
 
@@ -75,12 +75,12 @@ Hast Du Dir einen Account angelegt, meldest Du Dich im Ingame-Chat an:
 ## Serverpasswort
 
 > [!NOTE]
-> Das Serverpasswort eines tShock-Servers steht nicht in der Verwaltung, sondern im Wert `ServerPassword` in der Datei `/tshock/config.json`. Ist dort nichts eingetragen, kann jeder ohne Passwort beitreten. Nach einer Änderung genügt der Befehl `reload` in der Serverkonsole – ein Neustart ist nicht nötig.
+> Das Serverpasswort eines tShock-Servers legst Du in der Verwaltung im **Config-Editor** im Bereich **Allgemein** im Feld **Server-Passwort** fest. Es wird als Wert `ServerPassword` in der Datei `/tshock/config.json` gespeichert. Ist dort nichts eingetragen, kann jeder ohne Passwort beitreten. Nach einer Änderung genügt der Befehl `reload` in der Serverkonsole – ein Neustart ist nicht nötig.
 
 ## Häufige Ursachen für einen fehlgeschlagenen Beitritt
 
 > [!WARNING]
-> Client und Server müssen **dieselbe Terraria-Version** verwenden. Jede tShock-Version ist für eine ganz bestimmte Terraria-Version gebaut; passt Deine Spielversion nicht dazu, lehnt der Server die Verbindung mit einem Versionshinweis ab. Welche tShock-Version installiert wird, steuerst Du in der Verwaltung über das Feld **tShock Version**.
+> Client und Server müssen **dieselbe Terraria-Version** verwenden. Jede tShock-Version ist für eine ganz bestimmte Terraria-Version gebaut; passt Deine Spielversion nicht dazu, lehnt der Server die Verbindung mit einem Versionshinweis ab. Welche tShock-Version installiert wird, steuerst Du in der Verwaltung im **Config-Editor** über das Feld **tShock-Version** im Bereich **Server** (nur im **Expertenmodus** sichtbar, Standard: `latest`).
 
 > [!IMPORTANT]
 > Ein tShock-Server wird mit dem **normalen Terraria-Client** betreten – nicht mit dem tModLoader-Client. Umgekehrt kannst Du mit dem normalen Client keinem tModLoader-Server beitreten. Für einen tModLoader-Server brauchst Du den passenden Servertyp: [Terraria tModLoader Server beitreten](/tutorials/gameserver/terraria-tmodloader/join-server).
