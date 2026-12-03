@@ -41,7 +41,7 @@ You can also find the subdomain on the **Overview** page in the **Server Informa
 3. **Choose a subdomain**\
    In the **Choose subdomain** step, enter the name you want in the subdomain name field. If the name is still available, a message tells you so.
 
-   !["Manage Subdomain" dialog with the available name "pixelschmiede" in the "Subdomain Name" field (1), the domain emerald.game under "Select Domain" (2); below it the preview pixelschmiede.emerald.game](images/02-subdomain-waehlen.webp)
+   !["Manage Subdomain" dialog with the available name "pixelschmiede" in the "Subdomain Name" field (1), the domain emerald.game under "Select Domain" (2); below it the preview pixelschmiede.emerald.game](images/02-subdomain-waehlen.en.webp)
 
 4. **Select a domain**\
    Next to the name, choose the domain your name is attached to. The following are available:

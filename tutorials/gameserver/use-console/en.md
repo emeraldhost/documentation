@@ -63,7 +63,7 @@ The detached window also has buttons to start, stop and restart your server.
 3. **Send it**\
    Press `Enter` or click the send button on the right. The command is sent to your server and the response appears in the console.
 
-   ![Bottom lines of the live console with the command "say Der Server startet in 5 Minuten neu" without a slash in the input field, the slash icon to its left (1) and the send button to its right (2) highlighted](images/02-befehl-senden.en.webp)
+   ![Bottom lines of the live console with the command "say The server restarts in 5 minutes" without a slash in the input field, the slash icon to its left (1) and the send button to its right (2) highlighted](images/02-befehl-senden.en.webp)
 
 Which commands are available depends on the game. In Minecraft, for example, this command sends a message to all players:
 

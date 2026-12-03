@@ -40,7 +40,7 @@ To learn how to assign permissions, see [Manage roles and permissions](/tutorial
 
 Open your server's dashboard and click **Worlds** or **Saves** in the left sidebar. Below the description it says which world the server currently loads. On a phone you also see at the top whether your server is online and how many worlds are on it.
 
-!["Worlds" page with the buttons "Upload" and "New world" (1), the world "world" with the status "Active" (2) and the menu (…) of the row "Testwelt" (3) highlighted](images/01-weltenliste.webp)
+!["Worlds" page with the buttons "Upload" and "New world" (1), the world "world" with the status "Active" (2) and the menu (…) of the row "Testwelt" (3) highlighted](images/01-weltenliste.en.webp)
 
 The table shows each world with **Name**, **Path**, **Status**, **Size** and **Last changed**. In the **Status** column you find:
 
@@ -92,7 +92,7 @@ The standard world is the world your server loads on start. In a world's menu (*
 3. **Confirm**\
    Click **Stop, switch and start**, or **Switch and start** if the server is stopped.
 
-   !["Switch to Testwelt" dialog with the note that 2 players are connected and will be disconnected, the "What happens" section (1) and the "Stop, switch and start" button (2) highlighted](images/03-welt-wechseln-bestaetigen.webp)
+   !["Switch to Testwelt" dialog with the note that 2 players are connected and will be disconnected, the "What happens" section (1) and the "Stop, switch and start" button (2) highlighted](images/03-welt-wechseln-bestaetigen.en.webp)
 
 > [!NOTE]
 > In some games you choose the running world in the game itself, or the server always loads the most recently saved world. Then these two actions are missing, and the page description tells you how your game chooses the world.
@@ -105,7 +105,7 @@ The standard world is the world your server loads on start. In a world's menu (*
 2. **Enter a name**\
    Enter a name under **Name**. The dialog shows which characters your game allows and checks right away whether the name is free.
 
-   !["Create new world" dialog with the name "Abenteuer" (1), the seed 123456789 (2) and the enabled switch "Set as standard afterwards" (3)](images/04-neue-welt.en.webp)
+   !["Create new world" dialog with the name "Adventure" (1), the seed 123456789 (2) and the enabled switch "Set as standard afterwards" (3)](images/04-neue-welt.en.webp)
 
 3. **Enter a seed (optional)**\
    If your game supports a seed, you can enter it in the **Seed** field. The field is optional.
@@ -193,7 +193,7 @@ Some games automatically create their own backups of their world when saving. Yo
 2. **Restore**\
    Click **Restore** in the row's menu. For games with only one world the action is called **Take over**.
 
-   !["Restore points" section below the world table with three automatic backups of the world "Dedicated" from today and the open menu of the newest backup with the "Restore" entry highlighted](images/08-wiederherstellungspunkte.webp)
+   !["Restore points" section below the world table with three automatic backups of the world "Dedicated" from today and the open menu of the newest backup with the "Restore" entry highlighted](images/08-wiederherstellungspunkte.en.webp)
 
 3. **Confirm**\
    The **Restore an earlier state** dialog shows which state is restored. Everything that happened in the world since then is lost.

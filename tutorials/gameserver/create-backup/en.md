@@ -39,7 +39,7 @@ With a backup, you save your entire server with one click: world, configurations
 4. **Name the backup**\
    Enter a name in the **Backup Name** field that helps you recognize the backup later, e.g. "Before mod update". You cannot create the backup without a name.
 
-   !["Create Backup" dialog with the name "Vor Mod-Update" in the "Backup Name" field (1) and the "Create" button highlighted (2)](images/02-backup-benennen.en.webp)
+   !["Create Backup" dialog with the name "Before mod update" in the "Backup Name" field (1) and the "Create" button highlighted (2)](images/02-backup-benennen.en.webp)
 
 5. **Start the backup**\
    Click **Create**. You see the message "Backup is being created" with the note that this may take several minutes. Meanwhile, the backup shows its progress in the table.
@@ -95,7 +95,7 @@ Each row in the table has a menu (**…**) on the right. It offers the following
 2. **Choose restore**\
    Click **Restore**. The **Restore Backup** dialog opens and shows you once more which backup you are restoring your server from.
 
-   ![Backup list with the menu of the backup "Wöchentliches Backup" open and the "Restore" entry highlighted](images/04-backup-wiederherstellen-menue.en.webp)
+   ![Backup list with the menu of the backup "Weekly backup" open and the "Restore" entry highlighted](images/04-backup-wiederherstellen-menue.en.webp)
 
 3. **Check the existing-files option**\
    The option **Delete existing files before restoring** is enabled by default. It removes all existing server files before the backup is applied, so no old files are left behind.

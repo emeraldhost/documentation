@@ -80,7 +80,7 @@ For each setting, the Config Editor shows you:
 - **Description:** a short explanation of what the setting does.
 - **Default:** the default value, shown as **Default:**, and, if available, the allowed range.
 
-![Config editor in expert mode with "view-distance" in the "Search name or key" field (1) and the "View distance" setting with the view-distance key badge, the description and the default value with its range (2)](images/02-einstellung-suchen.webp)
+![Config editor in expert mode with "view-distance" in the "Search name or key" field (1) and the "View distance" setting with the view-distance key badge, the description and the default value with its range (2)](images/02-einstellung-suchen.en.webp)
 
 Some settings also carry a badge:
 
@@ -133,7 +133,7 @@ Your server reads its settings on start only. That is why the Config Editor asks
 4. **Confirm**\
    Depending on your choice, click **Stop, save and start**, **Stop and save** or **Save**. The bar shows the progress, e.g. **Stopping the server**, **Saving your changes** and **Starting the server**.
 
-   !["Save changes" dialog with the changed "Maximum players" setting from 20 to 30 (1), the options under "When saving" (2) and the "Stop, save and start" button (3)](images/04-aenderungen-speichern.webp)
+   !["Save changes" dialog with the changed "Maximum players" setting from 20 to 30 (1), the options under "When saving" (2) and the "Stop, save and start" button (3)](images/04-aenderungen-speichern.en.webp)
 
 If your server is already stopped, there is no dialog: the changes are saved directly and apply on the next start.
 

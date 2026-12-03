@@ -89,7 +89,7 @@ A few things apply to backups in particular:
 - **Backup slots:** When creating the task, you see how many of your backup slots are already in use.
 - **Auto-cleanup old backups:** If this option is enabled and all slots are in use, the oldest unlocked backup is deleted. Locked backups are never deleted.
 
-!["Create schedule" wizard at the "Action" step with the action "Backup" selected; the "Backup slots" display with 4 of 5 used and the enabled switch "Auto-cleanup old backups" are highlighted (1)](images/04-backup-alte-loeschen.webp)
+!["Create schedule" wizard at the "Action" step with the action "Backup" selected; the "Backup slots" display with 4 of 5 used and the enabled switch "Auto-cleanup old backups" are highlighted (1)](images/04-backup-alte-loeschen.en.webp)
 
 > [!WARNING]
 > If **Auto-cleanup old backups** is off and all backup slots are in use, no new backup is created and the run fails. The same happens when all existing backups are locked.

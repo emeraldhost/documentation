@@ -41,7 +41,7 @@ At the top left of the header, a colored indicator shows which state your server
 | **Expired** | Your server's runtime has ended. |
 | **Suspended** | Your server has been suspended. Our support team can help you. |
 
-![Header of a running gameserver with the status "Running" (1), the server ID (2) and the server address 169.254.169.254:25565 below the name (3) highlighted](images/01-kopfzeile-status-adresse.webp)
+![Header of a running gameserver with the status "Running" (1), the server ID (2) and the server address 169.254.169.254:25565 below the name (3) highlighted](images/01-kopfzeile-status-adresse.en.webp)
 
 Next to it is the **Server ID**, prefixed with `#`. Click it to copy it. The server ID helps our support team find your server quickly.
 
@@ -91,7 +91,7 @@ To stop your server:
 
 If your server hangs while shutting down, the **Force Stop** button replaces **Stop** while the status is **Stopping**. You also find it at any time in the **Actions** dropdown.
 
-![Header of a gameserver in the "Stopping" state (1) with the "Force stop" button highlighted (2)](images/05-stoppen-erzwingen.webp)
+![Header of a gameserver in the "Stopping" state (1) with the "Force stop" button highlighted (2)](images/05-stoppen-erzwingen.en.webp)
 
 > [!CAUTION]
 > **Force Stop** ends your server immediately. Unsaved progress and worlds can be lost. Always try **Stop** first and wait a moment.

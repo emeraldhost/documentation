@@ -140,7 +140,7 @@ Permissions define who may read, write or execute a file. Usually you don't need
    - **Archive:** packs all selected items into one archive.
    - **Delete:** deletes all selected items after a confirmation.
 
-   ![File browser with three selected folders world, world_nether and world_the_end (1) and the bar at the bottom with "3 items selected" and the actions "Move", "Archive", "Delete" and "Cancel" (2)](images/04-mehrere-markieren.webp)
+   ![File browser with three selected folders world, world_nether and world_the_end (1) and the bar at the bottom with "3 items selected" and the actions "Move", "Archive", "Delete" and "Cancel" (2)](images/04-mehrere-markieren.en.webp)
 
 3. **Clear the selection**\
    Click **Cancel** or press `Esc` to clear the selection.

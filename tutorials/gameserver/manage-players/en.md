@@ -53,7 +53,7 @@ At the top, depending on the game, you find the buttons **Add player**, **Messag
 
 Use the search field to find a specific player. Each row has a menu (**…**) on the right with the actions for that player. What does not work right now stays greyed out and names the reason, e.g. "Only works while your server is running."
 
-!["Players" page of a Minecraft server with the "Message everyone" and "Add player" buttons (1), the tabs "Online", "Allowlist", "Operators", "Banned" and "All known players" (2) and the menu (…) in Luca's row (3)](images/01-spielerseite.webp)
+!["Players" page of a Minecraft server with the "Message everyone" and "Add player" buttons (1), the tabs "Online", "Allowlist", "Operators", "Banned" and "All known players" (2) and the menu (…) in Luca's row (3)](images/01-spielerseite.en.webp)
 
 > [!NOTE]
 > If the players online show **Not available**, the server query is not answering. The dashboard then cannot see who is playing. You can still edit the lists.
@@ -74,7 +74,7 @@ Depending on the game and your server's state, the page shows a hint at the top 
 
 Some games come with their own web panel, currently txAdmin for FiveM. When it is switched on, the page shows the hint "You manage players in txAdmin" at the top with the **Open txAdmin** button below it, which opens the panel in a new tab. The page then hides its lists. You still see who is online here. As long as the panel's setup is still open, it also says where to find the PIN for the first login, with the **Go to console** link.
 
-!["Players" page of a FiveM server with the "You manage players in txAdmin" notice and the "Open txAdmin" button highlighted](images/02-txadmin-hinweis.webp)
+!["Players" page of a FiveM server with the "You manage players in txAdmin" notice and the "Open txAdmin" button highlighted](images/02-txadmin-hinweis.en.webp)
 
 How to switch on and set up txAdmin is explained in [Enable txAdmin](/tutorials/gameserver/fivem/enable-txadmin). Hytale has its own detail page per player, see [Manage Players on Hytale](/tutorials/gameserver/hytale/manage-players).
 
@@ -94,7 +94,7 @@ This is how you add a player to a list, e.g. as an admin or to the allowlist.
 4. **Add**\
    Click **Add** or the button that names the list.
 
-   !["Add player" dialog with "Finn" in the "Minecraft name" field (1), the "Allowlist" list chosen under "Where to?" (2) and the "Add to Allowlist" button (3)](images/03-spieler-hinzufuegen.webp)
+   !["Add player" dialog with "Finn" in the "Minecraft name" field (1), the "Allowlist" list chosen under "Where to?" (2) and the "Add to the Allowlist" button (3)](images/03-spieler-hinzufuegen.en.webp)
 
 Many games recognize players by their SteamID64 or Epic Games ID. To find them, see [Find out your SteamID64](/tutorials/gameserver/steamid64-find-out) and [Find out your Epic Games ID](/tutorials/gameserver/epicgamesid-find-out).
 
@@ -136,7 +136,7 @@ Kicking only works while your server is running.
 4. **Check further options**\
    If the player is online right now, the ban disconnects them immediately. For some games you can also block their IP address with **Ban the IP address too**. Then other accounts from the same connection cannot get onto the server either.
 
-   !["Ban Jonas" dialog with "Griefing" in the "Reason" field (1), the chosen duration "7 days" (2), the "Ban the IP address too" switch (3) and the "Ban for 7 days" button](images/05-spieler-bannen.webp)
+   !["Ban Jonas" dialog with "Griefing" in the "Reason" field (1), the chosen duration "7 days" (2), the "Ban the IP address too" switch (3) and the "Ban for 7 days" button](images/05-spieler-bannen.en.webp)
 
 5. **Confirm**\
    Click **Ban**, **Ban permanently** or, for a timed ban, **Ban for … days**.
