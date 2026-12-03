@@ -47,7 +47,7 @@ The `view-distance` determines **how many chunks the server loads and sends to c
 3. **Change the value**\
    Enter the value you want. You can choose from 3 to 32 chunks; the default is `10` ("Default: 10"). The **Unsaved changes** bar appears at the bottom.
 
-   ![Config editor, search "Sichtweite", "World" card: the "View distance" field with the value 12 is highlighted](images/01-sichtweite.en.webp)
+   ![Config editor, search "View distance", "World" card: the "View distance" field with the value 12 is highlighted](images/01-sichtweite.en.webp)
 
 4. **Review and save**\
    Click **Review and save**. If your server is running, the **Save changes** dialog opens.

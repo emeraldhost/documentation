@@ -59,7 +59,7 @@ A modpack is a ready-made collection of mods and settings. On the **Modpacks** p
 5. **Click Install**\
    Click **Install** at the bottom right.
 
-   !["Install Modpack" window of "All of Create" with the NeoForge tab (1), the selected version v2.9 marked "Matches your server" (2) and the "Install" button (3)](images/02-modpack-installieren.webp)
+   !["Install Modpack" window of "All of Create" with the NeoForge tab (1), the selected version v2.9 marked "Matches your server" (2) and the "Install" button (3)](images/02-modpack-installieren.en.webp)
 
 6. **Confirm the installation**\
    The **Confirm Installation** dialog opens with the hint "Installing a modpack will trigger a REINSTALLATION of your server!". Below it says:

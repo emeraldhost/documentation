@@ -34,7 +34,7 @@ The easiest way to enable the whitelist is the **Players** page of your server's
 2. **Add players**\
    Click **Add player**, enter the **Minecraft name**, choose **Allowlist** under **Where to?** and confirm with the button below it. It is best to add yourself first. Players who have been on your server before can also be added via **Add to Allowlist** in the **…** menu of the player list.
 
-   !["Add player" dialog with the Minecraft name Luca (1), "Allowlist" chosen under "Where to?" (2) and the "Add to Allowlist" button (3)](images/01-spieler-hinzufuegen.webp)
+   !["Add player" dialog with the Minecraft name Luca (1), "Allowlist" chosen under "Where to?" (2) and the "Add to the Allowlist" button (3)](images/01-spieler-hinzufuegen.en.webp)
 
 3. **Turn on the allowlist**\
    On the **Allowlist** card, turn on the **Allowlist on** switch. From now on, only players on the list can join.

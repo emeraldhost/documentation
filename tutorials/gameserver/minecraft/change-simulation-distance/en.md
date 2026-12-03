@@ -49,7 +49,7 @@ Chunks outside the simulation distance are still loaded (as long as they are ins
 3. **Change the value**\
    Type in the value you want or adjust it with the `-` and `+` buttons. The Config Editor shows you the range `3` to `32` chunks and the default value `10`.
 
-   ![Config editor, search "Simulationsweite", "World" card: the "Simulation distance" field with the value 8 is highlighted](images/01-simulationsweite.en.webp)
+   ![Config editor, search "Simulation distance", "World" card: the "Simulation distance" field with the value 8 is highlighted](images/01-simulationsweite.en.webp)
 
 4. **Review and save**\
    In the **Unsaved changes** bar, click **Review and save**. If your server is stopped, the change is saved right away and applies on the next start.

@@ -41,7 +41,7 @@ The **MOTD** (message of the day) is the server message players see below your s
 5. **Check the preview**\
    Next to the input fields, or below them on narrow screens, under **Preview in the server list**, you see how your server appears in the server list: with server icon, player count and your message. Every player sets the name in the first line themselves, it is not part of the MOTD.
 
-   ![Config editor, "Server message (MOTD)" field: the two lines with §aWillkommen auf emerald.game and §7Survival mit Freunden with the color swatches and formats under "Insert into line 2" (1) and the "Preview in the server list" (2)](images/01-motd.en.webp)
+   ![Config editor, "Server message (MOTD)" field: the two lines with §aWelcome to emerald.game and §7Survival with friends with the color swatches and formats under "Insert into line 2" (1) and the "Preview in the server list" (2)](images/01-motd.en.webp)
 
 6. **Review and save**\
    The **Unsaved changes** bar appears at the bottom. Click **Review and save**. If your server is stopped, the change is saved right away and applies on the next start.

@@ -116,7 +116,7 @@ If the log doesn't point to a clear culprit, you can find it by systematically h
 4. **Move half of the files**\
    Move half of the `.jar` files into the subfolder. The server only loads files that sit directly in the `plugins` or `mods` folder. Don't delete anything!
 
-   ![File browser in the plugins folder with the new subfolder deaktiviert, the "New Folder" button (1) and the folder deaktiviert (2) are highlighted](images/03-plugins-deaktiviert.en.webp)
+   ![File browser in the plugins folder with the new subfolder disabled, the "New Folder" button (1) and the folder disabled (2) are highlighted](images/03-plugins-deaktiviert.en.webp)
 
 5. **Start the server and test**\
    Start the server and check whether the crash still occurs.

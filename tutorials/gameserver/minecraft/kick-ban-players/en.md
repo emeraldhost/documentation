@@ -33,7 +33,7 @@ On the **Players** page of your server's dashboard you kick and ban players with
 
    ![Player list with the menu of Jonas open, the "Kick" and "Ban" entries are highlighted](images/01-spieler-menue.en.webp)
 
-   !["Kick Jonas" dialog with the reason "Bitte neu verbinden" (1) and the "Kick" button (2)](images/02-kicken.en.webp)
+   !["Kick Jonas" dialog with the reason "Please reconnect" (1) and the "Kick" button (2)](images/02-kicken.en.webp)
 
 3. **Set up the ban**\
    In the ban dialog you can optionally enter a **Reason** of up to 120 characters. Letters, numbers, spaces and `. , ! ? _ -` are allowed. The player sees the reason when trying to join. If the player is online, the ban disconnects them right away, no extra kick needed.
@@ -43,7 +43,7 @@ On the **Players** page of your server's dashboard you kick and ban players with
 4. **Ban the IP address too (optional)**\
    With the **Ban the IP address too** switch you also block the player's IP address. Other accounts from this network then cannot join either. On a computer, in the player list, this works for a player who is online right now while your server is running, or with the last IP address the console showed for them. On a phone and on the detail page the switch only appears while the player is online. The IP ban is permanent, even next to a timed ban.
 
-   !["Ban Jonas" dialog with the reason "Griefing am Spawn" (1), the duration "7 days" (2) and the "Ban the IP address too" switch (3)](images/03-bannen.webp)
+   !["Ban Jonas" dialog with the reason "Griefing at spawn" (1), the duration "7 days" (2) and the "Ban the IP address too" switch (3)](images/03-bannen.en.webp)
 
 5. **Ban a player in advance (optional)**\
    You can also ban players who have never been on your server: click **Add player**, enter the **Minecraft name**, choose **Ban** under **Where to?** and, if needed, enter a reason of up to 120 characters in the **Reason** field. The player sees it when trying to join. Then click **Ban**. On a phone the field is **Name or UUID**, you choose **Banned** under **Which list** and tap **Add**. There is no reason field there.

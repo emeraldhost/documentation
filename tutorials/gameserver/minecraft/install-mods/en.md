@@ -60,7 +60,7 @@ In the dashboard you install mods directly on your server. On the **Plugins & Mo
 4. **Start the installation**\
    Click **Install**. If there are dependencies, the button names the number of files, e.g. **Install 3 files**.
 
-   !["Install" window of Waystones with the newest version marked "Compatible" (1), the additional dependencies Balm and Fabric API (2) and the "Install 3 files" button (3)](images/02-mod-installieren.webp)
+   !["Install" window of Waystones with the newest version marked "Compatible" (1), the additional dependencies Balm and Fabric API (2) and the "Install 3 files" button (3)](images/02-mod-installieren.en.webp)
 
 5. **Wait for the download**\
    The message "Installation started" shows how many files are being downloaded. The mod's card shows the progress with "Downloading" and finally "Download completed". The files go into the `mods` folder.
@@ -117,7 +117,7 @@ If the installation fails, the message "Installation failed" names the reason, e
 
 On a Vanilla server the page shows "Vanilla runs neither plugins nor mods", on a limbo server "… loads neither plugins nor mods". All **Install** buttons are then grayed out. **Switch to Fabric** opens the **Change Version** dialog directly and switches your server to Fabric. How the switch works is explained in [Change Version](/tutorials/gameserver/minecraft/change-version).
 
-![Hint "Vanilla runs neither plugins nor mods" with the buttons "Switch to Paper" and "Switch to Fabric", "Switch to Fabric" is highlighted](images/05-vanilla-umstellen.webp)
+![Hint "Vanilla runs neither plugins nor mods" with the buttons "Switch to Paper" and "Switch to Fabric", "Switch to Fabric" is highlighted](images/05-vanilla-umstellen.en.webp)
 
 > [!WARNING]
 > Choose **Change version only** in the dialog to keep your files. **Change version + Delete files** deletes all existing files. Create a [Backup](/tutorials/gameserver/create-backup) first.

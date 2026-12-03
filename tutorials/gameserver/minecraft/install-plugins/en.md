@@ -67,7 +67,7 @@ Each card shows the name, last update, downloads, author and description. The bu
 4. **Start the installation**\
    Click **Install**. If there are dependencies, the button names the number of files, e.g. **Install 2 files**.
 
-   !["Install" window of EssentialsX Chat with the newest version marked "Compatible" (1), the additional dependency EssentialsX (2) and the "Install 2 files" button (3)](images/03-plugin-installieren.webp)
+   !["Install" window of EssentialsX Chat with the newest version marked "Compatible" (1), the additional dependency EssentialsX (2) and the "Install 2 files" button (3)](images/03-plugin-installieren.en.webp)
 
 5. **Wait for the download**\
    The message "Installation started" shows how many files are being downloaded. The plugin's card shows the progress with "Downloading" and finally "Download completed". The files go into the `plugins` folder.
@@ -122,7 +122,7 @@ On a Vanilla server the page shows "Vanilla runs neither plugins nor mods", on a
 
 **Switch to Paper** opens the **Change Version** dialog directly and switches your server to Paper. This needs the **Change Version** permission in your team. How the switch works is explained in [Change Version](/tutorials/gameserver/minecraft/change-version). After the switch the page shows the plugins for your new server software.
 
-![Notice "Vanilla runs neither plugins nor mods", the "Switch to Paper" button is highlighted](images/06-vanilla-umstellen.webp)
+![Notice "Vanilla runs neither plugins nor mods", the "Switch to Paper" button is highlighted](images/06-vanilla-umstellen.en.webp)
 
 > [!WARNING]
 > Choose **Change version only** in the dialog to keep your files. **Change version + Delete files** deletes all existing files. Create a [Backup](/tutorials/gameserver/create-backup) first.

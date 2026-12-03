@@ -107,7 +107,7 @@ The two most effective settings live in the `server.properties` file. You find t
 - **View distance** (`view-distance`) determines how many chunks the server loads and sends around each player. Fewer chunks mean significantly less load. See [Change View Distance](/tutorials/gameserver/minecraft/change-view-distance) for sensible values.
 - **Simulation distance** (`simulation-distance`) determines the radius in which mobs, redstone and plants are actively ticked. A lower simulation distance often saves the most tick time. Do not set it higher than the view distance. Details are in [Change Simulation Distance](/tutorials/gameserver/minecraft/change-simulation-distance).
 
-![Config editor, search "weite", "World" card: the fields "View distance" with the value 8 (1) and "Simulation distance" with the value 6 (2) are highlighted](images/02-sichtweite-simulationsweite.webp)
+![Config editor, search "distance", "World" card: the fields "View distance" with the value 8 (1) and "Simulation distance" with the value 6 (2) are highlighted](images/02-sichtweite-simulationsweite.en.webp)
 
 If your server is running, the Config Editor stops it when you save, because Minecraft rewrites `server.properties` on shutdown. Keep **Restart** selected so it starts again right away.
 
@@ -125,7 +125,7 @@ If your server runs Paper or Purpur, the **Config Editor** shows further values 
 | **Entity broadcast range** | How far players see creatures and items. Less saves performance, creatures then show up later |
 | **Chunk send rate** | How many chunks a player gets per second. Higher loads faster and costs bandwidth |
 
-![Config editor in expert mode, "Network and performance" card: "Active animals up to" with 16 (1), "Active monsters up to" with 24 (2) and "Monster limit" with 50 (3) are highlighted](images/03-netzwerk-und-leistung.webp)
+![Config editor in expert mode, "Network and performance" card: "Active animals up to" with 16 (1), "Active monsters up to" with 24 (2) and "Monster limit" with 50 (3) are highlighted](images/03-netzwerk-und-leistung.en.webp)
 
 The **Anti-Xray** setting in the **Gameplay** group hides ores from X-ray mods and texture packs, but costs some performance.
 
