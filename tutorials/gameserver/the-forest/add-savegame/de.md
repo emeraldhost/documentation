@@ -6,6 +6,7 @@ description: "Savegame auf einem The Forest Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-forest"]
 author: "EmeraldHost Team"
@@ -41,7 +42,23 @@ The Forest kennt **keinen Weltnamen**, sondern fünf feste **Save-Slots** (`1` b
 3. **Slot-Ordner auswählen**\
    Darin liegen die Ordner `Slot1` bis `Slot5`. Wähle den Ordner des Spielstands, den Du übertragen möchtest – Du benötigst den **kompletten Ordner** samt Inhalt.
 
-## Savegame hochladen
+## Spielstand in der Verwaltung hochladen
+
+1. **Spielstand packen**\
+   Packe den Slot-Ordner, z.B. `Slot1`, mit allen enthaltenen Dateien in eine `.zip`.
+
+2. **Welten öffnen**\
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Welten**.
+
+3. **Hochladen**\
+   Klicke oben auf **Hochladen**, wähle Deine `.zip` aus und klicke auf **Hochladen**. Ist der Slot schon belegt oder passt der Name nicht, wählst Du **Ersetzen** oder gibst unter **Neuer Name** eine freie Slot-Nummer von `1` bis `5` ein.
+
+4. **Spielstand aktivieren**\
+   Wähle im Menü (**…**) des hochgeladenen Spielstands **Als Standard festlegen** oder **Jetzt wechseln**. Die Verwaltung trägt den Slot dann im **Config-Editor** im Feld **Spielstand-Slot** ein.
+
+Prüfe danach im **Config-Editor** in der Kategorie **Spielstand und Welt**, dass **Beim Start** auf **Spielstand fortsetzen** steht. Mehr zur Seite **Welten** erfährst Du unter [Welten verwalten](/tutorials/gameserver/manage-worlds).
+
+## Savegame per SFTP hochladen
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung. Solange der Server läuft, schreibt er selbst in die Spielstandsdateien.
@@ -62,34 +79,24 @@ The Forest kennt **keinen Weltnamen**, sondern fünf feste **Save-Slots** (`1` b
 4. **Slot-Ordner hochladen**\
    Lade den kompletten Ordner `Slot1` (bzw. `Slot2` bis `Slot5`) mit allen enthaltenen Dateien in dieses Verzeichnis hoch. Ist dort bereits ein Ordner mit demselben Namen vorhanden, lösche ihn vorher oder benenne Deinen hochgeladenen Ordner auf eine freie Slot-Nummer um.
 
-5. **Slot in der Konfiguration eintragen**\
-   Öffne folgende Datei:
+5. **Slot im Config-Editor wählen**\
+   Öffne die **Verwaltung**, wechsle zum **Config-Editor** und wähle in der Kategorie **Spielstand und Welt** im Feld **Spielstand-Slot** den Slot, den Du hochgeladen hast, z.B. **Slot 1** für den Ordner `Slot1`.
 
-   ```text
-   /TheForestDedicatedServer_Data/forest/config/config.cfg
-   ```
-
-   Trage dort die Nummer des Slots ein, den Du hochgeladen hast:
-
-   ```text
-   slot 1
-   ```
-
-6. **Init Type auf Continue stellen**\
-   Öffne die **Verwaltung**, wechsle zum **Config-Editor** und setze das Feld **Init Type** von `New` auf `Continue`.
+6. **Beim Start auf Spielstand fortsetzen stellen**\
+   Stelle in derselben Kategorie das Feld **Beim Start** auf **Spielstand fortsetzen**.
 
 7. **Server starten**\
    Speichere alle Änderungen und starte Deinen Server. Beim Start wird jetzt Dein hochgeladener Spielstand geladen.
 
 > [!IMPORTANT]
-> **Init Type** muss auf `Continue` stehen. Bleibt der Wert auf `New`, erzeugt der Server bei jedem Start eine frische Welt und Dein Fortschritt wird nicht gespeichert – Dein hochgeladener Spielstand wäre damit verloren.
+> **Beim Start** muss auf **Spielstand fortsetzen** stehen. Steht dort **Neues Spiel beginnen**, erzeugt der Server bei jedem Start eine frische Welt und Dein Fortschritt wird nicht gespeichert – Dein hochgeladener Spielstand wäre damit verloren.
 
 > [!WARNING]
-> Einige Werte in der `config.cfg` werden beim Serverstart aus den Feldern der Verwaltung neu geschrieben – darunter `initType`, `serverName`, `serverPassword`, `serverPlayers`, `difficulty`, die Ports und `serverSteamAccount`. Ändere diese Werte deshalb ausschließlich in der Verwaltung. Der Wert `slot` ist davon nicht betroffen und bleibt in der Datei erhalten.
+> Einige Werte in der `config.cfg` werden beim Serverstart aus den Feldern der Verwaltung neu geschrieben – darunter `initType`, `serverName`, `serverPassword`, `serverPasswordAdmin`, `serverPlayers`, `difficulty`, `enableVAC`, die Ports und `serverSteamAccount`. Ändere diese Werte deshalb ausschließlich im **Config-Editor**. Auch den Wert `slot` stellst Du am einfachsten dort im Feld **Spielstand-Slot** ein.
 
 > [!CAUTION]
-> **Steam Account Token nicht vergessen**\
-> Ohne gültiges Steam Game Server Login Token (GSLT) läuft Dein Server anonym – dann kann es passieren, dass Spielerdaten und Spielstände nicht korrekt gespeichert werden. Erstelle Dir unter [steamcommunity.com/dev/managegameservers](https://steamcommunity.com/dev/managegameservers) ein Token mit der **App ID 242760** und trage es in der Verwaltung im **Config-Editor** im Feld **Steam Account Token** ein.
+> **Steam-Server-Token nicht vergessen**\
+> Ohne gültiges Steam Game Server Login Token (GSLT) läuft Dein Server anonym – dann kann es passieren, dass Spielerdaten und Spielstände nicht korrekt gespeichert werden. Erstelle Dir unter [steamcommunity.com/dev/managegameservers](https://steamcommunity.com/dev/managegameservers) ein Token mit der **App ID 242760** und trage es in der Verwaltung im **Config-Editor** in der Kategorie **Server und Leistung** im Feld **Steam-Server-Token** ein.
 
 > [!NOTE]
-> Der Server speichert automatisch. Wie oft, steuert der Wert `serverAutoSaveInterval` in der `config.cfg` – die Angabe erfolgt in Minuten, kleinere Werte als `15` sind nicht möglich.
+> Der Server speichert automatisch. Wie oft, stellst Du im **Config-Editor** in der Kategorie **Spielstand und Welt** im Feld **Automatisch speichern alle** ein – in Minuten, von `15` bis `60`. In der `config.cfg` steht der Wert als `serverAutoSaveInterval`.

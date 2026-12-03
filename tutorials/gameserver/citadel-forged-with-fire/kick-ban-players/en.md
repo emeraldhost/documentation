@@ -6,6 +6,7 @@ description: "Kick and ban players on a Citadel Forged with Fire server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["citadel-forged-with-fire"]
 author: "EmeraldHost Team"
@@ -43,7 +44,7 @@ You remove players from your Citadel Forged with Fire server using chat commands
    Enter the desired command together with the player name, for example:
 
    ```text
-   /server_kick Merlin Rulebreaking
+   /server_kick Max Rulebreaking
    ```
 
 > [!NOTE]

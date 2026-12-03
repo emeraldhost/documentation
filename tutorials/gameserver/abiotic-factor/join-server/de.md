@@ -6,6 +6,7 @@ description: "Einem Abiotic Factor Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["abiotic-factor"]
 author: "EmeraldHost Team"
@@ -43,7 +44,7 @@ Für Abiotic Factor ist **kein Eingabefeld für eine Direktverbindung über die 
    Aktualisiere die Serverliste, damit der Server neu abgefragt wird.
 
 6. **Beitreten**\
-   Wähle Deinen Server aus der Liste und klicke auf **Join**. Ist ein Server-Passwort gesetzt, wirst Du jetzt danach gefragt.
+   Wähle Deinen Server aus der Liste und klicke auf **Join**. Gib das Server-Passwort ein. Auf Deinem Server ist immer eins gesetzt, Du findest und änderst es im **Config-Editor** in der Kategorie **Allgemein** im Feld **Server-Passwort**.
 
 ## Über die Steam-Favoriten
 

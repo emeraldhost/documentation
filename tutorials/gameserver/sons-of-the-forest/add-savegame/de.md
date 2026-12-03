@@ -6,7 +6,7 @@ description: "Savegame auf einem Sons Of The Forest Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["sons-of-the-forest"]
 author: "EmeraldHost Team"
@@ -44,6 +44,26 @@ Du kannst einen lokalen Spielstand auf Deinen Server übertragen, um mit einer b
 
 ## Savegame hochladen und anwenden
 
+Auf Deinem Server liegt jeder Spielstand in einem nummerierten Slot von `1` bis `30`. Der Ordner eines Slots heißt wie die Slot-Nummer mit führenden Nullen auf zehn Stellen, Slot `2` liegt also im Ordner `0000000002`.
+
+### In der Verwaltung hochladen
+
+1. **Spielstand packen**\
+   Packe den Ordner Deines Spielstands mit allen enthaltenen Dateien in eine `.zip`. Benennst Du den Ordner vorher in eine zehnstellige Slot-Nummer wie `0000000002` um, übernimmt die Verwaltung diesen Slot.
+
+2. **Welten öffnen**\
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Welten**.
+
+3. **Hochladen**\
+   Klicke oben auf **Hochladen**, wähle Deine `.zip` aus und klicke auf **Hochladen**. Passt der Ordnername nicht als Slot, z.B. bei `1833122971`, fragt Dich der Dialog nach einem anderen Namen. Gib dann eine freie Slot-Nummer von `1` bis `30` ein.
+
+4. **Spielstand aktivieren**\
+   Wähle im Menü (**…**) des hochgeladenen Spielstands **Als Standard festlegen** oder **Jetzt wechseln**. Die Verwaltung trägt die Slot-Nummer dann im **Config-Editor** im Feld **Spielstand-Slot** ein.
+
+Mehr zur Seite **Welten** erfährst Du unter [Welten verwalten](/tutorials/gameserver/manage-worlds).
+
+### Per SFTP hochladen
+
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
 
@@ -51,7 +71,7 @@ Du kannst einen lokalen Spielstand auf Deinen Server übertragen, um mit einer b
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
 
 3. **Ordner umbenennen**\
-   Benenne den Spielstand-Ordner in eine zehnstellige Zahl mit führenden Nullen um. Diese Zahl ist später Dein Save-Slot.
+   Benenne den Spielstand-Ordner in eine zehnstellige Zahl mit führenden Nullen um. Diese Zahl ist später Dein Save-Slot und muss zwischen `1` und `30` liegen.
 
    > [!TIP]
    > **Beispiel**
@@ -68,27 +88,16 @@ Du kannst einen lokalen Spielstand auf Deinen Server übertragen, um mit einer b
    ```
 
 5. **Save-Slot eintragen**\
-   Öffne die Datei `/serverconfig/dedicatedserver.cfg` und passe folgende Werte an:
-
-   ```json
-   "SaveSlot": 2,
-   "SaveMode": "Continue",
-   ```
-
-   Die Zahl bei `SaveSlot` muss dem Ordnernamen ohne führende Nullen entsprechen (`0000000002` entspricht also `2`).
-
-   > [!TIP]
-   > Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server die Konfiguration nicht mehr einlesen kann.
+   Öffne in der Verwaltung den **Config-Editor**. Trage in der Kategorie **Welt und Spielstand** im Feld **Spielstand-Slot** die Nummer des Ordners ohne führende Nullen ein (`0000000002` entspricht also `2`) und stelle **Spielstand beim Start** auf **Fortsetzen**.
 
 6. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+   Speichere die Einstellungen und starte Deinen Server.
 
 > [!IMPORTANT]
-> `SaveMode` muss auf `Continue` stehen. Steht dort `New`, wird der Slot beim nächsten Serverstart mit einer frisch generierten Welt überschrieben und Dein hochgeladener Spielstand ist verloren.
+> **Spielstand beim Start** muss auf **Fortsetzen** stehen. Steht dort **Neu anlegen**, wird der Slot beim nächsten Serverstart mit einer frisch generierten Welt überschrieben und Dein hochgeladener Spielstand ist verloren.
 
-> [!TIP]
-> **Ohne Umbenennen**\
-> Du kannst den Ordnernamen auch unverändert lassen und stattdessen die Zahl des Ordners direkt als Save-Slot eintragen – bei einem Ordner `1833122971` also `"SaveSlot": 1833122971`. Wichtig ist nur, dass Ordnername und `SaveSlot` zusammenpassen.
+> [!NOTE]
+> Die Einstellungen stehen in der Datei `/serverconfig/dedicatedserver.cfg` als `SaveSlot` und `SaveMode`. Der Config-Editor schreibt sie dort hinein, Du musst die Datei also nicht selbst bearbeiten.
 
 > [!WARNING]
 > Existiert der Ordner `/serverconfig/Saves/DedicatedServer/Multiplayer/` noch nicht, starte den Server einmal, damit die Ordnerstruktur automatisch angelegt wird. Stoppe den Server anschließend wieder, bevor Du die Dateien hochlädst.

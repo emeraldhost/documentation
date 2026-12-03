@@ -6,6 +6,7 @@ description: "Join a StarRupture server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["starrupture"]
 author: "EmeraldHost Team"
@@ -67,7 +68,7 @@ StarRupture does **not** have a server browser. You connect exclusively by enter
 
 > [!CAUTION]
 > **Why no TCP is opened**\
-> The dedicated server ships with an HTTP remote control interface (visible in game as **Manage Server**) that contains a known, unauthenticated security vulnerability: attackers could use it to change passwords, manipulate saves or crash the server. Your server is therefore run with the start parameters `-RCWebControlDisable` and `-RCWebInterfaceDisable` and is only reachable via UDP. As a result **Manage Server** is deliberately unavailable – you change server settings through the dashboard or the `DSSettings.txt` file instead.
+> The dedicated server ships with an HTTP remote control interface (visible in game as **Manage Server**) that contains a known, unauthenticated security vulnerability: attackers could use it to change passwords, manipulate saves or crash the server. Your server is therefore run with the start parameters `-RCWebControlDisable` and `-RCWebInterfaceDisable` and is only reachable via UDP. As a result **Manage Server** is deliberately unavailable – you change the settings for the save and the save interval in the **Config Editor** of the dashboard instead.
 
 ## Connection problems
 

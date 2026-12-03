@@ -6,6 +6,10 @@ name:
   en: "Windows"
   de: "Windows"
 
+slug:
+  en: "windows"
+  de: "windows"
+
 description:
   en: "Guides for administering your Windows rootserver."
   de: "Anleitungen zur Verwaltung Deines Windows-Rootservers."

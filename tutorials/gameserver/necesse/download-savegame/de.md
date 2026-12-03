@@ -6,6 +6,7 @@ description: "Savegame von einem Necesse Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["necesse"]
 author: "EmeraldHost Team"
@@ -47,7 +48,7 @@ Du kannst die Welt Deines Servers jederzeit auf Deinen PC herunterladen – zum 
 
 > [!NOTE]
 > **Welche Datei ist die richtige?**\
-> Welche Welt Dein Server lädt, steht in der Verwaltung im **Config-Editor** im Feld **Save Name**. Steht dort zum Beispiel `Meine_Welt`, ist `Meine_Welt.zip` Deine aktuelle Welt.
+> Dein Server lädt beim Start immer die Welt `Save1`. Deine aktuelle Welt ist deshalb die Datei `Save1.zip`.
 
 > [!WARNING]
 > Entpacke die `.zip`-Datei nicht. Sowohl der Server als auch das Spiel erwarten die Welt als gepacktes Archiv.

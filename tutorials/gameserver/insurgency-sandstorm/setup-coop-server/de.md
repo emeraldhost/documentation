@@ -6,6 +6,7 @@ description: "Co-Op-Server auf einem Insurgency: Sandstorm Server einrichten"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 5
 related: ["gameserver/insurgency-sandstorm/set-map-cycle", "gameserver/insurgency-sandstorm/set-server-password", "gameserver/insurgency-sandstorm/team-kill-settings", "gameserver/insurgency-sandstorm/use-rcon"]
 ---
 
-Im Co-Op-Modus (z.B. **Checkpoint**) spielst Du gemeinsam mit anderen Spielern gegen KI-Gegner. Dazu legst Du ein Koop-Szenario fest und passt die Bot- und Modus-Einstellungen in der `Game.ini` an.
+Im Co-Op-Modus (z.B. **Checkpoint**) spielst Du gemeinsam mit anderen Spielern gegen KI-Gegner. Dazu legst Du im **Config-Editor** ein Koop-Szenario fest und passt die Bot-Einstellungen an. Weitere Modus-Einstellungen trägst Du in die `Game.ini` ein.
 
 ## Schritt 1: Koop-Szenario festlegen
 
@@ -26,50 +27,49 @@ Im Co-Op-Modus (z.B. **Checkpoint**) spielst Du gemeinsam mit anderen Spielern g
    Öffne die Verwaltung Deines Servers und navigiere zum **Config-Editor**.
 
 2. **Szenario und Map setzen**\
-   Trage im Feld **Szenario Name** ein Checkpoint-Szenario ein, z.B.:
+   Trage in der Gruppe **Allgemein** im Feld **Szenario** ein Checkpoint-Szenario ein, z.B.:
 
    ```text
    Scenario_Refinery_Checkpoint_Security
    ```
 
-   Setze im Feld **Map** die passende Karte (hier `Refinery`). Eine vollständige Liste findest Du unter [Szenario ändern](/tutorials/gameserver/insurgency-sandstorm/change-scenario).
+   Setze im Feld **Startkarte** die passende Karte (hier `Refinery`). Eine vollständige Liste findest Du unter [Szenario ändern](/tutorials/gameserver/insurgency-sandstorm/change-scenario).
 
 ## Schritt 2: Koop-Einstellungen anpassen
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Bot-Einstellungen anpassen**\
+   Passe im **Config-Editor** in der Gruppe **Koop und Bots** die gewünschten Felder an und speichere die Einstellungen:
 
-2. **Per SFTP verbinden**\
+   | Feld | Standard | Beschreibung |
+   |------|----------|--------------|
+   | **Stärke der KI** | `0,5` | Wie gut die KI-Gegner zielen und reagieren, von `0` (leicht) bis `1` (schwer) |
+   | **Verbündete Bots** | `4` | Wie viele KI-Mitspieler auf Deiner Seite kämpfen, wenn Plätze frei sind |
+   | **Mindestens Gegner** | `6` | Wie viele KI-Gegner mindestens gleichzeitig unterwegs sind |
+   | **Höchstens Gegner** | `12` | Wie viele KI-Gegner höchstens gleichzeitig unterwegs sind |
+   | **Start mit Fahrzeugen** (Expertenmodus) | an | Die Spieler starten auf Karten, die das unterstützen, mit einer Fahrzeugfahrt ins Einsatzgebiet |
+
+2. **Server stoppen**\
+   Für die folgenden Werte gibt es kein eigenes Feld. Stoppe Deinen Server über die Verwaltung.
+
+3. **Per SFTP verbinden**\
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
 
-3. **Game.ini öffnen**\
+4. **Game.ini öffnen**\
    Die Datei `Game.ini` befindet sich im Verzeichnis `Insurgency/Saved/Config/LinuxServer/`. Öffne sie.
 
-4. **Koop-Einstellungen eintragen**\
-   Füge den folgenden Abschnitt hinzu und passe die Werte an:
+5. **Gegnerzahl skalieren (optional)**\
+   Ergänze im Abschnitt `[/Script/Insurgency.INSCoopMode]` den folgenden Wert. Fehlt der Abschnitt, füge ihn hinzu:
 
    ```ini
    [/Script/Insurgency.INSCoopMode]
-   AIDifficulty=1
-   bUseVehicleInsertion=True
-   MinimumEnemies=5
-   MaximumEnemies=40
-   bBots=True
-   FriendlyBotQuota=8
    MaxPlayersToScaleEnemyCount=8
    ```
 
    | Einstellung | Standard | Beschreibung |
    |-------------|----------|--------------|
-   | `AIDifficulty` | `1` | Schwierigkeit der KI von einfach (`0`) bis schwer (`1`) |
-   | `bUseVehicleInsertion` | `True` | Gegner rücken per Fahrzeug ein |
-   | `MinimumEnemies` | `5` | Minimale Anzahl gegnerischer Bots |
-   | `MaximumEnemies` | `40` | Maximale Anzahl gegnerischer Bots |
-   | `bBots` | `True` | Aktiviert KI-Bots im Koop-Modus |
-   | `FriendlyBotQuota` | `8` | Füllt das Spieler-Team mit Bots auf |
    | `MaxPlayersToScaleEnemyCount` | `8` | Passt die Gegnerzahl an die Spieler-/Bot-Anzahl an |
 
-5. **Checkpoint-Einstellungen anpassen (optional)**\
+6. **Checkpoint-Einstellungen anpassen (optional)**\
    Für den Checkpoint-Modus kannst Du zusätzlich folgenden Abschnitt verwenden:
 
    ```ini
@@ -93,7 +93,7 @@ Im Co-Op-Modus (z.B. **Checkpoint**) spielst Du gemeinsam mit anderen Spielern g
    | `PostCaptureRushTimer` | `30` | Zeit, in der Bots nach der Zerstörung den Cache stürmen |
    | `bForceSoloWaves` | `True` | Aktiviert das Wellen-System aus dem lokalen Spiel |
 
-6. **Server starten**\
+7. **Server starten**\
    Speichere die Datei und starte Deinen Server.
 
 > [!TIP]

@@ -6,7 +6,7 @@ description: "Schritt-für-Schritt-Anleitung, wie Du in Minecraft Bedrock Editio
 tags: []
 date: "2025-09-09"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-bedrock"]
 author: "EmeraldHost Team"
@@ -32,7 +32,7 @@ related: ["gameserver/minecraft-bedrock/change-world-seed", "gameserver/minecraf
    Suche im Hauptordner den Ordner `worlds`.
 
 4. **Welt löschen**\
-   Lösche dort den Ordner `Bedrock level`.
+   Lösche dort den Ordner Deiner Welt. Er heißt so wie der Wert im Feld **Weltname** im **Config-Editor**, standardmäßig `Bedrock level`.
 
 5. **Server neustarten**\
    Starte Deinen Server neu. Danach wird automatisch eine neue Welt generiert.

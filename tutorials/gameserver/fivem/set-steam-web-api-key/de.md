@@ -6,6 +6,7 @@ description: "Steam Web API Key auf einem FiveM Server hinterlegen"
 tags: []
 date: "2026-08-07"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -23,7 +24,7 @@ Mit einem **Steam Web API Key** kann Dein FiveM Server den Steam-Identifier Dein
 Der Key ist optional. Ohne ihn läuft Dein Server ganz normal, Deine Spieler erhalten dann lediglich keinen Steam-Identifier.
 
 > [!NOTE]
-> Im Feld **Steam Web API Key** steht standardmäßig `none`. Mit diesem Wert überspringt Dein Server die Steam-Authentifizierung vollständig. Trage nur dann einen Key ein, wenn eines Deiner Skripte den Steam-Identifier benötigt.
+> Im Feld **Steam-Web-API-Key** steht standardmäßig `none`. Mit diesem Wert überspringt Dein Server die Steam-Authentifizierung vollständig. Trage nur dann einen Key ein, wenn eines Deiner Skripte den Steam-Identifier benötigt.
 
 ## Steam Web API Key erstellen
 
@@ -41,6 +42,8 @@ Der Key ist optional. Ohne ihn läuft Dein Server ganz normal, Deine Spieler erh
 
 ## Steam Web API Key hinterlegen
 
+Das Feld **Steam-Web-API-Key** zeigt der **Config-Editor** nur, solange **txAdmin** ausgeschaltet ist. Mit txAdmin gehst Du vor wie unter [Mit txAdmin](#mit-txadmin) beschrieben.
+
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
 
@@ -48,7 +51,7 @@ Der Key ist optional. Ohne ihn läuft Dein Server ganz normal, Deine Spieler erh
    Navigiere zum **Config-Editor**.
 
 3. **Key eintragen**\
-   Trage den kopierten Key im Feld **Steam Web API Key** ein.
+   Trage den kopierten Key im Feld **Steam-Web-API-Key** ein.
 
    > [!NOTE]
    > Das Feld darf nicht leer bleiben. Trage entweder einen gültigen Key oder `none` ein.
@@ -57,7 +60,17 @@ Der Key ist optional. Ohne ihn läuft Dein Server ganz normal, Deine Spieler erh
    Speichere die Einstellung und starte Deinen Server neu.
 
 > [!NOTE]
-> Der Wert aus diesem Feld wird bei jedem Serverstart als `set steam_webApiKey` in die `server.cfg` geschrieben. Änderst Du diese Zeile stattdessen per [SFTP](/tutorials/gameserver/establish-sftp-connection), geht Deine Änderung beim nächsten Start verloren.
+> Der Wert aus diesem Feld wird bei jedem Serverstart als `set steam_webApiKey` in die `server.cfg` im Hauptverzeichnis geschrieben. Änderst Du diese Zeile stattdessen per [SFTP](/tutorials/gameserver/establish-sftp-connection), geht Deine Änderung beim nächsten Start verloren.
+
+### Mit txAdmin
+
+Ist **txAdmin** eingeschaltet, trägst Du den Key selbst in die `server.cfg` Deines txAdmin-Profils ein, zum Beispiel über den **Datei-Browser** der Verwaltung oder den **CFG Editor** in txAdmin:
+
+```text
+set steam_webApiKey "DEIN_KEY"
+```
+
+Speichere die Datei und starte Deinen Server neu. Wo die `server.cfg` Deines Profils liegt, steht unter [Port einstellen](/tutorials/gameserver/fivem/set-port).
 
 > [!WARNING]
 > Behandle den Key wie ein Passwort. Er gehört zu Deinem Steam-Konto, gib ihn also niemals weiter und veröffentliche ihn nicht in Screenshots oder Auszügen Deiner `server.cfg`.

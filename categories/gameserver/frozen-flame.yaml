@@ -4,6 +4,10 @@ name:
   en: "Frozen Flame"
   de: "Frozen Flame"
 
+slug:
+  en: "frozen-flame"
+  de: "frozen-flame"
+
 description:
   en: "Tutorials for the Frozen Flame game server."
   de: "Anleitungen für den Frozen Flame Gameserver."

@@ -6,6 +6,7 @@ description: "Einem Longvinter Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["longvinter"]
 author: "EmeraldHost Team"
@@ -74,7 +75,7 @@ Hat Dein Server ein Passwort, wirst Du beim Beitreten danach gefragt.
 > /Longvinter/Saved/Config/LinuxServer/Game.ini
 > ```
 >
-> Mögliche Werte sind `EU`, `NA`, `SA`, `AS` und `AU`. Prüfe zuerst, ob Deine **Verwaltung** dafür bereits ein eigenes Feld anbietet. Stoppe Deinen Server, bevor Du die Datei bearbeitest – siehe [Admin hinzufügen](/tutorials/gameserver/longvinter/add-admin).
+> Mögliche Werte sind `EU`, `NA`, `SA`, `AS` und `AU`. Im **Config-Editor** gibt es dafür kein eigenes Feld. Stoppe Deinen Server, bevor Du die Datei per [SFTP](/tutorials/gameserver/establish-sftp-connection) bearbeitest. Fehlt die Datei nach dem Stoppen oder ist sie leer, trage den Wert in der `Game.ini.backup` im selben Ordner ein: Aus ihr wird die `Game.ini` beim nächsten Start wiederhergestellt.
 
 ## „Continue“ führt auf den falschen Server
 

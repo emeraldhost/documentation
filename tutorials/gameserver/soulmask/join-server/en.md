@@ -6,7 +6,7 @@ description: "Join a Soulmask server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/soulmask/download-savegame", "gameserver/soulmask/find-inv
 ## Find connection details
 
 > [!WARNING]
-> To connect you need the **IP address** and the **Query Port** of your server. You can find the Query Port in the **Config Editor** of your server in the dashboard. Use the **Query Port**, not the Game Port!
+> To connect you need the **IP address** and the **Query Port** of your server. You can find the Query Port in the dashboard in the **Config Editor**: switch to **Expert mode**, where it is shown in the **Server and RCON** section in the **Query port** field. It is assigned automatically and cannot be changed. Use the **Query Port**, not the Game Port!
 
 ## Via Steam server browser
 

@@ -30,7 +30,7 @@ At EmeraldHost you pay in advance (prepaid): your server runs until its expiry d
 
 Open your server's dashboard. In the **Overview**, **Expires** in the **Server Information** box shows how long your server has left.
 
-!["Server Information" box of a gameserver with the "Expires" row highlighted](images/01-ablaufdatum-pruefen.webp)
+!["Server Information" box of a gameserver with the "Expires" row highlighted](images/01-ablaufdatum-pruefen.en.webp)
 
 We also remind you with notifications before the expiry date. You choose which notifications you get in [Manage notifications](/tutorials/general/account/manage-notifications).
 
@@ -44,24 +44,24 @@ You can reach the **Renew Server** dialog in two ways:
 1. **Open the dialog**\
    Open the **Renew Server** dialog in one of the two ways. You start in the **Runtime** step.
 
-   ![Header bar of the gameserver management with the "Renew" button highlighted](images/02-verlaengern-oeffnen.webp)
+   ![Header bar of the gameserver management with the "Renew" button highlighted](images/02-verlaengern-oeffnen.en.webp)
 
 2. **Choose a runtime**\
    Choose how many days you want to renew for. Your product's default runtime is preselected. Which runtimes exist depends on the product. If a longer runtime comes with a discount, it is shown as a percentage right next to it. If a renewal promotion is running, you see a notice with the details above the runtimes. Click **Next**.
 
-   If your game server or TeamSpeak server has already expired, this step also lets you choose between **Renew unchanged** and **Adjust configuration**. **Adjust configuration** adds the **Configuration** step: there you choose the resources your server is reactivated with and see under **New monthly price** what your server costs per month afterwards. Change at least one resource there, otherwise renew unchanged. A larger configuration needs a minimum runtime. If the chosen runtime is shorter, the step shows a notice and you pick a longer runtime in the first step. The step also shows whether your balance covers the selection. You pay the rest in the next step.
+   If your game server or TeamSpeak server has already expired, this step also shows the **Configuration** section below the runtimes with the card **Adjust the configuration before renewing**. With its switch off (how it is set when the dialog opens), you renew your server unchanged. If you click the card and turn the switch on, the **Configuration** step is added: there you choose the resources your server is reactivated with and see under **New monthly price** what your server costs per month afterwards. Change at least one resource there, or turn the card off again and renew unchanged. A larger configuration needs a minimum runtime. If the chosen runtime is shorter, the step shows a notice and you pick a longer runtime in the first step. The step also shows whether your balance covers the selection. You pay the rest in the next step.
 
-   !["Renew Server" dialog at the "Runtime" step with the runtimes (1) and the "Next" button (2)](images/03-laufzeit-waehlen.webp)
+   !["Renew Server" dialog at the "Runtime" step with the runtimes (1) and the "Next" button (2)](images/03-laufzeit-waehlen.en.webp)
 
 3. **Choose a payment method**\
    In the **Payment Method** step you decide how to pay. With **Use your available balance for payment**, your balance is used first. If it is not enough, you pay the rest with a method from **Saved payment methods** or under **Select a payment method**. If the step says that we need your full name and address for the invoice, click **Complete payment data** and save your details. Only then can you continue. Click **Next**.
 
-   !["Renew Server" dialog at the "Payment Method" step with the option "Use your available balance for payment" (1), the saved credit card under "Saved payment methods" (2) and the "Next" button (3)](images/04-zahlungsmethode-waehlen.webp)
+   !["Renew Server" dialog at the "Payment Method" step with the option "Use your available balance for payment" (1), the saved credit card under "Saved payment methods" (2) and the "Next" button (3)](images/04-zahlungsmethode-waehlen.en.webp)
 
 4. **Check the summary**\
    The **Summary** step shows **Current Expiration**, **New Expiration**, the chosen payment method and the **Total**. The note "One-time payment, no automatic renewal" means this renewal does not turn on auto-renewal.
 
-   !["Renew Server" dialog at the "Summary" step with the current and the new expiry date and the chosen payment method (1), the total below, and the "Renew" button (2)](images/05-uebersicht-pruefen.webp)
+   !["Renew Server" dialog at the "Summary" step with the current and the new expiry date and the chosen payment method (1), the total below, and the "Renew" button (2)](images/05-uebersicht-pruefen.en.webp)
 
 5. **Complete the renewal**\
    Click **Renew**. If you do not pay entirely with balance, we forward you to our payment provider. As soon as the payment arrives, the new expiry date applies.
@@ -99,12 +99,12 @@ With auto-renewal we renew your server ourselves shortly before it expires. This
 1. **Open the dialog**\
    Open your server's **Overview**. As long as auto-renewal is off, the **Auto-renewal** box shows the status **Inactive** and "Your server will not renew automatically". Click the box. The **Auto-renewal** dialog opens.
 
-   !["Auto-renewal" box on the overview with the status "Inactive"](images/07-automatische-verlaengerung-oeffnen.webp)
+   !["Auto-renewal" box on the overview with the status "Inactive"](images/07-automatische-verlaengerung-oeffnen.en.webp)
 
 2. **Choose a payment method**\
    In the **Payment method** step, select a saved payment method. If you do not have a suitable one yet, click **Add new payment method** (without a saved payment method you see the selection right away), pick a method under **Pick a payment method** and click **Continue to setup**. The setup at the payment provider opens in a separate window. Allow pop-ups if your browser blocks it. Once it is confirmed, the dialog continues. The chosen payment method becomes your default payment method. We use it to renew all your servers and domains that have auto-renewal turned on.
 
-   !["Auto-renewal" dialog at the "Payment method" step with the saved credit card selected (1), the "Add new payment method" button (2) and the "Next" button (3)](images/07-automatische-verlaengerung-zahlungsmethode.webp)
+   !["Auto-renewal" dialog at the "Payment method" step with the saved credit card selected (1), the "Add new payment method" button (2) and the "Next" button (3)](images/07-automatische-verlaengerung-zahlungsmethode.en.webp)
 
    > [!NOTE]
    > Depending on the payment method, a small verification amount is charged during setup. The dialog shows you the amount beforehand, and we credit it to your balance.
@@ -112,7 +112,7 @@ With auto-renewal we renew your server ourselves shortly before it expires. This
 3. **Check the review**\
    The **Review** step shows the period in which you are charged, how many days the server is renewed for and the **Amount per renewal**.
 
-   !["Auto-renewal" dialog at the "Review" step with the charge period, current and new expiry, the credit card as payment method, the "Amount per renewal" (1) and the "Activate" button (2)](images/08-automatische-verlaengerung-aktivieren.webp)
+   !["Auto-renewal" dialog at the "Review" step with the charge period, current and new expiry, the credit card as payment method, the "Amount per renewal" (1) and the "Activate" button (2)](images/08-automatische-verlaengerung-aktivieren.en.webp)
 
 4. **Activate**\
    Click **Activate**. The box now shows **Active** and "Will renew with …" with the chosen payment method.

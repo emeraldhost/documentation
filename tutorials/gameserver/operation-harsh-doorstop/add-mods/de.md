@@ -6,6 +6,7 @@ description: "Mods auf einem Operation Harsh Doorstop Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["operation-harsh-doorstop"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 3
 related: ["gameserver/operation-harsh-doorstop/add-admin", "gameserver/operation-harsh-doorstop/create-backup", "gameserver/operation-harsh-doorstop/join-server", "gameserver/operation-harsh-doorstop/kick-ban-players"]
 ---
 
-Mods für Operation Harsh Doorstop stammen aus dem **Steam Workshop**. Auf dem Server landen sie als Ordner im Verzeichnis `Mods` – eine Mod-Liste oder Konfigurationsdatei, in der Du Mods aktivierst, gibt es nicht. Karten, Fraktionen und Spielmodi aus Mods werden stattdessen über die **Startparameter** Deines Servers ausgewählt.
+Mods für Operation Harsh Doorstop stammen aus dem **Steam Workshop**. Auf dem Server landen sie als Ordner im Verzeichnis `Mods` – eine Mod-Liste oder Konfigurationsdatei, in der Du Mods aktivierst, gibt es nicht. Karten, Fraktionen und Spielmodi aus Mods wählst Du stattdessen über die Startkarte und die Kartenoptionen Deines Servers im **Config-Editor** aus.
 
 > [!WARNING]
 > Dein Server lädt Mods **nicht** selbstständig aus dem Workshop herunter. Du lädst den Mod-Ordner selbst herunter und überträgst ihn per SFTP auf den Server.
@@ -52,7 +53,7 @@ Mods für Operation Harsh Doorstop stammen aus dem **Steam Workshop**. Auf dem S
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
 
 3. **Mods-Ordner öffnen**\
-   Wechsle in folgendes Verzeichnis. Existiert der Ordner `Mods` noch nicht, lege ihn an:
+   Wechsle in folgendes Verzeichnis. Der Ordner `Mods` wird bei der Installation Deines Servers angelegt:
 
    ```text
    /HarshDoorstop/Mods
@@ -73,26 +74,35 @@ Mods für Operation Harsh Doorstop stammen aus dem **Steam Workshop**. Auf dem S
 
 ## Schritt 3: Modinhalte auf dem Server aktivieren
 
-Es reicht nicht, die Mod hochzuladen: Karten, Fraktionen und Spielmodi musst Du zusätzlich in den **Startparametern** Deines Servers auswählen. Diese passt Du in der **Verwaltung** an.
+Es reicht nicht, die Mod hochzuladen: Karten, Fraktionen und Spielmodi musst Du zusätzlich beim Start Deines Servers auswählen. Das machst Du in der **Verwaltung** im **Config-Editor** im Bereich **Karten**:
 
-| Parameter | Bedeutung |
+| Feld | Inhalt |
+|------|--------|
+| **Startkarte** | Die Karte, auf der der Server startet – bei einer Karten-Mod der Name der modifizierten Karte |
+| **Zusätzliche Kartenoptionen** (Expertenmodus) | Optionen, die an die Startkarte angehängt werden. Jede Option beginnt mit `?`, Leerzeichen sind nicht erlaubt. |
+
+In **Zusätzliche Kartenoptionen** sind zum Beispiel diese Optionen möglich:
+
+| Option | Bedeutung |
 |-----------|-----------|
-| `<MapName>` | Die Karte, auf der der Server startet – bei einer Karten-Mod der Name der modifizierten Karte |
 | `?BluforFaction=` | Fraktion des blauen Teams |
 | `?OpforFaction=` | Fraktion des roten Teams |
 | `?game=` | Pfad der Spielmodus-Klasse aus einer Mod |
 
-Ein Startparameter-Beispiel für einen modifizierten Server sieht so aus:
+Ein Beispiel für einen modifizierten Server:
 
-```text
-MODDED_MAP?BluforFaction=MODDED_FACTION?OpforFaction=MODDED_FACTION?game=MODDED_GAMEMODE_PFAD
-```
+| Feld | Wert |
+|------|------|
+| **Startkarte** | `MODDED_MAP` |
+| **Zusätzliche Kartenoptionen** | `?BluforFaction=MODDED_FACTION?OpforFaction=MODDED_FACTION?game=MODDED_GAMEMODE_PFAD` |
+
+Das Feld **Zusätzliche Kartenoptionen** siehst Du erst, wenn Du im **Config-Editor** in den **Expertenmodus** wechselst. Speichere die Einstellungen und starte Deinen Server neu.
 
 > [!NOTE]
 > Die genauen Werte für Karten-, Fraktions- und Spielmodusnamen legt der Ersteller der Mod fest. Sie stehen in der Beschreibung der Mod im Workshop – erfundene oder falsch geschriebene Namen führen dazu, dass der Server nicht wie erwartet startet. Lässt Du `?game=` weg, verwendet der Server den Standard-Spielmodus der Karte.
 
 > [!TIP]
-> Mods, die nur Inhalte ergänzen (zum Beispiel zusätzliche Ausrüstung), benötigen oft keine Startparameter. Nur Karten, Fraktionen und Spielmodi müssen ausdrücklich ausgewählt werden.
+> Mods, die nur Inhalte ergänzen (zum Beispiel zusätzliche Ausrüstung), benötigen oft keine Kartenoptionen. Nur Karten, Fraktionen und Spielmodi müssen ausdrücklich ausgewählt werden.
 
 ## Was Spieler tun müssen
 
@@ -103,8 +113,8 @@ Karten, Fraktionen und Spielmodi aus Mods müssen auch auf den PCs Deiner Mitspi
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
 
-2. **Startparameter bereinigen**\
-   Entferne alle Verweise auf die Mod aus den Startparametern – also modifizierte Karte, Fraktionen und Spielmodus. Bleibt ein Verweis stehen, startet der Server anschließend nicht mehr korrekt.
+2. **Config-Editor bereinigen**\
+   Entferne im **Config-Editor** alle Verweise auf die Mod aus den Feldern **Startkarte** und **Zusätzliche Kartenoptionen** – also modifizierte Karte, Fraktionen und Spielmodus. Prüfe auch die **Kartenrotation**. Bleibt ein Verweis stehen, startet der Server anschließend nicht mehr korrekt.
 
 3. **Ordner löschen**\
    Lösche den Mod-Ordner per SFTP aus `/HarshDoorstop/Mods`.

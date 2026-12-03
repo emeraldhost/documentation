@@ -6,6 +6,7 @@ description: "Savegame auf einem Necesse Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["necesse"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 5
 related: ["gameserver/necesse/add-admin", "gameserver/necesse/add-mods", "gameserver/necesse/create-backup", "gameserver/necesse/download-savegame"]
 ---
 
-Eine Necesse-Welt ist **eine einzige `.zip`-Datei**, die nach dem Weltnamen benannt ist – zum Beispiel `Meine_Welt.zip`. Du lädst diese Datei auf Deinen Server hoch und trägst den Namen anschließend in der Verwaltung ein.
+Eine Necesse-Welt ist **eine einzige `.zip`-Datei**, die nach dem Weltnamen benannt ist – zum Beispiel `Meine_Welt.zip`. Dein Server lädt beim Start immer die Welt `Save1`, also die Datei `Save1.zip`. Diesen Namen kannst Du in der Verwaltung nicht ändern. Damit Dein Server Deine Welt lädt, lädst Du sie deshalb unter dem Namen `Save1.zip` hoch.
 
 > [!TIP]
 > Erstelle vor dem Hochladen ein [Backup](/tutorials/gameserver/necesse/create-backup) Deiner bisherigen Server-Welt, falls Du später zurückwechseln möchtest.
@@ -56,25 +57,25 @@ Eine Necesse-Welt ist **eine einzige `.zip`-Datei**, die nach dem Weltnamen bena
    > [!NOTE]
    > Existiert der Ordner noch nicht, starte den Server einmal, damit die Ordnerstruktur angelegt wird. Stoppe ihn anschließend wieder, bevor Du die Datei hochlädst. Liegen die vorhandenen Welten Deines Servers direkt in `/saves/`, nutze diesen bereits vorhandenen Ordner statt `/saves/worlds/`.
 
-4. **Welt-Datei hochladen**\
-   Lade Deine `.zip`-Datei in dieses Verzeichnis hoch. Ist dort bereits eine Datei mit demselben Namen vorhanden, benenne Deine hochgeladene Datei um oder lade die vorhandene vorher herunter.
+4. **Bisherige Welt sichern**\
+   Lade die vorhandene Datei `Save1.zip` auf Deinen PC herunter oder benenne sie um, zum Beispiel in `Save1_alt.zip`. Sie wird im nächsten Schritt sonst überschrieben.
 
-5. **Weltnamen in der Verwaltung eintragen**\
-   Öffne die Verwaltung, navigiere zum **Config-Editor** und trage im Feld **Save Name** den Namen Deiner Welt-Datei ein – **ohne** die Endung `.zip` (z.B. `Meine_Welt` für `Meine_Welt.zip`).
+5. **Welt-Datei hochladen**\
+   Benenne Deine `.zip`-Datei auf Deinem PC in `Save1.zip` um und lade sie in dieses Verzeichnis hoch.
 
 6. **Server starten**\
-   Speichere die Einstellungen und starte Deinen Server. Beim Start wird jetzt Deine hochgeladene Welt geladen.
+   Starte Deinen Server. Beim Start wird jetzt Deine hochgeladene Welt geladen.
 
 > [!CAUTION]
 > **Groß- und Kleinschreibung beachten**\
-> Dein Server läuft unter Linux und unterscheidet zwischen Groß- und Kleinschreibung. `Meine_Welt` und `meine_welt` sind zwei verschiedene Welten. Stimmt der eingetragene Name nicht exakt mit dem Dateinamen überein, legt der Server stattdessen eine **neue, leere Welt** unter diesem Namen an.
+> Dein Server läuft unter Linux und unterscheidet zwischen Groß- und Kleinschreibung. `Save1.zip` und `save1.zip` sind zwei verschiedene Dateien. Heißt Deine Datei nicht exakt `Save1.zip`, legt der Server stattdessen eine **neue, leere Welt** unter dem Namen `Save1` an.
 
 > [!WARNING]
-> Der Weltname wird beim Start als Startparameter übergeben. Trage ihn deshalb ausschließlich in der Verwaltung ein – ein abweichender Eintrag in der `/cfg/server.cfg` bleibt wirkungslos.
+> Der Weltname wird beim Start als Startparameter übergeben. Ein abweichender Eintrag in der `/cfg/server.cfg` bleibt deshalb wirkungslos.
 
 > [!NOTE]
 > **Welt-Einstellungen anpassen**\
 > Die Einstellungen einer Welt (Datei `worldSettings.cfg`) liegen **innerhalb** der `.zip`-Datei. Möchtest Du sie ändern, lade die Datei herunter, entpacke sie, bearbeite `worldSettings.cfg` und packe den Inhalt anschließend wieder in ein `.zip`-Archiv mit demselben Namen und derselben Struktur.
 
 > [!TIP]
-> Welchen Namen Dein Server aktuell lädt, siehst Du in der Verwaltung im Feld **Save Name**. Benennst Du Deine hochgeladene Datei genau so, musst Du dort nichts umstellen – achte dann aber darauf, die bisherige Welt-Datei vorher zu sichern.
+> Eine umbenannte Welt-Datei wie `Save1_alt.zip` bleibt im Ordner liegen, wird aber nicht geladen. Möchtest Du später zu ihr zurückwechseln, benennst Du sie bei gestopptem Server wieder in `Save1.zip` um.

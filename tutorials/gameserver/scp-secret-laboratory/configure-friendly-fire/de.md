@@ -6,6 +6,7 @@ description: "Friendly Fire auf einem SCP: Secret Laboratory Server konfiguriere
 tags: []
 date: "2026-08-24"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -20,11 +21,13 @@ related: ["gameserver/scp-secret-laboratory/adjust-gameplay-settings", "gameserv
 
 Über die Datei `config_gameplay.txt` kannst Du Schaden zwischen Teammitgliedern (Friendly Fire) aktivieren und den automatischen Teamkill-Detector einstellen.
 
+Friendly Fire selbst schaltest Du am einfachsten in der Verwaltung im **Config-Editor** ein oder aus: Im Bereich **Gameplay** findest Du dafür den Schalter **Friendly Fire** (Standard: aus). Er schreibt den Schlüssel `friendly_fire` in die `config_gameplay.txt`. Für den Schadens-Multiplikator und den Teamkill-Detector gibt es im Config-Editor keine Felder, diese Schlüssel änderst Du per SFTP direkt in der Datei.
+
 > [!WARNING]
 > Der Pfad zur Konfigurationsdatei enthält den Game Port Deines Servers: `/.config/SCP Secret Laboratory/config/<Port>/config_gameplay.txt`. Ersetze `<Port>` durch den tatsächlichen Game Port Deines Servers. Den findest Du in der Verwaltung unter **Übersicht**.
 
 > [!IMPORTANT]
-> Wer nur `friendly_fire: true` setzt, aktiviert damit automatisch auch den Teamkill-Detector: Der Spawn-Detector und der Explosions-Detector sind ab Werk eingeschaltet und **bannen** Spieler für 48 Stunden – der Spawn-Detector bereits bei 2 Teamkills oder 180 Teamschaden innerhalb von 120 Sekunden nach dem Spawn. Wundern sich Spieler auf Deinem Server über „zufällige“ automatische Bans, ist fast immer der Detector die Ursache. Wie Du ihn abschaltest oder entschärfst, zeigen die Rezepte weiter unten.
+> Wer nur Friendly Fire einschaltet (Schalter **Friendly Fire** im Config-Editor oder `friendly_fire: true` in der Datei), aktiviert damit automatisch auch den Teamkill-Detector: Der Spawn-Detector und der Explosions-Detector sind ab Werk eingeschaltet und **bannen** Spieler für 48 Stunden – der Spawn-Detector bereits bei 2 Teamkills oder 180 Teamschaden innerhalb von 120 Sekunden nach dem Spawn. Wundern sich Spieler auf Deinem Server über „zufällige“ automatische Bans, ist fast immer der Detector die Ursache. Wie Du ihn abschaltest oder entschärfst, zeigen die Rezepte weiter unten.
 
 ## Friendly Fire konfigurieren
 

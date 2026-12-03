@@ -6,7 +6,7 @@ description: "Spieler auf einem Left 4 Dead Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["left-4-dead"]
 author: "EmeraldHost Team"
@@ -96,25 +96,17 @@ Die Dauer steht in Minuten vor der SteamID, `0` bannt dauerhaft. Der Zusatz `kic
 
 Über RCON führst Du dieselben Befehle auch von außerhalb der Verwaltung aus.
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Servers und navigiere zum **Config-Editor**.
 
-2. **server.cfg öffnen**\
-   Öffne per [SFTP](/tutorials/gameserver/establish-sftp-connection) folgende Datei:
-
-   ```text
-   /left4dead/cfg/server.cfg
-   ```
+2. **Expertenmodus aktivieren**\
+   Wechsle im **Config-Editor** in den **Expertenmodus**. Erst dort siehst Du das Feld für das RCON-Passwort.
 
 3. **Passwort setzen**\
-   Trage folgende Zeile ein und wähle ein sicheres Passwort:
+   Trage im Bereich **Server** im Feld **RCON-Passwort** ein sicheres Passwort ein. Leerzeichen und Anführungszeichen sind nicht erlaubt. Lässt Du das Feld leer, ist RCON ausgeschaltet.
 
-   ```text
-   rcon_password "dein-passwort"
-   ```
-
-4. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 > [!NOTE]
 > RCON läuft über denselben Port wie das Spiel – einen eigenen RCON-Port gibt es nicht.

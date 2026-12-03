@@ -6,6 +6,7 @@ description: "Install BepInEx on a V Rising server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -18,33 +19,12 @@ sort: 4
 related: ["gameserver/v-rising/add-mods", "gameserver/v-rising/download-savegame", "gameserver/v-rising/add-savegame", "gameserver/v-rising/change-game-settings"]
 ---
 
-**BepInEx** is a mod framework required to use mods on your V Rising server.
+**BepInEx** is the mod framework V Rising mods are built on. It is loaded through the files `winhttp.dll` and `doorstop_config.ini` and the `BepInEx` folder in the root directory of the server.
 
-1. **Download BepInEx**\
-   Download the latest version of [BepInExPack V Rising](https://thunderstore.io/c/v-rising/p/BepInEx/BepInExPack_V_Rising/). Click **Manual Download**.
+> [!IMPORTANT]
+> Your V Rising server starts without BepInEx. If you upload the [BepInExPack V Rising](https://thunderstore.io/c/v-rising/p/BepInEx/BepInExPack_V_Rising/) to the root directory via SFTP, the files stay on the server, but the server does not load BepInEx on start. You therefore cannot use BepInEx, and with it mods, on your V Rising server at the moment.
 
-2. **Stop the server**\
-   Stop your server via the dashboard.
+If you have already uploaded BepInEx, it does not affect the start of your server. If you want to remove the files anyway, stop your server and delete the `BepInEx` folder and the files `winhttp.dll` and `doorstop_config.ini` from the root directory via [SFTP](/tutorials/gameserver/establish-sftp-connection).
 
-3. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
-
-4. **Upload BepInEx**\
-   Extract the downloaded ZIP file and upload the **entire contents** to the root directory of your server. The following files and folders should be present afterwards:
-
-   ```text
-   /
-   ├── BepInEx/
-   │   ├── config/
-   │   ├── plugins/
-   │   └── core/
-   ├── doorstop_config.ini
-   ├── winhttp.dll
-   └── ...
-   ```
-
-5. **Start the server**\
-   Start your server. BepInEx will initialize automatically.
-
-> [!NOTE]
-> After installation, you can upload mods as `.dll` files to the `/BepInEx/plugins/` folder. See [Add Mods](/tutorials/gameserver/v-rising/add-mods).
+> [!TIP]
+> If you have questions about mods on your V Rising server, open a [support ticket](https://emeraldhost.de/en/support).

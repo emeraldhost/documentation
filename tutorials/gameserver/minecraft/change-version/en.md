@@ -39,7 +39,7 @@ You can reach the **Change Version** dialog in your server's dashboard in severa
 - Open the **Actions** dropdown and choose **Change Version**.
 - In the **Overview**, in the **Server Information** box, click the version or the pencil icon in the **Version** row. If your server has not reported a version yet, it shows "Not reported yet".
 
-![Header of the management page with the "Change Version" icon (1) and the shown version Paper 1.21.10 (2)](images/01-version-aendern-oeffnen.webp)
+![Header of the management page with the "Change Version" icon (1) and the shown version Paper 1.21.10 (2)](images/01-version-aendern-oeffnen.en.webp)
 
 Depending on the situation, the **Plugins & Mods** page offers you a **Switch to …** button with the name of a platform. It opens the same dialog with the matching platform already selected.
 
@@ -51,21 +51,21 @@ Depending on the situation, the **Plugins & Mods** page offers you a **Switch to
 1. **Choose the server platform**\
    In the **Server Platform** step, choose the server software you want to use, e.g. Vanilla, Paper or Fabric. The selection of platforms can change over time. If a platform is marked with a warning icon, it is considered experimental or deprecated. Hover over the icon to see the note.
 
-   !["Change Version" dialog, "Server Platform" step: the platform Paper (1) and the "Next" button (2) are highlighted](images/02-server-plattform.webp)
+   !["Change Version" dialog, "Server Platform" step: the platform Paper (1) and the "Next" button (2) are highlighted](images/02-server-plattform.en.webp)
 
    > [!NOTE]
    > Plugins run on plugin platforms such as Paper or Spigot, mods run on mod loaders such as Fabric, Forge or NeoForge. If you switch the platform, your existing plugins or mods may no longer work.
 
 2. **Choose the release channel**\
-   In the **Release Channel** step, choose between **Stable (Recommended)** and **Snapshot (Experimental)**. For a regular server, **Stable (Recommended)** is the right choice.
+   In the **Release Channel** step, choose between **Stable (recommended)** and **Snapshot (experimental)**. For a regular server, **Stable (recommended)** is the right choice.
 
 3. **Choose the Minecraft version**\
    In the **Minecraft Version** step, choose the version you want. You can search the list, e.g. for `1.21`.
 
-   !["Change Version" dialog, "Minecraft Version" step: the list is searched for 1.21, the first entry 1.21.11 is highlighted](images/03-minecraft-version.webp)
+   !["Change Version" dialog, "Minecraft Version" step: the list is searched for 1.21, the first entry 1.21.11 is highlighted](images/03-minecraft-version.en.webp)
 
 4. **Choose the build**\
-   In the **Build** step, choose the build of the server software. Next to **Latest (Recommended)**, you find older builds as **Build #** with a number. **Latest (Recommended)** gives you the newest build of the chosen version.
+   In the **Build** step, choose the build of the server software. Next to **Latest (recommended)**, which also shows the build number (e.g. **Latest (recommended): Build #132**), you find older builds as **Build #** with a number. **Latest (recommended)** gives you the newest build of the chosen version.
 
 5. **Review your selection**\
    In the **Review** step, **Summary of changes** shows your selection for **Server Platform**, **Release Channel**, **Minecraft Version** and **Build**. If something is wrong, use **Back** to return to that step.
@@ -76,7 +76,7 @@ Depending on the situation, the **Plugins & Mods** page offers you a **Switch to
    - **Change version only** (preselected): Your files are kept, the chosen version is installed over them.
    - **Change version + Delete files**: All files on the server are deleted, then the chosen version is installed from scratch.
 
-   !["Change Version" dialog, "Review" step: the summary with Paper, Stable (Recommended), 1.21.11 and Latest (Recommended) (1) and the preselected "Change version only" option (2)](images/04-ueberpruefung.webp)
+   !["Change Version" dialog, "Review" step: the summary with Paper, Stable (recommended), 1.21.11 and Latest (recommended): Build #132 (1) and the preselected "Change version only" option (2)](images/04-ueberpruefung.en.webp)
 
    > [!CAUTION]
    > With **Change version + Delete files**, you lose all files on the server, including your worlds, plugins, mods and configurations. This can only be undone with a backup you created beforehand.
@@ -84,7 +84,7 @@ Depending on the situation, the **Plugins & Mods** page offers you a **Switch to
 7. **Apply the changes**\
    Click **Apply Changes**. The dialog points out with **Warning: Server restart required** that changing the version requires a restart. Below it, the note **Backup recommended** advises you to create a backup before changing the version. You see both notes when you scroll down in this step.
 
-   !["Change Version" dialog, "Review" step scrolled to the end: the notes "Warning: Server restart required" and "Backup recommended", the "Apply Changes" button is highlighted](images/05-aenderungen-anwenden.webp)
+   !["Change Version" dialog, "Review" step scrolled to the end: the notes "Warning: Server restart required" and "Backup recommended", the "Apply Changes" button is highlighted](images/05-aenderungen-anwenden.en.webp)
 
 ## What happens after you apply
 
@@ -105,7 +105,7 @@ Every later version change switches the Java version back to the matching one. S
 2. **Choose the Java version**\
    In the **Java version** card, choose the version you want. The version your Minecraft version needs is marked **recommended**.
 
-   !["Java version" card in the config editor, the selection "Java 21 recommended" and the "Save" button are highlighted](images/06-java-version.webp)
+   !["Java version" card in the config editor, the selection "Java 21 recommended" and the "Save" button are highlighted](images/06-java-version.en.webp)
 
 3. **Save and restart**\
    Click **Save**. The message "Saved. Restart your server so it runs on the new Java version." appears. Restart your server.

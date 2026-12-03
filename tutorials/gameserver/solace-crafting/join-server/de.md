@@ -6,7 +6,7 @@ description: "Einem Solace Crafting Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["solace-crafting"]
 author: "EmeraldHost Team"
@@ -28,40 +28,10 @@ Solace Crafting bietet im Hauptmenü zwei Wege auf einen Dedicated Server: die *
 
 ## Ports in der Serverkonfiguration eintragen
 
-Solace Crafting liest den Game Port und den Query Port aus seiner Konfigurationsdatei. Stimmen die Werte dort nicht mit den Ports überein, die Deinem Server in der Verwaltung zugewiesen sind, ist Dein Server für niemanden erreichbar. Prüfe die Einträge deshalb, bevor Du Deine Verbindungsdaten weitergibst.
+Solace Crafting liest den Game Port und den Query Port aus seiner Konfigurationsdatei `servercfg.dat`. Diese Werte schreibt die Verwaltung bei jedem Start selbst in die Datei (`port` und `steamQueryPort`), passend zu den Ports, die Deinem Server zugewiesen sind. Du musst hier nichts eintragen.
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
-
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
-
-3. **Konfigurationsdatei öffnen**\
-   Öffne folgende Datei:
-
-   ```text
-   /.config/unity3d/Big Kitty Games/Solace Crafting/servercfg.dat
-   ```
-
-   > [!NOTE]
-   > Der Ordner `.config` beginnt mit einem Punkt und ist damit ein versteckter Ordner. Aktiviere in Deinem SFTP-Programm die Anzeige versteckter Dateien, falls Du ihn nicht siehst. Existiert die Datei noch nicht, starte Deinen Server einmal – sie wird beim ersten Start angelegt.
-
-4. **Ports eintragen**\
-   Trage bei `port` den **Game Port** und bei `steamQueryPort` den **Query Port** aus Deiner Verwaltung ein:
-
-   ```json
-   "port": 27015,
-   "steamQueryPort": 27016,
-   ```
-
-   > [!WARNING]
-   > Die hier gezeigten Zahlen sind nur ein Beispiel. Maßgeblich sind ausschließlich die Ports, die Deinem Server in der Verwaltung zugewiesen wurden.
-
-   > [!TIP]
-   > Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server die Konfiguration nicht mehr einlesen kann.
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+> [!WARNING]
+> Ändere `port` und `steamQueryPort` nicht von Hand in der `servercfg.dat`. Beim nächsten Start überschreibt die Verwaltung Deine Änderung ohnehin wieder.
 
 ## Über die Serverliste beitreten
 
@@ -102,12 +72,14 @@ Die Direktverbindung funktioniert unabhängig davon, ob Dein Server in der Serve
 
 ## Privater Server
 
-In der `servercfg.dat` steuert der Wert `isPrivate`, ob Dein Server öffentlich sichtbar ist:
+Ob Dein Server öffentlich sichtbar ist, legst Du in der Verwaltung im **Config-Editor** im Bereich **Allgemein** mit dem Schalter **Privater Server** fest. Die Verwaltung schreibt den Wert bei jedem Start als `isPrivate` in die `servercfg.dat`, eine Änderung direkt in der Datei wird also überschrieben.
 
-| Wert | Bedeutung |
-|------|-----------|
-| `false` | Der Server erscheint in der öffentlichen Serverliste |
-| `true` | Der Server erscheint **nicht** in der Liste – Beitritt nur per Direktverbindung |
+| Schalter | Bedeutung |
+|----------|-----------|
+| ausgeschaltet (Standard) | Der Server erscheint in der öffentlichen Serverliste |
+| eingeschaltet | Der Server erscheint **nicht** in der Liste – Beitritt nur per Direktverbindung |
+
+Nach einer Änderung startest Du Deinen Server neu.
 
 > [!TIP]
 > Ein privater Server ist der einfachste Weg für eine geschlossene Runde: Gib IP-Adresse und Game Port nur an die Spieler weiter, die beitreten sollen.
@@ -126,4 +98,4 @@ In der `servercfg.dat` steuert der Wert `isPrivate`, ob Dein Server öffentlich 
 
 > [!WARNING]
 > **Server wird nicht gefunden**\
-> Erscheint Dein Server nicht in der Serverliste, prüfe zuerst, ob `isPrivate` auf `false` steht und die Ports in der `servercfg.dat` mit denen aus der Verwaltung übereinstimmen. Unabhängig davon erreichst Du Deinen Server jederzeit über die Direktverbindung mit IP-Adresse und Game Port.
+> Erscheint Dein Server nicht in der Serverliste, prüfe zuerst, ob der Schalter **Privater Server** im **Config-Editor** ausgeschaltet ist und ob Du Deinen Server danach neu gestartet hast. Unabhängig davon erreichst Du Deinen Server jederzeit über die Direktverbindung mit IP-Adresse und Game Port.

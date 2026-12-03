@@ -6,7 +6,7 @@ description: "Change backup settings on a Valheim server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
-updated: "2026-09-24"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -19,7 +19,7 @@ sort: 7
 related: ["gameserver/valheim/add-savegame", "gameserver/valheim/change-branch", "gameserver/valheim/change-server-name", "gameserver/valheim/create-backup"]
 ---
 
-You can configure how often and how many backups the server creates.
+You can configure how often the server saves your world and how many automatic world backups it creates.
 
 1. **Open dashboard**\
    Open the dashboard of your server.
@@ -28,14 +28,16 @@ You can configure how often and how many backups the server creates.
    Navigate to the **Config Editor**.
 
 3. **Adjust backup settings**\
-   Adjust the following fields:
+   Adjust the following fields in the **Saving and backups** section:
 
    | Field | Description | Default |
    |-------|-------------|---------|
-   | **Backup Interval** | How often the server saves the world (in seconds). Despite its name, this is not the time between backups. | `1800` (30 minutes) |
-   | **Backup Count** | Number of automatic backups to keep. The first backup follows the interval from **Backup Shorttime**, all further ones follow the interval from **Backup Longtime**. | `4` |
-   | **Backup Shorttime** | Interval between the first automatic backups (in seconds) | `7200` (2 hours) |
-   | **Backup Longtime** | Interval between the subsequent automatic backups (in seconds) | `43200` (12 hours) |
+   | **Save every** | How often the world is saved automatically, in seconds (`60` to `86400`). This is not the time between backups. | `1800` (30 minutes) |
+   | **Kept world backups** | How many automatic world backups the server keeps (`0` to `100`). Once the number is reached, the oldest backup is deleted. | `4` |
+   | **First backup after** (Expert mode) | After this many seconds the server creates the first automatic backup | `7200` (2 hours) |
+   | **Further backups every** (Expert mode) | Time between further automatic backups, in seconds | `43200` (12 hours) |
+
+   You only see fields marked (Expert mode) after switching to **Expert mode** in the **Config Editor**.
 
 4. **Restart the server**\
    Save the settings and restart your server.

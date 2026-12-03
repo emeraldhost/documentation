@@ -34,7 +34,7 @@ The **server icon** is shown left of your server in the multiplayer list. Withou
 
    Minecraft needs exactly 64 × 64 pixels. If your image has a different size, the Config Editor crops it to a square around the center, scales it to 64 × 64 pixels and stores it as PNG. Below the file name you then see e.g. "512 × 512 pixels, scaled down to 64 × 64".
 
-   ![Config editor, "Server icon" card with the "Server list image" setting, the enlarged preview and the 64 × 64 preview; the "Upload image" button is highlighted](images/01-server-icon.webp)
+   ![Config editor, "Server icon" card with the "Server list image" setting, the enlarged preview and the 64 × 64 preview; the "Upload image" button is highlighted](images/01-server-icon.en.webp)
 
 4. **Save the change**\
    In the **Unsaved changes** bar at the bottom, click **Review and save**. If your server is running, the **Save changes** dialog opens. Keep the default **Restart** selected under **When saving** and click **Stop, save and start**.

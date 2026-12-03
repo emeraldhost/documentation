@@ -6,7 +6,7 @@ description: "Admin auf einem Eco Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["eco"]
 author: "EmeraldHost Team"
@@ -19,7 +19,7 @@ sort: 1
 related: ["gameserver/eco/add-mods", "gameserver/eco/add-savegame", "gameserver/eco/create-backup", "gameserver/eco/download-savegame"]
 ---
 
-Admins werden auf einem Eco Server in der Datei `/Configs/Users.eco` eingetragen. Wer dort gelistet ist, darf die Admin-Chatbefehle des Servers nutzen.
+Admins werden auf einem Eco Server in der Datei `/Configs/Users.eco` eingetragen. Wer dort gelistet ist, darf die Admin-Chatbefehle des Servers nutzen. Am einfachsten trägst Du sie in der Verwaltung auf der Seite **Spieler** im Tab **Admins** ein, dort mit der SteamID64. Die Verwaltung schreibt sie in die `Users.eco`, wirksam wird die Änderung nach dem nächsten Neustart. Wie die Seite funktioniert, erfährst Du unter [Spieler verwalten](/tutorials/gameserver/manage-players).
 
 > [!IMPORTANT]
 > Eingetragen wird immer eine **ID** – entweder die **SLG-ID** des Spielers oder seine **SteamID64**. Ein reiner Benutzername funktioniert nicht.
@@ -60,23 +60,25 @@ Deine SLG-ID zeigt Dir der Server direkt im Spiel an:
 
    > [!NOTE]
    > **Datei existiert nicht?**\
-   > In `/Configs/` liegt zu jeder Konfiguration zusätzlich eine Datei mit der Endung `.eco.template`. Diese Vorlage enthält nur die Standardwerte und wird vom Server nicht gelesen. Fehlt `Users.eco`, kopiere `Users.eco.template` und benenne die Kopie in `Users.eco` um.
+   > `Users.eco` legt der Server beim ersten Start an. Außerdem liegt in `/Configs/` zu jeder Konfiguration zusätzlich eine Datei mit der Endung `.eco.template`. Diese Vorlage enthält nur die Standardwerte und wird vom Server nicht gelesen. Fehlt `Users.eco`, kopiere `Users.eco.template` und benenne die Kopie in `Users.eco` um.
 
 4. **ID eintragen**\
    Suche den Abschnitt `Admins` und trage die ID im Bereich `$values` ein:
 
    ```json
    "Admins": {
-     "System.String": {
-       "$type": "System.Collections.Generic.List`1[[System.String, System.Private.CoreLib]], System.Private.CoreLib",
-       "$values": [
-         "76561198012345678"
-       ]
+     "Collection": {
+       "System.String": {
+         "$type": "System.Collections.Generic.List`1[[System.String, System.Private.CoreLib]], System.Private.CoreLib",
+         "$values": [
+           "76561198012345678"
+         ]
+       }
      }
    }
    ```
 
-   Die Zeile `$type` steht bereits in Deiner Datei – lass sie unverändert stehen und ergänze nur die IDs unter `$values`. Je nach Serverversion kann sie anders aussehen als im Beispiel.
+   Die Zeile `$type` steht bereits in Deiner Datei – lass sie unverändert stehen und ergänze nur die IDs unter `$values`. Je nach Serverversion kann sie anders aussehen als im Beispiel. Ältere Serverversionen haben außerdem keine Ebene `Collection`, dort steht `System.String` direkt unter `Admins`.
 
    Mehrere Admins trägst Du durch Komma getrennt untereinander ein – hinter dem letzten Eintrag steht **kein** Komma:
 
@@ -95,7 +97,7 @@ Deine SLG-ID zeigt Dir der Server direkt im Spiel an:
 
 > [!NOTE]
 > **Erster Admin**\
-> Der erste Admin lässt sich nur über die Datei eintragen. Die Chatbefehle zum Vergeben von Adminrechten setzen selbst bereits Adminrechte voraus.
+> Den ersten Admin trägst Du über die Seite **Spieler** in der Verwaltung oder über die Datei ein. Die Chatbefehle zum Vergeben von Adminrechten setzen selbst bereits Adminrechte voraus.
 
 ## Weitere Admins im Spiel vergeben
 

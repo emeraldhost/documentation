@@ -50,7 +50,7 @@ If your domain is registered with another provider, you can move it to EmeraldHo
 3. **Enter the auth code**\
    In the step **Authorization Code**, enter the code into the field **Enter the domain authorization code**. Make sure you copy it exactly as your provider shows it.
 
-   !["Authorization Code" step of the order page for emeraldhost.de with the auth code entered (1) and the note to turn off DNSSEC at the previous provider before the transfer](images/01-auth-code-eingeben.webp)
+   !["Authorization Code" step of the order page with the auth code entered (1) and the note to turn off DNSSEC at the previous provider before the transfer](images/01-auth-code-eingeben.en.webp)
 
 4. **Choose the runtime**\
    Under **Runtime**, choose for how many years you keep the domain with us. The price for each runtime is shown directly in the selection.
@@ -58,14 +58,14 @@ If your domain is registered with another provider, you can move it to EmeraldHo
 5. **Provide contact information**\
    Click **Provide contact information**. The button only becomes active once you have entered an auth code. Decide who is entered as the owner of the domain: choose an existing contact under **Existing domain contact** or **Create a new domain contact**.
 
-   !["Order overview" for emeraldhost.de with a 1 year runtime, the total price and the "Provide contact information" button (1), active once the auth code is entered](images/02-kontaktinformationen-angeben.webp)
+   !["Order overview" for emeraldhost.de with a 1 year runtime, the total price and the "Provide contact information" button (1), active once the auth code is entered](images/02-kontaktinformationen-angeben.en.webp)
 
-   !["Contact Information" step with the existing domain contact Max Mustermann selected (1), below it the contact details taken from it with the address Musterstraße 1, 12345 Musterstadt and the phone number](images/03-domain-kontakt-waehlen.webp)
+   !["Contact Information" step with the existing domain contact Max Mustermann selected (1), below it the contact details taken from it with the address Musterstraße 1, 12345 Musterstadt and the phone number](images/03-domain-kontakt-waehlen.en.webp)
 
 6. **Choose a payment method and order**\
    Click **Select payment method**, choose a payment method or your balance and, under **Team**, the team for the domain. In the **Order overview**, tick the checkbox requesting that performance of the service begins immediately and click **Order with costs**. If billing details are still missing, the button first reads **Complete payment data**. Fill them in in the dialog that follows, then **Order with costs** appears.
 
-   !["Order overview" for the transfer of emeraldhost.de with the confirmation for the immediate start of the service ticked (1) and the "Order with costs" button (2)](images/04-bestellen.webp)
+   !["Order overview" for the transfer of emeraldhost.de with the confirmation for the immediate start of the service ticked (1) and the "Order with costs" button (2)](images/04-bestellen.en.webp)
 
 The individual fields and the payment work as for a new domain. More on this in [Register a domain](/tutorials/domains/register-domain).
 

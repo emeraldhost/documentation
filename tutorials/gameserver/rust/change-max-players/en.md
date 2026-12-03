@@ -6,6 +6,7 @@ description: "Change max players on a Rust server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -20,6 +21,9 @@ related: ["gameserver/rust/change-autosave-interval", "gameserver/rust/change-ma
 
 You can define how many players can play on your server at the same time.
 
+> [!NOTE]
+> Values from 1 to 500 are allowed.
+
 1. **Open dashboard**\
    Open the dashboard of your server.
 
@@ -27,7 +31,7 @@ You can define how many players can play on your server at the same time.
    Navigate to the **Config Editor**.
 
 3. **Change max players**\
-   Enter the desired value in the **Max Players** field and save the setting.
+   In the **General** section, enter the desired value in the **Maximum players** field and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

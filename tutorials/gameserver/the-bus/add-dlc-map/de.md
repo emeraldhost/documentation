@@ -6,6 +6,7 @@ description: "DLC-Karte wie Hamburg City auf einem The Bus Server spielen"
 tags: []
 date: "2026-10-05"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-bus"]
 author: "EmeraldHost Team"
@@ -24,7 +25,7 @@ Seit **Update 1.2** funktioniert Hamburg auch auf dedizierten Servern zuverläss
 ## Voraussetzungen
 
 - **Alle Spieler besitzen das DLC:** Jeder Spieler, der auf der Karte spielen möchte, muss das DLC **Hamburg City** auf Steam besitzen. Alle Spieler müssen dieselben DLCs besitzen, um sie gemeinsam nutzen zu können.
-- **Spiel und Server sind aktuell:** Halte Dein Spiel und Deinen Server auf dem neuesten Stand. Setze dazu in der Verwaltung im **Config-Editor** das Feld **Auto Update** auf `1`, dann aktualisiert sich Dein Server bei jedem Start automatisch.
+- **Spiel und Server sind aktuell:** Halte Dein Spiel und Deinen Server auf dem neuesten Stand. Schalte dazu in der Verwaltung im **Config-Editor** **Automatische Updates** ein, dann aktualisiert sich Dein Server bei jedem Start automatisch.
 - **Admin-Rechte:** Du benötigst Owner- oder Admin-Rechte oder das Admin-Passwort Deines Servers, siehe [Admin hinzufügen](/tutorials/gameserver/the-bus/add-admin).
 
 > [!NOTE]
@@ -91,7 +92,7 @@ Der Wechsel zurück zur Standardkarte funktioniert genauso: Wähle im **Admin-Me
 
 | Problem | Lösung |
 |---------|--------|
-| Die Karte wird nicht angezeigt | Aktualisiere Deinen Server (Feld **Auto Update** auf `1` und Server neu starten) und Dein Spiel. Halte Server und Spiel auf dem neuesten Stand. |
+| Die Karte wird nicht angezeigt | Aktualisiere Deinen Server (Schalter **Automatische Updates** einschalten und Server neu starten) und Dein Spiel. Halte Server und Spiel auf dem neuesten Stand. |
 | Spieler können nicht beitreten | Ist auf Deinem Server festgelegt, dass Spieler das DLC zum Beitreten besitzen müssen, können Spieler ohne das DLC nicht beitreten. Prüfe außerdem, ob Server und Spiel auf dem neuesten Stand sind. Alle Spieler müssen dieselben DLCs besitzen, um sie gemeinsam nutzen zu können. |
 
 > [!TIP]

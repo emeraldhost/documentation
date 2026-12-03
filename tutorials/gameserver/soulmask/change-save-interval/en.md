@@ -6,6 +6,7 @@ description: "Change save interval on a Soulmask server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -20,8 +21,8 @@ related: ["gameserver/soulmask/kick-ban-players", "gameserver/soulmask/set-admin
 
 You can configure how often the server saves the game state. There are two intervals:
 
-- **Save Time Interval** – How often the server saves the world state to an in-memory database
-- **Backup Interval** – How often the server writes the in-memory database to the `world.db` file on disk
+- **Snapshot world every** – How often the server snapshots the world state in memory
+- **Write to disk every** – How often the server writes the world to the `world.db` file on disk
 
 1. **Open dashboard**\
    Open the dashboard of your server.
@@ -30,12 +31,12 @@ You can configure how often the server saves the game state. There are two inter
    Navigate to the **Config Editor**.
 
 3. **Adjust intervals**\
-   Adjust the values in the following fields (in seconds):
+   In the **World and saving** section, adjust the values in the following fields (in seconds, `60` to `7200` each):
 
    | Field | Default | Description |
    |-------|---------|-------------|
-   | **Save Time Interval** | `600` (10 minutes) | Saves the world state to the in-memory database |
-   | **Backup Interval** | `900` (15 minutes) | Writes the database to the `world.db` file |
+   | **Snapshot world every** | `600` (10 minutes) | Snapshots the world state in memory |
+   | **Write to disk every** | `900` (15 minutes) | Writes the world to the `world.db` file. Anything after that is lost in a crash. |
 
 4. **Restart the server**\
    Save the settings and restart your server.

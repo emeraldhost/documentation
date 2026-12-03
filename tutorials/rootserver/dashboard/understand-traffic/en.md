@@ -28,7 +28,7 @@ related: ["rootserver/dashboard/change-resources-and-addons", "rootserver/dashbo
 2. **Check the resource usage**\
    In the **Resource Usage** box, the **Traffic** row shows the usage of the current month followed by your monthly volume in TB.
 
-   !["Resource Usage" box with the "Traffic" row highlighted: 412.37 GB of 20 TB used in the current month](images/01-traffic-verbrauch.webp)
+   !["Resource Usage" box with the "Traffic" row highlighted: 412.37 GB of 20 TB used in the current month](images/01-traffic-verbrauch.en.webp)
 
 The **Traffic** row only appears if your package includes a traffic volume. Even without this row, a standard volume applies to your server, and reaching it also leads to throttling.
 
@@ -74,7 +74,7 @@ You get more volume in two ways, if your package offers them:
 - **Change Resources**\
   Open **Change Resources** in the header. If your package offers a traffic setting there, you can increase the volume.
 - **Addons**\
-  Open the **More** dropdown and choose **Addons**, if the entry is shown. Traffic may be bookable there as an addon.
+  Open the **Actions** dropdown and choose **Addons**, if the entry is shown. Traffic may be bookable there as an addon.
 
 More traffic costs extra. You see the price and the amount due today in the dialog before you confirm.
 

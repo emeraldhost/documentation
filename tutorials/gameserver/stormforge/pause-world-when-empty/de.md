@@ -2,10 +2,11 @@
 slug: "welt-ohne-spieler-pausieren"
 language: "de"
 title: "So legst Du fest, ob die Welt Deines Stormforge Servers ohne Spieler pausiert"
-description: "Mit pauseWhenEmpty in der settings.json festlegen, ob die Welt Deines Stormforge Servers ohne Spieler pausiert oder weiterläuft."
+description: "Im Config-Editor festlegen, ob die Welt Deines Stormforge Servers ohne Spieler pausiert oder weiterläuft."
 tags: []
 date: "2026-11-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["stormforge"]
 author: "EmeraldHost Team"
@@ -18,36 +19,26 @@ sort: 9
 related: ["gameserver/stormforge/change-world-settings", "gameserver/stormforge/change-world-seed", "gameserver/stormforge/control-automatic-updates"]
 ---
 
-Im Auslieferungszustand pausiert die Welt Deines Stormforge Servers, solange niemand online ist. Der Server selbst läuft dabei weiter. Das steuert der Schlüssel `pauseWhenEmpty` in der Datei `settings.json` im Hauptverzeichnis Deines Servers.
+Im Auslieferungszustand pausiert die Welt Deines Stormforge Servers, solange niemand online ist. Der Server selbst läuft dabei weiter. Das steuerst Du in der Verwaltung im **Config-Editor** mit dem Schalter **Pausieren, wenn niemand online ist**.
 
-| Wert | Wirkung |
+| Schalter | Wirkung |
 | --- | --- |
-| `true` (Standard) | Die Welt pausiert, solange niemand online ist. |
-| `false` | Die Welt läuft weiter, auch wenn niemand online ist. |
+| Eingeschaltet (Standard) | Die Welt pausiert, solange niemand online ist. |
+| Ausgeschaltet | Die Welt läuft weiter, auch wenn niemand online ist. |
 
 ## pauseWhenEmpty ändern
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung. Bearbeite die Datei nur bei gestopptem Server, denn der laufende Server schreibt sie selbst neu.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **settings.json öffnen**\
-   Öffne in der Verwaltung den [Datei-Browser](/tutorials/gameserver/use-file-browser) und wähle bei der Datei `settings.json` im Menü (⋮) **Bearbeiten**. Alternativ bearbeitest Du die Datei per [SFTP](/tutorials/gameserver/establish-sftp-connection):
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-   ```text
-   /settings.json
-   ```
+3. **Schalter umstellen**\
+   Stelle im Bereich **Allgemein** den Schalter **Pausieren, wenn niemand online ist** ein oder aus.
 
-3. **Wert anpassen**\
-   Der Schlüssel `pauseWhenEmpty` steht auf der obersten Ebene der Datei, nicht im Block `worldSettings`. Damit die Welt ohne Spieler weiterläuft, setzt Du ihn auf `false`:
+4. **Speichern und neu starten**\
+   Klicke auf **Prüfen und speichern** und wähle **Neu starten**.
 
-   ```json
-   "pauseWhenEmpty": false,
-   ```
-
-   Schreibe `true` und `false` ohne Anführungszeichen und lasse das Komma am Zeilenende stehen.
-
-4. **Speichern und Server starten**\
-   Speichere die Datei und starte Deinen Server.
-
-> [!WARNING]
-> Die Datei muss gültiges JSON bleiben. Was bei einer fehlerhaften `settings.json` passiert, liest Du unter [Welt-Einstellungen ändern](/tutorials/gameserver/stormforge/change-world-settings).
+> [!NOTE]
+> Der Schalter schreibt den Schlüssel `pauseWhenEmpty` auf der obersten Ebene der Datei `settings.json` im Hauptverzeichnis Deines Servers. Bearbeitest Du die Datei stattdessen von Hand, tu das nur bei gestopptem Server, denn der laufende Server schreibt sie selbst neu. Die Datei muss gültiges JSON bleiben. Was bei einer fehlerhaften `settings.json` passiert, liest Du unter [Welt-Einstellungen ändern](/tutorials/gameserver/stormforge/change-world-settings).

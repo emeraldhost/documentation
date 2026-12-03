@@ -6,7 +6,7 @@ description: "Join a Counter-Strike Source server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["counter-strike-source"]
 author: "EmeraldHost Team"
@@ -111,4 +111,4 @@ The console is disabled by default in Counter-Strike Source. You need it for the
 
 > [!NOTE]
 > **Server does not show up in the public server list?**\
-> Without a valid Steam Game Server Login Token (GSLT) your server may not be listed in the public server list and does not use VAC. You can create a token at [Steam Game Server Accounts](https://steamcommunity.com/dev/managegameservers) using the App ID `240`. Afterwards enter it in the **dashboard** of your server and restart the server. Every server needs its own token. A direct connection via IP and Game Port works without a token as well.
+> Players who filter the server list by region only find your server if it is listed in the matching region. You set the region in the dashboard in the **Config Editor** in the **Region** field, and keywords for the search in the **Server tags** field. A direct connection via IP and Game Port always works, even if your server does not show up in the list.

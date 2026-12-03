@@ -4,6 +4,10 @@ name:
   en: "Longvinter"
   de: "Longvinter"
 
+slug:
+  en: "longvinter"
+  de: "longvinter"
+
 description:
   en: "Tutorials for the Longvinter game server."
   de: "Anleitungen für den Longvinter Gameserver."

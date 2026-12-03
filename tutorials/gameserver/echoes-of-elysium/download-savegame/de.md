@@ -6,6 +6,7 @@ description: "Savegame von einem Echoes of Elysium Server herunterladen"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["echoes-of-elysium"]
 author: "EmeraldHost Team"
@@ -55,3 +56,6 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 > [!NOTE]
 > **Regelmäßige Sicherungen**\
 > Für automatische bzw. regelmäßige Sicherungen kannst Du auch die Backup-Funktion nutzen: [Backup erstellen](/tutorials/gameserver/echoes-of-elysium/create-backup).
+
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung auf der Seite **Welten**: Dort lädst Du den Ordner `world` herunter. Mehr dazu unter [Welten verwalten](/tutorials/gameserver/manage-worlds).

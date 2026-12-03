@@ -6,6 +6,7 @@ description: "Savegame auf einem SCUM Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scum"]
 author: "EmeraldHost Team"
@@ -34,6 +35,9 @@ Zum Spielstand gehören drei Dateien, die immer zusammengehören:
 | `SCUM.db-shm` | Shared-Memory-Datei des Write-Ahead-Logs |
 
 ## Savegame hochladen
+
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung unter **Welten**: Dort lädst Du Deinen Spielstand über **Hochladen** als `.zip`-Datei hoch. `SCUM.db` und die beiden Begleitdateien werden dabei immer zusammen übernommen, siehe [Welten verwalten](/tutorials/gameserver/manage-worlds).
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung. Solange der Server läuft, schreibt er laufend in die Datenbank.

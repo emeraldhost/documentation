@@ -6,7 +6,7 @@ description: "Text Chat auf einem Enshrouded Server aktivieren"
 tags: []
 date: "2026-08-13"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["enshrouded"]
 author: "EmeraldHost Team"
@@ -19,58 +19,36 @@ sort: 12
 related: ["gameserver/enshrouded/create-backup", "gameserver/enshrouded/download-savegame", "gameserver/enshrouded/enable-voice-chat", "gameserver/enshrouded/join-server"]
 ---
 
-Enshrouded bringt einen eigenen Text-Chat mit. Auf einem Server ist er standardmäßig **ausgeschaltet** und wird über den Schlüssel `enableTextChat` in der Datei `enshrouded_server.json` aktiviert.
+Enshrouded bringt einen eigenen Text-Chat mit. Auf Deinem Server ist er nach der Installation **ausgeschaltet**. Du schaltest ihn in der Verwaltung im **Config-Editor** ein.
 
 ## Text-Chat aktivieren
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-3. **enshrouded_server.json öffnen**\
-   Öffne die Datei `enshrouded_server.json` im Hauptverzeichnis.
+3. **Text-Chat einschalten**\
+   Schalte in der Kategorie **Allgemein** den Schalter **Textchat** ein.
 
-4. **Text-Chat einschalten**\
-   Setze den Schlüssel `enableTextChat` auf `true`. Er steht auf der **obersten Ebene** der Datei – also direkt neben `name` und `gameSettingsPreset` und **nicht** im Abschnitt `gameSettings`:
-
-   ```json
-   {
-       "name": "Enshrouded Server",
-       "saveDirectory": "./savegame",
-       "logDirectory": "./logs",
-       "enableTextChat": true,
-       "gameSettingsPreset": "Default"
-   }
-   ```
-
-   Der Ausschnitt ist gekürzt – Deine Datei enthält weitere Schlüssel, unter anderem die Abschnitte `gameSettings` und `userGroups` weiter unten. Ändere ausschließlich die Zeile `enableTextChat` und lass den Rest unberührt. Kopiere den Ausschnitt nicht über Deine Datei, sonst verlierst Du alle anderen Einstellungen.
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Speichern**\
+   Speichere die Einstellung. Enshrouded schreibt die `enshrouded_server.json` beim Beenden selbst neu, deshalb stoppt der Config-Editor einen laufenden Server zum Speichern. Nach dem nächsten Start ist der Text-Chat aktiv.
 
 ## Mögliche Werte
 
-| Wert | Beschreibung |
-|------|-------------|
-| `true` | Text-Chat ist aktiv |
-| `false` | Text-Chat ist komplett deaktiviert (Standard) |
+| Schalter **Textchat** | Wert in der Datei | Beschreibung |
+|------|------|-------------|
+| ein | `true` | Text-Chat ist aktiv |
+| aus | `false` | Text-Chat ist komplett deaktiviert (Standard) |
+
+Der Schalter schreibt den Schlüssel `enableTextChat` auf der obersten Ebene der Datei `enshrouded_server.json`. Die Verwaltung überschreibt bei jedem Start nur `name`, `slotCount`, `queryPort` und `gameSettingsPreset`. Deine Text-Chat-Einstellung bleibt also dauerhaft erhalten.
 
 > [!WARNING]
-> Änderungen in der `enshrouded_server.json` werden überschrieben, wenn der Server beim Speichern läuft. Stoppe den Server immer vor dem Bearbeiten.
-
-> [!NOTE]
-> Den Schlüssel `enableTextChat` gibt es seit Update 5 „Pact of the Flame“ (Version 0.8.0.0) vom 28. Januar 2025. Fehlt er in Deiner Datei, ergänze ihn einfach selbst auf der obersten Ebene.
-
-> [!TIP]
-> Die Verwaltung überschreibt bei jedem Start nur `name`, `slotCount`, `queryPort` und `gameSettingsPreset`. Deine Text-Chat-Einstellung bleibt also dauerhaft erhalten.
+> Bearbeitest Du die `enshrouded_server.json` lieber per [SFTP](/tutorials/gameserver/establish-sftp-connection), stoppe Deinen Server vorher. Ein laufender Server überschreibt Deine Änderungen beim Beenden. Prüfe die Datei danach mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein einzelnes fehlendes Komma kann dazu führen, dass der Server Deine Einstellungen verwirft.
 
 ## Im Spiel
 
 Ist der Text-Chat aktiv, findest Du den Chatverlauf auf der Seite **Social** im Menü. Spieler können dort einzelne Mitspieler auswählen und deren Nachrichten stummschalten.
 
-> [!TIP]
-> Prüfe die JSON-Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) auf Syntax-Fehler, bevor Du den Server startest – ein einzelnes fehlendes Komma kann dazu führen, dass der Server Deine Einstellungen verwirft.
-
-Der Sprach-Chat wird über eigene Schlüssel gesteuert. Wie das geht, liest Du unter [Voice Chat aktivieren](/tutorials/gameserver/enshrouded/enable-voice-chat).
+Den Sprach-Chat schaltest Du mit eigenen Einstellungen ein. Wie das geht, liest Du unter [Voice Chat aktivieren](/tutorials/gameserver/enshrouded/enable-voice-chat).

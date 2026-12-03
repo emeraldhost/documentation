@@ -4,6 +4,10 @@ name:
   en: "Black Mesa"
   de: "Black Mesa"
 
+slug:
+  en: "black-mesa"
+  de: "black-mesa"
+
 description:
   en: "Tutorials for the Black Mesa game server."
   de: "Anleitungen für den Black Mesa Gameserver."

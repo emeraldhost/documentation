@@ -6,6 +6,7 @@ description: "Savegame auf einem Smalland Survive the Wilds Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["smalland-survive-the-wilds"]
 author: "EmeraldHost Team"
@@ -62,7 +63,7 @@ Möchtest Du eine Welt von Deinem PC auf den Server übertragen, findest Du sie 
    Lade Deine `.wld`-Datei in dieses Verzeichnis hoch. Liegt dort bereits eine Datei mit demselben Namen, lösche sie vorher oder benenne Deine hochgeladene Datei um.
 
 5. **Weltnamen in der Verwaltung eintragen**\
-   Öffne die **Verwaltung** Deines Servers und trage im Feld für den Weltnamen (**World Name**) den Dateinamen **ohne die Endung** `.wld` ein.
+   Navigiere in der Verwaltung Deines Servers zum **Config-Editor** und trage in der Gruppe **Welt** im Feld **Weltname** den Dateinamen **ohne die Endung** `.wld` ein.
 
    > [!TIP]
    > **Beispiel**
@@ -78,9 +79,12 @@ Möchtest Du eine Welt von Deinem PC auf den Server übertragen, findest Du sie 
 > [!IMPORTANT]
 > Der Weltname muss exakt zum Dateinamen passen – auch bei Groß- und Kleinschreibung. Stimmt er nicht überein, legt der Server einfach eine **neue, leere Welt** unter dem eingetragenen Namen an. Deine hochgeladene Datei bleibt dabei zwar erhalten, wird aber nicht geladen.
 
+> [!TIP]
+> Alternativ lädst Du die `.wld`-Datei (auch als `.zip`) in der Verwaltung auf der Seite **Welten** über **Hochladen** hoch und legst sie dort als Standard fest. Den Weltnamen trägt die Verwaltung dann selbst ein.
+
 > [!WARNING]
 > **Keine Leerzeichen im Weltnamen**\
-> Der Weltname darf **keine Leerzeichen** enthalten. Enthält Deine hochgeladene Datei welche, benenne sie vorher um – zum Beispiel `Meine Welt.wld` in `MeineWelt.wld` – und trage anschließend den neuen Namen in der Verwaltung ein.
+> Der Weltname darf **keine Leerzeichen** enthalten. Erlaubt sind höchstens 32 Zeichen aus Buchstaben ohne Umlaute, Ziffern, `_` und `-`. Enthält der Name Deiner Datei andere Zeichen, benenne sie vorher um – zum Beispiel `Meine Welt.wld` in `MeineWelt.wld` – und trage anschließend den neuen Namen in der Verwaltung ein.
 
 ## Neue Welt anlegen
 
@@ -90,7 +94,7 @@ Möchtest Du frisch anfangen, ohne Deinen bisherigen Spielstand zu löschen:
    Stoppe Deinen Server über die Verwaltung.
 
 2. **Neuen Weltnamen eintragen**\
-   Trage in der Verwaltung einen bisher unbenutzten Weltnamen ein.
+   Trage im **Config-Editor** im Feld **Weltname** einen bisher unbenutzten Weltnamen ein.
 
 3. **Server starten**\
    Beim nächsten Start legt der Server eine neue Welt mit diesem Namen an. Deine alte `.wld`-Datei bleibt im Ordner `Worlds` liegen – Du kannst jederzeit zurückwechseln, indem Du den alten Weltnamen wieder einträgst.

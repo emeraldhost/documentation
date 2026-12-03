@@ -6,7 +6,7 @@ description: "Kick and ban players on a Valheim server"
 tags: []
 date: "2026-04-11"
 visibility: "public"
-updated: "2026-09-24"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -19,11 +19,11 @@ sort: 13
 related: ["gameserver/valheim/enable-crossplay", "gameserver/valheim/enable-server-list", "gameserver/valheim/join-server", "gameserver/valheim/set-server-password"]
 ---
 
-You can kick and ban players using the in-game console or edit the ban list manually via SFTP.
+You can kick and ban players using the in-game console. You can also edit the ban list on the **Players** page of your dashboard or via SFTP.
 
 ## Kick and ban players via console
 
-Open the console with `F5` and enter the following commands. The commands only work if you are listed in `adminlist.txt` – see [Add Admin](/tutorials/gameserver/valheim/add-admin).
+Open the console with `F5` and enter the following commands. The commands only work if you are listed as an admin – see [Add Admin](/tutorials/gameserver/valheim/add-admin).
 
 ### Kick a player
 
@@ -49,9 +49,25 @@ unban <ID>
 
 Enter the entry exactly as it appears in the ban list. You can display all banned entries with the command `banned`.
 
+## Edit the ban list on the Players page
+
+1. **Open the Players page**\
+   Open your server's dashboard and click **Players** in the left sidebar.
+
+2. **Ban a player**\
+   Click **Add player** at the top, enter the SteamID64, the Steam profile link or the ID from the player list in the **Player ID** field and choose the list **Banned players** under **Where to?**.
+
+3. **Unban a player**\
+   Open the **Banned players** list and remove the player via the menu (**…**) in their row.
+
+4. **Restart the server**\
+   Valheim only reads the list on start. Restart your server so the change applies.
+
+To learn how the page works in detail, see [Manage players](/tutorials/gameserver/manage-players).
+
 ## Edit ban list manually
 
-You can also edit the ban list and permitted list directly via SFTP:
+You can also edit the ban list and the whitelist directly via SFTP:
 
 1. **Stop the server**\
    Stop your server via the dashboard.
@@ -63,10 +79,10 @@ You can also edit the ban list and permitted list directly via SFTP:
    Open the files at `/.config/unity3d/IronGate/Valheim/`:
 
    - `bannedlist.txt` – Banned players (one player ID per line)
-   - `permittedlist.txt` – Permitted players (one player ID per line), see [Enable the Whitelist](/tutorials/gameserver/valheim/enable-whitelist)
+   - `permittedlist.txt` – Whitelist (one player ID per line), see [Enable the Whitelist](/tutorials/gameserver/valheim/enable-whitelist)
 
 4. **Add or remove the player ID**\
-   Add the player's ID on a new line or remove it. To unban a player, remove every line that belongs to them – a Steam player can be listed in several forms. Copy the ID exactly as it appears in the player list (`F2`) or in the server log, including the prefix and upper and lower case, e.g. `V_76561198012345678`. For Steam players, the older form `Steam_76561198012345678` and the plain SteamID64 also work. Crossplay players (e.g. on Xbox, PlayStation 5 or Nintendo Switch 2) do not have a SteamID64, so for them you always need the ID from the player list or the server log.
+   Add the player's ID on a new line or remove it. To unban a player, remove every line that belongs to them – a Steam player can be listed in several forms. Copy the ID exactly as it appears in the player list (`F2`) or in the server log, including the prefix and upper and lower case, e.g. `Steam_76561198012345678`. For Steam players, the plain SteamID64 without a prefix also works. Crossplay players (e.g. on Xbox, PlayStation 5 or Nintendo Switch 2) do not have a SteamID64, so for them you always need the ID from the player list or the server log.
 
 5. **Start the server**\
    Start your server.

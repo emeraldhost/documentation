@@ -28,14 +28,14 @@ With **Transfer Server** you move your server to another team or hand it over to
 2. **Select Transfer Server**\
    Select **Transfer Server**. The dialog offers two tabs: **Change Team** and **Transfer to User**.
 
-   ![Open "Actions" dropdown with the "Transfer Server" entry highlighted](images/01-aktionen-server-uebertragen.webp)
+   ![Open "Actions" dropdown with the "Transfer Server" entry highlighted](images/01-aktionen-server-uebertragen.en.webp)
 
 ## Move to Another Team
 
 1. **Open Change Team**\
    Select the **Change Team** tab in the dialog.
 
-   !["Transfer Server" dialog with the tabs "Change Team" and "Transfer to User" highlighted](images/02-server-uebertragen-tabs.webp)
+   !["Transfer Server" dialog with the tabs "Change Team" and "Transfer to User" highlighted](images/02-server-uebertragen-tabs.en.webp)
 
 2. **Select the target team**\
    Select one of your teams as the new destination.
@@ -54,7 +54,7 @@ With **Transfer Server** you move your server to another team or hand it over to
 2. **Enter the recipient**\
    In the recipient field, enter the username or e-mail address of the new owner.
 
-   !["Transfer Server" dialog on the "Transfer to User" tab with the username "luca" in the "Recipient" field (1) and the "Send request" button highlighted (2)](images/03-nutzer-uebertragen.webp)
+   !["Transfer Server" dialog on the "Transfer to User" tab with the username "luca" in the "Recipient" field (1) and the "Send request" button highlighted (2)](images/03-nutzer-uebertragen.en.webp)
 
 3. **Send the request**\
    Send the request. The recipient receives a request and has 7 days to accept it.

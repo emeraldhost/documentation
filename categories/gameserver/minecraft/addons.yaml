@@ -4,6 +4,10 @@ name:
   en: "Addons"
   de: "Erweiterungen"
 
+slug:
+  en: "addons"
+  de: "addons"
+
 description:
   en: "Guides for setting up popular plugins and mods such as web maps, voice chat and profilers on your Minecraft Java Edition server."
   de: "Anleitungen zum Einrichten beliebter Plugins und Mods wie Webkarten, Voice-Chat und Profiler auf Deinem Minecraft Java Edition Server."

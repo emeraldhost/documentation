@@ -6,6 +6,7 @@ description: "Change the map on an s&box server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["sbox"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 3
 related: ["gameserver/sbox/add-admin", "gameserver/sbox/change-gamemode", "gameserver/sbox/create-backup", "gameserver/sbox/join-server"]
 ---
 
-In s&box, maps are packages from sbox.game – just like gamemodes. You pass the map you want as the second value after the gamemode.
+In s&box, maps are packages from sbox.game – just like gamemodes. You enter the map you want in the **Config Editor** in addition to the gamemode.
 
 ## Find the package ident of the map
 
@@ -35,28 +36,31 @@ Every map on sbox.game has an address following the pattern `sbox.game/<organisa
    Open the dashboard of your server.
 
 2. **Open the Config Editor**\
-   Navigate to the **Config Editor** or to the startup parameters of your server.
+   Navigate to the **Config Editor**.
 
 3. **Enter the map**\
-   Extend the startup parameter `+game` with the package ident of the map. The first value is always the gamemode, the second one the map:
+   In the **Game and map** section, enter the package ident of the map in the **Map** field. The gamemode is in the **Game** field above it:
 
-   ```text
-   +game facepunch.sandbox facepunch.flatgrass
-   ```
+   | Field | Example |
+   |-------|---------|
+   | **Game** | `facepunch.sandbox` |
+   | **Map** | `facepunch.flatgrass` |
+
+   On start the dashboard adds the map after the gamemode to the startup parameter `+game` itself. If the gamemode brings its own map, leave the **Map** field empty.
 
 4. **Restart the server**\
    Save the setting and restart your server.
 
 ## Switch the map while the server is running
 
-You can also switch the map live via the **server console** in the dashboard. Pass the gamemode and the map together:
+You can also switch the map live via the **Console** in the dashboard. Pass the gamemode and the map together:
 
 ```text
 game facepunch.sandbox facepunch.flatgrass
 ```
 
 > [!WARNING]
-> The switch disconnects all connected players and reloads the server. The change only lasts until the next restart – to set the map permanently, use the startup parameter `+game`.
+> The switch disconnects all connected players and reloads the server. The change only lasts until the next restart – to set the map permanently, use the **Map** field in the **Config Editor**.
 
 > [!NOTE]
 > The official sandbox mode additionally provides the command `map`, which changes only the map:

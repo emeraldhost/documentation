@@ -6,6 +6,7 @@ description: "Spieler auf einem DayZ Server kicken und bannen"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -76,6 +77,10 @@ Du kannst Spieler auch direkt per Chat-Befehl bannen, ohne die `ban.txt` manuell
    ```text
    #exec ban <Name>
    ```
+
+## Über die Seite Spieler bannen
+
+In der Verwaltung findest Du auf der Seite **Spieler** die Listen **Gebannte Spieler** (Datei `ban.txt`), **BattlEye-Bans** und **Whitelist**. Mit **Spieler hinzufügen** trägst Du einen Spieler mit seiner SteamID64 oder seinem Steam-Profil-Link ein, über das Menü (**…**) in seiner Zeile entfernst Du ihn wieder. DayZ schreibt diese Dateien beim Beenden neu, deshalb kannst Du die Listen nur bearbeiten, während Dein Server gestoppt ist. Die Änderungen gelten ab dem nächsten Start. Wie die Seite im Detail funktioniert, erklärt [Spieler verwalten](/tutorials/gameserver/manage-players).
 
 ## Befehle im Überblick
 

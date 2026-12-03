@@ -6,6 +6,7 @@ description: "Spieler auf einem Mordhau Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["mordhau"]
 author: "EmeraldHost Team"
@@ -25,45 +26,50 @@ Spieler entfernst Du auf einem Mordhau Server über **RCON**. Damit verwaltest D
 
 ## RCON einrichten
 
-1. **Port zuweisen**\
-   RCON benötigt einen eigenen Port. Weise Deinem Server in der **Verwaltung** einen zusätzlichen Port zu und notiere Dir den Wert.
+1. **Port wählen**\
+   RCON benötigt einen eigenen Port. Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Netzwerk**. Wähle im Abschnitt **Frei nutzbare Ports** einen Port aus und notiere ihn Dir. Nutze keinen Port aus dem Abschnitt **Spiel-Ports**, diese verwendet Dein Server selbst.
 
    > [!NOTE]
-   > RCON läuft bei Mordhau über **TCP**, nicht über UDP. Der Port unterscheidet sich also von Game Port und Query Port und muss separat vergeben werden.
+   > RCON läuft bei Mordhau über **TCP**, nicht über UDP. Der Port unterscheidet sich also von Game Port, Query Port und Beacon Port. Fehlt der Abschnitt **Frei nutzbare Ports**, sind Deinem Server keine frei nutzbaren Ports zugewiesen. Melde Dich in dem Fall über ein [Support-Ticket](/tutorials/general/create-support-ticket).
 
-2. **Server stoppen**\
+2. **RCON-Passwort festlegen**\
+   Navigiere zum **Config-Editor**, wechsle in den **Expertenmodus** und trage im Feld **RCON-Passwort** ein eigenes, sicheres Passwort ein. Leerzeichen sowie die Zeichen `"` und `\` sind nicht erlaubt. Speichere die Einstellung.
+
+   > [!NOTE]
+   > Die Verwaltung schreibt das Passwort bei jedem Start als `RconPassword` in die `Game.ini`. Ein Wert, den Du direkt in der Datei einträgst, wird dabei überschrieben.
+
+3. **Server stoppen**\
    Stoppe Deinen Server über die **Verwaltung**.
 
    > [!WARNING]
    > Bearbeite die `Game.ini` ausschließlich bei gestopptem Server. Mordhau schreibt die Datei beim Beenden komplett neu – Änderungen im laufenden Betrieb gehen dabei verloren.
 
-3. **Per SFTP verbinden**\
+4. **Per SFTP verbinden**\
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
 
-4. **Game.ini öffnen**\
+5. **Game.ini öffnen**\
    Öffne folgende Datei:
 
    ```text
    /Mordhau/Saved/Config/LinuxServer/Game.ini
    ```
 
-5. **RCON aktivieren**\
-   Trage im Abschnitt `[/Script/Mordhau.MordhauGameSession]` Dein RCON-Passwort und den zugewiesenen Port ein:
+6. **RCON aktivieren**\
+   Trage im Abschnitt `[/Script/Mordhau.MordhauGameSession]` den gewählten Port ein:
 
    ```ini
    [/Script/Mordhau.MordhauGameSession]
-   RconPassword=EinSicheresPasswort
    RconPort=DeinRconPort
    RconTimeout=120.000000
    ```
 
    > [!IMPORTANT]
-   > Steht bei `RconPort` eine `0`, ist RCON deaktiviert. Vergib außerdem unbedingt ein eigenes, sicheres RCON-Passwort – wer es kennt, hat die volle Kontrolle über Deinen Server.
+   > Steht bei `RconPort` eine `0`, ist RCON deaktiviert. Wer das RCON-Passwort kennt, hat die volle Kontrolle über Deinen Server. Gib es deshalb nicht weiter.
 
-6. **Server starten**\
+7. **Server starten**\
    Speichere die Datei und starte Deinen Server.
 
-7. **Mit RCON verbinden**\
+8. **Mit RCON verbinden**\
    Verbinde Dich mit einem RCON-Tool, das das Source-RCON-Protokoll unterstützt. Trage dort die IP-Adresse Deines Servers, den RCON-Port und das RCON-Passwort ein.
 
 ## Spieler auflisten
@@ -151,4 +157,4 @@ Mit `mutelist` rufst Du alle aktuell stummgeschalteten Spieler ab.
 > Wie Du dauerhafte Adminrechte vergibst, erfährst Du unter [Admin hinzufügen](/tutorials/gameserver/mordhau/add-admin).
 
 > [!NOTE]
-> Der Ordner `LinuxServer` und die `Game.ini` entstehen erst, nachdem Dein Server einmal vollständig gestartet ist. Findest Du die Datei nicht, starte Deinen Server einmal und stoppe ihn wieder.
+> Die `Game.ini` wird bereits bei der Installation Deines Servers angelegt, zunächst nur mit wenigen Einträgen. Die übrigen Einträge schreibt Mordhau hinein, wenn Dein Server einmal gestartet und wieder gestoppt wurde. Fehlt ein Eintrag, den Du ändern möchtest, starte Deinen Server einmal und stoppe ihn wieder.

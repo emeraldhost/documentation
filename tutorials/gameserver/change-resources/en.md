@@ -31,7 +31,7 @@ You can reach the **Change resources** dialog in several ways:
 - Open the **Actions** dropdown and select **Change Resources**.
 - In the **Overview**, click the **Change resources** link in the **Resource usage** box.
 
-![Header of a gameserver with the "Change Resources" icon highlighted](images/01-kopfzeile-ressourcen-aendern.webp)
+![Header of a gameserver with the "Change Resources" icon highlighted](images/01-kopfzeile-ressourcen-aendern.en.webp)
 
 ## Adjust RAM and Storage
 
@@ -50,12 +50,12 @@ You can reach the **Change resources** dialog in several ways:
 4. **Check the price**\
    At the bottom of the dialog you see how your selection affects the price and the new **Monthly Price**. If you haven't changed anything, it shows **No Change**.
 
-   !["Configuration" step in the "Change resources" dialog with the "Memory" slider at 8 GB (1), the "Storage" slider (2) and the new value under "Monthly Price" below (3)](images/02-arbeitsspeicher-speicherplatz.webp)
+   !["Configuration" step in the "Change resources" dialog with the "Memory" slider at 8 GB (1), the "Storage" slider (2) and the new value under "Monthly Price" below (3)](images/02-arbeitsspeicher-speicherplatz.en.webp)
 
 5. **Confirm the change**\
    Click **Next**. For an upgrade, choose in the **Payment** step whether you pay the difference now or pay with runtime. Then check your selection in the **Review** step and click **Change resources**.
 
-   !["Change resources" dialog at the "Payment" step with the options "Pay the difference now" and "Pay with runtime" highlighted](images/03-bezahlung-waehlen.webp)
+   !["Change resources" dialog at the "Payment" step with the options "Pay the difference now" and "Pay with runtime" highlighted](images/03-bezahlung-waehlen.en.webp)
 
 > [!NOTE]
 > For more resources your server needs a minimum remaining runtime, otherwise the dialog shows **Please renew first**. If you reduce your server, we credit the difference for the remaining runtime to your balance. You cannot choose less storage than your server currently uses.
@@ -79,7 +79,7 @@ If the slots for backups, databases or instances are not enough, you expand them
 2. **Expand the slots**\
    Click the matching button at the top of the page, e.g. **Add database slots**. The **Change resources** dialog opens in the **Configuration** step with the slider for those slots.
 
-   ![Top of the "Databases" page with "3 of 3 databases left" (1) and the "Add database slots" button (2)](images/04-datenbank-plaetze-erweitern.webp)
+   ![Top of the "Databases" page with "3 of 3 databases left" (1) and the "Add database slots" button (2)](images/04-datenbank-plaetze-erweitern.en.webp)
 
 3. **Choose the number**\
    Use the slider to set how many slots you want. For databases, 3 are included, the levels 4, 5, 10, 15 and 20 are paid.
@@ -100,7 +100,7 @@ Additional CPU cores are not part of **Change Resources** but an addon:
 2. **Choose the CPU cores**\
    For the **Additional CPU** addon, use **–** and **+** to choose how many additional cores you want. As long as you haven't chosen any, it shows **Nothing selected**. The surcharge is shown right away.
 
-   !["Manage Addons" dialog at the "Select Addons" step with the "Additional CPU" addon set to "+1 Core" (1) and the amount under "To pay" (2) highlighted](images/05-cpu-kerne-waehlen.webp)
+   !["Manage Addons" dialog at the "Select Addons" step with the "Additional CPU" addon set to "+1 Core" (1) and the amount under "To pay" (2) highlighted](images/05-cpu-kerne-waehlen.en.webp)
 
 3. **Check the price**\
    At the bottom of the dialog you see the prorated amount to pay for the remaining runtime and the new **Monthly price**. Then click **Next**.

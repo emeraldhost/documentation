@@ -6,6 +6,7 @@ description: "Kick and ban players on an Operation Harsh Doorstop server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["operation-harsh-doorstop"]
 author: "EmeraldHost Team"
@@ -113,11 +114,11 @@ Banned players are listed in the file `Bans.cfg`. A ban is lifted by deleting th
 > You can skip the restart: delete the line in `Bans.cfg` and then send the command `RELOADSERVERCONFIG` via RCON. The server then reloads `Bans.cfg`, `Admins.cfg` and the other configuration files straight from disk.
 
 > [!NOTE]
-> `Bans.cfg` is not shipped with the server either. It is created as soon as the first ban is issued – but you can also create it yourself in the `LinuxServer` folder and enter SteamID64s in the format `76561198012345678:0`.
+> `Bans.cfg` is not created when your server is installed. It is created as soon as the first ban is issued – but you can also create it yourself in the `LinuxServer` folder and enter SteamID64s in the format `76561198012345678:0`.
 
 ## Send commands via RCON
 
 Instead of the in-game console you can send the same commands through an external RCON client – then without the `admin` prefix, so for example `status`, `kick`, `kickid`, `ban` and `banid`.
 
 > [!IMPORTANT]
-> You can find the RCON port and the RCON password of your server in the **dashboard**. Never share them with players – anyone with that access can fully control your server remotely.
+> You can find the RCON port and the RCON password of your server in the **dashboard** in the **Config Editor** in **Expert mode** in the **RCON port** and **RCON password** fields. You can also change the RCON password there. Never share them with players – anyone with that access can fully control your server remotely.

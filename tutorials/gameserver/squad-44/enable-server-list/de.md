@@ -6,6 +6,7 @@ description: "Serverliste auf einem Squad 44 Server aktivieren oder deaktivieren
 tags: []
 date: "2026-04-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["squad-44"]
 author: "EmeraldHost Team"
@@ -27,12 +28,12 @@ Diese Einstellung legt fest, ob Dein Server im öffentlichen Custom Browser ange
    Navigiere zum **Config-Editor**.
 
 3. **Serverliste anpassen**\
-   Setze das Feld **Serverliste** auf den gewünschten Wert:
-   - `true` – Serverliste ist aktiviert (Dein Server wird im Custom Browser angezeigt)
-   - `false` – Serverliste ist deaktiviert (Dein Server wird nicht angezeigt)
+   Stelle im Bereich **Allgemein** den Schalter **In der Serverliste** ein:
+   - Eingeschaltet (Standard): Dein Server wird im Custom Browser angezeigt
+   - Ausgeschaltet: Dein Server wird nicht angezeigt, Spieler verbinden sich nur direkt über die Adresse
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
 
 > [!NOTE]
-> Wenn die Serverliste deaktiviert ist, können Spieler Deinen Server im Custom Browser nicht finden. Sie müssen den Server stattdessen über andere Methoden kontaktieren.
+> Wenn die Serverliste deaktiviert ist, können Spieler Deinen Server im Custom Browser nicht finden. Sie verbinden sich dann nur direkt über die Adresse Deines Servers.

@@ -6,7 +6,7 @@ description: "Join a Terraria server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria"]
 author: "EmeraldHost Team"
@@ -61,7 +61,7 @@ Terraria does not have an in-game server browser for dedicated servers. Instead,
    > ```
 
 7. **Connect**\
-   Confirm your input to join the server. If a password is set on the server, you will be prompted for it afterwards.
+   Confirm your input to join the server. If a password is set on the server, you will be prompted for it afterwards. You set the password in the dashboard in the **Config Editor** in the **General** category in the **Server password** field.
 
 > [!NOTE]
 > The options **Join** and **Join via Steam** in the multiplayer menu are meant for games hosted by a friend directly from within the game. For your dedicated server you always need **Join via IP**.

@@ -6,6 +6,7 @@ description: "Change save interval on a V Rising server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -27,12 +28,12 @@ You can configure how often and how many automatic saves the server creates.
    Navigate to the **Config Editor**.
 
 3. **Adjust save settings**\
-   Adjust the following fields:
+   Under **Server and saving**, adjust the following fields:
 
    | Field | Description |
    |-------|-------------|
-   | **Auto Save Interval** | Time in seconds between automatic saves |
-   | **Auto Save Count** | How many save files are kept |
+   | **Auto save every** | Time in seconds between automatic saves (default: `600`, i.e. 10 minutes, allowed `1` to `3600`) |
+   | **Kept saves** | How many older saves the server keeps before it deletes the oldest ones (default: `50`, allowed `0` to `200`) |
 
 4. **Restart the server**\
    Save the settings and restart your server.

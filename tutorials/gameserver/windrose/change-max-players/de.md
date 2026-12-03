@@ -6,6 +6,7 @@ description: "Maximale Spieleranzahl auf einem Windrose Server ändern"
 tags: []
 date: "2026-04-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["windrose"]
 author: "EmeraldHost Team"
@@ -25,7 +26,10 @@ related: ["gameserver/windrose/add-savegame", "gameserver/windrose/change-server
    Navigiere zum **Config-Editor**.
 
 3. **Spieleranzahl anpassen**\
-   Trage die gewünschte Anzahl im Feld **Maximale Spieler** ein.
+   Trage im Bereich **Allgemein** die gewünschte Anzahl im Feld **Maximale Spieler** ein. Erlaubt sind Werte von 1 bis 10, Standard: 4.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
+
+> [!NOTE]
+> Mehr als 4 Spieler brauchen deutlich mehr Leistung. Wie viel Arbeitsspeicher Du brauchst, erfährst Du unter [Systemanforderungen](/tutorials/gameserver/windrose/system-requirements).

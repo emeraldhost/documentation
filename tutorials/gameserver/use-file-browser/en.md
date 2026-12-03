@@ -44,7 +44,7 @@ Click the eye icon to show the password. Click a value to copy it. How to connec
 2. **Create a file or folder**\
    Click **New File** or **New Folder** at the top. Alternatively, open the menu (**⋮**) of a folder and select **New File** or **New Folder** there.
 
-   ![File browser of a Minecraft server with the "New File", "New Folder" and "Upload Files" buttons (1) and the path bar with the house icon (2) above the file list](images/01-datei-browser-werkzeugleiste.webp)
+   ![File browser of a Minecraft server with the "New File", "New Folder" and "Upload Files" buttons (1) and the path bar with the house icon (2) above the file list](images/01-datei-browser-werkzeugleiste.en.webp)
 
 3. **Enter a name**\
    For a file, enter the name including its extension, e.g. `config.json`. For folder names, it's best to use only letters, numbers, dashes and underscores.
@@ -76,7 +76,7 @@ Use the menu (**⋮**) of a folder and **Upload to Folder** to upload files stra
 2. **Save your changes**\
    Click **Save** or press `Ctrl+S`.
 
-   !["Edit File" dialog with server.properties open in the code editor and the "Save" button highlighted](images/02-datei-bearbeiten.webp)
+   !["Edit File" dialog with server.properties open in the code editor and the "Save" button highlighted](images/02-datei-bearbeiten.en.webp)
 
 Files that cannot be opened in the editor, e.g. archives or images, are downloaded when you double-click them.
 
@@ -109,7 +109,7 @@ The menu (**⋮**) at the end of a row gives you these actions. You can also ope
 
 For folders, the menu also offers **Upload to Folder**, **New File** and **New Folder**. **Edit**, **Download**, **Copy** and **Compress** are only available for files, **Decompress** only for archives.
 
-![Open menu (⋮) of the file server.properties with the actions from "Edit" to "Delete" highlighted](images/03-datei-menue.webp)
+![Open menu (⋮) of the file server.properties with the actions from "Edit" to "Delete" highlighted](images/03-datei-menue.en.webp)
 
 > [!WARNING]
 > When you **Decompress** an archive, files with the same name in the target folder can be overwritten. Deleted files cannot be restored: "This action cannot be undone." It's best to create a [backup](/tutorials/gameserver/create-backup) before deleting files or making bigger changes.
@@ -140,7 +140,7 @@ Permissions define who may read, write or execute a file. Usually you don't need
    - **Archive:** packs all selected items into one archive.
    - **Delete:** deletes all selected items after a confirmation.
 
-   ![File browser with three selected folders world, world_nether and world_the_end (1) and the bar at the bottom with "3 items selected" and the actions "Move", "Archive", "Delete" and "Cancel" (2)](images/04-mehrere-markieren.webp)
+   ![File browser with three selected folders world, world_nether and world_the_end (1) and the bar at the bottom with "3 items selected" and the actions "Move", "Archive", "Delete" and "Cancel" (2)](images/04-mehrere-markieren.en.webp)
 
 3. **Clear the selection**\
    Click **Cancel** or press `Esc` to clear the selection.

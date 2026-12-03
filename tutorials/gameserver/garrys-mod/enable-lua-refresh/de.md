@@ -6,6 +6,7 @@ description: "Lua Refresh (Auto Refresh) auf einem Garry's Mod Server aktivieren
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -17,7 +18,7 @@ short_title: "Lua Refresh aktivieren"
 sort: 16
 related: ["gameserver/garrys-mod/install-darkrp", "gameserver/garrys-mod/add-mods", "gameserver/garrys-mod/change-tickrate", "gameserver/garrys-mod/configure-server"]
 ---
-Mit **Lua Refresh** (in Garry's Mod „Auto Refresh“ genannt) lädt Dein Server geänderte Lua-Dateien automatisch neu, sobald sie auf dem Server gespeichert werden. So siehst Du Änderungen an Deinen Addons direkt, ohne den Server neu starten zu müssen. Auf unseren Servern ist Lua Refresh standardmäßig **deaktiviert**.
+Mit **Lua-Refresh** (in Garry's Mod „Auto Refresh“ genannt) lädt Dein Server geänderte Lua-Dateien automatisch neu, sobald sie auf dem Server gespeichert werden. So siehst Du Änderungen an Deinen Addons direkt, ohne den Server neu starten zu müssen. Auf unseren Servern ist Lua Refresh standardmäßig **deaktiviert**.
 
 ## Lua Refresh aktivieren
 
@@ -25,10 +26,10 @@ Mit **Lua Refresh** (in Garry's Mod „Auto Refresh“ genannt) lädt Dein Serve
    Öffne die Verwaltung Deines Servers.
 
 2. **Config-Editor öffnen**\
-   Navigiere zum **Config-Editor**.
+   Navigiere zum **Config-Editor** und wechsle in den **Expertenmodus**. Die Einstellung **Lua-Refresh** siehst Du nur dort.
 
-3. **Lua Refresh einschalten**\
-   Aktiviere die Einstellung **Lua Refresh**.
+3. **Lua-Refresh einschalten**\
+   Aktiviere die Einstellung **Lua-Refresh**.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
@@ -43,7 +44,7 @@ Bearbeitest Du jetzt eine Lua-Datei per [SFTP](/tutorials/gameserver/establish-s
 > ```
 
 > [!NOTE]
-> Ist **Lua Refresh** ausgeschaltet, startet der Server mit dem Parameter `-disableluarefresh`, der Auto Refresh deaktiviert. Geänderte Lua-Dateien werden dann nicht mehr automatisch neu geladen.
+> Ist **Lua-Refresh** ausgeschaltet, startet der Server mit dem Parameter `-disableluarefresh`, der Auto Refresh deaktiviert. Geänderte Lua-Dateien werden dann nicht mehr automatisch neu geladen.
 
 ## Lua Refresh für den Live-Betrieb deaktivieren
 
@@ -53,10 +54,10 @@ Wir empfehlen, Lua Refresh nur einzuschalten, während Du an Deinen Addons arbei
    Öffne die Verwaltung Deines Servers.
 
 2. **Config-Editor öffnen**\
-   Navigiere zum **Config-Editor**.
+   Navigiere zum **Config-Editor** und wechsle in den **Expertenmodus**. Die Einstellung **Lua-Refresh** siehst Du nur dort.
 
 3. **Lua Refresh ausschalten**\
-   Deaktiviere die Einstellung **Lua Refresh**.
+   Deaktiviere die Einstellung **Lua-Refresh**.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

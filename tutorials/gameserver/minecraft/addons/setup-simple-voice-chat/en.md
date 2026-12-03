@@ -39,7 +39,7 @@ Simple Voice Chat enables proximity voice chat on your Minecraft server: players
 
    If the sidebar of your dashboard shows **Plugins & Mods**, you can also search for Simple Voice Chat there, click **Install**, choose the matching version and confirm with **Install** in the dialog.
 
-   !["Plugins" page with the search for Simple Voice Chat (1) and the "Install" button of the result (2)](images/01-voice-chat-suchen.webp)
+   !["Plugins" page with the search for Simple Voice Chat (1) and the "Install" button of the result (2)](images/01-voice-chat-suchen.en.webp)
 
 2. **Restart server**\
    Restart your server so the config files are created.
@@ -52,7 +52,7 @@ Simple Voice Chat enables proximity voice chat on your Minecraft server: players
 2. **Choose a port**\
    Choose a port under **Free-to-use ports** and note it down. You can use these ports for TCP and UDP. No firewall whitelisting is required.
 
-   !["Network" page, "Free-to-use ports" section with two additional ports, the port 169.254.169.254:25570 is highlighted](images/02-freier-port.webp)
+   !["Network" page, "Free-to-use ports" section with two additional ports, the port 169.254.169.254:25570 is highlighted](images/02-freier-port.en.webp)
 
 > [!WARNING]
 > Do **not** use the **Game port** or one of the **Game ports** of your server. Your game uses these ports itself. Simple Voice Chat needs a separate port.
@@ -81,7 +81,7 @@ Simple Voice Chat enables proximity voice chat on your Minecraft server: players
 4. **Save changes**\
    Save the file.
 
-   ![voicechat-server.properties in the "Edit File" dialog with the line port=25570, the caret in that line, the "Save" button is highlighted](images/03-voicechat-config.webp)
+   ![voicechat-server.properties in the "Edit File" dialog with the line port=25570, the caret in that line, the "Save" button is highlighted](images/03-voicechat-config.en.webp)
 
 > [!TIP]
 > You can leave the other settings like `bind_address` or `voice_host` at their default values. They work for most servers.

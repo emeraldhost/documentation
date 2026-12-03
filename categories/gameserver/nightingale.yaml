@@ -4,6 +4,10 @@ name:
   en: "Nightingale"
   de: "Nightingale"
 
+slug:
+  en: "nightingale"
+  de: "nightingale"
+
 description:
   en: "Tutorials for the Nightingale game server."
   de: "Anleitungen für den Nightingale Gameserver."

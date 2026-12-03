@@ -6,6 +6,7 @@ description: "Add custom ranks on a Barotrauma server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -33,7 +34,7 @@ You can create custom permission ranks in the file `permissionpresets.xml` to as
    Open the file `permissionpresets.xml` at:
 
    ```text
-   /config/permissionpresets.xml
+   /Data/permissionpresets.xml
    ```
 
 4. **Add a custom rank**\

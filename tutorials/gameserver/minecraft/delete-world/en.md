@@ -34,7 +34,7 @@ If you want to start over with a fresh world under the same name, reset the worl
 2. **Choose Reset**\
    Open the menu (…) in the row of the world and choose **Reset**. The **Reset world** dialog opens. It shows a summary of the world that is deleted and its size.
 
-   !["Worlds" page with the menu of the world world open, the "Reset" entry is highlighted](images/01-welten-menue.webp)
+   !["Worlds" page with the menu of the world world open, the "Reset" entry is highlighted](images/01-welten-menue.en.webp)
 
 3. **Create a backup first**\
    Leave **Create a backup first** enabled. Your whole server is then saved before the world is reset. The backup takes one of your backup slots. If no backup is possible right now, for example because all backup slots are taken, the switch is disabled and the dialog tells you why.
@@ -45,7 +45,7 @@ If you want to start over with a fresh world under the same name, reset the worl
 5. **Reset the world**\
    Click **Stop, reset and start**. If you turned **Start the server again afterwards** off, the button is called **Stop and reset**. If your server is stopped, it is called **Reset**, or **Reset and start** with **Start the server afterwards**. A running server is stopped first, a backup is created if the backup switch is on, and then the world is deleted. When the server then starts with your standard world, Minecraft creates the new world and loads it.
 
-   !["Reset world" dialog for world with the switches "Create a backup first" (1) and "Start the server again afterwards" (2) and the "Stop, reset and start" button (3)](images/02-welt-zuruecksetzen.webp)
+   !["Reset world" dialog for world with the switches "Create a backup first" (1) and "Start the server again afterwards" (2) and the "Stop, reset and start" button (3)](images/02-welt-zuruecksetzen.en.webp)
 
 > [!WARNING]
 > Everything in this world is lost: buildings, inventories and the progress of all players. Without a backup it cannot be brought back.
@@ -75,7 +75,7 @@ If you want to keep the old world, create a new world instead. The old world is 
 6. **Create the world**\
    If your server is running and **Set as standard afterwards** is enabled, click **Create and restart**, otherwise **Create world**. The new world then appears on the **Worlds** page.
 
-   !["Create new world" dialog with the name world-2 (1), the "Set as standard afterwards" switch turned on (2) and the "Create and restart" button (3)](images/03-neue-welt-anlegen.webp)
+   !["Create new world" dialog with the name world-2 (1), the "Set as standard afterwards" switch turned on (2) and the "Create and restart" button (3)](images/03-neue-welt-anlegen.en.webp)
 
 ## Delete a world via the Worlds page
 
@@ -97,7 +97,7 @@ If you want to keep the old world, create a new world instead. The old world is 
 6. **Delete the world**\
    Click **Stop, delete and start**. If you turned **Start the server again afterwards** off, the button is called **Stop and delete**. If your server is stopped, it is called **Delete world**.
 
-   !["Delete world" dialog for Testwelt with the "Create a backup first" switch turned on, the field "Type Testwelt to confirm" with the typed name Testwelt (1) and the "Stop, delete and start" button (2)](images/04-welt-loeschen.webp)
+   !["Delete world" dialog for Sandbox with the "Create a backup first" switch turned on, the field "Type Sandbox to confirm" with the typed name Sandbox (1) and the "Stop, delete and start" button (2)](images/04-welt-loeschen.en.webp)
 
 > [!IMPORTANT]
 > You cannot delete your standard world, the world the server currently loads. **Delete** is disabled for it, and the menu then shows the hint "This is your standard world. Set another world as standard first." So set another world as standard first: in the menu (…) of another world with **Switch now** (on a stopped server also **Set as standard**), or with **Set as standard afterwards** when creating a new world. To start over with the standard world, use **Reset** instead.

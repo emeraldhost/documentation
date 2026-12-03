@@ -6,7 +6,7 @@ description: "Einem IOSoccer Server beitreten"
 tags: []
 date: "2026-07-31"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["iosoccer"]
 author: "EmeraldHost Team"
@@ -120,7 +120,7 @@ Diese Werte trägst Du per [SFTP](/tutorials/gameserver/establish-sftp-connectio
 | Einstellung | Bedeutung |
 |-------------|-----------|
 | `sv_lan 0` | Server ist öffentlich erreichbar und wird bei Steam angemeldet (`1` = nur LAN) |
-| `sv_region` | Region für den Serverbrowser (Standardwert `255` = weltweit) |
+| `sv_region` | Region für den Serverbrowser (Standardwert `255` = weltweit). Einfacher stellst Du diesen Wert in der Verwaltung im **Config-Editor** im Bereich **Allgemein** im Feld **Region** ein. |
 | `sv_tags` | Eigene Schlagwörter, nach denen Spieler im Serverbrowser filtern können |
 
 > [!NOTE]

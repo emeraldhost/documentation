@@ -6,6 +6,7 @@ description: "Add a savegame to a Frozen Flame server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["frozen-flame"]
 author: "EmeraldHost Team"
@@ -55,7 +56,7 @@ The complete save of a Frozen Flame server lives in the `SaveGames` folder. You 
    Start your server. The new save is now loaded.
 
 > [!WARNING]
-> A save always belongs to the game mode it was created in. Only transfer saves between servers that load the same game mode – that is **Cataclysm** to **Cataclysm** and **Campaign** to **Campaign**.
+> A save always belongs to the game mode it was created in. Only transfer saves between servers that load the same game mode – that is **Cataclysm** to **Cataclysm** and **Campaign** to **Campaign**. You choose the game mode your server loads in the **Config Editor** in the **Game mode** field.
 
 > [!TIP]
 > Switching between two saves works most reliably when both of them come from a dedicated server – for example when moving to another server. See [Download savegame](/tutorials/gameserver/frozen-flame/download-savegame) for how to secure your current state.

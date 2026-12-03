@@ -6,7 +6,7 @@ description: "Einem FOUNDRY Server beitreten"
 tags: []
 date: "2026-04-15"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["foundry"]
 author: "EmeraldHost Team"
@@ -56,7 +56,7 @@ related: ["gameserver/foundry/create-backup", "gameserver/foundry/enable-server-
    Wechsle zum Tab **Favoriten** und klicke unten auf **Server hinzufügen**.
 
 3. **Server-Adresse eingeben**\
-   Trage die IP-Adresse und den Port Deines Servers ein und bestätige.
+   Trage die IP-Adresse und den Query-Port Deines Servers ein (`IP:Query-Port`) und bestätige. Über den Query-Port fragt die Steam-Serverliste Deinen Server ab. Du findest ihn im **Config-Editor** im **Expertenmodus** unter **Query-Port**.
 
 4. **Beitreten**\
    Wähle Deinen Server aus den Favoriten aus und klicke auf **Verbinden**.

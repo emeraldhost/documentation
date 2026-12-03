@@ -6,7 +6,7 @@ description: "Admins auf einem Space Engineers Server hinzufügen"
 tags: []
 date: "2026-07-08"
 visibility: "public"
-updated: "2026-09-27"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -40,7 +40,7 @@ Du benötigst die [SteamID64](/tutorials/gameserver/steamid64-find-out) jedes Sp
    Öffne die Datei `/config/SpaceEngineers-Dedicated.cfg`.
 
 4. **Admins eintragen**\
-   Suche den Abschnitt `<Administrators>` (bei einem leeren Server steht dort `<Administrators />`) und trage pro Admin eine Zeile mit der SteamID64 ein:
+   Suche den Abschnitt `<Administrators>` (ist die Liste leer, steht dort `<Administrators />`). Fehlt der Abschnitt, füge ihn direkt vor der letzten Zeile `</MyConfigDedicated>` ein. Trage pro Admin eine Zeile mit der SteamID64 ein:
 
    ```xml
    <Administrators>

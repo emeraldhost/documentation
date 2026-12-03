@@ -6,6 +6,7 @@ description: "Einem BATTALION Legacy Server beitreten"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["battalion-legacy"]
 author: "EmeraldHost Team"
@@ -32,7 +33,7 @@ BATTALION Legacy bringt einen funktionierenden **Serverbrowser** im Spiel mit. D
 > | Port | Verwendung |
 > |------|------------|
 > | **Game Port** | Hierüber laufen die Spieldaten zwischen Server und Spielern |
-> | **Query Port** | Hierüber meldet sich Dein Server bei Steam an und erscheint im Serverbrowser |
+> | **Query Port** | Hierüber meldet sich Dein Server bei Steam an und erscheint im Serverbrowser. Über diesen Port verbinden sich auch Deine Spieler mit dem Server |
 >
 > Welche Werte für Deinen Server gelten, siehst Du in der **Verwaltung**. Beide Ports werden Deinem Server beim Anlegen automatisch zugewiesen – Du musst sie weder ändern noch von Hand freigeben.
 
@@ -45,7 +46,7 @@ BATTALION Legacy bringt einen funktionierenden **Serverbrowser** im Spiel mit. D
    > In der Konsole Deines Servers erkennst Du am Eintrag `OnCreateSessionComplete`, dass die Sitzung angelegt wurde und der Server bereit ist.
 
 2. **Servernamen prüfen**\
-   Sieh in der Verwaltung nach, welcher **Servername** für Deinen Server hinterlegt ist. Genau unter diesem Namen erscheint er im Serverbrowser.
+   Sieh in der Verwaltung im **Config-Editor** in der Kategorie **Allgemein** nach, welcher **Servername** für Deinen Server hinterlegt ist. Genau unter diesem Namen erscheint er im Serverbrowser.
 
 3. **BATTALION Legacy starten**\
    Starte das Spiel über Steam auf Deinem PC und warte, bis das Hauptmenü geladen ist.
@@ -64,14 +65,7 @@ BATTALION Legacy bringt einen funktionierenden **Serverbrowser** im Spiel mit. D
 
 > [!NOTE]
 > **Direkt über die IP verbinden**\
-> Im Menü des Spiels gibt es kein Feld für eine IP-Adresse. Die offizielle Serverdokumentation von BATTALION 1944, dem Vorgänger von BATTALION Legacy, nennt für die Konsole den Befehl `connect <IP>:<Game Port>`. Ob er in der aktuellen Fassung noch funktioniert, ist nicht belegt – wie Du die Konsole freischaltest, steht unter [Admin hinzufügen](/tutorials/gameserver/battalion-legacy/add-admin).
-
-## Eckige Klammer hinter dem Servernamen
-
-> [!WARNING]
-> Erscheint Dein Server mit einer eckigen Klammer am Ende des Namens in der Liste – aus `Mein Server` wird `Mein Server]` –, ist das ein bekannter Fehler beim Übergeben des Namens und kein Tippfehler in Deinen Einstellungen. Auf den Betrieb Deines Servers hat er keine Auswirkung.
->
-> Suche im Serverbrowser deshalb am besten nach einem eindeutigen Teil des Namens **ohne** das angehängte Zeichen.
+> Im Menü des Spiels gibt es kein Feld für eine IP-Adresse. Die offizielle Serverdokumentation von BATTALION 1944, dem Vorgänger von BATTALION Legacy, nennt für die Konsole den Befehl `connect`. Deine Spieler verbinden sich über den **Query Port**, der Befehl lautet also `connect <IP>:<Query Port>`. Ob er in der aktuellen Fassung noch funktioniert, ist nicht belegt – wie Du die Konsole freischaltest, steht unter [Admin hinzufügen](/tutorials/gameserver/battalion-legacy/add-admin).
 
 ## Dein Server erscheint nicht in der Liste
 

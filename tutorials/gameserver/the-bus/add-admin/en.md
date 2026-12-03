@@ -6,7 +6,7 @@ description: "Add an admin on a The Bus server"
 tags: []
 date: "2026-02-24"
 visibility: "public"
-updated: "2026-10-05"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-bus"]
 author: "EmeraldHost Team"
@@ -59,7 +59,7 @@ The Bus uses a rank system with four levels. You can assign ranks via `PlayerDat
 ## How to Open the Admin Menu with the Admin Password
 
 > [!WARNING]
-> The default admin password is `BitteAendereMich`. Change it in the dashboard in the **Config Editor** in the **Admin Passwort** field, because anyone who knows the password can open the admin menu. You can find more details under [Configure server](/tutorials/gameserver/the-bus/configure-server).
+> The default admin password is `BitteAendereMich`. Change it in the dashboard in the **Config Editor** in the **Admin password** field, because anyone who knows the password can open the admin menu. You can find more details under [Configure server](/tutorials/gameserver/the-bus/configure-server).
 
 1. **Open admin menu**\
    Open the pause menu in-game and select the admin menu.

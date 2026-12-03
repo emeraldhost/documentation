@@ -6,6 +6,7 @@ description: "Server Namen auf einem Space Engineers Server ändern"
 tags: []
 date: "2026-07-08"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -26,8 +27,8 @@ Du kannst den Anzeigenamen Deines Servers ändern, der in der Serverliste angeze
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Server Name ändern**\
-   Trage im Feld **Server Name** den gewünschten Namen ein und speichere die Einstellung.
+3. **Servername ändern**\
+   Trage im Bereich **Allgemein** im Feld **Servername** den gewünschten Namen ein (höchstens 64 Zeichen) und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

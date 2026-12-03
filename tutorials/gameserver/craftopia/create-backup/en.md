@@ -6,7 +6,7 @@ description: "Create a backup of a Craftopia server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["craftopia"]
 author: "EmeraldHost Team"
@@ -44,7 +44,7 @@ You can find the exact process for creating, managing and restoring a backup in 
 
 > [!NOTE]
 > **Automatic saving**\
-> How often your server saves is controlled in the file `/ServerSetting.ini` in the `[Save]` section: `autoSaveSec` defines the interval in seconds (default `300`, meaning every five minutes) and `autoSavePerHour` additionally controls hourly saving. This automatic saving is no replacement for a backup though – it always overwrites the same save.
+> How often your server saves is set in the dashboard in the **Config Editor**: **Auto save every** defines the interval in seconds (default `300`, meaning every five minutes, `-1` turns it off) and **Save every hour** additionally controls hourly saving. In the file `/ServerSetting.ini` these values are in the `[Save]` section as `autoSaveSec` and `autoSavePerHour`. This automatic saving is no replacement for a backup though – it always overwrites the same save.
 
 > [!NOTE]
 > Since EmeraldHost 2.0, you can set up automatic backups and restarts yourself in the dashboard under **Schedules**, see [Set Up Scheduled Tasks](/tutorials/gameserver/set-up-scheduled-tasks).

@@ -4,6 +4,10 @@ name:
   en: "BeamMP"
   de: "BeamMP"
 
+slug:
+  en: "beammp"
+  de: "beammp"
+
 description:
   en: "Tutorials for the BeamMP game server."
   de: "Anleitungen für den BeamMP Gameserver."

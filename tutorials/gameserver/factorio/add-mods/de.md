@@ -6,7 +6,7 @@ description: "Mods auf einem Factorio Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["factorio"]
 author: "EmeraldHost Team"
@@ -23,6 +23,9 @@ Factorio hat ein eigenes Mod-System und nutzt **keinen** Steam Workshop. Mods ko
 
 > [!WARNING]
 > Stoppe Deinen Server, bevor Du Mods hinzufügst oder entfernst. Nach einem Spielupdate können Mods inkompatibel sein und den Serverstart verhindern.
+
+> [!NOTE]
+> Solange im Ordner `mods` Mods aktiv sind, bleiben automatische Updates bei der installierten Factorio-Reihe (z.B. 2.0) und installieren nur deren neueste Version. Die Konsole weist Dich dann darauf hin, dass eine neue Reihe verfügbar ist. Unterstützen Deine Mods sie, trägst Du die Reihe (z.B. `2.1`) im **Config-Editor** im Feld **Factorio-Version** (Expertenmodus) ein und startest Deinen Server neu.
 
 ## Mod herunterladen
 

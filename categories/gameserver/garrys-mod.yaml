@@ -4,6 +4,10 @@ name:
   en: "Garry's Mod"
   de: "Garry's Mod"
 
+slug:
+  en: "garrys-mod"
+  de: "garrys-mod"
+
 description:
   en: "Tutorials for the Garry's Mod game server."
   de: "Anleitungen für den Garry's Mod Gameserver."

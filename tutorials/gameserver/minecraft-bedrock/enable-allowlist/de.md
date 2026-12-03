@@ -6,6 +6,7 @@ description: "Allowlist auf einem Minecraft Bedrock Edition Server aktivieren"
 tags: []
 date: "2026-07-04"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-bedrock"]
 author: "EmeraldHost Team"
@@ -30,35 +31,24 @@ Eine Allowlist ist eine Funktion in Minecraft, die es Serveradministratoren erm�
 
 ## Allowlist aktivieren
 
-1. **Server auswählen**\
-   Gehe in der Verwaltung auf Deinen Minecraft Bedrock Edition Server.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Minecraft Bedrock Edition Servers.
 
-2. **Datei-Browser öffnen**\
-   Öffne den Datei-Browser.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-3. **Datei öffnen**\
-   Öffne die Datei `server.properties`.
+3. **Allowlist einschalten**\
+   Schalte in der Gruppe **Spieler und Zugang** den Schalter **Allowlist** ein.
 
-4. **Eintrag suchen**\
-   Suche nach folgendem Eintrag:
+4. **Speichern und neu starten**\
+   Klicke auf **Prüfen und speichern** und wähle **Neu starten**.
 
-   ```text
-   allow-list=false
-   ```
-
-5. **Wert ändern**\
-   Ändere den Wert auf `true`:
-
-   ```text
-   allow-list=true
-   ```
-
-6. **Änderungen speichern**\
-   Speichere die Änderungen und starte den Server neu.
+> [!WARNING]
+> Den Eintrag `allow-list` in der `server.properties` schreibt die Verwaltung bei jedem Serverstart mit dem Wert des Schalters **Allowlist** neu. Änderst Du ihn direkt in der Datei, hat das keine Wirkung.
 
 ## Spieler zur Allowlist hinzufügen
 
-Du kannst Spieler über die **Server-Konsole** in der Verwaltung oder als Spieler mit [OP-Rechten](/tutorials/gameserver/minecraft-bedrock/grant-op-rights) direkt im **Ingame-Chat** hinzufügen.
+Am einfachsten trägst Du Spieler in der Verwaltung auf der Seite **Spieler** über **Spieler hinzufügen** per Gamertag in die Allowlist ein. Alternativ fügst Du sie über die **Server-Konsole** in der Verwaltung oder als Spieler mit [OP-Rechten](/tutorials/gameserver/minecraft-bedrock/grant-op-rights) direkt im **Ingame-Chat** hinzu.
 
 > [!WARNING]
 > In der Server-Konsole werden Befehle **ohne** `/` eingegeben, im Ingame-Chat **mit** `/`.

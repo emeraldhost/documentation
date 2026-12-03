@@ -6,7 +6,7 @@ description: "Häufige Probleme auf einem Arma Reforger Server finden und behebe
 tags: []
 date: "2026-10-02"
 visibility: "public"
-updated: "2026-10-02"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-reforger"]
 author: "EmeraldHost Team"
@@ -182,12 +182,11 @@ Wie Du Mods einträgst, zeigt [Mods hinzufügen](/tutorials/gameserver/arma-refo
 **Lösung:**
 
 - Schalte im Config-Editor den Schalter **Crossplay** ein und starte Deinen Server neu.
-
 - Prüfe im [Arma Reforger Workshop](https://reforger.armaplatform.com/workshop), ob alle Mods Deines Servers auf der Plattform Deiner Spieler verfügbar sind, und entferne Mods, die das nicht sind.
 - Teste im Zweifel kurz ohne Mods, ob Konsolenspieler dann beitreten können. So siehst Du, ob die Mods die Ursache sind.
 - Lass **BattlEye** im Config-Editor eingeschaltet. Ohne BattlEye wird Dein Server PlayStation-5-Spielern im Server-Browser nicht angezeigt.
 
-Mehr dazu findest Du in [Crossplay aktivieren](/tutorials/gameserver/arma-reforger/enable-crossplay).
+Mehr dazu findest Du in [Crossplay nutzen](/tutorials/gameserver/arma-reforger/enable-crossplay).
 
 ## RCON funktioniert nicht
 
@@ -230,13 +229,13 @@ Wie Du Dich anschließend mit RCON verbindest, zeigt [RCON verwenden](/tutorials
 Wie Du Dich anschließend als Admin einloggst, zeigt [Admin werden](/tutorials/gameserver/arma-reforger/become-admin).
 
 > [!TIP]
-> Spieler, deren SteamID64 in der Liste `"admins"` der `config.json` steht, brauchen kein Admin-Passwort, um sich mit `#login` einzuloggen. Wie Du sie einträgst, zeigt [Admin hinzufügen](/tutorials/gameserver/arma-reforger/add-admin).
+> Spieler, die im **Config-Editor** im Bereich **Spieler und Rechte** in der Liste **Admins ohne Passwort** stehen, brauchen kein Admin-Passwort, um sich mit `#login` einzuloggen. Wie Du sie einträgst, zeigt [Admin hinzufügen](/tutorials/gameserver/arma-reforger/add-admin).
 
 ## Server fährt herunter, wenn die Backend-Verbindung abbricht
 
-**Ursache:** Verliert der Server die Verbindung zum Backend von Arma Reforger, fährt er standardmäßig automatisch herunter. Auslöser sind Fehler bei den sogenannten Room Requests – den Anfragen des Servers an das Backend.
+**Ursache:** Verliert der Server die Verbindung zum Backend von Arma Reforger, fährt er ohne weitere Einstellung automatisch herunter. Auslöser sind Fehler bei den sogenannten Room Requests – den Anfragen des Servers an das Backend.
 
-**Lösung:** Mit dem Parameter `disableServerShutdown` im Bereich `"operating"` verhinderst Du, dass der Server in diesem Fall herunterfährt.
+**Lösung:** Der Eintrag `disableServerShutdown` im Bereich `"operating"` verhindert, dass der Server in diesem Fall herunterfährt. Nach der Installation steht er in der `config.json` bereits auf `true`. Fährt Dein Server trotzdem herunter, prüfe den Eintrag:
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -244,16 +243,14 @@ Wie Du Dich anschließend als Admin einloggst, zeigt [Admin werden](/tutorials/g
 2. **Per SFTP verbinden**\
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
 
-3. **Parameter hinzufügen**\
-   Öffne die Datei `config.json`. Gibt es noch keinen Bereich `"operating"`, füge ihn auf oberster Ebene hinzu – z.B. direkt nach dem Bereich `"game"`, getrennt durch ein Komma:
+3. **Eintrag prüfen**\
+   Öffne die Datei `config.json` und prüfe, ob im Bereich `"operating"` der Wert `"disableServerShutdown": true` steht. Steht dort `false`, setze ihn auf `true`. Fehlt der Eintrag, ergänze ihn im Bereich `"operating"`. Gibt es noch keinen Bereich `"operating"`, füge ihn auf oberster Ebene hinzu – z.B. direkt nach dem Bereich `"game"`, getrennt durch ein Komma:
 
    ```json
    "operating": {
      "disableServerShutdown": true
    }
    ```
-
-   Gibt es den Bereich `"operating"` bereits, ergänze dort nur die Zeile `"disableServerShutdown": true`.
 
    > [!TIP]
    > Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server nicht startet.
@@ -266,33 +263,21 @@ Wie Du Dich anschließend als Admin einloggst, zeigt [Admin werden](/tutorials/g
 
 ## Falsche Spieleranzahl im Server-Browser
 
-**Ursache:** Weicht die im Server-Browser angezeigte Spieleranzahl von der tatsächlichen ab, ist möglicherweise der Parameter `lobbyPlayerSynchronise` im Bereich `"operating"` auf `false` gesetzt. Ist er aktiviert, meldet der Server die Liste der verbundenen Spieler regelmäßig an das Backend – genau das behebt die Abweichung zwischen realer und angezeigter Spieleranzahl.
+**Ursache:** Weicht die im Server-Browser angezeigte Spieleranzahl von der tatsächlichen ab, ist möglicherweise der Schalter **Spielerzahl in der Lobby abgleichen** (Eintrag `lobbyPlayerSynchronise` im Bereich `"operating"`) ausgeschaltet. Ist er eingeschaltet, meldet der Server die Liste der verbundenen Spieler regelmäßig an das Backend – genau das behebt die Abweichung zwischen realer und angezeigter Spieleranzahl.
 
-**Lösung:** Der Parameter ist standardmäßig aktiviert. So prüfst Du, ob er in Deiner `config.json` abgeschaltet wurde:
+**Lösung:** Nach der Installation ist der Schalter eingeschaltet. So prüfst Du, ob er abgeschaltet wurde:
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-3. **lobbyPlayerSynchronise prüfen**\
-   Öffne die Datei `config.json` und prüfe, ob im Bereich `"operating"` der Wert `"lobbyPlayerSynchronise": false` steht. Falls ja, setze ihn auf `true` oder entferne die Zeile.
+3. **Schalter prüfen**\
+   Wechsle in den **Expertenmodus** und stelle im Bereich **Betrieb und Leistung** sicher, dass der Schalter **Spielerzahl in der Lobby abgleichen** eingeschaltet ist.
 
-   > [!TIP]
-   > **Beispiel**
-   >
-   > ```json
-   > "operating": {
-   >   "lobbyPlayerSynchronise": true
-   > }
-   > ```
-
-   > [!TIP]
-   > Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server nicht startet.
-
-4. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 ## Server ist überlastet oder ruckelt
 

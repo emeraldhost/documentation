@@ -6,6 +6,7 @@ description: "Change the welcome message on a Wreckfest server"
 tags: []
 date: "2026-06-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["wreckfest"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ The welcome message is shown to players when they join the server. It's useful f
    Navigate to the **Config Editor**.
 
 3. **Change welcome message**\
-   Enter the desired text in the **Welcome Message** field and save the setting.
+   Enter the desired text in the **Welcome message** field and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

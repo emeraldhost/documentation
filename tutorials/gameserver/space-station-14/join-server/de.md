@@ -6,6 +6,7 @@ description: "Einem Space Station 14 Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-station-14"]
 author: "EmeraldHost Team"
@@ -23,7 +24,7 @@ Space Station 14 wird ausschließlich über den offiziellen **SS14-Launcher** ge
 ## Verbindungsdaten finden
 
 > [!IMPORTANT]
-> Die IP-Adresse sowie den **Game Port** und den **Query Port** Deines Servers findest Du in der **Verwaltung** Deines Servers. Trage im Launcher immer die dort angezeigten Werte ein und verlasse Dich nicht auf feste Standardwerte.
+> Die IP-Adresse und den **Port** Deines Servers findest Du in der **Verwaltung** Deines Servers. Space Station 14 nutzt für das Spiel und für die Statusabfrage dieselbe Portnummer, einen separaten Query Port gibt es nicht. Trage im Launcher immer die dort angezeigten Werte ein und verlasse Dich nicht auf den Standardport `1212`.
 
 ## Direkt verbinden
 
@@ -36,10 +37,10 @@ Die Direktverbindung ist der zuverlässigste Weg auf Deinen Server, weil sie nic
    Klicke auf **Direct Connect To Server**.
 
 3. **Serveradresse eintragen**\
-   Trage die IP-Adresse und den Query Port Deines Servers ein, getrennt durch einen Doppelpunkt:
+   Trage die IP-Adresse und den Port Deines Servers ein, getrennt durch einen Doppelpunkt:
 
    ```text
-   <IP-Adresse>:<Query Port>
+   <IP-Adresse>:<Port>
    ```
 
    > [!NOTE]
@@ -53,53 +54,40 @@ Die Direktverbindung ist der zuverlässigste Weg auf Deinen Server, weil sie nic
 
 ## Über die Serverliste
 
-Damit Dein Server in der öffentlichen Serverliste (Hub) auftaucht, musst Du das ausdrücklich aktivieren – standardmäßig ist die Eintragung **deaktiviert**.
+Ob Dein Server in der öffentlichen Serverliste (Hub) auftaucht, legst Du im **Config-Editor** fest. Nach der Installation ist die Eintragung **eingeschaltet**.
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-3. **server_config.toml öffnen**\
-   Öffne die Datei `server_config.toml`. Sie liegt im Hauptverzeichnis Deines Servers, neben der Server-Anwendung `Robust.Server`.
+3. **Eintragung prüfen**\
+   Prüfe im Bereich **Allgemein**, ob der Schalter **Im Hub anzeigen** eingeschaltet ist. Für den Hub gelten dann die Hub-Regeln von Space Wizards.
 
-4. **Eintragung aktivieren**\
-   Ergänze folgenden Abschnitt:
+   Optional trägst Du im Feld **Hub-Tags** kommagetrennte Stichworte ein, nach denen Spieler im Hub filtern, zum Beispiel `lang:de,region:eu_w,rp:low`. Einen Link zu Deinem Discord trägst Du im **Expertenmodus** im Feld **Discord-Link** ein.
 
-   ```toml
-   [hub]
-   advertise = true
-   ```
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
-   Optional kannst Du zusätzlich `server_url` (Link zu Deiner Community, z.B. Discord) und `tags` setzen.
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
-
-6. **Server suchen**\
+5. **Server suchen**\
    Suche im Launcher in der Serverliste nach dem Namen Deines Servers.
+
+> [!IMPORTANT]
+> Bei jedem Serverstart schreibt die Verwaltung den Schalter **Im Hub anzeigen** als `advertise` in den Abschnitt `[hub]` der `server_config.toml`. Änderst Du `advertise` direkt in der Datei, wird der Wert beim nächsten Start überschrieben.
 
 > [!WARNING]
 > **Server erscheint nicht in der Liste**\
-> Steht in der Server-Konsole eine Meldung wie `[ERRO] hub: Error status while advertising server: [UnprocessableEntity] "Unable to contact status address"`, konnte der Hub Deinen Server nicht erreichen. Prüfe dann, ob Du in der Verwaltung die richtigen Ports verwendest und ob Dein Server läuft. Bis zur Klärung erreichst Du Deinen Server jederzeit über die Direktverbindung.
+> Steht in der Server-Konsole eine Meldung wie `[ERRO] hub: Error status while advertising server: [UnprocessableEntity] "Unable to contact status address"`, konnte der Hub Deinen Server nicht erreichen. Prüfe dann, ob Dein Server läuft. Bis zur Klärung erreichst Du Deinen Server jederzeit über die Direktverbindung.
 
 ## Welche Ports nutzt Space Station 14?
 
 > [!NOTE]
-> Ein Space-Station-14-Server nutzt zwei Ports, die üblicherweise dieselbe Nummer haben:
+> Ein Space-Station-14-Server nutzt eine Portnummer für zwei Protokolle:
 >
-> | Port | Protokoll | Verwendung |
-> |------|-----------|------------|
-> | Game Port | UDP | Übertragung der Spieldaten (Konfigurationswert `port` im Abschnitt `[net]`) |
-> | Query Port | TCP | Status-Schnittstelle, die der Launcher und die Serverliste abfragen (Konfigurationswert `bind` im Abschnitt `[status]`) |
+> | Protokoll | Verwendung |
+> |-----------|------------|
+> | UDP | Übertragung der Spieldaten (Konfigurationswert `port` im Abschnitt `[net]`) |
+> | TCP | Status-Schnittstelle, die der Launcher und die Serverliste abfragen. Ohne eigenen Wert für `bind` im Abschnitt `[status]` nutzt sie automatisch dieselbe Portnummer wie das Spiel. |
 >
-> Die Adresse, die Du im Launcher einträgst, spricht zuerst den **Query Port** an. Die Spielverbindung über UDP leitet der Launcher daraus ab. Welche Werte für Deinen Server gelten, siehst Du in der **Verwaltung**.
-
-> [!WARNING]
-> Weichen Game Port und Query Port bei Deinem Server voneinander ab, findet der Launcher die Spielverbindung nicht von allein. Trage dann in der `server_config.toml` die Spieladresse ausdrücklich ein:
->
-> ```toml
-> [status]
-> connectaddress = "udp://<IP-Adresse>:<Game Port>"
-> ```
+> Die Adresse, die Du im Launcher einträgst, spricht zuerst die Status-Schnittstelle an. Die Spielverbindung über UDP leitet der Launcher daraus ab. Den Port legt EmeraldHost fest: Die Verwaltung schreibt ihn bei jedem Start als `port` in die `server_config.toml`, Du kannst ihn nicht ändern.

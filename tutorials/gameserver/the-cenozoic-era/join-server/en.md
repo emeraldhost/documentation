@@ -6,6 +6,7 @@ description: "Join a The Cenozoic Era server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-cenozoic-era"]
 author: "EmeraldHost Team"
@@ -36,7 +37,7 @@ The Cenozoic Era has an **in-game server browser**. Your server shows up there w
    Open the server browser in the main menu (**Servers** or **Server Browser**).
 
 3. **Search for your server**\
-   Enter the name of your server in the search field. It is the name stored in the configuration of your server.
+   Enter the name of your server in the search field. It is the name from the **Server name** field in the **Config Editor** of your dashboard.
 
 4. **Refresh the list**\
    Refresh the server list so the servers are queried again.

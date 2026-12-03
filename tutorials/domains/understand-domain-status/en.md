@@ -22,7 +22,7 @@ The **dashboard** of your domain shows at a glance what state it is in, when it 
 
 ## Your domains in the dashboard
 
-![Domain list in the dashboard with the columns Domain, Expires and Status and the menu of a row open with the "View" entry highlighted](images/01-domainliste.webp)
+![Domain list in the dashboard with the columns Domain, Expires and Status and the menu of a row open with the "View" entry highlighted](images/01-domainliste.en.webp)
 
 Open the dashboard and choose the **Domain** tab at the top. The list shows all domains of the team you are currently working in:
 
@@ -45,14 +45,14 @@ The menu (**…**) at the end of a row takes you to the domain's dashboard with 
 2. **Choose an area**\
    In the left sidebar, under **Management**, you find the areas **Overview**, **DNS Records** and **Redirects**. If an entry is greyed out, you are missing the permission for it or the domain currently does not allow changes (see [Read-only](#read-only)).
 
-   ![Sidebar of the domain management with the sections Overview, DNS Records and Redirects highlighted (1) and the card with the domain name for "Switch domain" (2)](images/02-seitenleiste.webp)
+   ![Sidebar of the domain management with the sections Overview, DNS Records and Redirects highlighted (1) and the card with the domain name for "Switch domain" (2)](images/02-seitenleiste.en.webp)
 
 3. **Open another domain (optional)**\
    Via the card with the domain name at the top of the sidebar you open **Switch domain** and jump straight to another domain.
 
 ## The header
 
-![Header bar of the domain management with the status "ACTIVE" (1), the domain ID (2) and the "Renew" button (3)](images/03-kopfzeile.webp)
+![Header bar of the domain management with the status "ACTIVE" (1), the domain ID (2) and the "Renew" button (3)](images/03-kopfzeile.en.webp)
 
 At the very top of every page of the dashboard there is a bar with this information:
 
@@ -75,13 +75,13 @@ Next to the domain name, open the **Actions** dropdown:
 | **Edit Nameservers** | Enter your own nameservers. See [Change nameservers and set up DNSSEC](/tutorials/domains/change-nameservers-and-dnssec). |
 | **Transfer Domain** | Hand the domain over to another team or another user. See [Transfer a domain to another team](/tutorials/domains/transfer-domain-to-another-team). |
 
-![Open "Actions" dropdown of the domain management (1) with Renew, Manage DNS, Redirects, Edit Nameservers and Transfer Domain](images/04-aktionen-menue.webp)
+![Open "Actions" dropdown of the domain management (1) with Renew, Manage DNS, Redirects, Edit Nameservers and Transfer Domain](images/04-aktionen-menue.en.webp)
 
 ## The overview
 
 ### Domain information
 
-!["Domain information" box with the status "Active" highlighted (1), below it Domain, Registered and Expires, and the "Auto-renewal" row in the "Active" state with the stored credit card (2)](images/05-domain-informationen.webp)
+!["Domain information" box with the status "Active" highlighted (1), below it Domain, Registered and Expires, and the "Auto-renewal" row in the "Active" state with the stored credit card (2)](images/05-domain-informationen.en.webp)
 
 The **Domain information** box shows:
 

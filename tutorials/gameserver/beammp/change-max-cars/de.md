@@ -6,6 +6,7 @@ description: "Maximale Autos pro Spieler auf einem BeamMP Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["beammp"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ Du kannst einstellen, wie viele Autos jeder Spieler gleichzeitig spawnen darf.
    Navigiere zum **Config-Editor**.
 
 3. **Max Autos einstellen**\
-   Trage die gewünschte Anzahl im Feld **Maximale Autos** ein.
+   Trage im Bereich **Karte und Fahrzeuge** die gewünschte Anzahl im Feld **Fahrzeuge pro Spieler** ein. Erlaubt sind Werte von `1` bis `50`, Standard ist `1`.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

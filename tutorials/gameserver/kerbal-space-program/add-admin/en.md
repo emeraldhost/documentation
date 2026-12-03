@@ -6,6 +6,7 @@ description: "Add an admin to a Kerbal Space Program server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["kerbal-space-program"]
 author: "EmeraldHost Team"
@@ -93,7 +94,7 @@ Alternatively you can enter the name directly into the file – for example when
 | Upload a modpack | Only admins may upload a modpack with `/upload`, see [Add Mods](/tutorials/gameserver/kerbal-space-program/add-mods). |
 
 > [!NOTE]
-> Admin rights do **not** grant special access to other players' vessels and no special rights for time warp. DarkMultiPlayer handles those areas through its own permissions and the configured **Warp Mode**.
+> Admin rights do **not** grant special access to other players' vessels and no special rights for time warp. DarkMultiPlayer handles those areas through its own permissions and the **Time warp** setting in the **Config Editor**.
 
 ## Use commands in the game
 

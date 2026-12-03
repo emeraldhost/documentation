@@ -46,7 +46,7 @@ By default, the difficulty is set to **Easy** (`easy`).
 3. **Choose the difficulty**\
    Under **Difficulty**, choose **Peaceful**, **Easy**, **Normal** or **Hard**. The **Unsaved changes** bar appears at the bottom.
 
-   ![Config editor, search "Schwierigkeit", "Gameplay" card: the "Difficulty" setting with the value "Normal" picked is highlighted](images/01-schwierigkeit.webp)
+   ![Config editor, search "Difficulty", "Gameplay" card: the "Difficulty" setting with the four options Peaceful, Easy, Normal and Hard and "Normal" picked is highlighted](images/01-schwierigkeit.en.webp)
 
 4. **Review and save**\
    Click **Review and save**. If your server is stopped, the change is saved right away and applies on the next start.
@@ -63,7 +63,7 @@ By default, the difficulty is set to **Easy** (`easy`).
 6. **Confirm**\
    Click **Stop, save and start** or **Stop and save**. The Config Editor shows the progress until the change is saved.
 
-   !["Save changes" dialog with the "Difficulty" change from Easy to Normal; the choice under "When saving" (1) and the "Stop, save and start" button (2) are highlighted](images/02-aenderungen-speichern.webp)
+   !["Save changes" dialog with the "Difficulty" change from Easy to Normal; the choice under "When saving" (1) and the "Stop, save and start" button (2) are highlighted](images/02-aenderungen-speichern.en.webp)
 
 If your server has never been started, `server.properties` does not exist yet and the Config Editor cannot show the setting. In that case, click **Start server**. As soon as the file has been created, the Config Editor loads the settings automatically.
 
@@ -95,7 +95,7 @@ If your server has never been started, `server.properties` does not exist yet an
    difficulty=hard
    ```
 
-   !["Edit File" dialog with the server.properties and the line difficulty=hard, the "Save" button is highlighted](images/03-server-properties-difficulty.webp)
+   !["Edit File" dialog with the server.properties and the line difficulty=hard, the "Save" button is highlighted](images/03-server-properties-difficulty.en.webp)
 
 5. **Start the server**\
    Save the file and start your server.

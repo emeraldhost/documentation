@@ -36,20 +36,20 @@ With a **token**, you give yourself or other users rights on your TeamSpeak serv
 2. **Open tokens**\
    In the left sidebar, click **Tokens**.
 
-   ![Sidebar of the TeamSpeak server with the "Management" group and the "Tokens" entry highlighted (1)](images/02-tokens-oeffnen.webp)
+   ![Sidebar of the TeamSpeak server with the "Management" group and the "Tokens" entry highlighted (1)](images/02-tokens-oeffnen.en.webp)
 
 3. **Create a new token**\
    Click **Create Token**. The **Create Token** dialog opens.
 
-   !["Tokens" page with two tokens and the "Create Token" button highlighted (1)](images/03-token-erstellen-button.webp)
+   !["Tokens" page with two tokens and the "Create Token" button highlighted (1)](images/03-token-erstellen-button.en.webp)
 
 4. **Choose a server group**\
    Under **Server Group**, choose the group the user should get. For full admin rights, choose the "Server Admin" group. Only the regular server groups of your server are offered.
 
-   !["Create Token" dialog with the "Server Group" field set to "Server Admin" highlighted (1) and the description "Admin für Luca" below](images/04-token-erstellen.en.webp)
+   !["Create Token" dialog with the "Server Group" field set to "Server Admin" highlighted (1) and the description "Admin for Luca" below](images/04-token-erstellen.en.webp)
 
 5. **Enter a description**\
-   Optionally, enter what or who the token is for under **Description**, e.g. "Admin für Luca". That way, you recognize it in the list later.
+   Optionally, enter what or who the token is for under **Description**, e.g. "Admin for Luca". That way, you recognize it in the list later.
 
 6. **Create the token**\
    Click **Create**. You receive the message "Your token has been created." and the token appears in the list.
@@ -64,7 +64,7 @@ For each token, the list shows the **Description**, the **Token** itself and the
 1. **Show the token**\
    The token is hidden at first. In the **Token** column, click the eye icon (**Show password**) to make it visible.
 
-   ![Token list with two tokens and the eye icon in the "Token" column highlighted (1)](images/05-token-anzeigen.webp)
+   ![Token list with two tokens and the eye icon in the "Token" column highlighted (1)](images/05-token-anzeigen.en.webp)
 
 2. **Copy the token**\
    Click the token. It is copied to your clipboard.
@@ -82,7 +82,7 @@ If you have many tokens, the **Search tokens...** field helps you.
 3. **Check your rights**\
    After redeeming, the user who redeemed the token belongs to the chosen server group. If you hover over that user in the server tree in the **Overview**, you see under **Groups** which groups they belong to.
 
-   ![Part of the server tree with the user "Luca" in the channel Lobby and his tooltip with the "Groups" section with "Server Admin" highlighted (1)](images/06-gruppen-pruefen.webp)
+   ![Part of the server tree with the user "Luca" in the channel Lobby and his tooltip with the "Groups" section with "Server Admin" highlighted (1)](images/06-gruppen-pruefen.en.webp)
 
 > [!TIP]
 > With admin rights, you can also create ServerQuery access in the TeamSpeak client. Learn how in [ServerQuery Login](/tutorials/teamspeak/serverquery-login).

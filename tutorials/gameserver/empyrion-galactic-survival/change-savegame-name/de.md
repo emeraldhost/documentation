@@ -6,6 +6,7 @@ description: "Savegame-Namen auf einem Empyrion Server ändern"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["empyrion-galactic-survival"]
 author: "EmeraldHost Team"
@@ -27,10 +28,13 @@ Du kannst festlegen, welcher Spielstand von Deinem Server geladen wird.
    Navigiere zum **Config-Editor**.
 
 3. **Savegame-Namen ändern**\
-   Trage den gewünschten Wert im Feld **Save Game** ein und speichere die Einstellung.
+   Trage im Bereich **Spielstand** den gewünschten Namen im Feld **Name des Spielstands** ein und speichere die Einstellung. Erlaubt sind bis zu 20 Buchstaben, Ziffern, `_` und `-`, der Standard ist `NewGame_0`.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.
 
 > [!NOTE]
-> Dieser Wert bestimmt, welcher Savegame-Ordner geladen wird. Durch Ändern wird ein anderer Spielstand geladen oder ein neuer erstellt.
+> Dieser Wert bestimmt, welcher Savegame-Ordner unter `/Saves/Games/` geladen wird. Durch Ändern wird ein anderer Spielstand geladen oder ein neuer erstellt, der alte bleibt erhalten. Für einen neuen Spielstand gelten die Felder **Spielmodus**, **Szenario** und **Seed** im selben Bereich.
+
+> [!TIP]
+> Deine Spielstände findest Du in der Verwaltung auch unter **Welten**. Dort wechselst Du den Spielstand, legst neue an, benennst sie um oder lädst sie hoch und herunter.

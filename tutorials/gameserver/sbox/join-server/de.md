@@ -6,7 +6,7 @@ description: "Einem s&box Server beitreten"
 tags: []
 date: "2026-07-31"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["sbox"]
 author: "EmeraldHost Team"
@@ -76,10 +76,10 @@ Es gibt drei Wege auf Deinen Server: über den Serverbrowser im Spiel, über ein
 
 ## Über die Lobby-ID verbinden
 
-s&box leitet Verbindungen standardmäßig über das Steam-Relay. Die IP-Adresse Deines Servers wird dabei nicht offengelegt, weshalb Facepunch selbst den Weg über die Lobby-ID empfiehlt. Diese ändert sich bei jedem Serverstart.
+Ohne weitere Einstellung leitet s&box Verbindungen über das Steam-Relay und legt die IP-Adresse des Servers nicht offen, weshalb Facepunch selbst den Weg über die Lobby-ID empfiehlt. Dein Server bei EmeraldHost startet zusätzlich mit freigegebener Direktverbindung, deshalb funktioniert auch `connect` mit IP-Adresse und Game Port. Die Lobby-ID ändert sich bei jedem Serverstart.
 
-1. **Server-Konsole öffnen**\
-   Öffne die Verwaltung Deines Servers und wechsle zur **Server-Konsole**.
+1. **Konsole öffnen**\
+   Öffne die Verwaltung Deines Servers und wechsle zur **Konsole**.
 
 2. **Status abfragen**\
    Gib folgenden Befehl ein:

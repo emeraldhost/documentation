@@ -6,7 +6,7 @@ description: "Upload an existing world to a Space Engineers server"
 tags: []
 date: "2026-07-08"
 visibility: "public"
-updated: "2026-09-27"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/space-engineers/enable-remote-api", "gameserver/space-engi
 You can transfer a locally created or existing world to your server and continue playing there. A Space Engineers world is a **folder** that contains, among others, the files `Sandbox.sbc` and `Sandbox_config.sbc`.
 
 > [!NOTE]
-> The world name on your server is fixed to **World** and cannot be changed (visible in the **Config Editor**). Your world is therefore always loaded from the `/config/Saves/World/` folder – you upload the **contents** of your world into exactly this folder.
+> The world name on your server is fixed to **World** and cannot be changed (visible as **World name** in **Expert mode** of the **Config Editor**). Your world is therefore always loaded from the `/config/Saves/World/` folder – you upload the **contents** of your world into exactly this folder.
 
 ## Find the world folder
 
@@ -59,6 +59,9 @@ Each world is its own folder (named after the world). You need the **contents** 
 
 6. **Start the server**\
    Start your server. The server console should show "Loading world …" and then "Game ready".
+
+   > [!NOTE]
+   > If there is no `SANDBOX_0_0_0_.sbs` file directly in `/config/Saves/World/` at startup, the server creates the preinstalled world there again. Before starting, check that your world files are directly in this folder and not in a subfolder.
 
 > [!WARNING]
 > Do not store your own backups inside the `/config/Saves/World/` folder – the server removes unrecognized files when it saves.

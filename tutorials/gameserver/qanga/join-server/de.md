@@ -6,6 +6,7 @@ description: "Einem QANGA Server beitreten"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["qanga"]
 author: "EmeraldHost Team"
@@ -18,12 +19,12 @@ sort: 2
 related: ["gameserver/qanga/create-backup"]
 ---
 
-Deinen QANGA Server findest Du im Spiel über die **Serverliste**. Nach dem Start meldet sich Dein Server selbstständig bei Steam an und erscheint dort mit dem Namen, der in der **Verwaltung** hinterlegt ist.
+Deinen QANGA Server findest Du im Spiel über die **Serverliste**. Nach dem Start meldet sich Dein Server selbstständig bei Steam an und erscheint dort mit dem Namen, der in der **Verwaltung** im **Config-Editor** im Feld **Servername** hinterlegt ist.
 
 ## Verbindungsdaten finden
 
 > [!IMPORTANT]
-> Du suchst Deinen Server in der Serverliste über seinen **Namen**. Welchen Namen Dein Server verwendet, siehst Du in der **Verwaltung** Deines Servers.
+> Du suchst Deinen Server in der Serverliste über seinen **Namen**. Welchen Namen Dein Server verwendet, siehst und änderst Du in der **Verwaltung** Deines Servers im **Config-Editor** im Feld **Servername**.
 
 ## Server beitreten
 
@@ -40,7 +41,7 @@ Deinen QANGA Server findest Du im Spiel über die **Serverliste**. Nach dem Star
    Wähle Deinen Server aus und bestätige den Beitritt.
 
 5. **Passwort eingeben**\
-   Ist für Deinen Server ein Passwort gesetzt, gib es jetzt ein und bestätige.
+   Ist im **Config-Editor** im Feld **Server-Passwort** ein Passwort gesetzt, gib es jetzt ein und bestätige. Leer gelassen ist Dein Server offen.
 
 ## Musst Du Ports freigeben?
 
@@ -60,8 +61,8 @@ Deinen QANGA Server findest Du im Spiel über die **Serverliste**. Nach dem Star
 
 Taucht Dein Server nach dem Start nicht sofort auf, hilft in der Regel etwas Geduld – die Anmeldung bei Steam dauert nach jedem Start einen Moment. Prüfe zusätzlich:
 
-- Läuft der Server? In der **Verwaltung** muss der Status auf **Online** stehen.
-- Hast Du nach einer Änderung in der Verwaltung neu gestartet? Die Startparameter werden erst mit einem Neustart übernommen.
+- Läuft der Server? In der **Verwaltung** muss der Status auf **Läuft** stehen.
+- Hast Du nach einer Änderung in der Verwaltung neu gestartet? Die Einstellungen aus dem **Config-Editor** werden als Startparameter erst mit einem Neustart übernommen.
 - Suchst Du nach dem exakten Namen? Die Suche in der Serverliste reagiert auf Tippfehler.
 - Aktualisiere die Serverliste im Spiel, statt nur zu warten.
 

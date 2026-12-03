@@ -34,7 +34,7 @@ With **Transfer Domain** you move a domain to another of your teams or hand it o
 2. **Choose Transfer Domain**\
    Choose **Transfer Domain**. The dialog offers two tabs: **Switch team** and **Transfer to user**.
 
-   ![Open "Actions" dropdown of the domain management with the "Transfer Domain" entry highlighted](images/01-domain-uebertragen-menue.webp)
+   ![Open "Actions" dropdown of the domain management with the "Transfer Domain" entry highlighted](images/01-domain-uebertragen-menue.en.webp)
 
 ## Move to another team you own
 
@@ -84,7 +84,7 @@ When someone offers you a domain, you get a notification and an email. In additi
 1. **Open the transfer**\
    Click **Accept** in the note. The **Accept Domain Transfer** dialog opens.
 
-   !["Incoming domain transfer" notice on the dashboard start page: luca wants to transfer the domain emerald.game to you, with the "Accept" button highlighted and "Decline" next to it](images/04-eingehende-uebertragung.webp)
+   !["Incoming domain transfer" notice on the dashboard start page: luca wants to transfer the domain emerald.game to you, with the "Accept" button highlighted and "Decline" next to it](images/04-eingehende-uebertragung.en.webp)
 
 2. **Review the details**\
    The **Overview** step shows the domain, the sender and that the transfer is free. The domain keeps its current term, and you only pay for future renewals.

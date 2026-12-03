@@ -6,6 +6,7 @@ description: "Add a savegame to a Citadel Forged with Fire server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["citadel-forged-with-fire"]
 author: "EmeraldHost Team"
@@ -47,6 +48,9 @@ If you want to transfer a save from your PC, you can find it in the installation
    You need the **entire content** of this folder. Individual files from it do not make a usable save.
 
 ## Upload the savegame
+
+> [!TIP]
+> Without SFTP, open **Worlds** in the dashboard: with **Upload** you replace the save of your server with a ZIP or tar.gz archive of your savegame folder.
 
 1. **Stop the server**\
    Stop your server via the dashboard. While the server is running it keeps saving automatically and would overwrite your uploaded files again.

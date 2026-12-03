@@ -6,6 +6,7 @@ description: "Maximale Spieleranzahl auf einem Rust Server ändern"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -20,6 +21,9 @@ related: ["gameserver/rust/change-autosave-interval", "gameserver/rust/change-ma
 
 Du kannst festlegen, wie viele Spieler gleichzeitig auf Deinem Server spielen können.
 
+> [!NOTE]
+> Erlaubt sind Werte von 1 bis 500.
+
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
 
@@ -27,7 +31,7 @@ Du kannst festlegen, wie viele Spieler gleichzeitig auf Deinem Server spielen k�
    Navigiere zum **Config-Editor**.
 
 3. **Maximale Spieler anpassen**\
-   Trage den gewünschten Wert im Feld **Maximale Spieler** ein und speichere die Einstellung.
+   Trage im Bereich **Allgemein** den gewünschten Wert im Feld **Maximale Spieler** ein und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

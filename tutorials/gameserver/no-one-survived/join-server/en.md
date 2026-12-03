@@ -6,6 +6,7 @@ description: "Join a No One Survived server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-one-survived"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/no-one-survived/change-map", "gameserver/no-one-survived/c
 No One Survived does **not** offer a direct connection via the IP address. You find your server through the in-game server list under **Private Server** – and you search there by **server name** and **region**.
 
 > [!IMPORTANT]
-> The server name and the region of your server are shown in the **dashboard**. You have to enter both in the game exactly as they are configured there – otherwise the result list stays empty. This is the most common reason why joining fails.
+> The server name and the region of your server are shown in the dashboard in the **Config Editor** in the **Server name** and **Region** fields. You have to enter both in the game exactly as they are configured there – otherwise the result list stays empty. This is the most common reason why joining fails.
 
 > [!TIP]
 > Since you search for your server by name, a distinctive server name pays off. With a very generic name such as `Server` you will have a hard time finding your server among all the other entries.
@@ -29,7 +30,7 @@ No One Survived does **not** offer a direct connection via the IP address. You f
 ## Join the server
 
 1. **Note down the connection details**\
-   Open the **dashboard** of your server and note down the **server name** and the configured **region**.
+   Open the **Config Editor** in the dashboard of your server and note down the **server name** and the configured **region** in the **General** section.
 
 2. **Start No One Survived**\
    Start the game and wait until the main menu has loaded.
@@ -53,14 +54,14 @@ No One Survived does **not** offer a direct connection via the IP address. You f
    Select your server from the results and confirm with **Join In**.
 
    > [!NOTE]
-   > If a password is set for your server, you are asked for it when joining. That is the server password – not the admin password.
+   > You currently cannot set a server password for No One Survived in the dashboard. You do not need the admin password to join, it is only for the admin panel in the game.
 
 ## The region is only a search filter
 
 > [!NOTE]
 > The region of your server is purely a filter for the server search. It does not move your server to a different location and it does not change your ping.
 >
-> The only thing that matters is that players select the same region during the search that is configured in your dashboard. If it is set to `All` there, `All` has to be selected in the game as well.
+> The only thing that matters is that players select the same region during the search that is configured in your dashboard. If the **Config Editor** shows **No region**, `All` has to be selected in the game. For **Europe** you select `EU`, for **North America** `NA`, for **South America** `SA`, for **Asia** `AS`, for **Oceania** `OC` and for **Africa** `AF`.
 
 ## Which ports does No One Survived use?
 

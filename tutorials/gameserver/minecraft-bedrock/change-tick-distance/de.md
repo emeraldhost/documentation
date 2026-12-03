@@ -6,7 +6,7 @@ description: "Minecraft Bedrock Edition Tick Distance richtig anpassen - Anleitu
 tags: []
 date: "2025-06-10"
 visibility: "public"
-updated: "2026-05-30"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-bedrock"]
 author: "EmeraldHost Team"
@@ -41,30 +41,19 @@ Chunks außerhalb der Tick-Distance werden zwar noch geladen (solange sie in der
 
 ## Tick-Distance ändern
 
-1. **Server auswählen**\
-   Gehe in der Verwaltung auf Deinen Minecraft Bedrock Edition Server.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Minecraft Bedrock Edition Servers.
 
-2. **Datei-Browser öffnen**\
-   Öffne den Datei-Browser.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-3. **Datei öffnen**\
-   Öffne die Datei `server.properties`.
+3. **Wert ändern**\
+   Trage in der Gruppe **Netzwerk und Leistung** im Feld **Simulationsweite** den gewünschten Wert ein (z.B. `8` oder `6`). Erlaubt sind Werte von `4` bis `12` Chunks.
 
-4. **Eintrag suchen**\
-   Suche nach folgendem Eintrag:
+4. **Speichern und neu starten**\
+   Klicke auf **Prüfen und speichern** und wähle **Neu starten**, damit die Änderung aktiv wird.
 
-   ```text
-   tick-distance=4
-   ```
-
-5. **Wert ändern**\
-   Ändere den Wert nach Wunsch (z.B. `8` oder `6`).
-
-6. **Änderungen speichern**\
-   Speichere die Änderungen durch einen Klick auf „Speichern“.
-
-7. **Server neustarten**\
-   Starte den Server neu, damit die Änderungen aktiv werden.
+Der Config-Editor schreibt den Wert als `tick-distance` in die Datei `server.properties`.
 
 > [!TIP]
 > **Empfehlung**

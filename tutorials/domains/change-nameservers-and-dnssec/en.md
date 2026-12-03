@@ -36,7 +36,7 @@ If your domain uses the default nameservers, the box lists the EmeraldHost names
 1. **Open the dialog**\
    In the **Nameservers** box, click the three-dot menu at the top right and choose **Edit**. Alternatively, open the **Actions** dropdown at the top and choose **Edit Nameservers**. The **Configure Nameservers** dialog opens.
 
-   !["Nameservers" box with the three-dot menu open and the "Edit" entry highlighted; "Reset" is below it](images/01-nameserver-bearbeiten-menue.webp)
+   !["Nameservers" box with the three-dot menu open and the "Edit" entry highlighted; "Reset" is below it](images/01-nameserver-bearbeiten-menue.en.webp)
 
 2. **Enter the nameservers**\
    In **Nameserver 1** and **Nameserver 2**, enter the host names your DNS provider gives you, e.g. `ns1.emerald.game` and `ns2.emerald.game`. Two nameservers are required.
@@ -93,12 +93,12 @@ You get the key from your DNS provider: it signs the zone and shows you the DNSK
 1. **Open DNSSEC**\
    In the **Nameservers** box, click the **DNSSEC** row. The **DNSSEC** dialog opens.
 
-   !["Nameservers" box with the "DNSSEC" row highlighted in the "Inactive" state](images/03-dnssec-zeile.webp)
+   !["Nameservers" box with the "DNSSEC" row highlighted in the "Inactive" state](images/03-dnssec-zeile.en.webp)
 
 2. **Add a key**\
    Click **Add key**. The **Add DNSSEC key** dialog opens.
 
-   !["DNSSEC" dialog of a domain without keys with the "Add key" button highlighted](images/04-dnssec-schluessel-hinzufuegen.webp)
+   !["DNSSEC" dialog of a domain without keys with the "Add key" button highlighted](images/04-dnssec-schluessel-hinzufuegen.en.webp)
 
 3. **Choose the algorithm**\
    Under **Algorithm**, choose the same algorithm your DNS provider uses for the zone. The **Flags** (`257 (KSK)`) and **Protocol** (`3 (DNSSEC)`) fields are fixed.

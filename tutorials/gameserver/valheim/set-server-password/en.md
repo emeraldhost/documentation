@@ -6,6 +6,7 @@ description: "Set a password on a Valheim server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -27,10 +28,13 @@ You can protect your server with a password so that only players with the passwo
    Navigate to the **Config Editor**.
 
 3. **Set password**\
-   Enter the desired password and save the setting.
+   Enter the desired password in the **Server password** field in the **General** section and save the setting.
+
+   > [!IMPORTANT]
+   > The password must be at least 5 characters long and must not be part of the server name, otherwise the server does not start.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.
 
 > [!TIP]
-> To remove the password and make the server public again, clear the password field and save.
+> To remove the password, clear the **Server password** field and save.

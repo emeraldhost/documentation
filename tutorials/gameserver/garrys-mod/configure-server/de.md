@@ -2,10 +2,11 @@
 slug: "server-konfigurieren"
 language: "de"
 title: "So konfigurierst Du Deinen Garry's Mod Server"
-description: "Garry's Mod Server über die server.cfg konfigurieren"
+description: "Garry's Mod Server über den Config-Editor und die server.cfg konfigurieren"
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -17,7 +18,36 @@ short_title: "Server konfigurieren"
 sort: 12
 related: ["gameserver/garrys-mod/set-gsl-token", "gameserver/garrys-mod/set-up-loading-screen", "gameserver/garrys-mod/change-tickrate", "gameserver/garrys-mod/set-up-fastdl"]
 ---
-Die wichtigsten Einstellungen Deines Servers legst Du in der Datei `server.cfg` fest. Dort bestimmst Du zum Beispiel, wie viele Props ein Spieler spawnen darf, ob Noclip erlaubt ist oder ob sich Spieler gegenseitig Schaden zufügen können.
+Die Einstellungen Deines Garry's Mod Servers findest Du an zwei Stellen:
+
+- in der Verwaltung Deines Servers im **Config-Editor**: hier legst Du die wichtigsten Werte wie Servername, Passwort, Spielmodus, Startkarte, PvP, Noclip oder die Sandbox-Limits fest
+- in der Datei `server.cfg`: hier stellst Du alles Weitere ein, was der Config-Editor nicht anbietet, z.B. die Länderflagge oder weitere ConVars
+
+## Einstellungen im Config-Editor
+
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
+
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
+
+3. **Werte anpassen**\
+   Passe die gewünschten Felder an (siehe Tabelle unten).
+
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
+
+| Bereich | Felder |
+|---------|--------|
+| **Allgemein** | **Servername**, **Server-Passwort**, **Maximale Spieler**, **Spielmodus**, **Startkarte**, **Workshop-Kollektion**, **Ladebildschirm (URL)**, **Region** |
+| **Gameplay** | **PvP**, **Unverwundbarkeit**, **Noclip erlauben**, **Waffen beim Spawn**, **Clientseitiges Lua erlauben** (Expertenmodus) |
+| **Sandbox-Limits** | **Props**, **Ragdolls**, **NPCs**, **Fahrzeuge**, **Scripted Entities**, im Expertenmodus zusätzlich **Ballons**, **Effekte**, **Dynamit**, **Lampen**, **Düsen**, **Räder**, **Hoverballs**, **Knöpfe** und **Emitter** |
+| **Netzwerk und Downloads** | **FastDL-URL**, **Downloads vom Server erlauben** (Expertenmodus) |
+| **Server** | **Steam-Gameserver-Token**, **Automatische Updates**, **Tickrate** (Expertenmodus), **RCON-Passwort** (Expertenmodus), **Lua-Refresh** (Expertenmodus) |
+
+Felder mit dem Zusatz (Expertenmodus) siehst Du erst, wenn Du im **Config-Editor** in den **Expertenmodus** wechselst.
+
+Die Felder aus den Bereichen **Gameplay**, **Sandbox-Limits** und **Netzwerk und Downloads** sowie **Servername**, **Server-Passwort**, **Ladebildschirm (URL)** und **Region** schreibt der Config-Editor direkt in Deine `server.cfg`. **Maximale Spieler**, **Spielmodus**, **Startkarte**, **Workshop-Kollektion** und die Felder aus dem Bereich **Server** sind Startparameter. Sie stehen nicht in der `server.cfg`, sondern gelten beim nächsten Start Deines Servers.
 
 ## Wann die server.cfg ausgeführt wird
 
@@ -33,7 +63,7 @@ Dein Server wird bereits mit einer vorbereiteten `server.cfg` ausgeliefert. Sie 
 | Abschnitt | Inhalt |
 |-----------|--------|
 | Kopfbereich | Grundeinstellungen, darunter `sv_loadingurl` für den [Ladebildschirm](/tutorials/gameserver/garrys-mod/set-up-loading-screen) und `sv_downloadurl` für [FastDL](/tutorials/gameserver/garrys-mod/set-up-fastdl) |
-| `// Steam Server List Settings` | Einstellungen für die Serverliste, darunter `sv_region "255"` und die auskommentierte Zeile `// sv_location "eu"`. Lass `sv_region` unverändert. |
+| `// Steam Server List Settings` | Einstellungen für die Serverliste, darunter `sv_region "255"` und die auskommentierte Zeile `// sv_location "eu"`. Die Region stellst Du im **Config-Editor** im Feld **Region** ein. |
 | `// Server Limits` | Sandbox-Limits wie `sbox_maxprops`, außerdem `sbox_godmode` und `sbox_noclip` |
 | `// Network Settings` | Netzwerk-Einstellungen wie `sv_minrate` und `sv_maxrate` |
 | `// Execute Ban Files` | Lädt die Bannlisten `banned_ip.cfg` und `banned_user.cfg` |
@@ -68,9 +98,9 @@ Dein Server wird bereits mit einer vorbereiteten `server.cfg` ausgeliefert. Sie 
    >
    > ```text
    > // Add custom lines under here
-   > sbox_playershurtplayers 0
+   > sv_alltalk 1
    > physgun_limited 1
-   > sv_allowcslua 0
+   > sv_kickerrornum 0
    > ```
 
    Die Länderflagge trägst Du hier nicht als neue Zeile ein. Wie Du sie festlegst, erfährst Du im Abschnitt „Länderflagge festlegen“ weiter unten.
@@ -80,7 +110,7 @@ Dein Server wird bereits mit einer vorbereiteten `server.cfg` ausgeliefert. Sie 
 
 ## Sandbox-Einstellungen
 
-Die folgenden Einstellungen stammen aus dem Gamemode **Sandbox**. Sie wirken nur in Sandbox und in Gamemodes, die auf Sandbox aufbauen. Welchen Gamemode Dein Server nutzt, legst Du im Feld **Gamemode** fest – mehr dazu unter [Gamemode ändern](/tutorials/gameserver/garrys-mod/change-gamemode).
+Die folgenden Einstellungen stammen aus dem Gamemode **Sandbox**. Sie wirken nur in Sandbox und in Gamemodes, die auf Sandbox aufbauen. Welchen Gamemode Dein Server nutzt, legst Du im Feld **Spielmodus** fest – mehr dazu unter [Gamemode ändern](/tutorials/gameserver/garrys-mod/change-gamemode).
 
 | Einstellung | Beschreibung | Unsere server.cfg | Standard des Gamemodes |
 |-------------|-------------|-------------------|------------------------|
@@ -90,7 +120,7 @@ Die folgenden Einstellungen stammen aus dem Gamemode **Sandbox**. Sie wirken nur
 | `physgun_limited` | Die Physgun kann bestimmte Map-Objekte nicht mehr aufheben, z.B. Türen, feste Map-Props und andere Map-Entities (0 = aus, 1 = an) | – | `0` |
 
 > [!NOTE]
-> In unserer `server.cfg` ist `sbox_noclip` auf `0` gesetzt, obwohl der Gamemode Sandbox Noclip standardmäßig erlaubt. Auf Deinem Server ist Noclip deshalb zunächst **deaktiviert**. Möchtest Du Noclip erlauben, ändere die Zeile auf `sbox_noclip 1`.
+> In unserer `server.cfg` ist `sbox_noclip` auf `0` gesetzt, obwohl der Gamemode Sandbox Noclip standardmäßig erlaubt. Auf Deinem Server ist Noclip deshalb zunächst **deaktiviert**. Möchtest Du Noclip erlauben, schalte im **Config-Editor** **Noclip erlauben** ein. `sbox_godmode` und `sbox_playershurtplayers` stellst Du dort mit **Unverwundbarkeit** und **PvP** ein.
 
 ## Sandbox-Limits
 
@@ -119,8 +149,10 @@ Mit den `sbox_max*`-Einstellungen legst Du fest, wie viele Objekte einer Art **e
 
 Einstellungen mit „–“ stehen nicht in unserer `server.cfg`. Für sie gilt der Standard des Gamemodes, bis Du sie unterhalb von `// Add custom lines under here` einträgst.
 
+Die Limits aus unserer `server.cfg` stellst Du im **Config-Editor** im Bereich **Sandbox-Limits** ein. Die Limits für Kameras, Lichter und Constraints bietet der Config-Editor nicht an, diese trägst Du in die `server.cfg` ein.
+
 > [!NOTE]
-> Die Sandbox-Einstellungen und Sandbox-Limits kannst Du auch direkt im Spiel über **Q-Menü > Utilities > Admin** ändern. Stehen die Werte in Deiner `server.cfg`, werden sie beim nächsten Mapwechsel wieder überschrieben. Dauerhafte Änderungen nimmst Du deshalb in der `server.cfg` vor.
+> Die Sandbox-Einstellungen und Sandbox-Limits kannst Du auch direkt im Spiel über **Q-Menü > Utilities > Admin** ändern. Stehen die Werte in Deiner `server.cfg`, werden sie beim nächsten Mapwechsel wieder überschrieben. Dauerhafte Änderungen nimmst Du deshalb im **Config-Editor** oder in der `server.cfg` vor.
 
 ## Weitere Server-Einstellungen
 
@@ -132,7 +164,7 @@ Einstellungen mit „–“ stehen nicht in unserer `server.cfg`. Für sie gilt 
 | `sv_location` | Länderflagge Deines Servers im Server-Browser | `"de"` |
 
 > [!IMPORTANT]
-> Lass `sv_allowcslua` auf `0`. Mit `1` können Spieler eigenen Lua-Code auf ihrem Rechner ausführen, was Cheats deutlich erleichtert. Trage `sv_allowcslua 0` am besten ausdrücklich in Deine `server.cfg` ein.
+> Lass `sv_allowcslua` auf `0`. Mit `1` können Spieler eigenen Lua-Code auf ihrem Rechner ausführen, was Cheats deutlich erleichtert. Im **Config-Editor** findest Du die Einstellung im Expertenmodus als **Clientseitiges Lua erlauben**. Lass sie ausgeschaltet.
 
 > [!NOTE]
 > Das Verhalten von `sv_alltalk` stammt aus dem Basis-Gamemode. Gamemodes können den Sprachchat selbst regeln, sodass `sv_alltalk` dort anders oder gar nicht wirkt.

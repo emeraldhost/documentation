@@ -6,6 +6,7 @@ description: "Autosave-Intervall auf einem FOUNDRY Server ändern"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["foundry"]
 author: "EmeraldHost Team"
@@ -27,10 +28,10 @@ FOUNDRY speichert den Spielstand in regelmäßigen Abständen automatisch. Das I
    Navigiere zum **Config-Editor**.
 
 3. **Intervall festlegen**\
-   Trage im Feld **Automatischer Speicher Interval** den gewünschten Wert in Sekunden ein (z.B. `300` für 5 Minuten).
+   Trage in der Gruppe **Server** im Feld **Automatisch speichern alle** den gewünschten Wert in Sekunden ein (z.B. `300` für 5 Minuten). Erlaubt sind Werte von `60` bis `86400`, Standard ist `300`.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
 
 > [!TIP]
-> Ein zu kurzes Intervall (z.B. unter 60 Sekunden) kann bei größeren Fabriken zu kurzen Lags führen. Ein zu langes Intervall erhöht dagegen das Risiko, Fortschritt zu verlieren. `300` (5 Minuten) ist ein guter Kompromiss.
+> Ein kurzes Intervall sichert öfter, kann aber bei größeren Fabriken zu kurzen Lags führen. Ein zu langes Intervall erhöht dagegen das Risiko, Fortschritt zu verlieren. `300` (5 Minuten) ist ein guter Kompromiss.

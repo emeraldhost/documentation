@@ -6,6 +6,7 @@ description: "Server URL auf einem Rust Server setzen"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -18,10 +19,10 @@ sort: 12
 related: ["gameserver/rust/join-server", "gameserver/rust/set-custom-map-url", "gameserver/rust/set-server-image", "gameserver/rust/set-server-logo"]
 ---
 
-Mit der Server URL hinterlegst Du einen Link zu Deiner Website, der Spielern im Spiel angezeigt wird.
+Mit der Server URL hinterlegst Du einen Link zu Deiner Website oder Deinem Discord, den Spieler in der Serverliste anklicken können.
 
 > [!NOTE]
-> Die URL für Deinen Server. Diese wird angezeigt, wenn Spieler auf die Schaltfläche 'Website besuchen' klicken.
+> Die URL wird angezeigt, wenn Spieler auf die Schaltfläche 'Website besuchen' klicken. Sie muss mit `http://` oder `https://` beginnen.
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -30,7 +31,7 @@ Mit der Server URL hinterlegst Du einen Link zu Deiner Website, der Spielern im 
    Navigiere zum **Config-Editor**.
 
 3. **Server URL setzen**\
-   Trage den gewünschten Wert im Feld **Server URL** ein und speichere die Einstellung.
+   Trage den gewünschten Link im Bereich **Allgemein** im Feld **Webseite** ein und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

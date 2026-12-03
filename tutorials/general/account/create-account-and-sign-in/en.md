@@ -29,7 +29,7 @@ With your **EmeraldHost account** you order and manage your servers and domains.
 3. **Accept the terms and privacy policy**\
    Tick **I accept the Terms and Conditions and the Privacy Policy.** You cannot register without this tick.
 
-   !["Register a new account" form with the checkbox "I accept the Terms and Conditions and the Privacy Policy." highlighted above the "Register for free" button](images/03-registrieren-agb-akzeptieren.webp)
+   !["Register a new account" form with the checkbox "I accept the Terms and Conditions and the Privacy Policy." highlighted above the "Register for free" button](images/03-registrieren-agb-akzeptieren.en.webp)
 
 4. **Register**\
    Click **Register for free**. We then send you an email to verify your address.
@@ -60,7 +60,7 @@ As long as your email address is not verified, the dashboard stays locked. Inste
 2. **Confirm the address**\
    The **Confirm your email address** page opens. Click the **Confirm email address** button. Only this click verifies your address, opening the link alone is not enough.
 
-   ![Page the link in the confirmation email opens, with the "Confirm email address" button highlighted](images/02-email-adresse-bestaetigen.webp)
+   ![Page the link in the confirmation email opens, with the "Confirm email address" button highlighted](images/02-email-adresse-bestaetigen.en.webp)
 
 ### No email received
 
@@ -81,7 +81,7 @@ If you see **Link no longer current** after clicking the link, you changed your 
 3. **Remember me**\
    Tick **Remember me** if you do not want to enter your credentials every time on this device. Only use this on devices that belong to you.
 
-   ![Sign-in form with the "Remember me" checkbox highlighted above the "Log in" button](images/03-anmelden-angemeldet-bleiben.webp)
+   ![Sign-in form with the "Remember me" checkbox highlighted above the "Log in" button](images/03-anmelden-angemeldet-bleiben.en.webp)
 
 4. **Log in**\
    Click **Log in**. If you set up the authenticator app, a passkey or the email one-time code, a dialog opens next in which you confirm the sign-in.
@@ -103,12 +103,12 @@ You can sign out at any time by clicking your profile picture or username in the
 1. **Open Forgot Password**\
    On the sign-in page, click **Forgot password?**.
 
-   ![Password field of the sign-in page with the "Forgot password?" link highlighted](images/01-passwort-vergessen-link.webp)
+   ![Password field of the sign-in page with the "Forgot password?" link highlighted](images/01-passwort-vergessen-link.en.webp)
 
 2. **Enter your email address**\
    Enter your **Email address** and click **Request password reset email**.
 
-   !["Forgot Password" form with the "Email address" field (1) and the "Request password reset email" button (2)](images/02-passwort-reset-anfordern.webp)
+   !["Forgot Password" form with the "Email address" field (1) and the "Request password reset email" button (2)](images/02-passwort-reset-anfordern.en.webp)
 
 3. **Open the email**\
    If an account with this address exists, you receive an email with a link within a few minutes. For security reasons the page always shows the same answer, even if no account with this address exists. The email tells you how long the link is valid.
@@ -127,12 +127,12 @@ You can sign out at any time by clicking your profile picture or username in the
 2. **Open the dialog**\
    In the **Password** card, click **Change**. The **Change Password** dialog opens.
 
-   !["Password" card under Security with the "Change" button highlighted](images/02-passwort-aendern.webp)
+   !["Password" card under Security with the "Change" button highlighted](images/02-passwort-aendern.en.webp)
 
 3. **Enter the passwords**\
    Enter your current **Password**, then your **New Password**, and repeat it in **Confirm New Password**.
 
-   !["Change Password" dialog with the fields "Password", "New Password" and "Confirm New Password" highlighted](images/03-passwort-aendern-dialog.webp)
+   !["Change Password" dialog with the fields "Password", "New Password" and "Confirm New Password" highlighted](images/03-passwort-aendern-dialog.en.webp)
 
 4. **Save**\
    Click **Save**.

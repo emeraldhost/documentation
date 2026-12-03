@@ -6,6 +6,7 @@ description: "Voice over Network (VoN) auf einem DayZ Server aktivieren oder dea
 tags: []
 date: "2026-04-08"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -27,10 +28,10 @@ Mit **Voice over Network (VoN)** können Spieler im Spiel über ihr Mikrofon mit
    Navigiere zum **Config-Editor**.
 
 3. **VoN umschalten**\
-   Aktiviere oder deaktiviere die Option **VoN deaktivieren**:
+   Schalte im Bereich **Spieler und Sicht** den Schalter **Sprachchat aus** ein oder aus:
 
-   - **Aktiviert**: Spieler können nicht über das Spiel sprechen
-   - **Deaktiviert**: Spieler können über VoN miteinander kommunizieren
+   - **Eingeschaltet**: Spieler können nicht über das Spiel sprechen
+   - **Ausgeschaltet**: Spieler können über VoN miteinander kommunizieren
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

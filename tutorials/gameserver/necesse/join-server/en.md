@@ -6,7 +6,7 @@ description: "Join a Necesse server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["necesse"]
 author: "EmeraldHost Team"
@@ -64,7 +64,10 @@ Necesse has **no public server browser**. You add your server manually in the mu
 
 ## Password protected server
 
-If a password is set for your server, Necesse asks for it when connecting. Enter the password exactly as stored in your dashboard – it is case sensitive.
+If a password is set for a server, Necesse asks for it when connecting. The password is case sensitive.
+
+> [!NOTE]
+> You currently cannot set a server password yourself in the dashboard. The `password` entry in the `/cfg/server.cfg` file is overwritten by the dashboard on every start, so changing it directly in the file has no effect.
 
 ## Which port does Necesse use?
 

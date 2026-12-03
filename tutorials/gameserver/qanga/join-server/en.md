@@ -6,6 +6,7 @@ description: "Join a QANGA server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["qanga"]
 author: "EmeraldHost Team"
@@ -18,12 +19,12 @@ sort: 2
 related: ["gameserver/qanga/create-backup"]
 ---
 
-You find your QANGA server in the game through the **server list**. After starting, your server registers with Steam on its own and shows up there with the name set in the **dashboard**.
+You find your QANGA server in the game through the **server list**. After starting, your server registers with Steam on its own and shows up there with the name set in the **dashboard** in the **Config Editor** in the **Server name** field.
 
 ## Find your connection details
 
 > [!IMPORTANT]
-> You look for your server in the server list by its **name**. You can see which name your server uses in the **dashboard** of your server.
+> You look for your server in the server list by its **name**. You can see and change which name your server uses in the **dashboard** of your server in the **Config Editor** in the **Server name** field.
 
 ## Join the server
 
@@ -40,7 +41,7 @@ You find your QANGA server in the game through the **server list**. After starti
    Select your server and confirm joining.
 
 5. **Enter the password**\
-   If a password is set for your server, enter it now and confirm.
+   If a password is set in the **Config Editor** in the **Server password** field, enter it now and confirm. Left empty, your server is open.
 
 ## Do you need to open ports?
 
@@ -60,8 +61,8 @@ You find your QANGA server in the game through the **server list**. After starti
 
 If your server does not show up right after starting, a little patience usually helps – registering with Steam takes a moment after every start. Additionally check:
 
-- Is the server running? The status in the **dashboard** has to be **Online**.
-- Did you restart after a change in the dashboard? The startup parameters are only applied after a restart.
+- Is the server running? The status in the **dashboard** has to be **Running**.
+- Did you restart after a change in the dashboard? The settings from the **Config Editor** are passed as startup parameters and only applied after a restart.
 - Are you searching for the exact name? The search in the server list is sensitive to typos.
 - Refresh the server list in the game instead of just waiting.
 

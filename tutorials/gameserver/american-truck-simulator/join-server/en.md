@@ -6,6 +6,7 @@ description: "Join an American Truck Simulator server"
 tags: []
 date: "2026-04-09"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["american-truck-simulator"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/american-truck-simulator/add-mods", "gameserver/american-t
 ## Find connection details
 
 > [!NOTE]
-> You need the **Search ID** and the **server password** of your server. The **Search ID** is displayed in the **server console** once the server has started. The **server password** can be found in the **dashboard** of your server.
+> You need the **Search ID** and, if you have set one, the password of your server. The **Search ID** is displayed in the **Console** once the server has started. You can find the password in the dashboard of your server in the **Config Editor** in the **Server password** field. If the field is empty, everyone can join without a password.
 
 ## Via Convoy search
 
@@ -35,7 +36,7 @@ related: ["gameserver/american-truck-simulator/add-mods", "gameserver/american-t
    Select **Search Convoy** and enter the **Search ID** of your server.
 
 4. **Enter password**\
-   Enter the **server password**.
+   Enter the password from the **Server password** field, if you have set one.
 
 5. **Connect**\
    Click **Join** to connect to the server.

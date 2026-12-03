@@ -6,7 +6,7 @@ description: "Mods auf einem Colony Survival Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["colony-survival"]
 author: "EmeraldHost Team"
@@ -79,7 +79,7 @@ Dein Server hat keine Workshop-Anbindung, über die er Mods selbst herunterlädt
 Hochgeladene Mods sind noch nicht aktiv. Aktiviert werden sie pro Welt in der Datei `worldconfig.json`.
 
 1. **Datei öffnen**\
-   Öffne per SFTP folgende Datei. `<Weltname>` ist der Ordnername Deiner Welt – er entspricht dem Feld **World Name** in der Verwaltung:
+   Öffne per SFTP folgende Datei. `<Weltname>` ist der Ordnername Deiner Welt – er entspricht dem Feld **Weltname** im **Config-Editor** der Verwaltung:
 
    ```text
    /gamedata/savegames/<Weltname>/worldconfig.json
@@ -121,8 +121,8 @@ Hochgeladene Mods sind noch nicht aktiv. Aktiviert werden sie pro Welt in der Da
 4. **Ergebnis prüfen**\
    Schau in der Konsole der Verwaltung nach, ob die Mods geladen wurden. Fehlermeldungen beim Laden weisen fast immer auf einen falschen Ordneraufbau oder einen inkompatiblen Mod hin.
 
-> [!WARNING]
-> Die in älteren Anleitungen genannte Datei `modstate.json` gibt es nicht mehr. Mods werden ausschließlich über die `worldconfig.json` der jeweiligen Welt aktiviert.
+> [!NOTE]
+> Im Ordner Deiner Welt legt der Server außerdem die Datei `modstate.json` an. Du findest sie auch in der Verwaltung im **Config-Editor** im **Expertenmodus** unter **Mods der Welt**. Ändere dort nur etwas, wenn Du weißt, was der jeweilige Eintrag bewirkt.
 
 ## Müssen die Spieler die Mods installieren?
 

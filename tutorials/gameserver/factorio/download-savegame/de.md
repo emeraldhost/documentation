@@ -6,6 +6,7 @@ description: "Savegame von einem Factorio Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["factorio"]
 author: "EmeraldHost Team"
@@ -44,7 +45,7 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 
 > [!TIP]
 > **Welche Datei ist die richtige?**\
-> Welcher Spielstand geladen wird, erkennst Du am Feld **Save Name** im **Config-Editor** der Verwaltung. Steht dort z.B. `gamesave`, benötigst Du die Datei `gamesave.zip`.
+> Welcher Spielstand geladen wird, erkennst Du am Feld **Spielstand** im **Config-Editor** der Verwaltung. Steht dort z.B. `gamesave`, benötigst Du die Datei `gamesave.zip`.
 
 > [!NOTE]
 > **Autosaves**\

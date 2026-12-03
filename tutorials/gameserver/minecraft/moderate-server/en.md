@@ -31,12 +31,12 @@ On the **Players** page you kick, ban and unban players without commands.
 2. **Choose an action**\
    In the player list, open the menu **…** at the end of the player's row and choose **Kick**, **Ban** or **Unban**. **Kick** only works while your server is running and the player is online. You find banned players in the **Banned** tab.
 
-   ![Player list with the menu of Jonas open, the "Kick" and "Ban" entries are highlighted](images/01-spieler-menue.webp)
+   ![Player list with the menu of Jonas open, the "Kick" and "Ban" entries are highlighted](images/01-spieler-menue.en.webp)
 
 3. **Confirm**\
    Confirm in the dialog with **Kick**, with **Ban** (depending on the chosen duration **Ban permanently** or **Ban for … days**) or with **Lift ban**. If the player is online, the ban disconnects them at once. **Unban** does not lift an IP ban; use `pardon-ip` for that.
 
-   ![Dialog for banning Jonas with the duration choice, the "Ban permanently" button is highlighted](images/02-bannen.webp)
+   ![Dialog for banning Jonas with the duration choice, the "Ban permanently" button is highlighted](images/02-bannen.en.webp)
 
 You find the details in [Kick and ban players](/tutorials/gameserver/minecraft/kick-ban-players) and [Manage players](/tutorials/gameserver/minecraft/manage-players).
 
@@ -81,4 +81,4 @@ You find the details in [Kick and ban players](/tutorials/gameserver/minecraft/k
     kick <player> [<reason>]    # Kicks the chosen player from the server
     ```
 
-   !["Live Console" card with the start lines of the server, the input with the command kick Jonas Bitte neu verbinden is highlighted](images/03-konsole-kick.webp)
+   !["Live Console" card with the start lines of the server, the input with the command kick Jonas Please reconnect is highlighted](images/03-konsole-kick.en.webp)

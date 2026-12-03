@@ -6,7 +6,7 @@ description: "Mods und Plugins auf einem Counter-Strike Source Server hinzufüge
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["counter-strike-source"]
 author: "EmeraldHost Team"
@@ -107,7 +107,7 @@ Plugins laufen auf einem Counter-Strike Source Server über **Metamod:Source** u
    ```
 
 4. **Server starten**\
-   Starte Deinen Server. Mit `changelevel <Mapname>` in der Serverkonsole wechselst Du auf die neue Map.
+   Starte Deinen Server. Mit `changelevel <Mapname>` in der Serverkonsole wechselst Du auf die neue Map. Soll der Server dauerhaft mit dieser Map starten oder sie in der Rotation spielen, trage sie in der Verwaltung im **Config-Editor** bei **Startkarte** bzw. **Kartenrotation** ein.
 
 > [!WARNING]
 > Eigene Maps liegen nur auf dem Server. Deine Mitspieler benötigen die Map ebenfalls, sonst können sie nicht beitreten. Damit sie automatisch heruntergeladen wird, richtest Du FastDL ein.
@@ -123,18 +123,16 @@ Plugins laufen auf einem Counter-Strike Source Server über **Metamod:Source** u
    Komprimiere die Dateien auf dem Webspace im `.bz2`-Format. Aus `de_beispiel.bsp` wird so `de_beispiel.bsp.bz2`.
 
 3. **Download-Adresse eintragen**\
-   Öffne per [SFTP](/tutorials/gameserver/establish-sftp-connection) folgende Datei und trage die Adresse Deines FastDL-Ordners ein:
+   Öffne in der Verwaltung den **Config-Editor**, wechsle in den **Expertenmodus** und trage die Adresse Deines FastDL-Ordners im Feld **FastDL-URL** ein, zum Beispiel:
 
    ```text
-   /cstrike/cfg/server.cfg
+   https://emerald.game/fastdl/
    ```
 
-   ```text
-   sv_downloadurl "https://emerald.game/fastdl/"
-   ```
+   Der Config-Editor schreibt die Adresse als `sv_downloadurl` in die Datei `/cstrike/cfg/server.cfg`. Achte außerdem darauf, dass der Schalter **Downloads vom Server** (ebenfalls im Expertenmodus) eingeschaltet ist.
 
-4. **Server starten**\
-   Speichere die Datei und starte Deinen Server neu.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 > [!NOTE]
 > Die Dateien müssen auf dem Server **und** auf dem Webspace liegen. Der Server lädt die Map selbst aus `/cstrike/maps/`, Deine Mitspieler holen sie sich über die FastDL-Adresse.

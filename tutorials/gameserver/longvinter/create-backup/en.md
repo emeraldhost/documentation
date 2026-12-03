@@ -6,7 +6,7 @@ description: "Create a backup of a Longvinter server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["longvinter"]
 author: "EmeraldHost Team"
@@ -44,12 +44,14 @@ You can find the exact process for creating, managing and restoring a backup in 
 
 > [!TIP]
 > **Enable server-side saves**\
-> Longvinter can additionally create its own backup of the save once per day. To enable it, add the following value to `/Longvinter/Saved/Config/LinuxServer/Game.ini` while the server is stopped:
+> Longvinter can additionally create its own backup of the save every time it saves. This needs more disk space. To enable it, set the existing value `SaveBackups` to `true` in `/Longvinter/Saved/Config/LinuxServer/Game.ini` while the server is stopped:
 >
 > ```ini
-> [/Game/Blueprints/Server/GM_Longvinter.GM_Longvinter_C]
+> [/game/blueprints/server/gm_longvinter.gm_longvinter_c]
 > SaveBackups=true
 > ```
+>
+> If the file is missing or empty after the stop, change the value in the `Game.ini.backup` in the same folder: the `Game.ini` is restored from it on the next start.
 >
 > These copies are stored on your server and are no replacement for a real backup – they are lost together with the save folder if it gets damaged.
 

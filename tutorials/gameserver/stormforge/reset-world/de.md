@@ -6,6 +6,7 @@ description: "Starte auf Deinem Stormforge Server mit einer neuen Welt, indem Du
 tags: []
 date: "2026-11-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["stormforge"]
 author: "EmeraldHost Team"
@@ -29,7 +30,7 @@ Eine neue Welt bekommst Du, indem Du den Ordner der bisherigen Welt umbenennst o
    Stoppe Deinen Server über die Verwaltung.
 
 2. **Weltname und Seed festlegen (optional)**\
-   Soll die neue Welt einen bestimmten Namen tragen, navigiere in der Verwaltung zum **Config-Editor**, trage ihn im Feld **Weltname** ein (höchstens 64 Zeichen) und speichere. Einen bestimmten Seed legst Du ebenfalls jetzt fest: [Welt Seed ändern](/tutorials/gameserver/stormforge/change-world-seed). Beide Angaben werden verwendet, wenn eine neue Welt erzeugt wird.
+   Soll die neue Welt einen bestimmten Namen tragen, navigiere in der Verwaltung zum **Config-Editor**, trage ihn im Bereich **Welt** im Feld **Weltname** ein (höchstens 64 Zeichen) und speichere. Einen bestimmten Seed trägst Du ebenfalls jetzt im Feld **Seed** ein: [Welt Seed ändern](/tutorials/gameserver/stormforge/change-world-seed). Beide Angaben werden verwendet, wenn eine neue Welt erzeugt wird.
 
 3. **ID der aktuellen Welt nachsehen**\
    Öffne die Datei `/settings.json` im Hauptverzeichnis Deines Servers, per [SFTP](/tutorials/gameserver/establish-sftp-connection) oder im [Datei-Browser](/tutorials/gameserver/use-file-browser). Der Wert von `worldPrefabID` ist die ID der Welt, die Dein Server gerade lädt:
@@ -51,6 +52,10 @@ Eine neue Welt bekommst Du, indem Du den Ordner der bisherigen Welt umbenennst o
 
 5. **Server starten**\
    Starte Deinen Server. Beim Start erzeugt er eine neue Welt.
+
+> [!TIP]
+> **Ohne SFTP**\
+> In der Verwaltung unter **Welten** setzt Du die aktive Welt über **Zurücksetzen** zurück. Dabei wird die aktive Welt gelöscht, lade sie vorher herunter, wenn Du sie behalten willst. Der Server erstellt beim nächsten Start eine neue Welt mit eigener ID.
 
 > [!TIP]
 > **Zur alten Welt zurückwechseln**\

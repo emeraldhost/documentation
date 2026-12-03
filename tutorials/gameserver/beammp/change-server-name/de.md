@@ -6,6 +6,7 @@ description: "Server Name eines BeamMP Servers ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["beammp"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ Du kannst den Anzeigenamen Deines Servers ändern, der in der Serverliste angeze
    Navigiere zum **Config-Editor**.
 
 3. **Server Name ändern**\
-   Trage den gewünschten Namen ein und speichere die Einstellung.
+   Trage im Bereich **Allgemein** den gewünschten Namen im Feld **Servername** ein und speichere die Einstellung. Der Name darf bis zu 128 Zeichen lang sein, aber keine Anführungszeichen `"` und keinen Backslash `\` enthalten.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

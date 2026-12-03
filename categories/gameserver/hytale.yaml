@@ -4,6 +4,10 @@ name:
   en: "Hytale"
   de: "Hytale"
 
+slug:
+  en: "hytale"
+  de: "hytale"
+
 description:
   en: "Tutorials for the Hytale game server."
   de: "Anleitungen für den Hytale Gameserver."

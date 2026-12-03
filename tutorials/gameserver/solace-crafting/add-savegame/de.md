@@ -6,7 +6,7 @@ description: "Savegame auf einem Solace Crafting Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["solace-crafting"]
 author: "EmeraldHost Team"
@@ -19,7 +19,10 @@ sort: 3
 related: ["gameserver/solace-crafting/create-backup", "gameserver/solace-crafting/download-savegame", "gameserver/solace-crafting/join-server"]
 ---
 
-Eine Welt ist in Solace Crafting immer ein **kompletter Ordner** – der Ordnername ist gleichzeitig der Weltname. Welche Welt Dein Server lädt, steht in der Konfigurationsdatei `servercfg.dat` unter `worldSaveToUse`.
+Eine Welt ist in Solace Crafting immer ein **kompletter Ordner** – der Ordnername ist gleichzeitig der Weltname. Welche Welt Dein Server lädt, legst Du in der Verwaltung im **Config-Editor** im Feld **Spielstand** fest (in der Konfigurationsdatei `servercfg.dat` der Wert `worldSaveToUse`).
+
+> [!TIP]
+> Am einfachsten lädst Du eine Welt auf der Seite **Welten** Deiner Verwaltung hoch: Packe den Weltordner als `.zip` oder `.tar.gz` und lade ihn dort über **Hochladen** hoch. Dort legst Du auch fest, welche Welt der Server lädt. Mehr dazu erfährst Du unter [Welten verwalten](/tutorials/gameserver/manage-worlds). Weiter unten liest Du, wie Du die Welt per SFTP hochlädst.
 
 > [!NOTE]
 > Standardmäßig verwendet der Dedicated Server den Weltordner `MultiplayerWorld`. Existiert keine Welt mit diesem Namen, legt der Server beim Start automatisch eine neue Welt mit den Standardeinstellungen an.
@@ -64,26 +67,13 @@ Deine Welten liegen auf Deinem PC unter:
    ```
 
    > [!NOTE]
-   > Der Ordner `.config` beginnt mit einem Punkt und ist damit versteckt. Aktiviere in Deinem SFTP-Programm die Anzeige versteckter Dateien, falls Du ihn nicht siehst. Fehlt das Verzeichnis noch, starte Deinen Server einmal, damit die Ordnerstruktur angelegt wird, und stoppe ihn danach wieder.
+   > Der Ordner `.config` beginnt mit einem Punkt und ist damit versteckt. Aktiviere in Deinem SFTP-Programm die Anzeige versteckter Dateien, falls Du ihn nicht siehst. Fehlt der Ordner `Worlds` noch, starte Deinen Server einmal, damit er angelegt wird, und stoppe ihn danach wieder.
 
 4. **Weltordner hochladen**\
    Lade den kompletten Weltordner mit allen enthaltenen Dateien in dieses Verzeichnis hoch.
 
-5. **Welt in der Konfiguration eintragen**\
-   Öffne folgende Datei:
-
-   ```text
-   /.config/unity3d/Big Kitty Games/Solace Crafting/servercfg.dat
-   ```
-
-   Trage bei `worldSaveToUse` den Namen Deines hochgeladenen Weltordners ein:
-
-   ```json
-   "worldSaveToUse": "MeineWelt",
-   ```
-
-   > [!TIP]
-   > Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server die Konfiguration nicht mehr einlesen kann.
+5. **Welt im Config-Editor eintragen**\
+   Öffne in der Verwaltung den **Config-Editor** und trage im Bereich **Allgemein** im Feld **Spielstand** den Namen Deines hochgeladenen Weltordners ein, z.B. `MeineWelt`. Der **Config-Editor** schreibt den Namen als `worldSaveToUse` in die `servercfg.dat`.
 
    > [!TIP]
    > **Alternative**\
@@ -93,7 +83,7 @@ Deine Welten liegen auf Deinem PC unter:
    Speichere alle Änderungen und starte Deinen Server. Beim Start wird jetzt Deine hochgeladene Welt geladen.
 
 > [!IMPORTANT]
-> Ordnername und der Wert bei `worldSaveToUse` müssen exakt übereinstimmen – auch bei Groß- und Kleinschreibung. Passt der Name nicht, erstellt der Server stattdessen eine neue, leere Welt.
+> Ordnername und der Eintrag im Feld **Spielstand** müssen exakt übereinstimmen – auch bei Groß- und Kleinschreibung. Passt der Name nicht, erstellt der Server stattdessen eine neue, leere Welt.
 
 > [!WARNING]
 > Existiert im Zielverzeichnis bereits ein Ordner mit demselben Namen, wird der bisherige Spielstand überschrieben. Lade ihn vorher herunter, falls Du ihn behalten möchtest: [Savegame herunterladen](/tutorials/gameserver/solace-crafting/download-savegame).

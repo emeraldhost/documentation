@@ -6,7 +6,7 @@ description: "Download a savegame from a Valheim server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-09-24"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -20,6 +20,9 @@ related: ["gameserver/valheim/add-admin", "gameserver/valheim/install-bepinex", 
 ---
 
 You can download your server's savegame to your PC at any time – for example as an additional backup, to archive a world, or to move it to another server.
+
+> [!TIP]
+> Without SFTP, use the **Worlds** page of your dashboard: there you download any world with one click. To learn more, see [Manage worlds](/tutorials/gameserver/manage-worlds).
 
 > [!WARNING]
 > Stop your server before downloading the files. While the server is running it saves regularly – otherwise you would download an incomplete or corrupted save.
@@ -44,7 +47,7 @@ You can download your server's savegame to your PC at any time – for example a
    Start your server again.
 
 > [!TIP]
-> You can tell which folder belongs to your world from the **World Name** field in the **Config Editor** of the dashboard. If it contains `MyWorld`, for example, you need the folder `MyWorld`. Folders with `_backup_` in their name are backups, not the current state.
+> You can tell which folder belongs to your world from the **World name** field in the **Config Editor** of the dashboard. If it contains `MyWorld`, for example, you need the folder `MyWorld`. Folders with `_backup_` in their name are backups, not the current state.
 
 > [!TIP]
 > **Restoring the savegame**\

@@ -6,6 +6,7 @@ description: "Admin auf einem DayZ Server hinzufügen"
 tags: []
 date: "2026-04-08"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -18,9 +19,9 @@ sort: 1
 related: ["gameserver/dayz/add-mods", "gameserver/dayz/add-savegame", "gameserver/dayz/adjust-loot", "gameserver/dayz/change-map"]
 ---
 
-Du kannst Dich als Admin auf Deinem Server anmelden, indem Du in der Verwaltung ein Admin Passwort setzt.
+Du kannst Dich als Admin auf Deinem Server anmelden, indem Du in der Verwaltung ein Admin-Passwort setzt.
 
-## Admin Passwort festlegen
+## Admin-Passwort festlegen
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -28,8 +29,8 @@ Du kannst Dich als Admin auf Deinem Server anmelden, indem Du in der Verwaltung 
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Admin Passwort setzen**\
-   Trage Dein gewünschtes Passwort im Feld **Admin Passwort** ein.
+3. **Admin-Passwort setzen**\
+   Trage Dein gewünschtes Passwort im Bereich **Allgemein** im Feld **Admin-Passwort** ein.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
@@ -53,4 +54,4 @@ Du kannst Dich als Admin auf Deinem Server anmelden, indem Du in der Verwaltung 
 > Die Admin-Anmeldung gilt nur für die aktuelle Sitzung. Nach einem Neuverbinden musst Du den Befehl erneut eingeben.
 
 > [!TIP]
-> Teile das Admin Passwort nur mit vertrauenswürdigen Spielern. Jeder mit dem Passwort kann sich Admin-Rechte vergeben.
+> Teile das Admin-Passwort nur mit vertrauenswürdigen Spielern. Jeder mit dem Passwort kann sich Admin-Rechte vergeben.

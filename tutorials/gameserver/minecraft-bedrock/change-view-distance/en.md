@@ -6,7 +6,7 @@ description: "Step-by-step instructions on how to change the view distance on yo
 tags: []
 date: "2025-06-10"
 visibility: "public"
-updated: "2026-05-30"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-bedrock"]
 author: "EmeraldHost Team"
@@ -37,30 +37,19 @@ The view distance only affects the **display** of the world – how far the land
 
 ## Change the view distance
 
-1. **Open dashboard**\
-   Go to your Minecraft Bedrock Edition server in the dashboard.
+1. **Open the dashboard**\
+   Open the dashboard of your Minecraft Bedrock Edition server.
 
-2. **Open file browser**\
-   Open the file browser.
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-3. **Open config**\
-   Open the file `server.properties`.
+3. **Change the value**\
+   In the **Network and performance** group, enter the desired value in the **View distance** field (e.g. `12` or `10`). Values from `5` to `96` chunks are allowed.
 
-4. **Find entry**\
-   Search for the following entry:
+4. **Save and restart**\
+   Click **Review and save** and choose **Restart** so that the change becomes active.
 
-   ```text
-   view-distance=32
-   ```
-
-5. **Change value**\
-   Change the value as desired (e.g. `12` or `10`).
-
-6. **Save changes**\
-   Save the changes by clicking on "Save".
-
-7. **Restart server**\
-   Restart the server so that the changes become active.
+The Config Editor writes the value as `view-distance` to the `server.properties` file.
 
 > [!TIP]
 > **Recommendation**

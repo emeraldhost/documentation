@@ -6,6 +6,7 @@ description: "Savegame von einem The Lord of the Rings Return to Moria Server he
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-lord-of-the-rings-return-to-moria"]
 author: "EmeraldHost Team"
@@ -44,7 +45,7 @@ Du kannst die Welt Deines Servers jederzeit auf Deinen PC herunterladen – zum 
 
 > [!NOTE]
 > **Welche Datei ist die richtige?**\
-> Welche Welt Dein Server verwendet, steht im Abschnitt `[World]` der Datei `MoriaServerConfig.ini` im Hauptverzeichnis: als Dateiname bei `OptionalWorldFilename` oder – falls dort nichts eingetragen ist – über den Weltnamen bei `Name`.
+> Welche Welt Dein Server verwendet, siehst Du in der Verwaltung im **Config-Editor** im Bereich **Allgemein**: als Dateiname im Feld **Dateiname der Welt** (nur im **Expertenmodus** sichtbar) oder – falls dort nichts eingetragen ist – über das Feld **Name der Welt**. Beide Werte stehen auch im Abschnitt `[World]` der Datei `MoriaServerConfig.ini` im Hauptverzeichnis (`OptionalWorldFilename` und `Name`).
 
 > [!TIP]
 > **Konfiguration mitsichern**\

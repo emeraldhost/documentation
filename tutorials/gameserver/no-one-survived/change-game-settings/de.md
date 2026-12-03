@@ -6,6 +6,7 @@ description: "Spieleinstellungen eines No One Survived Servers ändern"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-one-survived"]
 author: "EmeraldHost Team"
@@ -24,7 +25,7 @@ Wie hart Dein Server wird, legst Du in der Datei `Game.ini` fest: Anzahl und St�
 > **Zwei Abschnitte, zwei Zuständigkeiten**\
 > Die `Game.ini` besteht aus zwei Abschnitten:
 >
-> - **`[ServerSetting]`** – Grunddaten des Servers wie Name, Passwort und Savegame-Name. Diese Werte steuerst Du über die **Verwaltung**.
+> - **`[ServerSetting]`** – Grunddaten des Servers wie Name, Admin-Passwort und Savegame-Name. Diese Werte steuerst Du in der Verwaltung über den **Config-Editor**.
 > - **`[GameSettings]`** – die eigentlichen Spielregeln. Diese Werte gibt es nicht in der Verwaltung, Du trägst sie direkt in der Datei ein.
 
 > [!CAUTION]
@@ -105,14 +106,14 @@ GiftBagForNovices=True
 
 ## Zombie-Anzahl
 
-Die Anzahl der Zombies pro Angriffswelle steht nicht im Abschnitt `[GameSettings]`, sondern in `[ServerSetting]` – und die änderst Du über die **Verwaltung**:
+Die Anzahl der Zombies pro Angriffswelle steht nicht im Abschnitt `[GameSettings]`, sondern in `[ServerSetting]` – und die änderst Du in der Verwaltung im **Config-Editor** im Bereich **Zombies** im Feld **Zombies pro Angriffswelle** (Standard: 50):
 
 | Einstellung | Werte | Bedeutung |
 |-------------|-------|-----------|
 | `NumOfZombieSpawn` | 25–100 | Anzahl der Zombies in einer Angriffswelle |
 
 > [!WARNING]
-> Werte aus dem Abschnitt `[ServerSetting]` werden beim Serverstart aus den Feldern der Verwaltung überschrieben. Änderst Du sie von Hand in der `Game.ini`, sind sie nach dem nächsten Start wieder weg. Die Werte im Abschnitt `[GameSettings]` sind davon nicht betroffen und bleiben erhalten.
+> Die Verwaltung schreibt bei jedem Serverstart diese Einträge im Abschnitt `[ServerSetting]` neu: `SaveName`, `ServerName`, `NeedPassword`, `Password`, `MaxPlayers`, `NumOfZombieSpawn`, `Region` und `AdminPassword`. Änderst Du sie von Hand in der `Game.ini`, sind sie nach dem nächsten Start wieder weg. Alle anderen Einträge, auch die im Abschnitt `[GameSettings]`, sind davon nicht betroffen und bleiben erhalten.
 
 > [!TIP]
 > **Änderungen wirken ab dem nächsten Start**\

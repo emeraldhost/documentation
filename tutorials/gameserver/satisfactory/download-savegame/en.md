@@ -6,6 +6,7 @@ description: "Download a savegame from a Satisfactory server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["satisfactory"]
 author: "EmeraldHost Team"
@@ -47,7 +48,7 @@ You can download your server's save to your PC at any time – for example as an
 
 > [!NOTE]
 > **Which file is the right one?**\
-> If there are several `.sav` files in the folder, the most recently modified one is usually your current save. On top of that, the server keeps rotating autosave files whose names end in `_autosave_0`, `_autosave_1` and so on. You can also see which session is loaded in the **Server Manager** on the **Manage Saves** tab.
+> If there are several `.sav` files in the folder, the most recently modified one is usually your current save. On top of that, the server keeps rotating autosave files whose names end in `_autosave_0`, `_autosave_1` and so on. You set how many of them the server keeps in the dashboard in the **Config Editor** in the **Kept auto saves** field. You can also see which session is loaded in the **Server Manager** on the **Manage Saves** tab.
 
 > [!TIP]
 > **Back up the configuration as well**\
@@ -57,14 +58,18 @@ You can download your server's save to your PC at any time – for example as an
 > /FactoryGame/Saved/Config/LinuxServer/
 > ```
 >
-> The server name as well as the admin and server password are stored in the parent folder instead, in a file starting with `ServerSettings.` that contains the Game Port of your server in its name:
+> The server name as well as the admin and server password are stored in the save folder instead, in a file starting with `ServerSettings.` that contains the Game Port of your server in its name:
 >
 > ```text
-> /.config/Epic/FactoryGame/Saved/SaveGames/
+> /.config/Epic/FactoryGame/Saved/SaveGames/server/
 > ```
 
 > [!IMPORTANT]
 > Do not delete the `ServerSettings.` file on the server. Without it, the server loses its name, its admin password, its server password and its certificate and counts as unclaimed again.
+
+> [!TIP]
+> **Download via the Saves page**\
+> Alternatively, you download a save in the dashboard on the **Saves** page via the menu (**…**) of its row, see [Manage Worlds and Saves](/tutorials/gameserver/manage-worlds).
 
 > [!TIP]
 > **Restoring the savegame**\

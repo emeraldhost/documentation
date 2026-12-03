@@ -4,6 +4,10 @@ name:
   en: "ARK Survival Evolved"
   de: "ARK Survival Evolved"
 
+slug:
+  en: "ark-survival-evolved"
+  de: "ark-survival-evolved"
+
 description:
   en: "Tutorials for the ARK Survival Evolved game server."
   de: "Anleitungen für den ARK Survival Evolved Gameserver."

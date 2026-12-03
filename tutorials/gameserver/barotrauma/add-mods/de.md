@@ -6,6 +6,7 @@ description: "Mods auf einem Barotrauma Server installieren"
 tags: []
 date: "2026-03-07"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -88,6 +89,8 @@ Du kannst Steam Workshop Mods auf Deinem Server installieren, um das Spielerlebn
 
 > [!NOTE]
 > Einige Mods müssen sowohl auf dem Server als auch bei allen Spielern installiert sein. Prüfe die Mod-Beschreibung, ob eine clientseitige Installation nötig ist.
+>
+> Ist in der Verwaltung im **Config-Editor** im Bereich **Server** der Schalter **Mods an Spieler senden** eingeschaltet (Standard), laden Spieler die Mods Deines Servers beim Beitreten automatisch herunter. Ist er ausgeschaltet, müssen sie die Mods selbst installieren.
 
 > [!IMPORTANT]
 > Lege Mods **nicht** in den `WorkshopMods`-Ordner auf dem Server. Dieser wird von Steam verwaltet und sollte nicht manuell bearbeitet werden.

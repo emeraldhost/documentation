@@ -6,7 +6,7 @@ description: "Einem RuneScape Dragonwilds Server beitreten"
 tags: []
 date: "2026-04-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["runescape-dragonwilds"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/runescape-dragonwilds/download-savegame", "gameserver/rune
 Du kannst Deinem Server auf zwei Wegen beitreten: über die Suche nach dem **Welt-Namen** im Welten-Bildschirm oder direkt über den Tab **Direkt** mit der **IP-Adresse** Deines Servers.
 
 > [!NOTE]
-> Den Welt-Namen findest Du im **Config-Editor** Deines Servers in der Verwaltung. Die IP-Adresse und den Game Port findest Du in der Verwaltung unter der **Übersicht**.
+> Den Welt-Namen findest Du im **Config-Editor** Deines Servers in der Verwaltung im Feld **Weltname**. Die IP-Adresse und den Game Port findest Du in der Verwaltung unter der **Übersicht**.
 
 ## Über den Welt-Namen
 

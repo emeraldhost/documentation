@@ -6,6 +6,7 @@ description: "Create a custom world on a RuneScape Dragonwilds server"
 tags: []
 date: "2026-04-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["runescape-dragonwilds"]
 author: "EmeraldHost Team"
@@ -53,11 +54,14 @@ By default, the server automatically creates a world with standard settings. You
    /RSDragonwilds/Saved/SaveGames/
    ```
 
-4. **Set world name**\
-   Open the **Config Editor** in the dashboard and enter the filename of your savegame (without `.sav`) in the **Server Name** field.
+4. **Remove other saves**\
+   On startup, the server always loads the `.sav` file in this directory that was saved last. If there are other `.sav` files, download them to your PC and delete them from the directory, see [Load a different world](/tutorials/gameserver/runescape-dragonwilds/reset-world#load-a-different-world).
 
-5. **Start the server**\
+5. **Set world name (optional)**\
+   Open the **Config Editor** in the dashboard and, in the **General** section, enter the filename of your savegame (without `.sav`) in the **World name** field. This keeps the name in the dashboard in line with the world that is loaded.
+
+6. **Start the server**\
    Start your server. The custom world will now be loaded.
 
 > [!NOTE]
-> The server automatically loads the most recent `.sav` file in the SaveGames folder. If a world already exists, it will be replaced by the uploaded file.
+> On startup, the server always loads the `.sav` file in the `SaveGames` folder that was saved last. Uploading does not delete a world that is already there. So remove it as described in step 4, so that your new world is loaded.

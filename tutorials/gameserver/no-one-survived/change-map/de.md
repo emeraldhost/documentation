@@ -6,6 +6,7 @@ description: "Karte eines No One Survived Servers ändern"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-one-survived"]
 author: "EmeraldHost Team"
@@ -61,7 +62,7 @@ No One Survived bringt zwei Karten mit. Welche davon Dein Server lädt, steuerst
    ```
 
 5. **Neuen Savegame-Namen setzen**\
-   Trage in der **Verwaltung** einen neuen Savegame-Namen ein, damit für die neue Karte eine eigene Welt erzeugt wird. Dein bisheriger Spielstand bleibt dabei unter seinem alten Namen erhalten.
+   Trage in der Verwaltung im **Config-Editor** im Bereich **Server** im Feld **Spielstand** einen neuen Savegame-Namen ein, damit für die neue Karte eine eigene Welt erzeugt wird. Erlaubt sind Buchstaben ohne Umlaute, Ziffern und `-`. Dein bisheriger Spielstand bleibt dabei unter seinem alten Namen erhalten.
 
    > [!NOTE]
    > **Warum ein eigener Name?**\
@@ -72,7 +73,7 @@ No One Survived bringt zwei Karten mit. Welche davon Dein Server lädt, steuerst
 
 > [!TIP]
 > **Zurückwechseln**\
-> Um wieder auf die vorherige Karte zu wechseln, setzt Du `OpenMap` zurück und trägst in der Verwaltung wieder den zugehörigen Savegame-Namen ein.
+> Um wieder auf die vorherige Karte zu wechseln, setzt Du `OpenMap` zurück und trägst im **Config-Editor** im Feld **Spielstand** wieder den zugehörigen Savegame-Namen ein.
 
 > [!WARNING]
 > **Arbeitsspeicher beachten**\
@@ -80,4 +81,4 @@ No One Survived bringt zwei Karten mit. Welche davon Dein Server lädt, steuerst
 
 > [!NOTE]
 > **Kein Feld in der Verwaltung**\
-> Die Kartenauswahl wird nicht über die Verwaltung gesteuert, sondern nur über die `Game.ini`. Dieser Wert wird dadurch beim Serverstart auch nicht überschrieben und bleibt erhalten.
+> Für die Kartenauswahl gibt es im **Config-Editor** kein Feld, Du stellst sie nur in der `Game.ini` ein. `OpenMap` gehört nicht zu den Einträgen, die die Verwaltung bei jedem Start schreibt, und bleibt deshalb erhalten.

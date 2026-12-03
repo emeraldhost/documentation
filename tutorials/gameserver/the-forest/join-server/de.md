@@ -6,7 +6,7 @@ description: "Einem The Forest Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-forest"]
 author: "EmeraldHost Team"
@@ -25,6 +25,8 @@ The Forest hat **keine Direktverbindung über die IP-Adresse im Spielmenü**. Du
 
 > [!IMPORTANT]
 > Die IP-Adresse und die Ports Deines Servers findest Du in der **Verwaltung**. Für den Eintrag in den Steam-Favoriten verwendest Du immer den **Query Port**, nicht den Game Port. Das ist der häufigste Grund, warum ein Beitritt scheitert.
+>
+> In der Kopfzeile unter dem Namen Deines Servers und in der **Übersicht** zeigt Dir die Verwaltung IP-Adresse und Game Port. Den Query Port findest Du im **Config-Editor** im **Expertenmodus** in der Kategorie **Server und Leistung** im Feld **Query-Port**.
 
 ## Über den Serverbrowser im Spiel
 

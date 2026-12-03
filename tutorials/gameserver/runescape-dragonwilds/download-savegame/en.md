@@ -6,6 +6,7 @@ description: "Download a savegame from a RuneScape Dragonwilds server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["runescape-dragonwilds"]
 author: "EmeraldHost Team"
@@ -44,7 +45,10 @@ You can download your server's savegame to your PC at any time – for example a
 
 > [!TIP]
 > **Find the right file**\
-> If there are several `.sav` files in the directory, you can find the name of the active world in the **Config Editor** in the dashboard in the **Server Name** field – the matching file has exactly that name plus the `.sav` extension.
+> If there are several `.sav` files in the directory, the active world is the one saved last, i.e. the file with the most recent modification date. The **World name** field in the **Config Editor** only names a newly created world and does not reliably show which file is loaded.
+
+> [!TIP]
+> Without SFTP, go to **Saves** in the dashboard: there you download the save to your PC via **Download**.
 
 > [!TIP]
 > **Restore the savegame**\

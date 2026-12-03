@@ -6,6 +6,7 @@ description: "Custom Maps auf einen BeamMP Server hochladen"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["beammp"]
 author: "EmeraldHost Team"
@@ -32,7 +33,7 @@ BeamMP basiert auf der BeamNG.drive Sandbox und verwendet keine persistenten Wel
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
 
 3. **Map-Dateien hochladen**\
-   Lade Deine Custom-Map-Dateien in folgendes Verzeichnis auf dem Server hoch:
+   Lade Deine Custom-Map als `.zip`-Datei in folgendes Verzeichnis auf dem Server hoch. Entpacke sie nicht, der Server lädt dort nur `.zip`-Dateien:
 
    ```text
    /Resources/Client/
@@ -42,7 +43,7 @@ BeamMP basiert auf der BeamNG.drive Sandbox und verwendet keine persistenten Wel
 > Bestehende Dateien im Zielverzeichnis werden überschrieben. Erstelle vorher ein Backup, falls Du die aktuellen Dateien behalten möchtest.
 
 4. **Server starten**\
-   Starte Deinen Server. Die hochgeladenen Maps stehen nun zur Verfügung.
+   Starte Deinen Server. Damit Dein Server die neue Map lädt, trage ihren Pfad in der Form `/levels/<Name>/info.json` im **Config-Editor** im Feld **Karte** ein, siehe [Map ändern](/tutorials/gameserver/beammp/change-map).
 
 > [!TIP]
 > Da BeamMP auf der BeamNG.drive Sandbox basiert, gibt es keine persistenten Welt-Savegames. Der Spielfortschritt wird nicht serverseitig gespeichert.

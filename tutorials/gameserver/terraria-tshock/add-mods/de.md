@@ -6,6 +6,7 @@ description: "Plugins auf einem Terraria tShock Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria-tshock"]
 author: "EmeraldHost Team"
@@ -32,7 +33,7 @@ tShock hat **kein Mod-System für den Client**. Erweitert wird ein tShock-Server
    Eine gepflegte Übersicht verfügbarer Plugins findest Du im offiziellen [tShock-Wiki](https://github.com/Pryaxis/TShock/wiki) sowie auf GitHub unter dem Thema [tshock-plugin](https://github.com/topics/tshock-plugin).
 
 2. **Version prüfen**\
-   Ein Plugin muss zu der tShock-Version passen, die auf Deinem Server läuft. Welche Version installiert wird, steuerst Du in der Verwaltung über das Feld **tShock Version**.
+   Ein Plugin muss zu der tShock-Version passen, die auf Deinem Server läuft. Welche Version installiert wird, steuerst Du in der Verwaltung im **Config-Editor** über das Feld **tShock-Version** im Bereich **Server**. Das Feld siehst Du erst, wenn Du in den **Expertenmodus** wechselst. Standard ist `latest`, also die neueste tShock-Version.
 
    > [!WARNING]
    > Passt ein Plugin nicht zur installierten tShock-Version, wird es beim Start nicht geladen oder der Server bricht mit einer Fehlermeldung ab. Prüfe daher immer die Angaben des Entwicklers zur unterstützten Version.

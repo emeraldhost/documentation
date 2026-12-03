@@ -6,6 +6,7 @@ description: "Change server region on a Conan Exiles server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["conan-exiles"]
 author: "EmeraldHost Team"
@@ -20,14 +21,27 @@ related: ["gameserver/conan-exiles/change-server-community", "gameserver/conan-e
 
 The server region affects how your server is filtered in the server list. Choose a region to help players find a server near them.
 
-1. **Open dashboard**\
-   Open the dashboard of your server.
+You set the region in the `ServerSettings.ini` file. The **Config Editor** has no field of its own for it.
 
-2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
+> [!TIP]
+> You can also edit the file using an FTP program. Here you will find instructions on how to [establish an SFTP connection](/tutorials/gameserver/establish-sftp-connection).
 
-3. **Select region**\
-   Enter the desired value in the **Server Region** field:
+1. **Stop the server**\
+   Stop your server via the dashboard. The server writes its settings back to the file when it shuts down, so a change made while it is running would be lost.
+
+2. **Open the file**\
+   Open the `ServerSettings.ini` file in the **File Manager**.
+   - Path: `ConanSandbox/Saved/Config/WindowsServer/ServerSettings.ini`
+
+   The file is created on the first start of your server.
+
+3. **Enter the region**\
+   In the `[ServerSettings]` section, set the `serverRegion` entry to the desired value. If the entry is missing, add it:
+
+   ```ini
+   [ServerSettings]
+   serverRegion=0
+   ```
 
    | Value | Region |
    |-------|--------|
@@ -38,5 +52,5 @@ The server region affects how your server is filtered in the server list. Choose
    | `4` | South America |
    | `5` | Japan |
 
-4. **Restart the server**\
-   Save the setting and restart your server.
+4. **Start the server**\
+   Save the file and start your server.

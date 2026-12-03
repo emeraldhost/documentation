@@ -6,6 +6,7 @@ description: "Enable or disable private mode on a BeamMP server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["beammp"]
 author: "EmeraldHost Team"
@@ -25,12 +26,12 @@ related: ["gameserver/beammp/download-savegame", "gameserver/beammp/enable-chat-
    Navigate to the **Config Editor**.
 
 3. **Configure private mode**\
-   Enter the desired value in the **Private** field:
+   In the **General** section, set the **Private server** switch:
 
-   | Value | Description |
+   | Switch | Description |
    |-------|-------------|
-   | `true` | Server is private and not visible in the server list |
-   | `false` | Server is public and visible in the server list (default) |
+   | on | Server is private and not visible in the server list. Players join only with the direct address. |
+   | off | Server is public and visible in the server list (default) |
 
 4. **Restart the server**\
    Save the setting and restart your server.

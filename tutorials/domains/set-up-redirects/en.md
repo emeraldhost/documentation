@@ -52,7 +52,7 @@ If your target URL starts with `https://`, an HTTP redirect is automatically sav
 1. **Open the dialog**\
    Click **Create redirect** at the top right. If you do not have a redirect yet, you find the button in the middle of the empty list. The **Create Redirect** dialog opens.
 
-   ![Empty redirect list with the "Create redirect" button highlighted in the middle](images/01-weiterleitung-erstellen-button.webp)
+   ![Empty redirect list with the "Create redirect" button highlighted in the middle](images/01-weiterleitung-erstellen-button.en.webp)
 
 2. **Enter the name**\
    Under **Name**, enter which address should redirect: `@` for the domain itself (`emerald.game`) or e.g. `www` for `www.emerald.game`.
@@ -81,7 +81,7 @@ The redirect automatically creates an A record for the same name under **DNS Rec
 1. **Open the redirect**\
    Click the row of the redirect in the table, or open the menu (**…**) on the right and choose **Edit**. The **Edit Redirect** dialog opens.
 
-   ![Redirect list with "@" (HTTPS to https://emeraldhost.de/shop) and "www" (frame redirect), the menu open and the "Edit" entry highlighted](images/03-weiterleitung-bearbeiten-menue.webp)
+   ![Redirect list with "@" (HTTPS to https://emeraldhost.de/shop) and "www" (frame redirect), the menu open and the "Edit" entry highlighted](images/03-weiterleitung-bearbeiten-menue.en.webp)
 
 2. **Change mode or target**\
    Change the **Mode** or the **Target URL**. You cannot change the name. If you need a different name, delete the redirect and create a new one.

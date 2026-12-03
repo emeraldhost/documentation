@@ -6,6 +6,7 @@ description: "Einem Euro Truck Simulator 2 Server beitreten"
 tags: []
 date: "2026-04-09"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["euro-truck-simulator-2"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/euro-truck-simulator-2/add-mods", "gameserver/euro-truck-s
 ## Verbindungsdaten finden
 
 > [!NOTE]
-> Du benötigst die **Search ID** und das **Server Passwort** Deines Servers. Die **Search ID** wird in der **Server-Konsole** angezeigt, sobald der Server gestartet ist. Das **Server Passwort** findest Du in der **Verwaltung** Deines Servers.
+> Du benötigst die **Search ID** und das **Server Passwort** Deines Servers. Die **Search ID** wird in der **Server-Konsole** angezeigt, sobald der Server gestartet ist. Das Passwort legst Du in der Verwaltung Deines Servers im **Config-Editor** im Feld **Server-Passwort** fest. Ist das Feld leer, ist Dein Server offen und Du brauchst kein Passwort.
 
 ## Über die Convoy-Suche
 

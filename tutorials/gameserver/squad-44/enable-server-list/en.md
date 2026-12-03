@@ -6,6 +6,7 @@ description: "Enable or disable server list on a Squad 44 server"
 tags: []
 date: "2026-04-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["squad-44"]
 author: "EmeraldHost Team"
@@ -26,13 +27,13 @@ This setting determines whether your server is shown in the public Custom Browse
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Adjust Server List**\
-   Set the **Server List** field to the desired value:
-   - `true` – server list is enabled (your server is shown in the Custom Browser)
-   - `false` – server list is disabled (your server is hidden)
+3. **Adjust the server list setting**\
+   In the **General** section, set the **Listed in the server list** switch:
+   - On (default): your server is shown in the Custom Browser
+   - Off: your server is hidden, players can only connect directly via the address
 
 4. **Restart the server**\
    Save the setting and restart your server.
 
 > [!NOTE]
-> If the server list is disabled, players cannot find your server through the Custom Browser. They will need to reach the server through other means.
+> If the server list is disabled, players cannot find your server through the Custom Browser. They can then only connect directly via your server's address.

@@ -47,7 +47,7 @@ The `view-distance` determines **how many chunks the server loads and sends to c
 3. **Change the value**\
    Enter the value you want. You can choose from 3 to 32 chunks; the default is `10` ("Default: 10"). The **Unsaved changes** bar appears at the bottom.
 
-   ![Config editor, search "Sichtweite", "World" card: the "View distance" field with the value 12 is highlighted](images/01-sichtweite.webp)
+   ![Config editor, search "View distance", "World" card: the "View distance" field with the value 12 is highlighted](images/01-sichtweite.en.webp)
 
 4. **Review and save**\
    Click **Review and save**. If your server is running, the **Save changes** dialog opens.
@@ -55,7 +55,7 @@ The `view-distance` determines **how many chunks the server loads and sends to c
 5. **Choose how to save**\
    Under **When saving**, choose either **Restart** or **Keep stopped** and confirm with **Stop, save and start** or **Stop and save**. **No restart** is not possible here, because the server overwrites `server.properties` when it stops.
 
-   !["Save changes" dialog with the "View distance" change from 10 to 12 chunks; the choice under "When saving" (1) and the "Stop, save and start" button (2) are highlighted](images/02-aenderungen-speichern.webp)
+   !["Save changes" dialog with the "View distance" change from 10 to 12 chunks; the choice under "When saving" (1) and the "Stop, save and start" button (2) are highlighted](images/02-aenderungen-speichern.en.webp)
 
 If your server is already stopped, there is no dialog: the change is saved directly and applies on the next start. You can find more about modes, search and saving in [How to use the Config Editor](/tutorials/gameserver/use-config-editor).
 

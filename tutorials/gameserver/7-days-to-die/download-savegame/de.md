@@ -6,6 +6,7 @@ description: "Savegame von einem 7 Days to Die Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["7-days-to-die"]
 author: "EmeraldHost Team"
@@ -42,16 +43,16 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
    Wechsle anschließend in folgendes Verzeichnis:
 
    ```text
-   /Saves/
+   /.local/share/7DaysToDie/Saves/
    ```
 
-   Lade den kompletten Ordner Deines Spielstands (Spielerfortschritt, Platzierungen) auf Deinen PC herunter.
+   Darin liegt pro Welt ein Ordner mit den Spielständen. Lade den kompletten Ordner Deiner Welt mit Deinem Spielstand (Spielerfortschritt, Platzierungen) auf Deinen PC herunter.
 
 5. **Server starten**\
    Starte Deinen Server wieder.
 
 > [!TIP]
-> Welche Ordner die richtigen sind, verrät Dir die Datei `serverconfig.xml`: Der Wert von `GameWorld` ist der Name Deines Welt-Ordners in `GeneratedWorlds/`, der Wert von `GameName` der Name Deines Spielstand-Ordners in `/Saves/`.
+> Welche Ordner die richtigen sind, siehst Du im **Config-Editor** in der Kategorie **Welt** (oder in der Datei `serverconfig.xml`): Das Feld **Welt** (`GameWorld`) nennt die Map, das Feld **Name des Spielstands** (`GameName`) den Namen Deines Spielstand-Ordners unter `/.local/share/7DaysToDie/Saves/`. Bei einer zufällig generierten Welt (`RWG`) heißt der Welt-Ordner so wie die generierte Welt in `GeneratedWorlds/`.
 
 > [!WARNING]
 > Lade immer beide Ordner herunter. Ohne die passenden Weltdaten lässt sich der Spielstand später nicht wiederherstellen.

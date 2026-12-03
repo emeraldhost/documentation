@@ -6,6 +6,7 @@ description: "Change maximum players on a Renown server"
 tags: []
 date: "2026-05-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["renown"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ related: ["gameserver/renown/change-map-rotation", "gameserver/renown/change-pri
    Navigate to the **Config Editor**.
 
 3. **Adjust player count**\
-   Enter the desired number in the **Maximum Players** field.
+   Enter the desired number in the **Maximum players** field. Values from `1` to `100` are allowed, the default is `32`.
 
 4. **Restart the server**\
    Save the setting and restart your server.

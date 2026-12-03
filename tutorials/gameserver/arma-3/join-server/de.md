@@ -6,7 +6,7 @@ description: "Einem Arma 3 Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-3"]
 author: "EmeraldHost Team"
@@ -93,9 +93,11 @@ Mods, die Dein Server über `-serverMod=` lädt, laufen ausschließlich serverse
 > | Game Port + 1 | Query Port – hierüber fragen Steam und der Serverbrowser den Server ab |
 > | Game Port + 2 | Steam-Port |
 > | Game Port + 3 | Reservierter VON-Port – aktuell nicht genutzt |
-> | Game Port + 4 | BattlEye – hierüber läuft auch RCON |
+> | Game Port + 4 | BattlEye |
 >
 > Welche konkreten Werte für Deinen Server gelten, siehst Du in der **Verwaltung**. Alle diese Ports werden für Deinen Server reserviert.
+>
+> RCON läuft über einen eigenen Port, den EmeraldHost Deinem Server zuweist. Du siehst ihn im **Config-Editor** im Feld **RCON-Port**, sobald Du in den **Expertenmodus** wechselst – siehe [Spieler kicken & bannen](/tutorials/gameserver/arma-3/kick-ban-players).
 
 > [!WARNING]
 > **Server wird nicht gefunden**\

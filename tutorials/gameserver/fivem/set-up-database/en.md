@@ -6,6 +6,7 @@ description: "Create a MySQL database for a FiveM server and connect it correctl
 tags: []
 date: "2026-08-07"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -25,15 +26,14 @@ We recommend **oxmysql**. It is actively maintained and replaces the outdated re
 ## Create the database
 
 1. **Create a database**\
-   In the dashboard, go to **Databases** and create a new database using the **plus icon**. You can find the detailed instructions under [Create Database](/tutorials/gameserver/create-database).
+   In the dashboard, go to **Databases** and create a new database using **Create Database**. You can find the detailed instructions under [Create Database](/tutorials/gameserver/create-database).
 
 2. **Read the credentials**\
-   Click the **eye icon** next to your database. You will need these values in a moment:
+   The credentials are shown in the table on the **Databases** page. You will need these values in a moment:
 
-   - **Database Host** (e.g. `db1.cgn1.emeraldhost.de`)
-   - **Database Port** (default: `3306`)
+   - **Database Host**: host and port, separated by a colon (e.g. `db1.cgn1.emeraldhost.de:3306`)
    - **Username**
-   - **Password**
+   - **Password**: hidden, you reveal it with the eye icon
    - **Database Name**
 
 > [!IMPORTANT]
@@ -72,7 +72,7 @@ The connection string bundles all credentials in a single line. oxmysql reads it
    Open the `server.cfg` your server uses. Which one that is depends on your txAdmin setup – you can find the overview under [Set Port](/tutorials/gameserver/fivem/set-port).
 
 2. **Set the connection string**\
-   Add the following line and replace the placeholders with your credentials from the eye icon:
+   Add the following line and replace the placeholders with your credentials from the **Databases** page:
 
    ```text
    set mysql_connection_string "mysql://USERNAME:PASSWORD@HOST:PORT/DATABASENAME"
@@ -104,7 +104,7 @@ The connection string bundles all credentials in a single line. oxmysql reads it
    Save the `server.cfg` and start your server via the dashboard.
 
 > [!NOTE]
-> On every server start, the dashboard automatically rewrites some lines of the `server.cfg`, among them `endpoint_add_tcp`, `endpoint_add_udp`, `sv_hostname`, `set sv_licenseKey`, `set steam_webApiKey` and `sv_maxclients`. Your `set mysql_connection_string` and `ensure oxmysql` lines are not affected and will not be lost.
+> On every server start, the dashboard automatically rewrites some lines of the `server.cfg` in the main directory, among them `endpoint_add_tcp`, `endpoint_add_udp`, `sv_hostname`, `set sv_licenseKey`, `set steam_webApiKey` and `sv_maxclients`. Your `set mysql_connection_string` and `ensure oxmysql` lines are not affected and will not be lost.
 
 ## Verify the connection
 
@@ -122,7 +122,7 @@ If the connection fails, oxmysql prints a message in this form instead:
 Unable to establish a connection to the database (ERRORCODE)!
 ```
 
-In that case, double-check the username, password, host, port and database name via the eye icon in the dashboard.
+In that case, double-check the username, password, host, port and database name on the **Databases** page in the dashboard.
 
 ## Special characters in the password
 
@@ -133,7 +133,7 @@ Depending on the format you use, certain special characters are reserved or unsu
 ```
 
 > [!TIP]
-> If your generated password contains one of these characters, use **Rotate Password** in the dashboard until you get a password without them. Alternatively, you can switch to the other connection string format.
+> If your generated password contains one of these characters, use **Rotate Password** in the database's menu (**…**) in the dashboard until you get a password without them. Alternatively, you can switch to the other connection string format.
 
 > [!WARNING]
 > Do not encode the password (for example `%40` instead of `@`). oxmysql does not decode such encodings and passes them to the database unchanged, so the login will fail as well.

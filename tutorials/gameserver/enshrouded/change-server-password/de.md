@@ -6,7 +6,7 @@ description: "Server Passwort auf einem Enshrouded Server ändern"
 tags: []
 date: "2026-05-29"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["enshrouded"]
 author: "EmeraldHost Team"
@@ -19,84 +19,60 @@ sort: 9
 related: ["gameserver/enshrouded/add-savegame", "gameserver/enshrouded/adjust-difficulty", "gameserver/enshrouded/control-automatic-updates", "gameserver/enshrouded/create-backup"]
 ---
 
-In Enshrouded werden die Passwörter über **Usergruppen** in der Datei `enshrouded_server.json` verwaltet. Jede Gruppe hat ein eigenes Passwort und eigene Rechte. Spieler erhalten je nach eingegebenem Passwort die Rechte der entsprechenden Gruppe.
+In Enshrouded gibt es kein einzelnes Server-Passwort. Die Passwörter hängen an **Rollen**: Jede Rolle hat ein eigenes Passwort und eigene Rechte. Spieler erhalten je nach eingegebenem Passwort die Rechte der entsprechenden Rolle. Die Passwörter änderst Du in der Verwaltung im **Config-Editor**.
 
 ## Passwort ändern
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Servers und navigiere zum **Config-Editor**.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Rollen öffnen**\
+   Wähle die Kategorie **Rollen und Passwörter**. Unter **Rollen** siehst Du alle Rollen Deines Servers.
 
-3. **enshrouded_server.json öffnen**\
-   Öffne die Datei `enshrouded_server.json` im Hauptverzeichnis und suche den Abschnitt `userGroups`.
+3. **Passwort anpassen**\
+   Trage im Feld **Passwort** der gewünschten Rolle Dein neues Passwort ein. Das Passwort darf höchstens 64 Zeichen lang sein, und jede Rolle braucht ein anderes Passwort.
 
-4. **Passwort anpassen**\
-   Trage im Feld `password` der gewünschten Gruppe Dein neues Passwort ein:
+4. **Speichern**\
+   Speichere Deine Änderungen. Enshrouded schreibt die `enshrouded_server.json` beim Beenden selbst neu, deshalb stoppt der Config-Editor einen laufenden Server zum Speichern.
 
-   ```json
-   "userGroups": [
-       {
-           "name": "Admin",
-           "password": "DEIN_ADMIN_PASSWORT",
-           "canKickBan": true,
-           "canAccessInventories": true,
-           "canEditWorld": true,
-           "canEditBase": true,
-           "canExtendBase": true,
-           "reservedSlots": 0
-       },
-       {
-           "name": "Friend",
-           "password": "DEIN_FRIEND_PASSWORT",
-           "canKickBan": false,
-           "canAccessInventories": true,
-           "canEditWorld": true,
-           "canEditBase": true,
-           "canExtendBase": false,
-           "reservedSlots": 0
-       },
-       {
-           "name": "Guest",
-           "password": "DEIN_GUEST_PASSWORT",
-           "canKickBan": false,
-           "canAccessInventories": false,
-           "canEditWorld": true,
-           "canEditBase": false,
-           "canExtendBase": false,
-           "reservedSlots": 0
-       },
-       {
-           "name": "Visitor",
-           "password": "DEIN_VISITOR_PASSWORT",
-           "canKickBan": false,
-           "canAccessInventories": false,
-           "canEditWorld": false,
-           "canEditBase": false,
-           "canExtendBase": false,
-           "reservedSlots": 0
-       }
-   ]
-   ```
+> [!IMPORTANT]
+> Nach der Installation stehen in den Rollen Platzhalter wie `AdminXXXXXXXX` oder `FriendXXXXXXXX`. Ersetze sie durch eigene Passwörter, bevor Du Deinen Server weitergibst.
 
-   > [!TIP]
-   > Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server Deine neuen Passwörter verwirft.
+## Rollen nach der Installation
 
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
-
-## Usergruppen
-
-| Gruppe | Rechte |
+| Rolle | Rechte |
 |--------|--------|
-| `Admin` | Volle Rechte: kicken/bannen, Inventare, Welt und Basis bearbeiten und erweitern |
-| `Friend` | Inventare, Welt und Basis bearbeiten – aber keine Basis erweitern, kein Kick/Ban |
+| `Admin` | Volle Rechte: kicken/bannen, Truhen öffnen, Welt und Basis bearbeiten, Basis erweitern |
+| `Friend` | Truhen öffnen, Welt und Basis bearbeiten – aber keine Basis erweitern, kein Kick/Ban |
 | `Guest` | Nur die Welt bearbeiten |
 | `Visitor` | Keine Bearbeitungsrechte – nur beitreten und umsehen |
 
+Wie Du die Rechte einer Rolle änderst oder eigene Rollen anlegst, liest Du unter [Admin hinzufügen](/tutorials/gameserver/enshrouded/add-admin).
+
+## Passwort per SFTP ändern
+
+Die Rollen stehen im Abschnitt `userGroups` der Datei `enshrouded_server.json` im Hauptverzeichnis. Jede Rolle hat dort ein Feld `password`:
+
+```json
+"userGroups": [
+    {
+        "name": "Admin",
+        "password": "DEIN_ADMIN_PASSWORT",
+        "canKickBan": true,
+        "canAccessInventories": true,
+        "canEditWorld": true,
+        "canEditBase": true,
+        "canExtendBase": true,
+        "reservedSlots": 0
+    }
+]
+```
+
 > [!WARNING]
-> Änderungen in der `enshrouded_server.json` werden überschrieben, wenn der Server beim Speichern läuft. Stoppe den Server immer vor dem Bearbeiten.
+> Stoppe Deinen Server, bevor Du die Datei per [SFTP](/tutorials/gameserver/establish-sftp-connection) bearbeitest. Ein laufender Server überschreibt Deine Änderungen beim Beenden.
 
 > [!TIP]
-> Um eine Gruppe ohne Passwort zugänglich zu machen, lasse das `password`-Feld leer (`""`). Spieler können dieser Gruppe dann ohne Passwort beitreten.
+> Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server Deine neuen Passwörter verwirft.
+
+> [!TIP]
+> Um eine Rolle ohne Passwort zugänglich zu machen, lässt Du das Feld **Passwort** leer. Spieler können dieser Rolle dann ohne Passwort beitreten. Mach das nie bei einer Rolle mit Adminrechten.

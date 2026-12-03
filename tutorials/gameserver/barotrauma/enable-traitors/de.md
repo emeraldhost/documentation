@@ -6,6 +6,7 @@ description: "Traitors auf einem Barotrauma Server aktivieren"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -46,3 +47,7 @@ Du kannst den Traitor-Modus direkt im Spiel als Admin über die Spielmodus-Einst
 
 > [!TIP]
 > Beginne mit einer niedrigen Traitor Probability und erhöhe sie nach und nach, bis die Balance für Deine Gruppe passt.
+
+> [!NOTE]
+> **Alternative im Config-Editor**\
+> Die Wahrscheinlichkeit für Verräter kannst Du auch in der Verwaltung im **Config-Editor** einstellen. Wechsle dafür in den **Expertenmodus** und trage im Bereich **Gameplay und Respawn** im Feld **Wahrscheinlichkeit für Verräter** einen Wert von `0` (nie) bis `1` (jede Runde) ein. Nach der Installation steht hier `0`, Verräter sind also ausgeschaltet.

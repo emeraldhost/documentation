@@ -6,6 +6,7 @@ description: "Set a server password on a Wreckfest server"
 tags: []
 date: "2026-06-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["wreckfest"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ You can protect your server with a password so that only players with the passwo
    Navigate to the **Config Editor**.
 
 3. **Set password**\
-   Enter the desired password in the **Server Password** field and save the setting.
+   Enter the desired password in the **Server password** field and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

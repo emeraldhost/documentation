@@ -6,7 +6,7 @@ description: "Admins auf einem American Truck Simulator Server hinzufügen"
 tags: []
 date: "2025-07-27"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["american-truck-simulator"]
 author: "EmeraldHost Team"
@@ -29,7 +29,7 @@ related: ["gameserver/american-truck-simulator/add-mods", "gameserver/american-t
 ## Schritte
 
 1. **Konfigurationsdatei suchen**\
-   Stelle eine SFTP-Verbindung zu Deinem Server her.
+   Stoppe Deinen Server über die Verwaltung und stelle eine SFTP-Verbindung zu Deinem Server her.
    - Navigiere zum Pfad „`.local/share/American Truck Simulator`“.
 
 2. **Konfigurationsdatei bearbeiten**\
@@ -52,6 +52,6 @@ related: ["gameserver/american-truck-simulator/add-mods", "gameserver/american-t
 
 4. **Änderungen speichern**\
    Speichere die Änderungen an der Konfigurationsdatei und schließe den Texteditor.
-   - Starte den Server neu über die Verwaltung.
+   - Starte den Server über die Verwaltung.
 
 Das war's! Mit diesen Schritten solltest Du in der Lage sein, neue Admins auf Deinem American Truck Simulator Server hinzuzufügen. Viel Spaß beim Spielen.

@@ -6,7 +6,7 @@ description: "Übertragen Deiner Terraria-Welt auf einem Terraria: tModloader Se
 tags: []
 date: "2023-10-15"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria-tmodloader"]
 author: "EmeraldHost Team"
@@ -21,8 +21,7 @@ related: ["gameserver/terraria-tmodloader/add-mods", "gameserver/terraria-tmodlo
 
 ## Voraussetzungen
 
-- Zugang zum Server-Ordner (entweder über eine SFTP-Verbindung oder direkten Zugang zu den Server-Dateien)
-  - Die SFTP-Zugangsdaten findest Du in der Übersicht Deines Gameservers.
+- Eine [SFTP-Verbindung](/tutorials/gameserver/establish-sftp-connection) zu Deinem Server
 
 ## Schritte
 
@@ -33,12 +32,12 @@ related: ["gameserver/terraria-tmodloader/add-mods", "gameserver/terraria-tmodlo
    Suche die entsprechende Terraria-Weltdatei auf Deinem Computer (linke Seite).
 
 3. **Weltdaten übertragen**\
-   Wähle auf der Serverseite (rechte Seite) den Ordner „Worlds”.
+   Wähle auf der Serverseite (rechte Seite) den Ordner `/saves/Worlds`. Lade die `.wld` Datei und, falls vorhanden, die gleichnamige `.twld` Datei hoch.
    - Ziehe Deine lokale Weltdatei einfach in den rechten Bereich (Serverseite) oder klicke sie mit der rechten Maustaste an und wähle „Hochladen”.
    - Warte, bis die Welt auf den Server übertragen wurde.
 
 4. **Welt auswählen**\
-   Wechsle in der Verwaltung Deines Servers zum **Config-Editor** und wähle dort Deine neu hochgeladene Welt aus.
+   Wechsle in der Verwaltung Deines Servers zum **Config-Editor** und trage im Bereich **Welt** im Feld **Weltname** den Dateinamen Deiner Welt ohne `.wld` ein. Erlaubt sind bis zu 20 Zeichen aus Buchstaben, Ziffern, `_` und `-`. Speichere die Einstellung.
 
 5. **Server neu starten**\
    Starte den Server neu und überprüfe, ob Deine Welt korrekt geladen wird.

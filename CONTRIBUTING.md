@@ -163,6 +163,41 @@ Rules:
   have a matching `categories/<...>.yaml` file, for example
   `categories/gameserver.yaml` and `categories/gameserver/aloft.yaml`.
 
+### Category files
+
+A category file holds the name, the URL slug and the description of one
+category, each per language. All three are required:
+
+```yaml
+sort: 2                 # optional, position among its siblings
+parent: "general"       # path of the parent category, omitted on top level
+
+name:
+  en: "Ordering and billing"
+  de: "Bestellen und Bezahlen"
+
+slug:
+  en: "billing"
+  de: "abrechnung"
+
+description:
+  en: "Guides for ordering, payment, balance, invoices, renewal, expiry and refunds of your servers."
+  de: "Anleitungen rund um Bestellung, Bezahlung, Guthaben, Rechnungen, Verlängerung, Ablauf und Rückerstattung Deiner Server."
+```
+
+- **The folder stays the anchor.** Folders, `parent`, `related` and links
+  between guides keep using the English folder path, for example
+  `/tutorials/general/billing/expiry-and-deletion`. The website turns it into
+  the URL of the reader's language.
+- **`slug` is the URL segment per language.** It needs an entry for `en` and
+  `de`, written in lowercase kebab-case with ASCII letters only (`ae`, `oe`,
+  `ue`, `ss` instead of umlauts and `ß`). The `en` slug normally equals the
+  folder name. Product and game names keep the same slug in every language.
+- **Every URL segment points at one page.** On the same level, the folder names
+  and slugs of a category must not repeat a folder name or slug of a sibling
+  category or of a guide that sits directly in the same parent category, in any
+  language.
+
 ---
 
 ## Frontmatter
@@ -658,7 +693,7 @@ That runs four checks:
 
 | Command                    | What it checks                                                          | On the pull request |
 | -------------------------- | ----------------------------------------------------------------------- | ------------------- |
-| `npm run frontmatter`      | Required fields, slug rules, and a category file for every path segment | Blocks the merge    |
+| `npm run frontmatter`      | Required fields, slug rules, a category file for every path segment, and unique category slugs | Blocks the merge    |
 | `npm run lint`             | Markdown formatting                                                     | Blocks the merge    |
 | `npm run check-links`      | Internal links and image paths                                          | Blocks the merge    |
 | `npm run check-languages`  | Both languages present, with matching `available_languages`             | Blocks the merge    |
@@ -683,7 +718,8 @@ way your customer number reaches us are in
 - [ ] Folder path is `tutorials/<group>/[<section>/][<subcategory>/]<topic>/`,
       all kebab-case, with `<topic>` being the canonical English slug.
 - [ ] Every parent segment of the path has a matching `categories/<...>.yaml`
-      file.
+      file, and every new category file has `name`, `slug` and `description`
+      for `en` and `de`.
 - [ ] File name is `<lang>.md`, so `en.md` or `de.md`.
 - [ ] Frontmatter contains `slug`, `language`, `title`, `description` and
       `date`.

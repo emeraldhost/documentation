@@ -6,7 +6,7 @@ description: "Admin auf einem Colony Survival Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["colony-survival"]
 author: "EmeraldHost Team"
@@ -19,10 +19,10 @@ sort: 1
 related: ["gameserver/colony-survival/add-mods", "gameserver/colony-survival/add-savegame", "gameserver/colony-survival/create-backup", "gameserver/colony-survival/download-savegame"]
 ---
 
-Colony Survival verwaltet Rechte über **Gruppen**. Jeder Spieler startet in der Gruppe `peasant`; Adminrechte bekommt er, indem Du ihn einer höheren Gruppe zuweist. Auf einem frischen Server gibt es aber noch niemanden, der diese Zuweisung im Spiel vornehmen dürfte – deshalb legst Du den ersten Admin über eine Datei fest.
+Colony Survival verwaltet Rechte über **Gruppen**. Jeder Spieler startet in der Gruppe `peasant`; Adminrechte bekommt er, indem Du ihn einer höheren Gruppe zuweist. Auf einem frischen Server gibt es aber noch niemanden, der diese Zuweisung im Spiel vornehmen dürfte – deshalb legst Du den ersten Admin direkt in einer Datei fest.
 
 > [!TIP]
-> Für den Eintrag in die Datei benötigst Du die SteamID64 des Spielers. Hier findest Du eine Anleitung, wie Du Deine [SteamID64](/tutorials/gameserver/steamid64-find-out) herausfindest.
+> Für den Eintrag benötigst Du die SteamID64 des Spielers. Hier findest Du eine Anleitung, wie Du Deine [SteamID64](/tutorials/gameserver/steamid64-find-out) herausfindest.
 
 ## Die Rechtegruppen
 
@@ -37,6 +37,11 @@ Colony Survival verwaltet Rechte über **Gruppen**. Jeder Spieler startet in der
 
 ## Ersten Admin eintragen
 
+Du trägst den ersten Admin in der Datei `permissionusers.json` Deiner Welt ein:
+
+> [!TIP]
+> Statt per SFTP kannst Du die Datei auch in der Verwaltung bearbeiten: Im **Config-Editor** findest Du sie im **Expertenmodus** als Datei **Spielerrollen** im Rohformat. Stoppe Deinen Server auch dann vorher, trage Deine SteamID64 wie in Schritt 4 ein und starte den Server danach.
+
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
 
@@ -44,14 +49,14 @@ Colony Survival verwaltet Rechte über **Gruppen**. Jeder Spieler startet in der
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
 
 3. **Datei öffnen oder anlegen**\
-   Wechsle in den Ordner Deiner Welt und öffne dort die Datei `permissionusers.json`. `<Weltname>` ist der Ordnername Deiner Welt – er entspricht dem Feld **World Name** in der Verwaltung:
+   Wechsle in den Ordner Deiner Welt und öffne dort die Datei `permissionusers.json`. `<Weltname>` ist der Ordnername Deiner Welt – er entspricht dem Feld **Weltname** im **Config-Editor** der Verwaltung:
 
    ```text
    /gamedata/savegames/<Weltname>/permissionusers.json
    ```
 
    > [!NOTE]
-   > Die Datei existiert anfangs nicht. Lege sie in diesem Fall neu an.
+   > Die Datei legt der Server beim ersten Start der Welt an. Fehlt sie trotzdem, lege sie neu an.
 
 4. **SteamID64 eintragen**\
    Trage Deine SteamID64 mit der Gruppe `god` ein. Wichtig: Vor der SteamID64 steht ein `1.` – das ist die Kennung für einen Steam-Spieler und gehört zwingend dazu:
@@ -106,7 +111,7 @@ Sobald Du selbst in der Gruppe `god` bist, vergibst Du alle weiteren Rechte bequ
    Weise dem Spieler die gewünschte Gruppe zu – wahlweise über seinen Spielernamen oder seine SteamID64:
 
    ```text
-   /setgroup god Sam
+   /setgroup god MaxMustermann
    ```
 
    ```text
@@ -114,13 +119,13 @@ Sobald Du selbst in der Gruppe `god` bist, vergibst Du alle weiteren Rechte bequ
    ```
 
    > [!NOTE]
-   > Enthält der Spielername Leerzeichen, setzt Du ihn in Anführungszeichen: `/setgroup god "The Dragon Whisperer"`
+   > Enthält der Spielername Leerzeichen, setzt Du ihn in Anführungszeichen: `/setgroup god "Max Mustermann"`
 
 3. **Rechte entziehen**\
    Zum Zurücknehmen entfernst Du die Gruppe wieder:
 
    ```text
-   /removegroup god Sam
+   /removegroup god MaxMustermann
    ```
 
 ## Befehle im Überblick

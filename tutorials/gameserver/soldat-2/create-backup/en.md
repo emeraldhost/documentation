@@ -6,7 +6,7 @@ description: "Create a backup of a Soldat 2 server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soldat-2"]
 author: "EmeraldHost Team"
@@ -47,7 +47,7 @@ If you only want to save the most important files, download them via [SFTP](/tut
 | File or folder | Contents |
 |----------------|----------|
 | `autoconfig.ini` | Main configuration of the server |
-| `Levels/` | Your custom maps |
+| `Levels/Custom/` | Your custom maps |
 | `Modifiers/Custom/` | Your custom modifiers |
 | `Rules/Custom/` | Your custom game modes and round rules |
 | `Scripts/Custom/` | Your custom C# scripts |

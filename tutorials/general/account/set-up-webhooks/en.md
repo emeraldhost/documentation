@@ -34,7 +34,7 @@ With **webhooks**, we automatically send events from your account to an address 
 1. **Start the wizard**\
    Click **Create webhook**. The **Create webhook** dialog opens with the steps **Connection**, **Events** and **Summary**.
 
-   ![Empty webhook table "No webhooks yet" with the "Create webhook" button highlighted](images/01-webhook-erstellen.webp)
+   ![Empty webhook table "No webhooks yet" with the "Create webhook" button highlighted](images/01-webhook-erstellen.en.webp)
 
 2. **Enter a name**\
    In the **Connection** step, enter a label under **Name** that helps you recognize the webhook later, e.g. "My server". The name can be up to 100 characters long.
@@ -53,12 +53,12 @@ With **webhooks**, we automatically send events from your account to an address 
 6. **Test the connection**\
    In the **Test connection** area, click **Send test**. We immediately send a test message to your URL and show you the result, e.g. "Test delivered successfully (HTTP 200)." Then click **Next**.
 
-   !["Test connection" box in the "Create webhook" dialog with the "Send test" button (1) and the message "Test delivered successfully (HTTP 200)." below it](images/06-verbindung-testen.webp)
+   !["Test connection" box in the "Create webhook" dialog with the "Send test" button (1) and the message "Test delivered successfully (HTTP 200)." below it](images/06-verbindung-testen.en.webp)
 
 7. **Select events**\
    In the **Events** step, choose which events we notify you about. The events are grouped by area, e.g. **Servers**, **Domains** or **Support tickets**. Use the **Search events** field to find an event faster. You have to select at least one event. Then click **Next**.
 
-   !["Create webhook" dialog at the "Events" step with the "Search events" field (1) and the expanded categories](images/07-events-auswaehlen.webp)
+   !["Create webhook" dialog at the "Events" step with the "Search events" field (1) and the expanded categories](images/07-events-auswaehlen.en.webp)
 
 8. **Save the webhook**\
    Check your details in the **Summary** and click **Create**. The webhook is active right away.

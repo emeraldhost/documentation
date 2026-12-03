@@ -6,6 +6,7 @@ description: "Set the invite code on a Windrose server"
 tags: []
 date: "2026-04-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["windrose"]
 author: "EmeraldHost Team"
@@ -18,10 +19,10 @@ sort: 9
 related: ["gameserver/windrose/enable-direct-connection", "gameserver/windrose/join-server", "gameserver/windrose/set-island-id", "gameserver/windrose/set-note"]
 ---
 
-The invite code is required by players to find your server in-game. You can set it either via the dashboard or via the `ServerDescription.json` file.
+Players need the invite code to find your server in the game. You set a code of your own in the dashboard in the **Config Editor**.
 
 > [!NOTE]
-> The invite code must be at least 6 characters long and may only contain the characters `0-9`, `a-z` and `A-Z`. It is case-sensitive. If you do not set a custom code, one will be generated automatically in `ServerDescription.json` on server startup.
+> The invite code must be at least 6 characters long, can have up to 32 characters and may only contain the characters `0-9`, `a-z` and `A-Z`. It is case-sensitive. If you do not set a code of your own, the server generates one on start and keeps it on later starts as well.
 
 ## Via the dashboard
 
@@ -32,28 +33,14 @@ The invite code is required by players to find your server in-game. You can set 
    Navigate to the **Config Editor**.
 
 3. **Set invite code**\
-   Enter the desired code in the **Invite Code** field and save the setting.
+   In the **Connection** section, enter the desired code in the **Invite code** field and save the setting. If you leave the field empty, the server uses its automatically generated code.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.
 
 ## Via the config file
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+In the file `/R5/ServerDescription.json` the code is stored in the `InviteCode` entry. The dashboard rewrites this entry from the **Invite code** field on every start. If you change the code directly in the file, it is overwritten on the next start. That is why you always change the code in the **Config Editor**.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
-
-3. **Open ServerDescription.json**\
-   Open the file `ServerDescription.json` at:
-
-   ```text
-   /R5/ServerDescription.json
-   ```
-
-4. **Change invite code**\
-   Adjust the invite code value in the file.
-
-5. **Start the server**\
-   Save the file and start your server.
+> [!TIP]
+> If you have not set a code of your own, you find the automatically generated code after the first start in the `InviteCode` entry of the file `/R5/ServerDescription.json`. Open it via [SFTP](/tutorials/gameserver/establish-sftp-connection) or in the **File Browser** of the dashboard.

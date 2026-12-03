@@ -6,6 +6,7 @@ description: "Savegame von einem Voyagers of Nera Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["voyagers-of-nera"]
 author: "EmeraldHost Team"
@@ -23,7 +24,7 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 Ein Spielstand ist bei Voyagers of Nera immer ein **kompletter Ordner**, der nach der Server-ID benannt ist. Diese ID besteht aus einer zufälligen Zeichenfolge, die Dein Server beim ersten Start selbst erzeugt.
 
 > [!WARNING]
-> Stoppe Deinen Server, bevor Du die Dateien herunterlädst. Der Server speichert in regelmäßigen Abständen automatisch – lädst Du währenddessen herunter, kann der Spielstand unvollständig sein.
+> Stoppe Deinen Server, bevor Du die Dateien herunterlädst. Der Server speichert in regelmäßigen Abständen automatisch – lädst Du währenddessen herunter, kann der Spielstand unvollständig sein. Beim Stoppen speichert der Server nicht: Du lädst also den Stand des letzten automatischen Speicherns herunter.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.

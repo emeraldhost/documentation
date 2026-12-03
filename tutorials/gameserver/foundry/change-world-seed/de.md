@@ -6,6 +6,7 @@ description: "Welt Seed auf einem FOUNDRY Server ändern"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["foundry"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 10
 related: ["gameserver/foundry/change-server-name", "gameserver/foundry/change-world-name", "gameserver/foundry/create-backup", "gameserver/foundry/enable-server-list"]
 ---
 
-Der Welt Seed bestimmt, wie eine neu generierte Welt aussieht. Du kannst den Wert im Config-Editor Deines Servers anpassen.
+Der Seed bestimmt, wie eine neu generierte Welt aussieht. Gleicher Seed ergibt die gleiche Karte. Du kannst den Wert im **Config-Editor** Deines Servers anpassen.
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -27,10 +28,10 @@ Der Welt Seed bestimmt, wie eine neu generierte Welt aussieht. Du kannst den Wer
    Navigiere zum **Config-Editor**.
 
 3. **Seed ändern**\
-   Trage im Feld **Welt Seed** den gewünschten Wert ein und speichere die Einstellung.
+   Trage in der Gruppe **Welt** im Feld **Seed** den gewünschten Wert ein und speichere die Einstellung. Erlaubt sind nur Ziffern, Standard ist `42938743982`.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.
 
 > [!WARNING]
-> Das Ändern des Seeds wirkt sich nur auf neu generierte Welten aus. Bestehende Welten behalten ihren ursprünglichen Seed.
+> Das Ändern des Seeds wirkt sich nur auf neu generierte Welten aus. Bestehende Welten behalten ihren ursprünglichen Seed. Für eine neue Welt mit dem neuen Seed änderst Du zusätzlich den [Weltnamen](/tutorials/gameserver/foundry/change-world-name).

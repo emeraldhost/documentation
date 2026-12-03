@@ -6,6 +6,7 @@ description: "Server Owner auf einem Astroneer Server festlegen"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["astroneer"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 5
 related: ["gameserver/astroneer/change-server-name", "gameserver/astroneer/create-backup", "gameserver/astroneer/join-server", "gameserver/astroneer/set-server-password"]
 ---
 
-Über den Server Owner legst Du fest, welcher Steam-Account Administrator-Rechte auf dem Server erhält. Du musst dafür sowohl den Steam-Anzeigenamen als auch die Steam64 ID eintragen.
+Über den Server Owner legst Du fest, welcher Steam-Account Administrator-Rechte auf dem Server erhält. Trage dafür den Steam-Namen und die SteamID64 des Besitzers ein: Mit der SteamID64 erkennt der Server den Besitzer eindeutig, auch wenn ein anderer Spieler denselben Namen trägt.
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -26,11 +27,11 @@ related: ["gameserver/astroneer/change-server-name", "gameserver/astroneer/creat
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Server Owner Name eintragen**\
-   Trage im Feld **Server Owner Name** den Steam-Anzeigenamen des Besitzers ein.
+3. **Steam-Namen eintragen**\
+   Trage in der Gruppe **Allgemein** im Feld **Besitzer (Steam-Name)** den Steam-Namen des Besitzers ein.
 
-4. **Server Owner GUID eintragen**\
-   Trage im Feld **Server Owner GUID** die [SteamID64](/tutorials/gameserver/steamid64-find-out) des Besitzers ein.
+4. **SteamID64 eintragen**\
+   Trage im Feld **Besitzer (SteamID64)** die 17-stellige [SteamID64](/tutorials/gameserver/steamid64-find-out) des Besitzers ein.
 
 5. **Server neu starten**\
    Speichere die Einstellungen und starte Deinen Server neu.

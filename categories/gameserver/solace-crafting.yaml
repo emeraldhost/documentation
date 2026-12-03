@@ -4,6 +4,10 @@ name:
   en: "Solace Crafting"
   de: "Solace Crafting"
 
+slug:
+  en: "solace-crafting"
+  de: "solace-crafting"
+
 description:
   en: "Tutorials for the Solace Crafting game server."
   de: "Anleitungen für den Solace Crafting Gameserver."

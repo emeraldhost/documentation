@@ -6,7 +6,7 @@ description: "Step-by-step instructions on how to add a savegame to your Enshrou
 tags: []
 date: "2024-03-05"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["enshrouded"]
 author: "EmeraldHost Team"
@@ -19,35 +19,55 @@ sort: 2
 related: ["gameserver/enshrouded/add-admin", "gameserver/enshrouded/adjust-difficulty", "gameserver/enshrouded/change-server-password", "gameserver/enshrouded/control-automatic-updates"]
 ---
 
-## Prerequisites
+Enshrouded has exactly one world per server. If you want to keep playing your own world from singleplayer or from another server, it replaces the world of your server. The easiest way is the **Worlds** page in the dashboard.
 
-- Access to the server folder (either via an SFTP connection or direct access to the server files)
-  - You can find the SFTP access data in the overview of your game server.
+> [!WARNING]
+> The uploaded world completely replaces the current world of your server. Create a [backup](/tutorials/gameserver/enshrouded/create-backup) first if you want to keep the current world.
 
-## Steps
+## Find your world on your PC
 
-1. **Open SFTP Client**\
-   On the left you see your local files, on the right the files of your server.
+Your singleplayer worlds are stored on your PC in this folder:
 
-2. **Prepare Files**\
-   Locate your Enshrouded game save files on your computer. These are typically located in the Steam `userdata` folder under: `C:\Program Files (x86)\Steam\userdata\[YourSteamID]\1203620\remote`.
-   Replace `[YourSteamID]` with your SteamID64.
-   Identify the files representative of your world, usually named like `3bd85c7d` and `3bd85c7d_info`.
+```text
+%USERPROFILE%\Saved Games\keen games\Enshrouded\default
+```
 
-3. **Rename Files**\
-   Rename the files for compatibility with your server. `3bd85c7d` should be renamed to `3ad85aea` and `3bd85c7d_info` should be renamed to `3ad85aea_info`.
+A world is a file ending in `.ksd` there.
 
-4. **Stop Server**\
-   Stop your server via the dashboard to prevent the server from automatically overwriting your upload.
+## Upload the world in the dashboard
 
-5. **Navigate to Folder**\
-   Navigate to the save folder `savegame`.
-   If you have changed the default folder, navigate to the folder you selected for the saves.
+1. **Open Worlds**\
+   Open your server's dashboard and click **Worlds** in the left sidebar.
 
-6. **Upload Files**\
-   Transfer the renamed files (`3ad85aea` and `3ad85aea_info`) from your computer to the server's save directory, replacing existing files if necessary.
+2. **Choose Replace**\
+   Click **Replace** on the card of your world. The **Replace world** dialog opens.
 
-7. **Restart Server**\
-   Restart your Enshrouded server. Your server should now load your world so that you can continue your adventure where you left off. All progress will be saved and can now be shared with friends or the community.
+3. **Choose the file**\
+   Choose your `.ksd` file or drag it into the **Drop the file here** field. A `.zip` containing the file works too.
 
-Now you can continue your Enshrouded adventure on the server! With these steps you should be able to successfully transfer your Enshrouded savegame to the server.
+4. **Confirm the replacement**\
+   Decide whether the dashboard creates a backup first and starts the server again afterwards, and confirm. If your server is running, the dashboard stops it briefly for this.
+
+You do not need to rename the file: on the server Enshrouded only loads the file `world0.ksd`, so the dashboard renames every uploaded `.ksd` file to that name automatically. Afterwards you can only get the previous world back from a backup.
+
+> [!NOTE]
+> **World from Early Access**\
+> You can also upload an older world in the old format (files such as `3ad85aea` and `3ad85aea_info`), ideally with all of its files in one `.zip`. The server converts it to the new format on its next start. This takes one to two minutes.
+
+You can find more about the **Worlds** page under [Manage Worlds](/tutorials/gameserver/manage-worlds).
+
+## Upload the world via SFTP
+
+If your world is larger than the upload limit, upload it via SFTP.
+
+1. **Stop the server**\
+   Stop your server via the dashboard. A running server would overwrite your upload when it saves.
+
+2. **Connect via SFTP**\
+   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+
+3. **Rename and upload the file**\
+   Rename your `.ksd` file to `world0.ksd` and upload it to the `savegame` folder, replacing the existing `world0.ksd`.
+
+4. **Start the server**\
+   Start your server. It now loads your world.

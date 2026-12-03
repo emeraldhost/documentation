@@ -6,6 +6,7 @@ description: "Spieler auf einem Core Keeper Server bannen und entbannen"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -18,14 +19,17 @@ sort: 12
 related: ["gameserver/core-keeper/add-mods", "gameserver/core-keeper/add-savegame", "gameserver/core-keeper/change-content-bundle", "gameserver/core-keeper/change-game-id"]
 ---
 
-Du kannst als Admin Spieler über die Server-Konsole bannen und entbannen.
+Du kannst als Admin Spieler im Spiel bannen und entbannen.
 
 > [!NOTE]
 > Du benötigst Admin-Rechte, um diese Befehle nutzen zu können. Siehe [Admin hinzufügen](/tutorials/gameserver/core-keeper/add-admin).
 
+> [!IMPORTANT]
+> Die **Konsole** in der Verwaltung zeigt Dir nur die Ausgabe Deines Core Keeper Servers an. Eingaben dort erreichen den Server nicht. Gib die Befehle deshalb als Admin im Spiel ein.
+
 ## Spieler bannen
 
-Öffne die **Server-Konsole** in der Verwaltung und gib ein:
+Gib im Spiel ein:
 
 ```text
 ban Spielername

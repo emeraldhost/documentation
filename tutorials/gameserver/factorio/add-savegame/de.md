@@ -6,6 +6,7 @@ description: "Savegame auf einem Factorio Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["factorio"]
 author: "EmeraldHost Team"
@@ -33,7 +34,7 @@ Du kannst einen lokalen Spielstand auf Deinen Server übertragen, um mit einer b
    > Unter Linux liegen die Spielstände in `~/.factorio/saves`, unter macOS in `~/Library/Application Support/factorio/saves`.
 
 2. **Spielstand auswählen**\
-   Suche die gewünschte `.zip`-Datei heraus, z.B. `MeineFabrik.zip`. Vermeide Leerzeichen im Dateinamen und verwende stattdessen Unterstriche, z.B. `Meine_Fabrik.zip`.
+   Suche die gewünschte `.zip`-Datei heraus, z.B. `MeineFabrik.zip`. Der Name darf nur aus Buchstaben ohne Umlaute, Ziffern, `_` und `-` bestehen. Ersetze Leerzeichen deshalb vor dem Hochladen durch Unterstriche, z.B. `Meine_Fabrik.zip`.
 
 ## Savegame hochladen und anwenden
 
@@ -51,16 +52,19 @@ Du kannst einen lokalen Spielstand auf Deinen Server übertragen, um mit einer b
    ```
 
 4. **Spielstandnamen setzen**\
-   Öffne die Verwaltung, navigiere zum **Config-Editor** und trage im Feld **Save Name** den Dateinamen Deines Spielstands ein – **ohne** die Endung `.zip` (z.B. `Meine_Fabrik` für `Meine_Fabrik.zip`).
+   Öffne die Verwaltung, navigiere zum **Config-Editor** und trage in der Gruppe **Allgemein** im Feld **Spielstand** den Dateinamen Deines Spielstands ein – **ohne** die Endung `.zip` (z.B. `Meine_Fabrik` für `Meine_Fabrik.zip`). Erlaubt sind nur Buchstaben ohne Umlaute, Ziffern, `_` und `-`.
 
 5. **Server starten**\
    Speichere die Einstellungen und starte Deinen Server.
 
 > [!WARNING]
-> Benenne die hochgeladene Datei nicht um, sondern passe stattdessen den **Save Name** an den vorhandenen Dateinamen an. So vermeidest Du Fehler durch abweichende Bezeichnungen innerhalb der Zip-Datei.
+> Benenne die hochgeladene Datei nicht um, sondern passe stattdessen das Feld **Spielstand** an den vorhandenen Dateinamen an. So vermeidest Du Fehler durch abweichende Bezeichnungen innerhalb der Zip-Datei.
 
 > [!IMPORTANT]
-> Findet der Server unter dem eingetragenen **Save Name** keine Datei im Ordner `saves`, erzeugt er beim Start automatisch eine **neue, leere Welt** mit diesem Namen. Prüfe die Schreibweise daher genau – Groß- und Kleinschreibung inklusive.
+> Findet der Server unter dem im Feld **Spielstand** eingetragenen Namen keine Datei im Ordner `saves`, erzeugt er beim Start automatisch eine **neue, leere Welt** mit diesem Namen. Prüfe die Schreibweise daher genau – Groß- und Kleinschreibung inklusive.
+
+> [!TIP]
+> Alternativ lädst Du die `.zip`-Datei in der Verwaltung auf der Seite **Spielstände** über **Hochladen** hoch. Dort legst Du den Spielstand auch als Standard fest, den der Server beim Start lädt.
 
 > [!WARNING]
 > **Versionen**\

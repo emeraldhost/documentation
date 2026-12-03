@@ -6,6 +6,7 @@ description: "Savegame von einem Colony Survival Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["colony-survival"]
 author: "EmeraldHost Team"
@@ -23,6 +24,9 @@ Du kannst die Welt Deines Servers jederzeit auf Deinen PC herunterladen – zum 
 > [!WARNING]
 > Stoppe Deinen Server, bevor Du die Dateien herunterlädst. Colony Survival schreibt im laufenden Betrieb ständig in die Weltdatenbank – Du würdest sonst einen unvollständigen oder beschädigten Spielstand herunterladen.
 
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung unter **Welten**: Dort lädst Du die Welt über **Herunterladen** auf Deinen PC.
+
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
 
@@ -37,7 +41,7 @@ Du kannst die Welt Deines Servers jederzeit auf Deinen PC herunterladen – zum 
    ```
 
 4. **Weltordner herunterladen**\
-   Lade den kompletten Ordner Deiner Welt mit allen enthaltenen Dateien herunter. Welchen Namen der Ordner hat, siehst Du in der **Verwaltung** im Feld **World Name**.
+   Lade den kompletten Ordner Deiner Welt mit allen enthaltenen Dateien herunter. Welchen Namen der Ordner hat, siehst Du in der **Verwaltung** im **Config-Editor** im Feld **Weltname**.
 
    | Datei | Inhalt |
    |-------|--------|

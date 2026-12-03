@@ -6,6 +6,7 @@ description: "Admin auf einem Ground Branch Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["ground-branch"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/ground-branch/add-mods", "gameserver/ground-branch/create-
 Admins werden auf einem Ground Branch Server über die Datei `Admin.ini` verwaltet. Am schnellsten geht es aber über das **Admin-Setup-Passwort**: Damit machst Du Dich direkt im Spiel zum SuperAdmin, ohne vorher eine SteamID heraussuchen zu müssen.
 
 > [!NOTE]
-> Alle Konfigurationsdateien liegen unter `/GroundBranch/ServerConfig/`. Sie werden erst beim **ersten Serverstart** erzeugt. Starte Deinen Server also einmal, bevor Du die Dateien suchst.
+> Alle Konfigurationsdateien liegen unter `/GroundBranch/ServerConfig/`. Die `Server.ini` legt die Installation an, die übrigen Dateien wie `Admin.ini` und `AdminSetupPassword.txt` erzeugt der Server erst beim **ersten Serverstart**. Starte Deinen Server also einmal, bevor Du diese Dateien suchst.
 
 ## Weg 1: Über das Admin-Setup-Passwort
 
@@ -98,6 +99,24 @@ Alternativ trägst Du Admins direkt in die Konfigurationsdatei ein. Dafür benö
 
 > [!NOTE]
 > Die SteamID64 wird ohne Zusätze eingetragen. Der in älteren Anleitungen genannte Suffix `:0` ist nicht mehr nötig.
+
+## Weg 3: Über die Seite Spieler
+
+Admins trägst Du auch auf der Seite **Spieler** Deiner Verwaltung in die `Admin.ini` ein, ohne die Datei selbst zu öffnen.
+
+1. **Seite Spieler öffnen**\
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Spieler**.
+
+2. **Spieler hinzufügen**\
+   Klicke oben auf **Spieler hinzufügen** und trage im Feld **Spieler-ID** die SteamID64 oder den Steam-Profil-Link des Spielers ein.
+
+3. **Liste wählen**\
+   Wähle unter **Wohin?** die Liste **Admins** und bestätige.
+
+4. **Server neu starten**\
+   Ground Branch liest die `Admin.ini` nur beim Start. Starte Deinen Server neu, damit der neue Admin seine Rechte erhält.
+
+Die Verwaltung trägt den Spieler dabei in die Admingruppe `Admin` ein. Welche Rechte er bekommt, legt die gleichnamige Gruppe in der `Admin.ini` fest, siehe [Admingruppen](#admingruppen). Wie die Seite im Detail funktioniert, erfährst Du unter [Spieler verwalten](/tutorials/gameserver/manage-players).
 
 ## Admingruppen
 

@@ -6,6 +6,7 @@ description: "Admin auf einem 7 Days to Die Server hinzufügen"
 tags: []
 date: "2026-03-18"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["7-days-to-die"]
 author: "EmeraldHost Team"
@@ -35,7 +36,7 @@ Du kannst Admins über die Datei `serveradmin.xml` oder per Konsolenbefehl hinzu
    Öffne die Datei `serveradmin.xml` im Verzeichnis:
 
    ```text
-   /Saves/serveradmin.xml
+   /.local/share/7DaysToDie/Saves/serveradmin.xml
    ```
 
 4. **Admin hinzufügen**\
@@ -64,12 +65,12 @@ Du kannst Admins über die Datei `serveradmin.xml` oder per Konsolenbefehl hinzu
 Falls Du bereits Admin bist, kannst Du weitere Admins ingame hinzufügen. Drücke `F1`, um die Konsole zu öffnen, und gib ein:
 
 ```text
-admin add <SteamID64> <Berechtigungsstufe> <Name>
+admin add Steam_<SteamID64> <Berechtigungsstufe> <Name>
 ```
 
 > [!TIP]
 > **Beispiel**
 >
 > ```text
-> admin add 76561198012345678 0 MaxMustermann
+> admin add Steam_76561198012345678 0 MaxMustermann
 > ```

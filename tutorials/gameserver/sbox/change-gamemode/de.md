@@ -6,6 +6,7 @@ description: "Gamemode auf einem s&box Server ändern"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["sbox"]
 author: "EmeraldHost Team"
@@ -38,31 +39,36 @@ Jeder Gamemode auf sbox.game hat eine Adresse nach dem Muster `sbox.game/<organi
    Öffne die Verwaltung Deines Servers.
 
 2. **Config-Editor öffnen**\
-   Navigiere zum **Config-Editor** beziehungsweise zu den Startparametern Deines Servers.
+   Navigiere zum **Config-Editor**.
 
 3. **Gamemode eintragen**\
-   Trage den Package-Ident des gewünschten Gamemodes hinter `+game` ein:
+   Trage im Bereich **Spiel und Karte** den Package-Ident des gewünschten Gamemodes im Feld **Spiel** ein, zum Beispiel:
 
    ```text
-   +game facepunch.sandbox
+   facepunch.sandbox
    ```
+
+   Den Startparameter `+game` setzt die Verwaltung beim Start selbst. Nach der Installation steht im Feld `facepunch.walker`.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
 
 > [!TIP]
-> Du kannst hinter dem Gamemode direkt eine Map angeben: `+game facepunch.sandbox facepunch.flatgrass`. Mehr dazu unter [Map ändern](/tutorials/gameserver/sbox/change-map).
+> Die passende Map trägst Du im Feld **Karte** direkt darunter ein. Mehr dazu unter [Map ändern](/tutorials/gameserver/sbox/change-map).
+
+> [!NOTE]
+> Im **Expertenmodus** findest Du zusätzlich das Feld **Lokales Projekt**. Trägst Du dort den Pfad zu einer `.sbproj`-Datei im Ordner `projects` ein, startet Dein Server dieses eigene Projekt statt des Gamemodes aus dem Feld **Spiel**.
 
 ## Gamemode im laufenden Betrieb wechseln
 
-Du kannst den Gamemode auch live über die **Server-Konsole** in der Verwaltung wechseln:
+Du kannst den Gamemode auch live über die **Konsole** in der Verwaltung wechseln:
 
 ```text
 game facepunch.sandbox
 ```
 
 > [!WARNING]
-> Der Wechsel trennt alle verbundenen Spieler und lädt den Server neu. Diese Änderung gilt nur bis zum nächsten Neustart – dauerhaft stellst Du den Gamemode über den Startparameter `+game` ein.
+> Der Wechsel trennt alle verbundenen Spieler und lädt den Server neu. Diese Änderung gilt nur bis zum nächsten Neustart – dauerhaft stellst Du den Gamemode im **Config-Editor** im Feld **Spiel** ein.
 
 ## Was passiert beim Wechsel?
 

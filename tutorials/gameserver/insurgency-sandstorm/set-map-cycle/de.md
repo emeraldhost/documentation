@@ -6,6 +6,7 @@ description: "Map Cycle auf einem Insurgency: Sandstorm Server einrichten"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -48,13 +49,13 @@ Mit einem Map Cycle wechselt Dein Server automatisch durch eine von Dir festgele
 ## Schritt 2: Map Cycle laden
 
 1. **Config-Editor öffnen**\
-   Öffne in der Verwaltung den **Config-Editor**.
+   Öffne in der Verwaltung den **Config-Editor** und wechsle in den **Expertenmodus**.
 
 2. **Parameter anpassen**\
-   Im Feld **Zusätzliche Parameter** ist standardmäßig `-Mods -Mapcycle=ppMapCycle` hinterlegt. Ändere den Wert von `-Mapcycle=` auf den Namen Deiner Datei (**ohne** `.txt`) und lass `-Mods` stehen – es darf nur **ein** `-Mapcycle=` aktiv sein:
+   Trage in der Gruppe **Server und Mods** im Feld **Zusätzliche Startparameter** den Parameter `-MapCycle=` mit dem Namen Deiner Datei (**ohne** `.txt`) ein. Das Feld ist ab Werk leer. Stehen dort schon andere Parameter wie `-Mods`, lass sie stehen und ergänze `-MapCycle=` mit einem Leerzeichen dahinter. Es darf nur **ein** `-MapCycle=` aktiv sein:
 
    ```text
-   -Mods -Mapcycle=MapCycle
+   -MapCycle=MapCycle
    ```
 
 3. **Server starten**\

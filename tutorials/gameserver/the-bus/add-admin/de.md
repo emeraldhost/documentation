@@ -6,7 +6,7 @@ description: "Admin auf einem The Bus Server hinzufügen"
 tags: []
 date: "2026-02-24"
 visibility: "public"
-updated: "2026-10-05"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-bus"]
 author: "EmeraldHost Team"
@@ -59,7 +59,7 @@ The Bus verwendet ein Rang-System mit vier Stufen. Du kannst Ränge über die `P
 ## So öffnest Du das Admin-Menü mit dem Admin-Passwort
 
 > [!WARNING]
-> Das Standard-Admin-Passwort lautet `BitteAendereMich`. Ändere es in der Verwaltung im **Config-Editor** im Feld **Admin Passwort**, denn jeder, der das Passwort kennt, kann das Admin-Menü öffnen. Mehr dazu findest Du unter [Server konfigurieren](/tutorials/gameserver/the-bus/configure-server).
+> Das Standard-Admin-Passwort lautet `BitteAendereMich`. Ändere es in der Verwaltung im **Config-Editor** im Feld **Admin-Passwort**, denn jeder, der das Passwort kennt, kann das Admin-Menü öffnen. Mehr dazu findest Du unter [Server konfigurieren](/tutorials/gameserver/the-bus/configure-server).
 
 1. **Admin-Menü öffnen**\
    Öffne im Spiel das Pausenmenü und wähle das Admin-Menü.

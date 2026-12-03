@@ -6,6 +6,7 @@ description: "Seed auf einem Empyrion Server ändern"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["empyrion-galactic-survival"]
 author: "EmeraldHost Team"
@@ -27,10 +28,10 @@ Du kannst den Seed anpassen, der zur Generierung der Welt verwendet wird.
    Navigiere zum **Config-Editor**.
 
 3. **Seed ändern**\
-   Trage den gewünschten Wert im Feld **Seed** ein und speichere die Einstellung.
+   Trage im Bereich **Spielstand** im Feld **Seed** eine Zahl von `1` bis `9999999` ein und speichere die Einstellung. Der Standard ist `1011345`.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.
 
 > [!WARNING]
-> Das Ändern des Seeds bei einem bereits bestehenden Spielstand generiert die Welt nicht neu. Damit ein neuer Seed verwendet wird, musst Du einen neuen Spielstand anlegen.
+> Das Ändern des Seeds bei einem bereits bestehenden Spielstand generiert die Welt nicht neu. Damit ein neuer Seed verwendet wird, musst Du einen neuen Spielstand anlegen, zum Beispiel mit einem neuen Namen im Feld **Name des Spielstands**, siehe [Savegame-Namen ändern](/tutorials/gameserver/empyrion-galactic-survival/change-savegame-name).

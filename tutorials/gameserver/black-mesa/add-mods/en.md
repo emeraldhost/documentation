@@ -6,6 +6,7 @@ description: "Add mods and plugins to a Black Mesa server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["black-mesa"]
 author: "EmeraldHost Team"
@@ -157,11 +158,7 @@ Enter the following commands in the server console:
    ```
 
 5. **Add the map to the rotation**\
-   Add the map to the following file – one map per line, each without the file extension:
-
-   ```text
-   /bms/cfg/mapcycle.txt
-   ```
+   In the dashboard, open the **Config Editor** and add the map to the **Map rotation** field in the **Gameplay and maps** group – one map name per entry, each without the file extension. The **Config Editor** stores the rotation in the file `/bms/cfg/mapcycle.txt`. If your server should start directly with this map, also enter it in the **Start map** field.
 
 6. **Start the server**\
    Start your server. With `changelevel <map name>` in the server console you switch to a map directly.
@@ -176,7 +173,7 @@ Enter the following commands in the server console:
 > The Black Mesa Steam Workshop is **client-side**. Subscribed content only ends up on your PC – for the server you have to upload the files manually to `/bms/addons/workshop/` or `/bms/maps/` and list them in `addonlist.txt`.
 
 > [!IMPORTANT]
-> Custom maps also have to be present on your players' machines, otherwise they cannot join. Either every player downloads the map themselves (for example through the Workshop), or you provide the files through your own download server (FastDL).
+> Custom maps also have to be present on your players' machines, otherwise they cannot join. Either every player downloads the map themselves (for example through the Workshop), or you provide the files through your own download server (FastDL). Enter the address of that server in the **Config Editor** in **Expert mode** in the **FastDL URL** field in the **Security** group.
 
 ## Co-op mode with SourceCoop
 
@@ -195,7 +192,7 @@ The multiplayer mode of Black Mesa is a pure deathmatch mode. If you want to pla
    Upload the contents of the archive (the folders `addons`, `materials` and `models`) via [SFTP](/tutorials/gameserver/establish-sftp-connection) to `/bms/`, following the folder structure it contains. The plugin files end up in `/bms/addons/sourcemod/plugins/`, the map configurations (`.edt` files) in `/bms/addons/sourcemod/data/srccoop/`.
 
 5. **Set the starting map**\
-   Add the first map of the campaign you want to `/bms/cfg/mapcycle.txt`, for example `bm_c0a0a`.
+   Enter the first map of the campaign you want in the **Config Editor** in the **Start map** field in the **Gameplay and maps** group, for example `bm_c0a0a`. Your server loads this map on start.
 
 6. **Start the server**\
    Start your server and check with `sm plugins list` whether SourceCoop was loaded.

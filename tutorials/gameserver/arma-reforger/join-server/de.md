@@ -6,7 +6,7 @@ description: "Einem Arma Reforger Server beitreten"
 tags: []
 date: "2026-04-09"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-reforger"]
 author: "EmeraldHost Team"
@@ -33,7 +33,7 @@ related: ["gameserver/arma-reforger/download-savegame", "gameserver/arma-reforge
    Klicke im Hauptmenü auf **Multiplayer**.
 
 3. **Server suchen**\
-   Nutze den Filter und suche nach dem Namen Deines Servers in der Server-Liste.
+   Nutze den Filter und suche nach dem Namen Deines Servers in der Server-Liste. Damit Dein Server dort erscheint, muss in der Verwaltung im **Config-Editor** der Schalter **In der Serverliste** eingeschaltet sein. Ist er ausgeschaltet, trittst Du über Direct Join bei.
 
 4. **Server beitreten**\
    Wähle Deinen Server aus der Liste und klicke auf **Join**.
@@ -61,10 +61,10 @@ related: ["gameserver/arma-reforger/download-savegame", "gameserver/arma-reforge
 
 ## Auf PlayStation 5
 
-Auf der PlayStation 5 funktioniert der Beitritt im Prinzip genauso wie auf dem PC. Der Server muss allerdings als Cross-Platform-Server konfiguriert sein, damit er für PS5-Spieler sichtbar ist.
+Auf der PlayStation 5 funktioniert der Beitritt im Prinzip genauso wie auf dem PC. Auf Deinem Server muss allerdings Crossplay eingeschaltet sein, damit PS5-Spieler beitreten können.
 
 > [!NOTE]
-> Damit Dein Server auf der PlayStation 5 angezeigt wird, muss in der Server-Config **BattlEye aktiviert** und **Cross-Platform** erlaubt sein. Ohne BattlEye erscheinen keine Server im PS5-Browser.
+> Damit Dein Server auf der PlayStation 5 angezeigt wird, müssen in der Verwaltung im **Config-Editor** die Schalter **BattlEye**, **Crossplay** und **In der Serverliste** eingeschaltet sein. Ohne BattlEye wird Dein Server PS5-Spielern im Server-Browser nicht angezeigt. Mehr dazu findest Du unter [Crossplay nutzen](/tutorials/gameserver/arma-reforger/enable-crossplay).
 
 1. **Arma Reforger starten**\
    Starte Arma Reforger auf Deiner PS5.

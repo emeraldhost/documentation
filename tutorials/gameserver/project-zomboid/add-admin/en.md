@@ -6,6 +6,7 @@ description: "Add an admin on a Project Zomboid server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["project-zomboid"]
 author: "EmeraldHost Team"
@@ -27,10 +28,13 @@ related: ["gameserver/project-zomboid/add-mods", "gameserver/project-zomboid/add
    Navigate to the **Config Editor**.
 
 3. **Enter admin details**\
-   Enter the desired **admin username** and **admin password** in the corresponding fields.
+   In the **Server and network** section, enter the desired values in the **Admin username** and **Admin password** fields.
 
 4. **Restart the server**\
    Save the settings and restart your server.
+
+> [!IMPORTANT]
+> **Admin username** and **Admin password** only apply on the first start of a new world. On an existing world, a new value in the **Config Editor** no longer changes the admin account. Change the password in game afterwards.
 
 ## Log in as admin
 

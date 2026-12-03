@@ -6,6 +6,7 @@ description: "Change the scenario on an Insurgency: Sandstorm server"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -27,13 +28,13 @@ The scenario determines the game mode and faction for the selected [map](/tutori
    Navigate to the **Config Editor**.
 
 3. **Change the scenario**\
-   Enter the desired scenario in the **Scenario Name** field and save the setting.
+   In the **General** group, enter the desired scenario in the **Scenario** field and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.
 
 > [!NOTE]
-> The scenario must match the selected map. If no scenario is set, the server cycles through all available Versus (PvP) scenarios by default. A full list can be found below.
+> The scenario must match the map in the **Start map** field. The **Scenario** field is required and cannot be left empty. A full list can be found below.
 
 ## Structure of a scenario name
 

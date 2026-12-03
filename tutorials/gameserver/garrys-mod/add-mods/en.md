@@ -6,7 +6,7 @@ description: "Add mods and addons to a Garry's Mod server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -48,7 +48,7 @@ The server can load exactly **one** Workshop collection. All addons you want to 
    Navigate to the **Config Editor**.
 
 5. **Enter the collection ID**\
-   Enter the collection ID in the **Workshop ID** field. The server then starts with the parameter:
+   Enter the collection ID in the **Workshop collection** field. The server then starts with the parameter:
 
    ```text
    +host_workshop_collection 157384458

@@ -6,6 +6,7 @@ description: "Mods auf einem Necesse Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["necesse"]
 author: "EmeraldHost Team"
@@ -29,7 +30,7 @@ Mods sind in Necesse einzelne **`.jar`-Dateien**. Dein Server lädt sie aus eine
 
 > [!CAUTION]
 > **Startparameter beachten**\
-> Necesse liest den Ordner `mods` nur, wenn der Startbefehl Deines Servers den Parameter `-mod ./mods` enthält. Kontrolliere nach dem Neustart in der Konsole, ob Deine Mods aufgelistet werden. Fehlen sie dort, ergänzen wir den Parameter gerne kostenlos für Dich – schreibe uns dazu einfach ein Support-Ticket.
+> Necesse liest den Ordner `mods` nur, wenn der Startbefehl Deines Servers den Parameter `-mod ./mods` enthält. Der Startbefehl Deines Servers enthält diesen Parameter nicht, und Du kannst ihn in der Verwaltung nicht selbst ergänzen. Kontrolliere nach dem Neustart in der Konsole, ob Deine Mods aufgelistet werden. Fehlen sie dort, schreibe uns ein Support-Ticket.
 
 ## Mod-Datei besorgen
 
@@ -92,7 +93,7 @@ Mods sind in Necesse einzelne **`.jar`-Dateien**. Dein Server lädt sie aus eine
 
 > [!WARNING]
 > **Mods werden nicht geladen**\
-> Taucht Dein Mod nach dem Neustart nicht in der Konsole auf, prüfe zuerst Schreibweise und Ablageort der Datei: Sie muss direkt in `/mods/` liegen und auf `.jar` enden. Wird weiterhin kein Mod erkannt, fehlt in der Regel der Startparameter `-mod ./mods` – melde Dich dafür per Support-Ticket bei uns.
+> Taucht Dein Mod nach dem Neustart nicht in der Konsole auf, prüfe zuerst Schreibweise und Ablageort der Datei: Sie muss direkt in `/mods/` liegen und auf `.jar` enden. Wird weiterhin kein Mod erkannt, liegt das in der Regel am fehlenden Startparameter `-mod ./mods`, den Du nicht selbst setzen kannst – melde Dich dafür per Support-Ticket bei uns.
 
 > [!NOTE]
 > Nach einem Spielupdate können Mods inkompatibel werden und den Serverstart verhindern. Aktualisiere Deine Mods in diesem Fall oder entferne sie vorübergehend aus dem Ordner `/mods/`.

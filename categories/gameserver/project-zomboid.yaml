@@ -4,6 +4,10 @@ name:
   en: "Project Zomboid"
   de: "Project Zomboid"
 
+slug:
+  en: "project-zomboid"
+  de: "project-zomboid"
+
 description:
   en: "Tutorials for the Project Zomboid game server."
   de: "Anleitungen für den Project Zomboid Gameserver."

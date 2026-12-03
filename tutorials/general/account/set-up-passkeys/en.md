@@ -31,12 +31,12 @@ A **passkey** replaces your password with your device: you confirm the sign-in e
 2. **Manage passkeys**\
    In the **Passkeys** card, click **Manage** and confirm your password in the **Confirm Password** dialog. If your account has no password, you confirm with a connected provider or a code by email. The **Manage passkeys** dialog opens.
 
-   !["Passkeys" card under Security with the "Manage" button highlighted](images/02-passkeys-verwalten.webp)
+   !["Passkeys" card under Security with the "Manage" button highlighted](images/02-passkeys-verwalten.en.webp)
 
 3. **Choose a name**\
    Enter a name under **Name** that helps you recognize the device later, e.g. "MacBook Touch ID". You cannot add a passkey without a name.
 
-   !["Manage passkeys" dialog with one existing passkey; the "Name" field with "MacBook Touch ID" and the "Add passkey" button, highlighted together (1)](images/03-passkey-namen-vergeben.webp)
+   !["Manage passkeys" dialog with one existing passkey; the "Name" field with "MacBook Touch ID" and the "Add passkey" button, highlighted together (1)](images/03-passkey-namen-vergeben.en.webp)
 
 4. **Add the passkey**\
    Click **Add passkey**. If the authenticator app or another passkey is already active, you first confirm in the **Confirm with your second factor** dialog.
@@ -57,7 +57,7 @@ You cannot change the name of a passkey later. So choose it in a way that you ca
 2. **Choose passkey**\
    Click **Sign in with passkey**. You do not need your email address or password for this.
 
-   ![Sign-in page with the "Sign in with passkey" button highlighted](images/02-mit-passkey-anmelden.webp)
+   ![Sign-in page with the "Sign in with passkey" button highlighted](images/02-mit-passkey-anmelden.en.webp)
 
 3. **Confirm on your device**\
    Choose your passkey and confirm on your device, e.g. by fingerprint or face recognition.

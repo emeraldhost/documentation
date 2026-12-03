@@ -38,7 +38,7 @@ When the End is disabled, end portals stop working and players can no longer ent
 4. **Turn the setting off**\
    Turn **The End reachable** off.
 
-   ![Config editor in expert mode, search "allow-end": the "The End reachable" switch, turned off, is highlighted](images/01-ende-erreichbar.webp)
+   ![Config editor in expert mode, search "allow-end": the "The End reachable" switch, turned off, is highlighted](images/01-ende-erreichbar.en.webp)
 
 5. **Save**\
    Click **Review and save**. If your server is running, choose **Restart** in the dialog, because the change only takes effect after a restart. With **No restart**, the End stays reachable until the next restart. You can find all options in the [Config Editor](/tutorials/gameserver/use-config-editor) guide.
@@ -67,7 +67,7 @@ If you cannot find the setting, your server has no `bukkit.yml`. That is the cas
    allow-end: false
    ```
 
-   !["Edit File" dialog with bukkit.yml, the second line reads "allow-end: false", the "Save" button is highlighted](images/02-bukkit-yml.webp)
+   !["Edit File" dialog with bukkit.yml, the second line reads "allow-end: false", the "Save" button is highlighted](images/02-bukkit-yml.en.webp)
 
 5. **Start the server**\
    Save the file and start your server.

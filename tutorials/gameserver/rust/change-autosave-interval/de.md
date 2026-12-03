@@ -6,6 +6,7 @@ description: "Autosave-Intervall auf einem Rust Server ändern"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -18,13 +19,13 @@ sort: 1
 related: ["gameserver/rust/change-map", "gameserver/rust/change-max-players", "gameserver/rust/change-seed", "gameserver/rust/change-server-description"]
 ---
 
-Mit dem Autosave-Intervall legst Du fest, wie oft Dein Server automatisch gespeichert wird.
+Mit dem Autosave-Intervall legst Du fest, wie oft Dein Server die Welt automatisch speichert.
 
 > [!NOTE]
-> Legt das Intervall für das automatische Speichern des Servers in Sekunden fest. Standard: 60.
+> Das Intervall gibst Du in Sekunden an, erlaubt sind Werte von 60 bis 3600. Standard: 60.
 
 > [!TIP]
-> Niedrigere Werte speichern häufiger, können aber kurze Lag-Spikes verursachen.
+> Kürzere Abstände bedeuten weniger Verlust bei einem Absturz, können aber kurze Lag-Spikes verursachen.
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -33,7 +34,7 @@ Mit dem Autosave-Intervall legst Du fest, wie oft Dein Server automatisch gespei
    Navigiere zum **Config-Editor**.
 
 3. **Autosave-Intervall anpassen**\
-   Trage den gewünschten Wert in Sekunden im Feld **Automatisch Speichern** ein und speichere die Einstellung.
+   Trage im Bereich **Server und Leistung** den gewünschten Wert in Sekunden im Feld **Automatisch speichern alle** ein und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

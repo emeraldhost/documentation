@@ -6,7 +6,7 @@ description: "Backup eines Terraria tShock Servers erstellen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria-tshock"]
 author: "EmeraldHost Team"
@@ -60,13 +60,13 @@ Diese Sicherungen sind vollwertige Weltdateien – Du machst daraus wieder eine 
    Lade die vorhandene `.wld`-Datei aus dem Hauptverzeichnis herunter oder benenne sie um, falls Du zum aktuellen Stand zurückkehren möchtest.
 
 4. **Sicherung wiederherstellen**\
-   Kopiere die gewünschte Datei aus `/tshock/backups/` in das Hauptverzeichnis Deines Servers und benenne sie exakt so, wie das Feld **World Name** im Config-Editor lautet – also z.B. `MeineWelt.wld`. Entferne dabei den Zeitstempel und die Endung `.bak`.
+   Kopiere die gewünschte Datei aus `/tshock/backups/` in das Hauptverzeichnis Deines Servers und benenne sie exakt so, wie das Feld **Weltname** im **Config-Editor** lautet – also z.B. `MeineWelt.wld`. Entferne dabei den Zeitstempel und die Endung `.bak`.
 
 5. **Server starten**\
    Starte Deinen Server. Der wiederhergestellte Stand wird jetzt geladen.
 
 > [!NOTE]
-> Wie oft tShock sichert und wie lange die Sicherungen aufbewahrt werden, steuern die Werte `BackupInterval` und `BackupKeepFor` in der Datei `/tshock/config.json`. Beide Angaben erfolgen in Minuten. Setzt Du `BackupInterval` auf `0`, sind die Weltsicherungen von tShock deaktiviert.
+> Wie oft tShock sichert und wie lange die Sicherungen aufbewahrt werden, stellst Du in der Verwaltung im **Config-Editor** im Bereich **Welt und Backups** ein: mit **Backup alle** (Standard: `10` Minuten) und **Backups behalten für** (Standard: `240` Minuten, nur im **Expertenmodus** sichtbar). Sie schreiben die Werte `BackupInterval` und `BackupKeepFor` in die Datei `/tshock/config.json`. Beide Angaben erfolgen in Minuten. Setzt Du **Backup alle** auf `0`, sind die Weltsicherungen von tShock deaktiviert.
 
 > [!IMPORTANT]
 > Die Sicherungen von tShock enthalten nur die **Welt**. Accounts, Gruppen, Banns und – bei aktivierten Server Side Characters – die Charakterdaten Deiner Spieler liegen in `/tshock/tshock.sqlite` und werden davon nicht erfasst. Für eine vollständige Sicherung nutze die Backup-Funktion der Verwaltung.

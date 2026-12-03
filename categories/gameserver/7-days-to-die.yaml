@@ -4,6 +4,10 @@ name:
   en: "7 Days to Die"
   de: "7 Days to Die"
 
+slug:
+  en: "7-days-to-die"
+  de: "7-days-to-die"
+
 description:
   en: "Tutorials for the 7 Days to Die game server."
   de: "Anleitungen für den 7 Days to Die Gameserver."

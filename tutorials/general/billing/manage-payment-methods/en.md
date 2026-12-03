@@ -36,12 +36,12 @@ Each card shows the type of payment method, for example **Credit Card**, **Direc
 1. **Open the dialog**\
    Click **New mandate**. If you have not saved a payment method yet, the button is called **Add new mandate**. The **Create new mandate** dialog opens.
 
-   !["Payment methods" section with a credit card as default mandate, a PayPal mandate and the "New mandate" button highlighted](images/01-neues-mandat-oeffnen.webp)
+   !["Payment methods" section with a credit card as default mandate, a PayPal mandate and the "New mandate" button highlighted](images/01-neues-mandat-oeffnen.en.webp)
 
 2. **Choose a payment method**\
    Choose the payment method you want to save. Below the selection you see whether a small verification amount is charged for it and how much it is.
 
-   !["Create new mandate" dialog with PayPal selected as payment method (1), the note on the verification amount and the "Create mandate" button (2)](images/02-zahlungsart-waehlen.webp)
+   !["Create new mandate" dialog with PayPal selected as payment method (1), the note on the verification amount and the "Create mandate" button (2)](images/02-zahlungsart-waehlen.en.webp)
 
 3. **Create the mandate**\
    Click **Create mandate**. A new window opens at the payment provider. Enter your payment details there and confirm.
@@ -66,7 +66,7 @@ The default mandate is preselected when you pay and is charged for automatic ren
 2. **Set as default**\
    Click **Set as default** on this mandate.
 
-   ![PayPal mandate with the buttons "Set as default" (1) and "Delete" (2)](images/03-als-standard-festlegen-oder-loeschen.webp)
+   ![PayPal mandate with the buttons "Set as default" (1) and "Delete" (2)](images/03-als-standard-festlegen-oder-loeschen.en.webp)
 
 The button only appears on confirmed mandates that can be charged without you. A mandate labeled **Checkout only** can only be chosen by you while paying. It "Cannot be used for automatic renewals" and therefore cannot become the default.
 

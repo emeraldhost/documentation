@@ -83,56 +83,49 @@ Mit dem Feld **FPS ins Log schreiben alle** schreibt Dein Server in regelmäßig
 
 ## Sichtweiten in der config.json anpassen
 
-Unter `gameProperties` in der `config.json` legst Du die Sichtweiten Deines Servers fest. Niedrigere Werte für `serverMaxViewDistance` und `networkViewDistance` können die Last auf Deinem Server verringern, da weniger Objekte an die Spieler übertragen werden. Beachte dabei, dass Objekte außerhalb der `networkViewDistance` nicht an die Spieler übertragen werden.
+Die Sichtweiten Deines Servers stellst Du im **Config-Editor** im Bereich **Gameplay und Sicht** ein. Die Felder schreiben die passenden Einträge unter `gameProperties` in der `config.json`. Niedrigere Werte für **Maximale Sichtweite** und **Netzwerk-Sichtweite** können die Last auf Deinem Server verringern, da weniger Objekte an die Spieler übertragen werden. Beachte dabei, dass Objekte außerhalb der **Netzwerk-Sichtweite** nicht an die Spieler übertragen werden.
 
-| Eintrag | Bereich | Standard bei EmeraldHost | Beschreibung |
-| ------- | ------- | ------------------------ | ------------ |
-| `serverMaxViewDistance` | 500 – 10000 | `2500` | Maximale Sichtweite auf dem Server |
-| `networkViewDistance` | 500 – 5000 | `1000` | Maximale Reichweite, in der Objekte über das Netzwerk an die Spieler übertragen werden |
-| `serverMinGrassDistance` | 0 oder 50 – 150 | `50` | Minimale Grasdistanz in Metern, die den Spielern vorgegeben wird. Mit `0` wird keine Distanz vorgegeben. |
+| Feld im Config-Editor | Eintrag in der config.json | Bereich | Nach der Installation | Beschreibung |
+| --------------------- | -------------------------- | ------- | --------------------- | ------------ |
+| **Maximale Sichtweite** | `serverMaxViewDistance` | 500 – 10000 | `500` | Maximale Sichtweite auf dem Server in Metern |
+| **Netzwerk-Sichtweite** (Expertenmodus) | `networkViewDistance` | 500 – 5000 | `1000` | Maximale Reichweite in Metern, in der Objekte über das Netzwerk an die Spieler übertragen werden |
+| **Minimale Grasdistanz** (Expertenmodus) | `serverMinGrassDistance` | 0 oder 50 – 150 | `50` | Minimale Grasdistanz in Metern, die den Spielern vorgegeben wird. Mit `0` wird keine Distanz vorgegeben. |
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-3. **config.json öffnen**\
-   Öffne die Datei `config.json` im Hauptverzeichnis und suche den Bereich `"gameProperties"` innerhalb von `"game"`.
+3. **Werte anpassen**\
+   Trage im Bereich **Gameplay und Sicht** die gewünschten Werte ein. Die Felder **Netzwerk-Sichtweite** und **Minimale Grasdistanz** siehst Du erst, wenn Du in den **Expertenmodus** wechselst.
 
-4. **Werte anpassen**\
-   Passe die gewünschten Werte an:
-
-   ```json
-   "gameProperties": {
-     "serverMaxViewDistance": 2000,
-     "serverMinGrassDistance": 50,
-     "networkViewDistance": 1000,
-     ...
-   }
-   ```
-
-   `...` steht für die übrigen, unveränderten Einträge. Ändere nur die Zahlen und lass die übrigen Einträge in `"gameProperties"` unverändert.
-
-   > [!TIP]
-   > Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server nicht startet.
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 ## KI-Anzahl begrenzen
 
-Viele KI-Einheiten erhöhen die Last auf Deinem Server deutlich. Mit dem Eintrag `aiLimit` im Bereich `"operating"` legst Du eine Obergrenze fest. Ist sie erreicht, können keine weiteren KI-Einheiten gespawnt werden. Standardmäßig ist kein Limit gesetzt.
+Viele KI-Einheiten erhöhen die Last auf Deinem Server deutlich. Mit dem Feld **KI-Limit** im **Config-Editor** im Bereich **Betrieb und Leistung** legst Du eine Obergrenze fest. Ist sie erreicht, können keine weiteren KI-Einheiten gespawnt werden. Nach der Installation steht das Feld auf `-1`, es ist also kein Limit gesetzt.
 
 > [!TIP]
-> Wie Du `aiLimit` einträgst oder die KI komplett deaktivierst, erfährst Du unter [KI deaktivieren oder begrenzen](/tutorials/gameserver/arma-reforger/disable-ai).
+> Wie Du das **KI-Limit** einträgst oder die KI komplett deaktivierst, erfährst Du unter [KI deaktivieren oder begrenzen](/tutorials/gameserver/arma-reforger/disable-ai).
 
 ## Navmesh-Streaming deaktivieren (optional)
 
-Die KI nutzt ein sogenanntes Navmesh, um sich auf der Karte zu bewegen. Standardmäßig lädt der Server dieses Navmesh nach und nach. Wenn Du das Streaming deaktivierst, lädt der Server das gesamte Navmesh in den Arbeitsspeicher. Das sorgt für eine etwas bessere Server-Performance und schnellere Reaktionen von sich bewegenden KI-Einheiten.
+Die KI nutzt ein sogenanntes Navmesh, um sich auf der Karte zu bewegen. Ist das Navmesh-Streaming aktiv, lädt der Server dieses Navmesh nach und nach. Ist es deaktiviert, lädt der Server das gesamte Navmesh in den Arbeitsspeicher. Das sorgt für eine etwas bessere Server-Performance und schnellere Reaktionen von sich bewegenden KI-Einheiten, braucht aber mehr Arbeitsspeicher.
+
+Gesteuert wird das über den Eintrag `disableNavmeshStreaming` im Bereich `"operating"` der `config.json`. Dafür gibt es kein Feld im **Config-Editor**. Nach der Installation steht dort `"disableNavmeshStreaming": []`, das Navmesh-Streaming ist auf Deinem Server also bereits für alle Navmeshes deaktiviert.
+
+| Wert | Wirkung |
+| ---- | ------- |
+| Eintrag nicht vorhanden | Navmesh-Streaming ist aktiv |
+| `[]` | Navmesh-Streaming ist für alle Navmeshes deaktiviert (nach der Installation) |
+| `["Soldiers", "BTRlike"]` | Navmesh-Streaming ist nur für die angegebenen Navmeshes deaktiviert |
 
 > [!WARNING]
-> Diese Einstellung ist für Fortgeschrittene gedacht. Je nach Karte benötigt Dein Server dadurch bis zu mehrere hundert MB mehr Arbeitsspeicher. Prüfe danach, ob der Arbeitsspeicher Deines Servers ausreicht, z.B. über den Wert `Mem` der [Leistungsstatistik](#werte-der-leistungsstatistik).
+> Je nach Karte benötigt Dein Server ohne Navmesh-Streaming bis zu mehrere hundert MB mehr Arbeitsspeicher. Prüfe, ob der Arbeitsspeicher Deines Servers ausreicht, z.B. über den Wert `Mem` der [Leistungsstatistik](#werte-der-leistungsstatistik).
+
+So änderst Du den Eintrag, z.B. wenn der Arbeitsspeicher knapp wird:
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -141,27 +134,20 @@ Die KI nutzt ein sogenanntes Navmesh, um sich auf der Karte zu bewegen. Standard
    Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
 
 3. **config.json öffnen**\
-   Öffne die Datei `config.json` im Hauptverzeichnis.
+   Öffne die Datei `config.json` im Hauptverzeichnis und suche den Bereich `"operating"`.
 
-4. **Navmesh-Streaming deaktivieren**\
-   Füge den Bereich `"operating"` auf oberster Ebene nach dem Bereich `"game"` hinzu. Setze dazu ein Komma hinter die schließende Klammer von `"game"`:
+4. **Eintrag anpassen**\
+   Um das Navmesh-Streaming wieder zu aktivieren, entferne die Zeile `"disableNavmeshStreaming": []`. Steht der Eintrag nicht an letzter Stelle im Bereich `"operating"`, entfernst Du das Komma am Ende der Zeile mit. Ist er der letzte Eintrag, entferne stattdessen das Komma am Ende des Eintrags davor. Um das Streaming nur für bestimmte Navmeshes zu deaktivieren, trägst Du deren Namen in die Klammern ein:
 
    ```json
-   "game": {
-     ...
-   },
    "operating": {
-     "disableNavmeshStreaming": []
+     ...
+     "disableNavmeshStreaming": ["Soldiers", "BTRlike"],
+     ...
    }
    ```
 
-   `...` steht für die übrigen, unveränderten Einträge. Gibt es den Bereich `"operating"` bereits, füge dort nur die Zeile `"disableNavmeshStreaming": []` hinzu.
-
-   | Wert | Wirkung |
-   | ---- | ------- |
-   | Eintrag nicht vorhanden | Navmesh-Streaming ist aktiv (Standard) |
-   | `[]` | Navmesh-Streaming ist für alle Navmeshes deaktiviert |
-   | `["Soldiers", "BTRlike"]` | Navmesh-Streaming ist nur für die angegebenen Navmeshes deaktiviert |
+   `...` steht für die übrigen, unveränderten Einträge im Bereich `"operating"`.
 
    > [!TIP]
    > Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server nicht startet.
@@ -170,7 +156,7 @@ Die KI nutzt ein sogenanntes Navmesh, um sich auf der Karte zu bewegen. Standard
    Speichere die Datei und starte Deinen Server.
 
 > [!NOTE]
-> Um das Navmesh-Streaming wieder zu aktivieren, stoppe Deinen Server und entferne die Zeile `"disableNavmeshStreaming"` aus der `config.json`. Steht im Bereich `"operating"` ein anderer Eintrag davor, entferne auch das Komma am Ende dieses Eintrags. Prüfe die Datei anschließend mit [JSONLint](https://jsonlint.com/).
+> Fehlt der Eintrag in Deiner `config.json` und möchtest Du das Navmesh-Streaming deaktivieren, füge im Bereich `"operating"` die Zeile `"disableNavmeshStreaming": []` hinzu. Gibt es noch keinen Bereich `"operating"`, lege ihn auf oberster Ebene nach dem Bereich `"game"` an und setze ein Komma hinter die schließende Klammer von `"game"`.
 
 ## Mods reduzieren
 

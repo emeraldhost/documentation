@@ -6,7 +6,7 @@ description: "Enable crossplay for Xbox and PlayStation on a 7 Days to Die serve
 tags: []
 date: "2025-09-10"
 visibility: "public"
-updated: "2026-03-18"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["7-days-to-die"]
 author: "EmeraldHost Team"
@@ -21,24 +21,26 @@ related: ["gameserver/7-days-to-die/add-admin", "gameserver/7-days-to-die/add-mo
 
 You can enable crossplay so that Xbox and PlayStation players can join your server.
 
-1. **Open dashboard**\
-   Open the dashboard of your server.
+1. **Open the Config Editor**\
+   Open your server's dashboard and click **Config Editor** in the left sidebar.
 
-2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
-
-3. **Change settings**\
+2. **Change settings**\
    Set the following values:
 
-   | Setting | Value |
-   |---------|-------|
-   | Maximum Players | `8` |
-   | ServerAllowCrossplay | `true` |
-   | EACEnabled | `true` |
-   | IgnoreEOSSanctions | `false` |
+   | Setting | Category | Value |
+   |---------|----------|-------|
+   | **Maximum players** | **General** | at most `8` |
+   | **Crossplay** | **Server and performance** | on |
+   | **Easy Anti-Cheat** | **Server and performance** | on |
+   | **Ignore EOS sanctions** (Expert mode) | **Server and performance** | off |
 
-4. **Restart the server**\
-   Save the settings and restart your server.
+   You only see **Ignore EOS sanctions** once you switch to **Expert mode** at the top. It is off out of the box.
+
+3. **Review and save**\
+   Click **Review and save**. If your server is running, choose **Restart** under **When saving** in the **Save changes** dialog and confirm with **Stop, save and start**.
 
 > [!NOTE]
 > Crossplay is limited to a maximum of 8 players.
+
+> [!WARNING]
+> Do not change these values directly in `serverconfig.xml`. The dashboard passes `ServerMaxPlayerCount`, `ServerAllowCrossplay`, `EACEnabled` and `IgnoreEOSSanctions` from the **Config Editor** on every start, so the values in the file have no effect.

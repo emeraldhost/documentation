@@ -6,6 +6,7 @@ description: "Admin auf einem Terraria tModLoader Server hinzufügen"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["terraria-tmodloader"]
 author: "EmeraldHost Team"
@@ -62,4 +63,4 @@ Admins werden in Terraria tModLoader über einen Authentifizierungscode vergeben
 > Um weiteren Spielern Admin-Rechte zu geben, teile ihnen den aktuellen Auth-Code mit oder richte ein dauerhaftes Passwort ein, das sie verwenden können.
 
 > [!WARNING]
-> Das Auth-Code-System ist eine Funktion von tModLoader. Vanilla-Terraria-Server verwenden stattdessen die Serverkonsole direkt fuer Admin-Befehle und haben kein Auth-System. Wenn Du Vanilla Terraria ohne tModLoader nutzt, benoetigst Du ein Mod wie Hero's Mod oder TShock, um ein Ingame-Admin-System zu erhalten.
+> Das Auth-Code-System ist eine Funktion von tModLoader. Vanilla-Terraria-Server verwenden stattdessen die Serverkonsole direkt für Admin-Befehle und haben kein Auth-System. Wenn Du Vanilla Terraria ohne tModLoader nutzt, benötigst Du ein Mod wie Hero's Mod oder TShock, um ein Ingame-Admin-System zu erhalten.

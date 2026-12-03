@@ -6,7 +6,7 @@ description: "Schritt-für-Schritt-Anleitung, wie Du in Euro Truck Simulator 2 d
 tags: []
 date: "2025-09-09"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["euro-truck-simulator-2"]
 author: "EmeraldHost Team"
@@ -19,21 +19,16 @@ sort: 6
 related: ["gameserver/euro-truck-simulator-2/add-mods", "gameserver/euro-truck-simulator-2/create-backup", "gameserver/euro-truck-simulator-2/join-server", "gameserver/euro-truck-simulator-2/kick-ban-players"]
 ---
 
-1. **Server auswählen**\
-   Öffne Dein Dashboard und wähle Deinen Euro Truck Simulator 2 Server aus.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Euro Truck Simulator 2 Servers.
 
-2. **Datei-Browser öffnen**\
-   Gehe zum Datei-Browser.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-3. **Datei öffnen**\
-   Öffne die Datei `server_config.sii`.
+3. **Schaden abschalten**\
+   Schalte in der Gruppe **Verkehr und Gameplay** den Schalter **Schaden bei Kollisionen** aus. Unfälle zwischen Spielern bleiben dann folgenlos.
 
-4. **Eintrag suchen**\
-   Suche den folgenden Eintrag:
+4. **Speichern und neu starten**\
+   Klicke auf **Prüfen und speichern** und wähle **Neu starten**.
 
-    ```text
-    player_damage: true
-    ```
-
-5. **Wert ändern**\
-   Ändere den Wert auf `false`.
+Der Config-Editor schreibt den Wert als `player_damage: false` in die Datei `server_config.sii`. Da der Server diese Datei beim Stoppen neu schreibt, stoppt der Config-Editor ihn vor dem Speichern immer zuerst.

@@ -6,6 +6,7 @@ description: "Enable server list on an Empyrion server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["empyrion-galactic-survival"]
 author: "EmeraldHost Team"
@@ -27,10 +28,10 @@ You can set whether your server is publicly listed in the server list.
    Navigate to the **Config Editor**.
 
 3. **Enable server list**\
-   Enable the **Server List** toggle and save the setting.
+   In the **General** section, turn on the **Listed in the server list** switch and save the setting. It is on by default.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.
 
 > [!NOTE]
-> When enabled, your server appears in the Steam server browser.
+> When on, your server appears in the public server list. When off, players can only connect directly via the address, see [Join Server](/tutorials/gameserver/empyrion-galactic-survival/join-server).

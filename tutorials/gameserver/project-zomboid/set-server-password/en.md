@@ -6,6 +6,7 @@ description: "Set server password on a Project Zomboid server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["project-zomboid"]
 author: "EmeraldHost Team"
@@ -25,10 +26,10 @@ related: ["gameserver/project-zomboid/download-savegame", "gameserver/project-zo
    Navigate to the **Config Editor**.
 
 3. **Set server password**\
-   Enter the desired password in the **Server Password** field.
+   In the **General** section, enter the desired password in the **Server password** field (up to 64 characters).
 
 4. **Restart the server**\
    Save the setting and restart your server.
 
 > [!TIP]
-> To remove the password and make the server public again, clear the field and save.
+> To remove the password and open the server to everyone again, clear the field and save.

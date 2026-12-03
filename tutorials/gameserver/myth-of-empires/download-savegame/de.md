@@ -6,6 +6,7 @@ description: "Savegame von einem Myth of Empires Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["myth-of-empires"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 3
 related: ["gameserver/myth-of-empires/add-savegame", "gameserver/myth-of-empires/create-backup", "gameserver/myth-of-empires/join-server", "gameserver/myth-of-empires/kick-ban-players"]
 ---
 
-Der Spielstand eines Myth of Empires Servers ist keine einzelne Datei, sondern der komplette Ordner `Saved`. Darin liegen die Welt, alle Bauwerke, die Spielerdaten und Deine Servereinstellungen.
+Der Spielstand eines Myth of Empires Servers ist keine einzelne Datei, sondern der komplette Ordner `Saved`. Darin liegen die Welt, alle Bauwerke und die Spielerdaten.
 
 > [!WARNING]
 > Stoppe Deinen Server, bevor Du die Dateien herunterlädst. Myth of Empires schreibt im laufenden Betrieb regelmäßig in den Spielstand – lädst Du währenddessen herunter, kann er unvollständig oder beschädigt sein.
@@ -45,6 +46,10 @@ Der Spielstand eines Myth of Empires Servers ist keine einzelne Datei, sondern d
 6. **Server starten**\
    Starte Deinen Server wieder.
 
+> [!TIP]
+> **Ohne SFTP**\
+> Auf der Seite **Welten** Deiner Verwaltung lädst Du den Spielstand direkt über **Herunterladen** als Archiv herunter. Das Archiv enthält den Ordner `SaveGames` aus `Saved` mit Welt und Spielerdaten, die Ordner `Config` und `Logs` sind nicht enthalten.
+
 > [!WARNING]
 > Ein Spielstand ist immer der vollständige Ordner `Saved`. Welt- und Spielerdaten liegen dort in mehreren Dateien nebeneinander und gehören zusammen – einzelne Dateien daraus ergeben keinen nutzbaren Spielstand.
 
@@ -53,17 +58,16 @@ Der Spielstand eines Myth of Empires Servers ist keine einzelne Datei, sondern d
 >
 > | Eintrag | Inhalt |
 > |---------|--------|
-> | `Config/WindowsServer/` | Deine Servereinstellungen, unter anderem die `GameUserSettings.ini` |
 > | `Logs/` | Die Protokolldateien Deines Servers |
 >
 > Die übrigen Dateien im Ordner enthalten die Welt und die Spielerdaten. Sichere den Ordner deshalb immer vollständig.
 
 > [!NOTE]
-> Der Konfigurationsordner heißt auch auf Deinem Linux-Server `WindowsServer`. Das ist so gewollt – Myth of Empires stellt nur ein Windows-Serverprogramm bereit, das auf Linux-Servern über eine Kompatibilitätsschicht läuft.
+> Die Einstellungen Deines Servers wie Servername, Karte, PvP oder Admins liegen nicht im Ordner `Saved`. Sie werden bei jedem Start aus dem **Config-Editor** an den Server übergeben.
 
 > [!CAUTION]
 > **Spielstand hängt an der Server-ID**\
-> Der Spielstand wird unter der **Server-ID** Deines Servers abgelegt. Änderst Du diese ID, findet der Server seinen bisherigen Spielstand nicht mehr und legt eine neue, leere Welt an. Notiere Dir die Server-ID Deines Servers, bevor Du den Spielstand woanders wieder einspielst.
+> Der Spielstand gehört zur **Server-ID im Cluster** (Bereich **Cluster**) und zur **Karte** (Bereich **Allgemein**), die Du im **Config-Editor** eingestellt hast. Änderst Du einen der beiden Werte, findet der Server seinen bisherigen Spielstand nicht mehr und legt eine neue, leere Welt an. Notiere Dir beide Werte, bevor Du den Spielstand woanders wieder einspielst.
 
 > [!TIP]
 > **Spielstand wieder einspielen**\

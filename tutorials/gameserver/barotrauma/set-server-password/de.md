@@ -6,6 +6,7 @@ description: "Server Passwort auf einem Barotrauma Server setzen"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -24,8 +25,8 @@ related: ["gameserver/barotrauma/join-server", "gameserver/barotrauma/enable-kar
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Server Passwort setzen**\
-   Trage das gewünschte Passwort im Feld **Server Passwort** ein.
+3. **Server-Passwort setzen**\
+   Trage das gewünschte Passwort im Feld **Server-Passwort** ein. Es darf höchstens 64 Zeichen lang sein und die Zeichen `"`, `<`, `>` und `&` nicht enthalten.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

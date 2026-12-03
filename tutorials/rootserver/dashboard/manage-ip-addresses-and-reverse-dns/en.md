@@ -57,7 +57,7 @@ You cannot change your server's IP addresses, gateway or hostname here. The page
 2. **Open the dialog**\
    On the **Network** page, click **Edit rDNS** in the row of the IPv4 address. The **Edit rDNS for IPv4** dialog opens.
 
-   ![Table of the "Network" page with the primary IPv4 address and the IPv6 network, "Edit rDNS" in the IPv4 row is highlighted](images/01-rdns-bearbeiten.webp)
+   ![Table of the "Network" page with the primary IPv4 address and the IPv6 network, "Edit rDNS" in the IPv4 row is highlighted](images/01-rdns-bearbeiten.en.webp)
 
 3. **Enter the hostname**\
    Under **Hostname (PTR)**, enter the name, e.g. `server.emerald.game`. Only lowercase letters, digits, dots and hyphens are allowed.

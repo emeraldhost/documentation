@@ -6,6 +6,7 @@ description: "Server Namen auf einem Soulmask Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ Du kannst den Anzeigenamen Deines Servers ändern, der in der Serverliste angeze
    Navigiere zum **Config-Editor**.
 
 3. **Server Name ändern**\
-   Trage den gewünschten Namen ein und speichere die Einstellung.
+   Trage im Bereich **Allgemein** im Feld **Servername** den gewünschten Namen ein und speichere die Einstellung. Der Name darf höchstens 64 Zeichen lang sein und keine Anführungszeichen (`"`) enthalten.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

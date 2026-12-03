@@ -6,6 +6,7 @@ description: "Kick and ban players on a 7 Days to Die server"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["7-days-to-die"]
 author: "EmeraldHost Team"
@@ -64,7 +65,7 @@ You can kick and ban players using console commands or by editing the `serveradm
    Open the file `serveradmin.xml` in the directory:
 
    ```text
-   /Saves/serveradmin.xml
+   /.local/share/7DaysToDie/Saves/serveradmin.xml
    ```
 
 4. **Add player to the blacklist**\

@@ -31,27 +31,27 @@ You do not need an account to buy one.
 2. **Choose an amount**\
    Under **Choose an amount**, pick one of the suggested amounts or enter your own amount under **Custom amount**. Amounts between €5 and €250 are possible.
 
-   ![Gift card form with the suggested amounts under "Choose amount" (1) and the "Custom amount" field (2)](images/02-gutschein-betrag-waehlen.webp)
+   ![Gift card form with the suggested amounts under "Choose an amount" (1) and the "Custom amount" field (2)](images/02-gutschein-betrag-waehlen.en.webp)
 
 3. **Set the recipient (optional)**\
    If the code should go straight to the recipient, turn on **Send the gift code directly to the recipient**. Then enter the **Recipient's email** and, if you like, a **Personal message** of up to 500 characters. The recipient's email must differ from yours. Without this option, only you receive the code and pass it on yourself.
 
-   ![Enabled option "Send the gift code directly to the recipient" (1) with the fields "Recipient's email" (2) and "Personal message"](images/03-gutschein-empfaenger-festlegen.webp)
+   ![Ticked option "Send the gift code directly to the recipient" (1) with the fields "Recipient's email" (2) and "Personal message" below it](images/03-gutschein-empfaenger-festlegen.en.webp)
 
 4. **Enter your billing details**\
    Click **Continue to billing details**. Under **Your details**, enter your **Email address**, your name and your **Billing address**. We send the code and the invoice to this email address. If you are signed in, we prefill the fields with your saved data, and the email address of your account cannot be changed.
 
-   !["Your details" step of the gift card form with the prefilled email address and the billing address of Max Mustermann at Musterstraße 1, 12345 Musterstadt (1) and the "Continue to payment method" button in the order summary (2)](images/04-rechnungsdaten-eintragen.webp)
+   !["Your details" step of the gift card form with the prefilled email address and the billing address of Max Mustermann at Musterstraße 1, 12345 Musterstadt (1) and the "Continue to payment method" button in the order summary (2)](images/04-rechnungsdaten-eintragen.en.webp)
 
 5. **Choose a payment method**\
    Click **Continue to payment method** and choose how you want to pay.
 
-   !["Payment method" step of the gift card form with the payment methods credit card and PayPal (1) and the "Continue to confirmation" button in the order summary with the total of €50.00 (2)](images/05-zahlungsmethode-waehlen.webp)
+   !["Payment method" step of the gift card form with the payment methods credit card and PayPal (1) and the "Continue to confirmation" button in the order summary with the total of €50.00 (2)](images/05-zahlungsmethode-waehlen.en.webp)
 
 6. **Confirm and pay**\
    Click **Continue to confirmation**, tick the checkboxes for the terms and click the **Give … as a gift now** button, which shows your amount. Then complete the payment with our payment provider.
 
-   !["Confirm & checkout" step of the gift card form with the boxes for the terms and the immediate start of the service ticked (1) and the "Give €50.00 as a gift now" button in the order summary (2)](images/06-bestaetigen-und-bezahlen.webp)
+   !["Confirm & checkout" step of the gift card form with the boxes for the terms and the immediate start of the service ticked (1) and the "Give €50.00 as a gift now" button in the order summary (2)](images/06-bestaetigen-und-bezahlen.en.webp)
 
 As soon as your payment has arrived, we send the code by email.
 
@@ -71,12 +71,12 @@ To redeem a code, you need an EmeraldHost account with a confirmed email address
 1. **Open the menu**\
    In the dashboard, click your profile picture at the top right and choose **Redeem Gift Card**. The **Redeem gift code** dialog opens.
 
-   ![Open menu under the profile picture with the "Redeem Gift Card" entry highlighted](images/07-gutschein-einloesen-menue.webp)
+   ![Open menu under the profile picture with the "Redeem Gift Card" entry highlighted](images/07-gutschein-einloesen-menue.en.webp)
 
 2. **Enter the code**\
    Enter your code in the **Gift code** field and click **Redeem now**.
 
-   !["Redeem gift code" dialog with a code entered in the "Gift code" field (1) and the "Redeem now" button (2)](images/08-gutscheincode-eingeben.webp)
+   !["Redeem gift code" dialog with a code entered in the "Gift code" field (1) and the "Redeem now" button (2)](images/08-gutscheincode-eingeben.en.webp)
 
 3. **Check your balance**\
    If it worked, you see e.g. "You've successfully redeemed €25.00." and your new balance below it.

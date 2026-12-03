@@ -6,6 +6,7 @@ description: "BeamMP Server Version auf einem BeamMP Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["beammp"]
 author: "EmeraldHost Team"
@@ -24,20 +25,26 @@ related: ["gameserver/beammp/change-server-description", "gameserver/beammp/chan
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Version eintragen**\
-   Trage die gewünschte Version im Feld **BeamMP Server Version** ein.
+3. **Expertenmodus aktivieren**\
+   Wechsle im **Config-Editor** in den **Expertenmodus**. Erst dort siehst Du das Feld für die Version.
+
+4. **Version eintragen**\
+   Trage im Bereich **Server** die gewünschte Version im Feld **Serverversion** ein.
 
    > [!TIP]
    > **Beispiel**
    >
    > ```text
-   > v3.1.0
+   > v3.9.3
    > ```
 
-   Alle verfügbaren Versionen findest Du auf [GitHub](https://github.com/BeamMP/BeamMP-Server/releases). Trage `latest` ein, um immer die neueste Version zu verwenden.
+   Alle verfügbaren Versionen findest Du auf [GitHub](https://github.com/BeamMP/BeamMP-Server/releases). Unterstützt werden Versionen ab `v3.1.2`. Trage `latest` ein (Standard), um immer die neueste Version zu verwenden.
 
-4. **Server neu starten**\
+5. **Automatische Updates prüfen**\
+   Der Schalter **Automatische Updates** im Bereich **Server** muss eingeschaltet sein (Standard). Nur dann wird beim Start auf die eingetragene Version gewechselt. Mit `latest` holt der Server beim Start dann die neueste Version, eine feste Nummer bleibt bei genau dieser Version.
+
+6. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
 
 > [!NOTE]
-> Ungültige Versionen werden automatisch auf die neueste Version zurückgesetzt.
+> Findet der Server die eingetragene Version beim Start nicht, startet er weiter mit der installierten Version. Prüfe in diesem Fall die Schreibweise der Version.

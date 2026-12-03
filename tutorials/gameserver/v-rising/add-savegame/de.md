@@ -6,7 +6,7 @@ description: "Schritt-für-Schritt-Anleitung, wie Du ein Savegame auf Deinem V R
 tags: []
 date: "2025-11-04"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -26,20 +26,25 @@ related: ["gameserver/v-rising/download-savegame", "gameserver/v-rising/install-
 > [!NOTE]
 > Ein lokales Savegame findest Du im folgenden Verzeichnis auf Deinem PC: ```C:\Users\<Benutzername>\AppData\LocalLow\Stunlock Studios\VRising\Saves```
 
+Dein Server speichert jeden Spielstand in einem eigenen Ordner unter `save-data/Saves/v4`. Welchen Ordner er lädt, legt im **Config-Editor** im Bereich **Server und Speichern** das Feld **Name des Spielstands** fest (Standard: `world1`).
+
 1. **Verwaltung öffnen**\
-   Öffne Dein Dashboard und wähle Deinen V Rising Server aus.
+   Öffne die Verwaltung Deines V Rising Servers.
 
 2. **Server stoppen**\
    Stoppe Deinen V Rising Server.
 
 3. **Zum Ordner navigieren**\
-   Navigiere zum Ordner ```Saves/v1```.
+   Öffne den **Datei-Browser** oder verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) und navigiere zum Ordner ```save-data/Saves/v4```.
 
 4. **Savegame-Ordner öffnen**\
-   Öffne den Ordner Deines Savegames.
+   Öffne den Ordner, dessen Name im Feld **Name des Spielstands** steht.
 
 5. **Dateien hochladen**\
    Lösche die vorhandenen Dateien und lade die neuen Dateien Deines gewünschten Savegames hoch.
 
 6. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderungen übernommen werden.
+
+> [!TIP]
+> Möchtest Du Deinen bisherigen Spielstand behalten, lade das Savegame stattdessen in einen neuen Ordner unter `save-data/Saves/v4` hoch und trage dessen Namen im Feld **Name des Spielstands** ein. Erlaubt sind Buchstaben, Ziffern, `_`, `.` und `-`. Der alte Spielstand bleibt dann erhalten.

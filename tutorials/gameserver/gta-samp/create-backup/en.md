@@ -6,7 +6,7 @@ description: "Create a backup of a GTA San Andreas server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["gta-samp"]
 author: "EmeraldHost Team"
@@ -23,10 +23,9 @@ Regular backups of your GTA San Andreas server protect you from data loss – wh
 
 ## When should you create a backup?
 
-- Before switching between SA-MP and open.mp
 - Before installing a new gamemode or a new script version
 - Before installing or updating plugins
-- Before major changes to `server.cfg` or `config.json`
+- Before major changes to `server.cfg`
 - At regular intervals so you always have a safe state to return to
 
 ## Create a backup
@@ -35,7 +34,7 @@ You can find the exact process for creating, managing and restoring a backup in 
 
 ## What should be backed up
 
-SA-MP and open.mp have **no world save**. There is no stored world and no savegame file – everything persistent is created by your gamemode alone. A meaningful backup therefore covers these folders and files:
+SA-MP has **no world save**. There is no stored world and no savegame file – everything persistent is created by your gamemode alone. A meaningful backup therefore covers these folders and files:
 
 | Path | Content |
 |------|---------|
@@ -43,9 +42,8 @@ SA-MP and open.mp have **no world save**. There is no stored world and no savega
 | `/filterscripts/` | Additional scripts |
 | `/plugins/` | Server plugins (`.so`) |
 | `/scriptfiles/` | All data your scripts store themselves |
-| `/models/` | Custom models and textures |
-| `config.json` or `server.cfg` | The server configuration |
-| `bans.json` or `samp.ban` | Your ban list |
+| `server.cfg` | The server configuration |
+| `samp.ban` | Your ban list |
 
 > [!IMPORTANT]
 > If your gamemode stores player data in a **MySQL database**, that data is **not** part of the server files. Back the database up separately as well – a backup of the server files alone is not enough in that case.

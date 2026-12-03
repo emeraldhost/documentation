@@ -6,6 +6,7 @@ description: "Authentifizierungsschlüssel auf einem BeamMP Server hinterlegen"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["beammp"]
 author: "EmeraldHost Team"
@@ -30,7 +31,7 @@ Um Deinen BeamMP Server starten zu können, benötigst Du einen **Authentifizier
    Navigiere zum **Config-Editor**.
 
 4. **Schlüssel eintragen**\
-   Trage den Schlüssel im Feld **Authentifizierungsschlüssel** ein.
+   Trage den Schlüssel im Bereich **Allgemein** im Feld **Auth-Key** ein. Der Key besteht nur aus Buchstaben, Zahlen und `-`.
 
 5. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

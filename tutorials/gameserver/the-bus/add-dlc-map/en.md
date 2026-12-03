@@ -6,6 +6,7 @@ description: "Play a DLC map like Hamburg City on a The Bus server"
 tags: []
 date: "2026-10-05"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-bus"]
 author: "EmeraldHost Team"
@@ -24,7 +25,7 @@ Since **Update 1.2**, Hamburg works properly on dedicated servers as well. This 
 ## Requirements
 
 - **All players own the DLC:** Every player who wants to play on the map must own the **Hamburg City** DLC on Steam. All players must own the same DLCs to use them together.
-- **Game and server are up to date:** Keep your game and your server up to date. To do so, set the **Auto Update** field to `1` in the **Config Editor** in the dashboard, so your server updates automatically on every start.
+- **Game and server are up to date:** Keep your game and your server up to date. To do so, turn on the **Automatic updates** switch in the **Config Editor** in the dashboard, so your server updates automatically on every start.
 - **Admin permissions:** You need Owner or Admin permissions or your server's admin password, see [Add Admin](/tutorials/gameserver/the-bus/add-admin).
 
 > [!NOTE]
@@ -91,7 +92,7 @@ Switching back to the default map works the same way: select the map Berlin unde
 
 | Problem | Solution |
 |---------|----------|
-| The map is not listed | Update your server (set the **Auto Update** field to `1` and restart the server) and your game. Keep server and game up to date. |
+| The map is not listed | Update your server (turn on the **Automatic updates** switch and restart the server) and your game. Keep server and game up to date. |
 | Players can't join | If your server requires players to own the DLC to join, players without the DLC cannot join. Also check that server and game are up to date. All players must own the same DLCs to use them together. |
 
 > [!TIP]

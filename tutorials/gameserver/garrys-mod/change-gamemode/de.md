@@ -6,6 +6,7 @@ description: "Gamemode auf einem Garry's Mod Server ändern"
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -17,7 +18,7 @@ short_title: "Gamemode ändern"
 sort: 6
 related: ["gameserver/garrys-mod/change-map", "gameserver/garrys-mod/install-darkrp", "gameserver/garrys-mod/set-up-star-wars-rp-server", "gameserver/garrys-mod/set-up-ttt"]
 ---
-Der Gamemode legt fest, was auf Deinem Server gespielt wird – zum Beispiel Sandbox, Trouble in Terrorist Town (TTT) oder DarkRP. Du wählst ihn in der Verwaltung über das Feld **Gamemode** aus. Eingetragen wird dort immer der **Ordnername** des Gamemodes, nicht sein Anzeigename.
+Der Gamemode legt fest, was auf Deinem Server gespielt wird – zum Beispiel Sandbox, Trouble in Terrorist Town (TTT) oder DarkRP. Du wählst ihn in der Verwaltung über das Feld **Spielmodus** aus. Eingetragen wird dort immer der **Ordnername** des Gamemodes, nicht sein Anzeigename.
 
 > [!WARNING]
 > Erstelle vor einem Wechsel des Gamemodes ein [Backup](/tutorials/gameserver/garrys-mod/create-backup). So kannst Du jederzeit zu Deinem bisherigen Stand zurückkehren.
@@ -36,7 +37,7 @@ Auf einem frisch installierten Server sind nur diese Gamemodes vorhanden:
 
 ## Den richtigen Ordnernamen finden
 
-Im Feld **Gamemode** trägst Du den Ordnernamen ein – nicht den Titel aus dem Workshop. Aus „Trouble in Terrorist Town“ wird zum Beispiel `terrortown`, aus „Prop Hunt: Enhanced“ wird `prop_hunt`.
+Im Feld **Spielmodus** trägst Du den Ordnernamen ein – nicht den Titel aus dem Workshop. Aus „Trouble in Terrorist Town“ wird zum Beispiel `terrortown`, aus „Prop Hunt: Enhanced“ wird `prop_hunt`.
 
 - **Per SFTP hochgeladen:** Der Ordnername ist der Name des Ordners unter `/garrysmod/gamemodes/`, in dem die gleichnamige `.txt`-Datei liegt.
 - **Aus dem Workshop:** Der Ordnername steht meist in der Beschreibung des Workshop-Eintrags. Findest Du ihn dort nicht, frag beim Autor des Gamemodes nach.
@@ -53,14 +54,14 @@ Einige bekannte Gamemodes im Überblick:
 | Murder | `murder` | `187073946` | `md_…`, `mu_…`, `murder_…` |
 
 > [!IMPORTANT]
-> Der Ordnername, der Name der `.txt`-Datei und der Eintrag im Feld **Gamemode** müssen identisch und kleingeschrieben sein – zum Beispiel `darkrp`, nicht `DarkRP`.
+> Der Ordnername, der Name der `.txt`-Datei und der Eintrag im Feld **Spielmodus** müssen identisch und kleingeschrieben sein – zum Beispiel `darkrp`, nicht `DarkRP`.
 
 ## Gamemode über den Workshop installieren
 
 Am einfachsten installierst Du einen Gamemode über die Workshop Collection Deines Servers.
 
 1. **Gamemode zur Collection hinzufügen**\
-   Füge den Gamemode im [Steam Workshop für Garry's Mod](https://steamcommunity.com/app/4000/workshop/) zu der Collection hinzu, die Dein Server lädt. Wie Du eine Collection erstellst und im Feld **Workshop ID** einträgst, erfährst Du unter [Mods hinzufügen](/tutorials/gameserver/garrys-mod/add-mods).
+   Füge den Gamemode im [Steam Workshop für Garry's Mod](https://steamcommunity.com/app/4000/workshop/) zu der Collection hinzu, die Dein Server lädt. Wie Du eine Collection erstellst und im Feld **Workshop-Kollektion** einträgst, erfährst Du unter [Mods hinzufügen](/tutorials/gameserver/garrys-mod/add-mods).
 
 2. **Ordnernamen herausfinden**\
    Finde den Ordnernamen des Gamemodes heraus, wie unter [Den richtigen Ordnernamen finden](#den-richtigen-ordnernamen-finden) beschrieben.
@@ -115,14 +116,14 @@ Gamemodes, die nicht aus dem Workshop stammen (zum Beispiel von GitHub), lädst 
    Navigiere zum **Config-Editor**.
 
 3. **Gamemode eintragen**\
-   Trage im Feld **Gamemode** den Ordnernamen des Gamemodes ein, zum Beispiel `terrortown`. Der Server startet damit mit dem Parameter:
+   Trage im Feld **Spielmodus** den Ordnernamen des Gamemodes ein, zum Beispiel `terrortown`. Der Server startet damit mit dem Parameter:
 
    ```text
    +gamemode terrortown
    ```
 
 4. **Passende Map eintragen**\
-   Trage im Feld **Map** eine Map ein, die zum Gamemode passt. Die Standard-Map `gm_flatgrass` ist für Sandbox gedacht. Wie Du eine andere Map einträgst, erfährst Du unter [Map ändern](/tutorials/gameserver/garrys-mod/change-map).
+   Trage im Feld **Startkarte** eine Map ein, die zum Gamemode passt. Die Standard-Map `gm_flatgrass` ist für Sandbox gedacht. Wie Du eine andere Map einträgst, erfährst Du unter [Map ändern](/tutorials/gameserver/garrys-mod/change-map).
 
 5. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

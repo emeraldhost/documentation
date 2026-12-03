@@ -33,17 +33,17 @@ A **backup** saves the current state of your TeamSpeak server as a so-called sna
 2. **Open backups**\
    In the left sidebar, click **Backups**.
 
-   ![Sidebar of the TeamSpeak server with the "Management" group and the "Backups" entry highlighted (1)](images/02-backups-oeffnen.webp)
+   ![Sidebar of the TeamSpeak server with the "Management" group and the "Backups" entry highlighted (1)](images/02-backups-oeffnen.en.webp)
 
 3. **Create a new backup**\
    Click **Create Backup**. The **Create Backup** dialog opens.
 
-   ![Backup list with two backups and the "Create Backup" button highlighted (1)](images/03-backup-erstellen.webp)
+   ![Backup list with two backups and the "Create Backup" button highlighted (1)](images/03-backup-erstellen.en.webp)
 
 4. **Name the backup**\
    Enter a name in the **Backup Name** field that helps you recognize the backup later, e.g. "Before channel rework".
 
-   !["Create Backup" dialog with the backup name "Vor Umbau der Channels" (1) and the "Create" button highlighted (2)](images/04-backup-benennen.webp)
+   !["Create Backup" dialog with the backup name "Before reorganizing the channels" (1) and the "Create" button highlighted (2)](images/04-backup-benennen.en.webp)
 
 5. **Start the backup**\
    Click **Create**. The backup then appears in the table with **Name**, **Size** and under **Created** when it was created.
@@ -55,7 +55,7 @@ A **backup** saves the current state of your TeamSpeak server as a so-called sna
 
 How many backups you can create depends on your package. At the top of the **Backups** page, you see how many slots are still free, e.g. "3 of 5 backups left". If the slots are not enough, click **Add backup slots**. This opens the **Change Resources** dialog, where you book more backup slots. You see the price there before you confirm. You only see the button if you may change resources (reserved for the team owner) and your package offers more backup slots. Learn more in [Upgrade or downgrade](/tutorials/general/billing/upgrade-or-downgrade).
 
-![Header of the "Backups" page with the hint "3 of 5 backups left" highlighted (1), the slot bar next to it, and the "Add backup slots" button (2)](images/05-backup-plaetze.webp)
+![Header of the "Backups" page with the hint "3 of 5 backups left" highlighted (1), the slot bar next to it, and the "Add backup slots" button (2)](images/05-backup-plaetze.en.webp)
 
 ### When all slots are used
 
@@ -66,7 +66,7 @@ If all slots are used, the **Create Backup** dialog shows a notice such as "You 
 - **Free up space by hand**\
   First delete a backup you no longer need, or, as the team owner, book more slots via **Add backup slots** if your package offers them.
 
-!["Create Backup" dialog with all slots used, the notice "You have 5 of 5 backups" and the option "Automatically delete oldest backup" highlighted (1)](images/06-alle-plaetze-belegt.webp)
+!["Create Backup" dialog with all slots used, the notice "You have 5 of 5 backups" and the option "Automatically delete oldest backup" highlighted (1)](images/06-alle-plaetze-belegt.en.webp)
 
 Without the tick and without a free slot, no new backup is created.
 
@@ -81,7 +81,7 @@ Without the tick and without a free slot, no new backup is created.
 2. **Choose restore**\
    Click **Restore**. The **Restore Backup** dialog opens and shows you once more which backup you are restoring your server from.
 
-   ![Backup list with the menu of the backup "Vor Umbau der Channels" open and the "Restore" entry highlighted (1)](images/07-backup-wiederherstellen.webp)
+   ![Backup list with the menu of the backup "Before reorganizing the channels" open and the "Restore" entry highlighted (1)](images/07-backup-wiederherstellen.en.webp)
 
 3. **Start the restore**\
    Click **Restore** to start, or **Cancel** to leave everything as it is.
@@ -115,7 +115,7 @@ Under **Scheduled Tasks**, you have your server create a backup automatically on
 3. **Choose the backup action**\
    Under **Action**, choose **Backup**. Under **Backup slots**, you see how many slots are already used.
 
-   !["Create schedule" wizard with the action "Backup", the "Backup slots" display (1) and the enabled option "Auto-cleanup old backups" (2) highlighted](images/08-automatische-backups.webp)
+   !["Create schedule" wizard with the action "Backup", the "Backup slots" display (1) and the enabled option "Auto-cleanup old backups" (2) highlighted](images/08-automatische-backups.en.webp)
 
 4. **Auto-cleanup old backups**\
    The **Auto-cleanup old backups** option is already switched on for a new backup schedule. If all slots are used, the oldest backup is then deleted. Click **Next**.

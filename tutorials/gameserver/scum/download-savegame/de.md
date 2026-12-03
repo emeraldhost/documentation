@@ -6,6 +6,7 @@ description: "Savegame von einem SCUM Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scum"]
 author: "EmeraldHost Team"
@@ -22,6 +23,9 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 
 > [!WARNING]
 > Stoppe Deinen Server, bevor Du die Dateien herunterlädst. SCUM schreibt im laufenden Betrieb ständig in die Datenbank – Du würdest sonst einen unvollständigen oder beschädigten Spielstand herunterladen.
+
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung unter **Welten**: Dort lädst Du den Spielstand über **Herunterladen** auf Deinen PC. Die Datenbank und ihre beiden Begleitdateien werden dabei immer zusammen übernommen, siehe [Welten verwalten](/tutorials/gameserver/manage-worlds).
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.

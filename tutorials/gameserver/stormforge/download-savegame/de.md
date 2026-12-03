@@ -6,6 +6,7 @@ description: "Lade die Welt Deines Stormforge Servers per SFTP auf Deinen PC her
 tags: []
 date: "2026-11-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["stormforge"]
 author: "EmeraldHost Team"
@@ -59,6 +60,10 @@ Stormforge speichert jede Welt in einem eigenen Ordner unter `/saves/Worlds/`. D
 > [!NOTE]
 > **Mehrere Ordner vorhanden?**\
 > In `/saves/Worlds/` können mehrere Welt-Ordner nebeneinander liegen. Geladen wird nur die Welt, deren ID in `worldPrefabID` steht.
+
+> [!TIP]
+> **Ohne SFTP**\
+> In der Verwaltung unter **Welten** lädst Du eine Welt über **Herunterladen** auf Deinen PC. Stoppe Deinen Server auch dafür vorher.
 
 > [!TIP]
 > **Welteinstellungen mit sichern**\

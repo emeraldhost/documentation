@@ -6,7 +6,7 @@ description: "Savegame von einem Valheim Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-09-24"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -20,6 +20,9 @@ related: ["gameserver/valheim/add-admin", "gameserver/valheim/install-bepinex", 
 ---
 
 Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – zum Beispiel als zusätzliche Sicherung, zum Archivieren einer Welt oder um sie auf einen anderen Server zu übertragen.
+
+> [!TIP]
+> Ohne SFTP geht es auf der Seite **Welten** Deiner Verwaltung: Dort lädst Du jede Welt mit einem Klick herunter. Mehr dazu erfährst Du unter [Welten verwalten](/tutorials/gameserver/manage-worlds).
 
 > [!WARNING]
 > Stoppe Deinen Server, bevor Du die Dateien herunterlädst. Während der Server läuft, speichert er regelmäßig – Du würdest sonst einen unvollständigen oder beschädigten Spielstand herunterladen.
@@ -44,7 +47,7 @@ Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – 
    Starte Deinen Server wieder.
 
 > [!TIP]
-> Welcher Ordner zu Deiner Welt gehört, erkennst Du am Feld **Welt Name** im **Config-Editor** der Verwaltung. Steht dort z.B. `MeineWelt`, benötigst Du den Ordner `MeineWelt`. Ordner mit `_backup_` im Namen sind Sicherungen und nicht der aktuelle Stand.
+> Welcher Ordner zu Deiner Welt gehört, erkennst Du am Feld **Weltname** im **Config-Editor** der Verwaltung. Steht dort z.B. `MeineWelt`, benötigst Du den Ordner `MeineWelt`. Ordner mit `_backup_` im Namen sind Sicherungen und nicht der aktuelle Stand.
 
 > [!TIP]
 > **Spielstand wieder einspielen**\

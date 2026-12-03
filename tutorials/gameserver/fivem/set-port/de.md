@@ -6,6 +6,7 @@ description: "Gameserver Port auf einem FiveM Server richtig einstellen"
 tags: []
 date: "2026-04-09"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -18,13 +19,7 @@ sort: 3
 related: ["gameserver/fivem/kick-ban-players", "gameserver/fivem/set-license-key", "gameserver/fivem/set-steam-web-api-key", "gameserver/fivem/set-up-database"]
 ---
 
-Wenn Du beim **txAdmin Setup** nicht die `server.cfg` aus dem Hauptverzeichnis `/home/container` verwendet hast, wird der Standard-Port `30120` verwendet. Da Dein Gameserver jedoch einen anderen Port nutzt, kommt es zu folgendem Fehler:
-
-```text
-Connection refused - CURL error code 7
-```
-
-Du musst den korrekten Port Deines Gameservers manuell in der `server.cfg` eintragen.
+Den Port Deines FiveM Servers legt EmeraldHost fest. Du musst ihn weder in der `server.cfg` noch im **txAdmin Setup** selbst eintragen: Er wird bei jedem Serverstart automatisch gesetzt, mit und ohne txAdmin. Einen anderen Port kannst Du nicht einstellen.
 
 ## Wo befindet sich die server.cfg?
 
@@ -32,9 +27,12 @@ Je nachdem, wie Du txAdmin eingerichtet hast, kann sich die `server.cfg` an vers
 
 | Setup | Pfad |
 |-------|------|
-| Standard (empfohlen) | `/home/container/server.cfg` |
+| Ohne txAdmin | `/home/container/server.cfg` |
+| txAdmin mit der vorhandenen `server.cfg` | `/home/container/server.cfg` |
 | txAdmin Recipe / Deployer | `/home/container/txData/<Profilname>/server.cfg` |
 | Manueller Import | Pfad, den Du beim Import angegeben hast |
+
+Ohne txAdmin startet Dein Server immer mit der `server.cfg` im Hauptverzeichnis. Mit txAdmin nutzt er die `server.cfg` Deines txAdmin-Profils. Im **Config-Editor** bearbeitest Du mit eingeschaltetem txAdmin genau diese Datei, sobald die Einrichtung in txAdmin abgeschlossen ist.
 
 > [!TIP]
 > Du kannst die `server.cfg` auch direkt über den **CFG Editor** in der txAdmin Web-Oberfläche bearbeiten.
@@ -44,33 +42,18 @@ Je nachdem, wie Du txAdmin eingerichtet hast, kann sich die `server.cfg` an vers
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
 
-2. **Port notieren**\
-   Notiere Dir den **Standard Port** Deines Gameservers aus den Server-Informationen.
+2. **Port ablesen**\
+   In der **Übersicht** steht in der Box **Server Informationen** unter **IP-Adresse** die Adresse Deines Servers samt Port (`IP:Port`).
+
+> [!NOTE]
+> Der Port der txAdmin Web-Oberfläche ist ein anderer. Du findest ihn im **Config-Editor** im **Expertenmodus** unter **txAdmin-Port**, siehe [txAdmin aktivieren](/tutorials/gameserver/fivem/enable-txadmin).
 
 ## Port in der server.cfg setzen
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+Das musst Du nicht selbst tun:
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+- **Ohne txAdmin** schreibt die Verwaltung die Zeilen `endpoint_add_tcp` und `endpoint_add_udp` der `server.cfg` im Hauptverzeichnis bei jedem Start mit dem Port Deines Servers neu.
+- **Mit txAdmin** setzt txAdmin den Port Deines Servers beim Start selbst. Im **Config-Editor** sind diese beiden Zeilen in der `server.cfg` Deines txAdmin-Profils deshalb gesperrt.
 
-3. **server.cfg öffnen**\
-   Öffne die `server.cfg`, die Du beim txAdmin Setup verwendet hast (siehe Tabelle oben).
-
-4. **Endpunkte anpassen**\
-   Suche die folgenden Zeilen und ersetze `30120` durch Deinen tatsächlichen Port:
-
-   ```text
-   endpoint_add_tcp "0.0.0.0:DEIN_PORT"
-   endpoint_add_udp "0.0.0.0:DEIN_PORT"
-   ```
-
-   > [!WARNING]
-   > Der `endpoint_add_udp` muss **vor** dem `endpoint_add_tcp` stehen, sonst funktioniert die Port-Änderung nicht korrekt.
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
-
-> [!TIP]
-> Wir empfehlen, beim txAdmin Setup immer die `server.cfg` aus dem Hauptverzeichnis `/home/container` zu verwenden. Diese ist bereits mit dem korrekten Port Deines Gameservers vorkonfiguriert.
+> [!WARNING]
+> Änderst Du `endpoint_add_tcp` oder `endpoint_add_udp` in der `server.cfg` im Hauptverzeichnis von Hand, ist Deine Änderung beim nächsten Start wieder überschrieben.

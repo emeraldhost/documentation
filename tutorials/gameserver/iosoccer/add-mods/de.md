@@ -6,7 +6,7 @@ description: "Mods und Plugins auf einem IOSoccer Server hinzufügen"
 tags: []
 date: "2026-07-31"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["iosoccer"]
 author: "EmeraldHost Team"
@@ -130,7 +130,7 @@ Die Kartenrotation steht in einer Textdatei mit einem Kartennamen pro Zeile, jew
 /iosoccer/mapcycle.txt
 ```
 
-Welche Datei verwendet wird, legst Du in der `/iosoccer/cfg/server.cfg` fest:
+Welche Datei verwendet wird, wählst Du in der Verwaltung im **Config-Editor** im Bereich **Allgemein** im Feld **Kartenrotation**. Neben **Standard** (`mapcycle.txt`) stehen dort die mitgelieferten Listen für 4v4, 5v5, 6v6, 8v8 und 11v11 zur Auswahl (`mapcycle_4v4.txt` bis `mapcycle_11v11.txt`). Das Feld schreibt den Wert `mapcyclefile` in die `/iosoccer/cfg/server.cfg`:
 
 ```text
 mapcyclefile "mapcycle.txt"
@@ -143,7 +143,7 @@ mapcyclefile "mapcycle.txt"
 > Trage eigene Karten zusätzlich in die verwendete Mapcycle-Datei ein, damit sie auch in der regulären Rotation auftauchen und nicht nur per `changelevel` erreichbar sind.
 
 > [!NOTE]
-> Mit welcher Karte Dein Server startet, legt das Feld **Map** in der **Verwaltung** fest – dieser Wert wird bei jedem Start übergeben. Die Mapcycle-Datei bestimmt nur, welche Karte danach als Nächstes an der Reihe ist.
+> Mit welcher Karte Dein Server startet, legt in der Verwaltung im **Config-Editor** das Feld **Startkarte** fest (Standard `8v8_vienna`) – dieser Wert wird bei jedem Start übergeben. Das Präfix der Karte muss zur Spielerzahl passen, zum Beispiel `8v8`. Die Mapcycle-Datei bestimmt nur, welche Karte danach als Nächstes an der Reihe ist.
 
 ## Eigene Karten an Spieler ausliefern
 

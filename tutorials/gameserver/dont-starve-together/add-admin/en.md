@@ -6,6 +6,7 @@ description: "Add an admin to a Don’t Starve Together server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dont-starve-together"]
 author: "EmeraldHost Team"
@@ -48,6 +49,10 @@ There are several ways to find your Klei user ID:
 
 ## Add the admin
 
+The easiest way is to add admins in the dashboard: open the **Players** page in the left sidebar and add the Klei user ID in the **Admins** tab. The dashboard writes it into `adminlist.txt`, and the change takes effect after the next restart. To learn how the page works, see [Manage players](/tutorials/gameserver/manage-players).
+
+Alternatively, edit the file yourself:
+
 1. **Stop the server**\
    Stop your server via the dashboard.
 
@@ -55,7 +60,7 @@ There are several ways to find your Klei user ID:
    Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection) or use the file browser in the dashboard.
 
 3. **Open the cluster folder**\
-   Navigate to the folder that contains the `cluster.ini` file. That is your cluster folder.
+   Navigate to the `/DoNotStarveTogether/config/server/` folder. That is your cluster folder, and it also contains the `cluster.ini` file.
 
 4. **Open adminlist.txt**\
    Open the `adminlist.txt` file there. If it does not exist yet, create it:

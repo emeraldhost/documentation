@@ -6,7 +6,7 @@ description: "Join a RAGE:MP server"
 tags: []
 date: "2026-04-09"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["ragemp"]
 author: "EmeraldHost Team"
@@ -25,6 +25,9 @@ related: ["gameserver/ragemp/add-scripts", "gameserver/ragemp/create-backup"]
 > You can find the IP address and port of your server in the **dashboard** of your server under the overview.
 
 ## Search by server name
+
+> [!IMPORTANT]
+> Your server only shows up in the server list if the **Listed in the server list** switch is on in the dashboard in the **Config Editor**. You set the displayed name in the **Server name** field. Save the setting and restart your server.
 
 1. **Start RAGE Multiplayer**\
    Launch RAGE Multiplayer.

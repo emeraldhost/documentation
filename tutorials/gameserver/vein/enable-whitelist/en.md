@@ -6,6 +6,7 @@ description: "Enable whitelist on a VEIN server"
 tags: []
 date: "2026-03-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["vein"]
 author: "EmeraldHost Team"
@@ -18,10 +19,12 @@ sort: 5
 related: ["gameserver/vein/create-backup", "gameserver/vein/download-savegame", "gameserver/vein/join-server", "gameserver/vein/kick-ban-players"]
 ---
 
-With the whitelist you can restrict access to your server to specific players.
+With the whitelist you can restrict access to your server to specific players. You add players via SFTP in the `Game.ini` file.
 
 > [!TIP]
 > Here you can find a guide on how to find your [SteamID64](/tutorials/gameserver/steamid64-find-out).
+
+## Via SFTP in the Game.ini
 
 1. **Stop the server**\
    Stop your server via the dashboard.
@@ -37,12 +40,12 @@ With the whitelist you can restrict access to your server to specific players.
    ```
 
 4. **Add players to whitelist**\
-   Add the section `[/Script/Vein.VeinGameStateBase]` (if not already present) and enter the SteamID64 of each player:
+   After the installation, the section `[/Script/Vein.VeinGameStateBase]` contains the empty line `WhitelistedPlayers=`. Enter the first SteamID64 there and write every further one on a new line starting with a `+`. Without the `+`, only the last line counts:
 
    ```ini
    [/Script/Vein.VeinGameStateBase]
    WhitelistedPlayers=76561198012345678
-   WhitelistedPlayers=76561198087654321
+   +WhitelistedPlayers=76561198087654321
    ```
 
 5. **Start the server**\

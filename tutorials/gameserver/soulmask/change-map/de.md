@@ -6,6 +6,7 @@ description: "Map auf einem Soulmask Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -30,15 +31,18 @@ Du kannst zwischen den verfügbaren Maps wechseln.
    Navigiere zum **Config-Editor**.
 
 3. **Map auswählen**\
-   Ändere die Map-Einstellung auf den gewünschten Wert:
+   Wähle im Bereich **Welt und Speichern** im Feld **Karte** die gewünschte Map aus:
 
-   | Wert | Map |
-   |------|-----|
-   | `Level01_Main` | Cloud Mist Forest (Standard) |
-   | `DLC_Level01_Main` | Shifting Sands (DLC) |
+   | Auswahl | Ordner der Welt auf dem Server |
+   |---------|--------------------------------|
+   | **Cloud Mist Forest** (Standard) | `Level01_Main` |
+   | **Shifting Sands** (DLC) | `DLC_Level01_Main` |
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
 
+> [!NOTE]
+> Jede Map hat ihre eigene Welt. Wechselst Du zum ersten Mal auf eine Map, startet der Server dort eine neue Welt. Die Welt der anderen Map bleibt in ihrem Ordner erhalten und wird wieder geladen, sobald Du zurückwechselst.
+
 > [!TIP]
-> Wenn Du beide Maps gleichzeitig betreiben und Spielern den Wechsel zwischen den Maps ermöglichen möchtest, benötigst Du einen Server-Cluster mit zwei Servern. Siehe [Shifting Sands einrichten](/tutorials/gameserver/soulmask/setup-shifting-sands).
+> Einen Cross-Map-Verbund aus zwei Servern, in dem Spieler zwischen beiden Maps reisen, kannst Du derzeit nicht selbst in der Verwaltung einrichten. Mehr dazu unter [Shifting Sands einrichten](/tutorials/gameserver/soulmask/setup-shifting-sands).

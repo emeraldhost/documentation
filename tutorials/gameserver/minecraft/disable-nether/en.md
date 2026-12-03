@@ -46,7 +46,7 @@ When the Nether is disabled, nether portals stop working and players can no long
    allow-nether=false
    ```
 
-   !["Edit File" dialog with the server.properties and the line allow-nether=false, the "Save" button is highlighted](images/01-server-properties-nether.webp)
+   !["Edit File" dialog with the server.properties and the line allow-nether=false, the "Save" button is highlighted](images/01-server-properties-nether.en.webp)
 
 5. **Start the server**\
    Save the file and start your server.

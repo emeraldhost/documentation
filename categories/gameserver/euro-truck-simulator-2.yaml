@@ -4,6 +4,10 @@ name:
   en: "Euro Truck Simulator 2"
   de: "Euro Truck Simulator 2"
 
+slug:
+  en: "euro-truck-simulator-2"
+  de: "euro-truck-simulator-2"
+
 description:
   en: "Tutorials for the Euro Truck Simulator 2 game server."
   de: "Anleitungen für den Euro Truck Simulator 2 Gameserver."

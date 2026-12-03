@@ -6,6 +6,7 @@ description: "Add a savegame to a Voyagers of Nera server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["voyagers-of-nera"]
 author: "EmeraldHost Team"
@@ -57,7 +58,7 @@ You only need this section if you want to transfer a savegame from your own PC. 
    ```
 
    > [!NOTE]
-   > If the folder does not exist yet, start the server once so the folder structure is created. Stop it again afterwards before uploading the files.
+   > The dashboard already creates the folder when your server is installed. If your server has never started, it only contains the `CustomConfig` folder and there is no savegame folder yet that you would have to remove in the next step.
 
 4. **Remove the current savegame**\
    Delete the existing folder with the random string in its name. That is the world your server generated itself on the first start.
@@ -79,4 +80,4 @@ You only need this section if you want to transfer a savegame from your own PC. 
 > Besides `CustomConfig` there should be exactly one savegame folder inside `PersistedData`. If several worlds remain there, it is not clear which one your server loads.
 
 > [!NOTE]
-> The server saves automatically. The interval is set in the **dashboard** through the autosave value – it is given in seconds.
+> The server saves automatically, but not when it stops. You set how often it saves in the dashboard in the **Config Editor** in **Expert mode** in the **Auto save every** field. The value is given in seconds, from `10` to `900`, the default is `300`.

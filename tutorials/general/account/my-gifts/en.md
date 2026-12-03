@@ -36,7 +36,7 @@ In the page header, **To the calendar** takes you back to the running calendar. 
 
 At the top of the page you see key figures about your gifts:
 
-![Key figures on "My gifts": "Open gifts" with 2 and "The next one expires in 30 hrs" highlighted (1), next to it the tickets for Sunday, 06.12., the tickets for the main prize and a streak of 2 of 7 days](images/01-uebersicht-kennzahlen.webp)
+![Key figures on "My gifts": "Open gifts" with 2 and "The next one expires in 30 hr" highlighted (1), next to it the tickets for Sunday, 6 Dec, the tickets for the main prize and a streak of 2 of 7 days](images/01-uebersicht-kennzahlen.en.webp)
 
 | Figure | Meaning |
 | --- | --- |
@@ -55,7 +55,7 @@ Below that your open gifts follow as cards. Each card shows the kind of gift, ho
 2. **Copy the code**\
    Click the copy icon next to the code. You see "Code copied".
 
-   ![Turned gift card of door 14 with the code and the copy icon in the "Your code" field (1) and the "Redeem" button below the card (2), with "Expires in 30 hrs" above it](images/01-code-kopieren-einloesen.webp)
+   ![Turned gift card of door 14 with the code and the copy icon in the "Your code" field (1) and the "Redeem" button below the card (2), with "Runs out in 30 hr" above it](images/01-code-kopieren-einloesen.en.webp)
 
 3. **Redeem the code**\
    Click **Redeem** below the card. You land on the page where you can use the code, e.g. the matching order page.
@@ -80,7 +80,7 @@ For a credit code, **Add to balance** is shown below the card. If you click it, 
 
 Redeemed and expired gifts are listed under **History**. With the filters **All**, **Redeemed** and **Expired** you narrow down the list. A filter only appears if it has entries, e.g. **Redeemed (2)**.
 
-!["History" section with an expired discount code and the filters "All" and "Expired (1)" highlighted](images/03-verlauf-filtern.webp)
+!["History" section with an expired discount code and the filters "All" and "Expired (1)" highlighted](images/03-verlauf-filtern.en.webp)
 
 ## After the calendar ends
 
@@ -90,6 +90,6 @@ Your open codes stay valid after the calendar ends, each until its own expiry. A
 
 If you won a prize draw, the **Your main prize** or **Your prize** card with the status **Details missing** is shown at the top of the page. Here you enter your shipping address and your choice and click **Save details**. This also works while the calendar is paused or after it has ended.
 
-!["Your prize" card with the status "Details missing" (1), the shipping address taken from the billing details and the "Save details" button (2) highlighted](images/02-gewinnangaben-machen.webp)
+!["Your prize" card with the status "Details missing" (1), the shipping address taken from the billing details and the "Save details" button (2) highlighted](images/02-gewinnangaben-machen.en.webp)
 
 The individual fields and all statuses are explained in [Use the Advent calendar](/tutorials/general/account/advent-calendar) in the section "Claim a prize". If something does not work, open a [support ticket](/tutorials/general/create-support-ticket) in the dashboard.

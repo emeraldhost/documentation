@@ -41,7 +41,7 @@ The **MOTD** (message of the day) is the server message players see below your s
 5. **Check the preview**\
    Next to the input fields, or below them on narrow screens, under **Preview in the server list**, you see how your server appears in the server list: with server icon, player count and your message. Every player sets the name in the first line themselves, it is not part of the MOTD.
 
-   ![Config editor, "Server message (MOTD)" field: the two lines with §aWillkommen auf emerald.game and §7Survival mit Freunden with the color swatches and formats under "Insert into line 2" (1) and the "Preview in the server list" (2)](images/01-motd.webp)
+   ![Config editor, "Server message (MOTD)" field: the two lines with §aWelcome to emerald.game and §7Survival with friends with the color swatches and formats under "Insert into line 2" (1) and the "Preview in the server list" (2)](images/01-motd.en.webp)
 
 6. **Review and save**\
    The **Unsaved changes** bar appears at the bottom. Click **Review and save**. If your server is stopped, the change is saved right away and applies on the next start.
@@ -56,7 +56,7 @@ The **MOTD** (message of the day) is the server message players see below your s
 
    Then click **Stop, save and start** or **Stop and save**.
 
-   !["Save changes" dialog with the change to "Server message (MOTD)", under "When saving" "Restart" is chosen and "No restart" is locked (1), the "Stop, save and start" button (2)](images/02-aenderungen-speichern.webp)
+   !["Save changes" dialog with the change to "Server message (MOTD)", under "When saving" "Restart" is chosen and "No restart" is locked (1), the "Stop, save and start" button (2)](images/02-aenderungen-speichern.en.webp)
 
 > [!NOTE]
 > The MOTD is stored in the file `server.properties`, which your server overwrites when it stops. That is why the **No restart** option is locked for this change: the server has to be stopped to save. All players are disconnected in the process.
@@ -75,10 +75,10 @@ You can also change the MOTD directly in the file `server.properties`, for examp
    Find the line that starts with `motd=` and change the text after it:
 
    ```properties
-   motd=Welcome to our server!
+   motd=Welcome to our Minecraft server!
    ```
 
-   !["Edit File" dialog with the file server.properties, the line motd=Welcome to our server! (1) and the "Save" button (2) are highlighted](images/03-server-properties-motd.en.webp)
+   !["Edit File" dialog with the file server.properties, the line motd=Welcome to our Minecraft server! (1) and the "Save" button (2) are highlighted](images/03-server-properties-motd.en.webp)
 
 4. **Save and start**\
    Save the file and click **Start** in the header.

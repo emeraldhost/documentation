@@ -6,6 +6,7 @@ description: "Admin auf einem Unturned Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["unturned"]
 author: "EmeraldHost Team"
@@ -25,7 +26,9 @@ Unturned kennt zwei Stufen: den **Owner**, der dauerhaft in der Konfiguration hi
 
 ## Owner eintragen
 
-Der Owner ist der Serverbesitzer. Der Eintrag steht in der Konfiguration und bleibt über Neustarts hinweg erhalten.
+Der Owner ist der Serverbesitzer und ist auf dem Server automatisch Admin. Der Eintrag steht in der Konfiguration und bleibt über Neustarts hinweg erhalten.
+
+Am einfachsten trägst Du Deine SteamID64 in der Verwaltung im **Config-Editor** im Bereich **Allgemein** im Feld **Besitzer (SteamID64)** ein und startest Deinen Server neu. Der **Config-Editor** schreibt den Wert als `Owner` in die Datei `Commands.dat`. Alternativ trägst Du ihn direkt in der Datei ein:
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung. Der Eintrag wird nur beim Start gelesen.

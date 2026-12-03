@@ -6,6 +6,7 @@ description: "Change the map on a 7 Days to Die server"
 tags: []
 date: "2026-03-18"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["7-days-to-die"]
 author: "EmeraldHost Team"
@@ -22,21 +23,11 @@ You can choose between the hand-crafted map **Navezgane**, pre-generated maps (*
 
 ## Change map
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Open the Config Editor**\
+   Open your server's dashboard and click **Config Editor** in the left sidebar.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
-
-3. **Open serverconfig.xml**\
-   Open the file `serverconfig.xml` in the root directory of your server.
-
-4. **Set the map**\
-   Find the following line and change the value:
-
-   ```xml
-   <property name="GameWorld" value="Navezgane"/>
-   ```
+2. **Set the map**\
+   On the left under **Settings**, click the **World** category and enter the value you want in the **World** field. The default is `Navezgane`.
 
    | Value | Description |
    |-------|-------------|
@@ -46,12 +37,23 @@ You can choose between the hand-crafted map **Navezgane**, pre-generated maps (*
    | `Pregen08k01` to `Pregen08k04` | Pre-generated 8k maps |
    | `Pregen10k01` to `Pregen10k04` | Pre-generated 10k maps |
 
-5. **Start the server**\
-   Save the file and start your server.
+3. **Review and save**\
+   Click **Review and save**. If your server is running, choose **Restart** under **When saving** in the **Save changes** dialog and confirm with **Stop, save and start**.
+
+The **World** field writes the `GameWorld` entry to the file `serverconfig.xml` in the root directory of your server. With the server stopped, you can also change it directly in the file via [SFTP](/tutorials/gameserver/establish-sftp-connection):
+
+```xml
+<property name="GameWorld" value="Navezgane"/>
+```
 
 ## Configure random world (RWG)
 
-If you chose `RWG` as the map, you can further customize the world generation:
+If you chose `RWG` as the map, you can further customize the world generation in the same **World** category:
+
+| Setting in the Config Editor | Entry in serverconfig.xml | Description |
+|------------------------------|---------------------------|-------------|
+| **Random world seed** | `WorldGenSeed` | The seed for world generation (any text, default: `MyGame`) |
+| **Random world size** | `WorldGenSize` | Map size: `6144`, `8192` or `10240` blocks (default: `6144`) |
 
 ```xml
 <property name="GameWorld" value="RWG"/>
@@ -59,13 +61,8 @@ If you chose `RWG` as the map, you can further customize the world generation:
 <property name="WorldGenSize" value="6144"/>
 ```
 
-| Setting | Description |
-|---------|-------------|
-| `WorldGenSeed` | The seed for world generation (any text) |
-| `WorldGenSize` | Map size: `6144`, `8192` or `10240` |
-
 > [!NOTE]
 > The larger the world, the more resources the server requires. A size of `6144` is recommended for most servers.
 
 > [!WARNING]
-> Changing the map does not delete the existing world. If you want to switch to a new random world, change the `WorldGenSeed` or delete the existing world folder under `/Saves/`.
+> Changing the map does not delete the existing world. If you want to switch to a new random world, change the **Random world seed** or delete the existing world folder under `/.local/share/7DaysToDie/Saves/`.

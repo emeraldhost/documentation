@@ -6,6 +6,7 @@ description: "Server Passwort auf einem Soulmask Server setzen"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -27,10 +28,10 @@ Du kannst Deinen Server mit einem Passwort schützen, sodass nur Spieler mit dem
    Navigiere zum **Config-Editor**.
 
 3. **Passwort setzen**\
-   Trage das gewünschte Passwort ein und speichere die Einstellung.
+   Trage im Bereich **Allgemein** im Feld **Server-Passwort** das gewünschte Passwort ein und speichere die Einstellung. Leerzeichen und Anführungszeichen (`"`) sind nicht erlaubt.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.
 
 > [!TIP]
-> Um das Passwort zu entfernen und den Server wieder öffentlich zu machen, lösche den Eintrag im Passwort-Feld und speichere.
+> Um das Passwort zu entfernen und den Server wieder öffentlich zu machen, leere das Feld **Server-Passwort** und speichere.

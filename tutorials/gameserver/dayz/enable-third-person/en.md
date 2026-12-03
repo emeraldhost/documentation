@@ -6,6 +6,7 @@ description: "Enable or disable third-person view on a DayZ server"
 tags: []
 date: "2026-04-08"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -27,10 +28,10 @@ You can enable or disable the third-person view via the dashboard.
    Navigate to the **Config Editor**.
 
 3. **Toggle third person**\
-   Enable or disable the **Disable Third Person** option:
+   Turn the **First person only** switch in the **Players and view** section on or off:
 
-   - **Enabled**: Players can only use first-person view
-   - **Disabled**: Players can switch between first- and third-person view
+   - **On**: Players can only use first-person view
+   - **Off**: Players can switch between first- and third-person view
 
 4. **Restart the server**\
    Save the setting and restart your server.

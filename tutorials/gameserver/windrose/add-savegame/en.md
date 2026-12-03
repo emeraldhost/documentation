@@ -6,6 +6,7 @@ description: "Add a savegame to a Windrose server"
 tags: []
 date: "2026-04-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["windrose"]
 author: "EmeraldHost Team"
@@ -33,11 +34,11 @@ You can transfer a local save to your server to continue playing with an existin
    Open your SteamID folder and navigate to:
 
    ```text
-   RocksDB\<GameVersion>\Worlds\
+   RocksDB_v2\<GameVersion>\Worlds\
    ```
 
 3. **Identify the world folder**\
-   Inside you will find a folder named with an alphanumeric string – the `<WorldID>`. This corresponds to the island ID of your world.
+   Inside you will find a folder whose name consists of 32 characters, namely digits and the letters A to F – the `<WorldID>`. This corresponds to the island ID of your world.
 
 ## Upload and apply the savegame
 
@@ -51,13 +52,13 @@ You can transfer a local save to your server to continue playing with an existin
    Upload the entire `<WorldID>` folder to the following directory:
 
    ```text
-   /R5/Saved/SaveProfiles/Default/RocksDB/<GameVersion>/Worlds/
+   /R5/Saved/SaveProfiles/Default/RocksDB_v2/<GameVersion>/Worlds/
    ```
 
    The placeholder `<GameVersion>` must match the server's version folder name.
 
 4. **Set island ID**\
-   For the server to load the uploaded world, set the [island ID](/tutorials/gameserver/windrose/set-island-id) to the name of the `<WorldID>` folder.
+   For the server to load the uploaded world, enter the name of the `<WorldID>` folder in the **Island ID** field in **Expert mode** of the **Config Editor** in the dashboard, see [Set Island ID](/tutorials/gameserver/windrose/set-island-id).
 
 5. **Start the server**\
    Start your server.

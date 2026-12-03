@@ -6,6 +6,7 @@ description: "Einem Mordhau Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["mordhau"]
 author: "EmeraldHost Team"
@@ -41,7 +42,7 @@ Deinen Server findest Du entweder über den Serverbrowser im Spiel, oder Du verb
 
 > [!NOTE]
 > **Passwortgeschützter Server**\
-> Ist für Deinen Server ein Passwort gesetzt, wirst Du beim Beitreten danach gefragt. Das Passwort findest Du in der **Verwaltung** Deines Servers.
+> Ist für Deinen Server ein Passwort gesetzt, wirst Du beim Beitreten danach gefragt. Das Passwort findest Du in der Verwaltung Deines Servers im **Config-Editor** im Feld **Server-Passwort**.
 
 ## Über Steam verbinden
 
@@ -81,36 +82,22 @@ Wenn Du gezielt über die Adresse Deines Servers beitreten möchtest, nutzt Du e
 
 ## Server erscheint nicht im Serverbrowser
 
-Damit Dein Server öffentlich gelistet wird, muss er sich bei Steam anmelden. Gesteuert wird das über den Eintrag `bAdvertiseServerViaSteam` in der `Game.ini`.
+Im Serverbrowser im Spiel erscheint Dein Server auch ohne weitere Einstellung. Soll er zusätzlich in der Steam-Serverliste erscheinen, schaltest Du das im **Config-Editor** ein. Der Schalter setzt den Eintrag `bAdvertiseServerViaSteam` in der `Game.ini`.
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die **Verwaltung**.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-   > [!WARNING]
-   > Bearbeite die `Game.ini` nur bei gestopptem Server. Mordhau schreibt die Datei beim Beenden neu und überschreibt dabei Änderungen, die Du im laufenden Betrieb vorgenommen hast.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+3. **Schalter einschalten**\
+   Schalte **In der Steam-Serverliste** ein. Der Config-Editor setzt damit `bAdvertiseServerViaSteam=True`.
 
-3. **Game.ini öffnen**\
-   Öffne folgende Datei:
-
-   ```text
-   /Mordhau/Saved/Config/LinuxServer/Game.ini
-   ```
-
-4. **Eintrag setzen**\
-   Suche in der Datei den Eintrag `bAdvertiseServerViaSteam` und setze ihn auf `True`:
-
-   ```ini
-   bAdvertiseServerViaSteam=True
-   ```
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
 
 > [!TIP]
 > Frisch gestartete Server brauchen einige Minuten, bis sie in der Serverliste auftauchen. Über den Steam-Verbindungslink kommst Du auch dann schon auf Deinen Server, wenn er noch nicht gelistet ist.
 
 > [!NOTE]
-> Der Ordner `LinuxServer` und die `Game.ini` entstehen erst, nachdem Dein Server einmal vollständig gestartet ist. Findest Du die Datei nicht, starte Deinen Server einmal und stoppe ihn wieder.
+> Die `Game.ini` wird bereits bei der Installation Deines Servers angelegt, zunächst nur mit wenigen Einträgen. Die übrigen Einträge schreibt Mordhau hinein, wenn Dein Server einmal gestartet und wieder gestoppt wurde. Fehlt ein Eintrag, den Du ändern möchtest, starte Deinen Server einmal und stoppe ihn wieder.

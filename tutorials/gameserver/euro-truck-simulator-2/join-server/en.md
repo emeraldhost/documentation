@@ -6,6 +6,7 @@ description: "Join a Euro Truck Simulator 2 server"
 tags: []
 date: "2026-04-09"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["euro-truck-simulator-2"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/euro-truck-simulator-2/add-mods", "gameserver/euro-truck-s
 ## Find connection details
 
 > [!NOTE]
-> You need the **Search ID** and the **server password** of your server. The **Search ID** is displayed in the **server console** once the server has started. The **server password** can be found in the **dashboard** of your server.
+> You need the **Search ID** and the **server password** of your server. The **Search ID** is displayed in the **server console** once the server has started. You set the password in the dashboard of your server in the **Config Editor** in the **Server password** field. If the field is empty, your server is open and you do not need a password.
 
 ## Via Convoy search
 

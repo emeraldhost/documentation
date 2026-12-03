@@ -6,6 +6,7 @@ description: "Einem The Lord of the Rings Return to Moria Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-lord-of-the-rings-return-to-moria"]
 author: "EmeraldHost Team"
@@ -75,7 +76,7 @@ Die Direktverbindung funktioniert unabhängig vom Invite-Code und ist der zuverl
 Ist für Deinen Server ein Passwort gesetzt, brauchen Deine Mitspieler es sowohl beim Beitritt über den Invite-Code als auch bei der Direktverbindung.
 
 > [!WARNING]
-> Das Passwort unterscheidet zwischen Groß- und Kleinschreibung. Gib es Deinen Mitspielern deshalb genau so weiter, wie es im **Config-Editor** hinterlegt ist.
+> Das Passwort unterscheidet zwischen Groß- und Kleinschreibung. Gib es Deinen Mitspielern deshalb genau so weiter, wie es im **Config-Editor** im Feld **Server-Passwort** hinterlegt ist.
 
 > [!NOTE]
 > Der Eintrag `OptionalPassword` in der `MoriaServerConfig.ini` wird bei jedem Start automatisch aus dem **Config-Editor** Deines Servers übernommen. Eine Änderung direkt in der Datei bleibt deshalb nicht bestehen.

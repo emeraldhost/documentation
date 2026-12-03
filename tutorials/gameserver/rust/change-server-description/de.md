@@ -6,6 +6,7 @@ description: "Server Beschreibung auf einem Rust Server ändern"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -18,7 +19,10 @@ sort: 8
 related: ["gameserver/rust/change-max-players", "gameserver/rust/change-seed", "gameserver/rust/change-server-name", "gameserver/rust/change-world-size"]
 ---
 
-Die Server Beschreibung wird angezeigt, wenn Spieler Deinen Server im Server-Browser anklicken.
+Die Serverbeschreibung wird angezeigt, wenn Spieler Deinen Server im Server-Browser anklicken.
+
+> [!TIP]
+> Mit `\n` erzeugst Du in der Beschreibung einen Zeilenumbruch.
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -26,8 +30,8 @@ Die Server Beschreibung wird angezeigt, wenn Spieler Deinen Server im Server-Bro
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Server Beschreibung anpassen**\
-   Trage den gewünschten Wert im Feld **Server Beschreibung** ein und speichere die Einstellung.
+3. **Serverbeschreibung anpassen**\
+   Trage im Bereich **Allgemein** den gewünschten Text im Feld **Serverbeschreibung** ein und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

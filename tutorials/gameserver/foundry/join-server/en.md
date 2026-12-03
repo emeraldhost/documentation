@@ -6,7 +6,7 @@ description: "Join a FOUNDRY server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["foundry"]
 author: "EmeraldHost Team"
@@ -56,7 +56,7 @@ Public FOUNDRY servers can also be found through the Steam server browser.
    Switch to the **Favorites** tab and click **Add a Server** at the bottom.
 
 3. **Enter server address**\
-   Enter the IP address and port of your server and confirm.
+   Enter the IP address and the query port of your server (`IP:query port`) and confirm. The Steam server list queries your server through the query port. You find it in the **Config Editor** in **Expert mode** under **Query port**.
 
 4. **Join**\
    Select your server from the favorites and click **Connect**.

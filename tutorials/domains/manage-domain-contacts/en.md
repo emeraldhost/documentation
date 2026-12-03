@@ -32,12 +32,12 @@ In the dashboard, open the **Domain** tab and click your domain. In the **Overvi
 1. **Open the dialog**\
    In the **Domain contacts** box, click **Actions** and choose **Change contacts**. The **Change contacts** dialog opens.
 
-   !["Domain contacts" box with owner and admin, above them the open "Actions" menu with the "Change contacts" entry highlighted](images/01-kontakt-aendern-menue.webp)
+   !["Domain contacts" box with owner and admin, above them the open "Actions" menu with the "Change contacts" entry highlighted](images/01-kontakt-aendern-menue.en.webp)
 
 2. **Choose the contacts**\
    In the **Contacts** step, choose one of your domain contacts for **Owner** and **Admin** each, or **Create a new contact**. For the admin you can also choose **Same as owner**. Below the selection you see whether the change is free of charge or what a change costs.
 
-   !["Change contacts" dialog at the "Contacts" step with the newly chosen owner "Jonas" (1) and the admin "Same as owner" (2), below both the note "The change is free of charge."](images/02-kontakte-waehlen.webp)
+   !["Change contacts" dialog at the "Contacts" step with the newly chosen owner "Jonas" (1) and the admin "Same as owner" (2), below both the note "The change is free of charge."](images/02-kontakte-waehlen.en.webp)
 
 3. **Check the preview**\
    The **Preview** step shows what happens to your domain: "Will be changed", "Costs …" or "Skipped" with the reason.
@@ -70,7 +70,7 @@ If **Change contacts** cannot be clicked, a hint on the menu entry names the rea
 
 ## Manage domain contacts in your account
 
-!["Domain contacts" page in the account with the contact list (contact ID, contact, address, domains, created) and the "New contact" button highlighted](images/04-domain-kontakte-im-konto.webp)
+!["Domain contacts" page in the account with the contact list (contact ID, contact, address, domains, created) and the "New contact" button highlighted](images/04-domain-kontakte-im-konto.en.webp)
 
 You find all your domain contacts in one place: open the user menu in the navigation bar, choose **Account** and click **Domain contacts** under **Resources** in the sidebar. From a domain's **Domain contacts** box, **Actions** → **View all contacts** takes you there as well.
 
@@ -111,7 +111,7 @@ For some domains no owner data is stored yet. In that case the dashboard shows t
 1. **Open the dialog**\
    Click **Add owner data** in the note.
 
-   !["Add owner data" notice in the domain management with the "Add owner data" button highlighted](images/05-inhaberdaten-hinweis.webp)
+   !["Add owner data" notice in the domain management with the "Add owner data" button highlighted](images/05-inhaberdaten-hinweis.en.webp)
 
 2. **Choose the owner**\
    Pick one of your domain contacts or create a new one. The contact becomes owner and admin of the domain.

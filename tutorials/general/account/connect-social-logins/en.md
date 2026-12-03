@@ -26,7 +26,7 @@ Instead of using your email and password, you can also sign in with **Discord**,
 2. **Choose a provider**\
    Click **Discord**, **Google** or **Twitch** at the top of the page. The provider you used last is marked **Last used**.
 
-   ![Sign-in page with the buttons for Discord, Google and Twitch highlighted](images/02-anbieter-waehlen.webp)
+   ![Sign-in page with the buttons for Discord, Google and Twitch highlighted](images/02-anbieter-waehlen.en.webp)
 
 3. **Confirm at the provider**\
    Sign in at the provider and allow access. You then return to EmeraldHost.
@@ -55,7 +55,7 @@ What happens next depends on whether an account already exists:
 2. **Start the connection**\
    For the provider you want, click **Connect with Discord**, **Connect with Google** or **Connect with Twitch**.
 
-   !["Connections" page with Discord, Google and Twitch and the "Connect with Discord" button highlighted](images/02-verbindung-starten.webp)
+   !["Connections" page with Discord, Google and Twitch and the "Connect with Discord" button highlighted](images/02-verbindung-starten.en.webp)
 
 3. **Confirm your identity**\
    In the **Confirm Password** dialog, enter your current password and click **Confirm**. If your account has no password, you confirm with an already connected provider, a passkey or a code by email instead. If you confirmed recently, this step is skipped.

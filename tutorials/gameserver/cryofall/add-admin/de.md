@@ -6,6 +6,7 @@ description: "Admin auf einem CryoFall Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["cryofall"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/cryofall/add-mods", "gameserver/cryofall/add-savegame", "g
 Admins heißen in CryoFall **Operatoren**. Eingetragen wird nicht die SteamID64, sondern der **In-Game-Name** des Spielers – genau so geschrieben, wie er im Hauptmenü unten rechts angezeigt wird.
 
 > [!IMPORTANT]
-> Die Operator-Befehle im Spiel funktionieren nur, wenn Du bereits Operator bist. Den **ersten** Operator kannst Du Dir deshalb nicht im Spiel selbst geben – dafür nutzt Du die Konsole in der Verwaltung oder die Konfigurationsdatei Deines Servers.
+> Die Operator-Befehle im Spiel funktionieren nur, wenn Du bereits Operator bist. Den **ersten** Operator kannst Du Dir deshalb nicht im Spiel selbst geben – dafür nutzt Du die Konsole oder den **Config-Editor** in der Verwaltung oder die Konfigurationsdatei Deines Servers.
 
 ## Deinen Namen herausfinden
 
@@ -54,6 +55,22 @@ Das ist der schnellste Weg und funktioniert im laufenden Betrieb.
    ```text
    opList
    ```
+
+## Operator im Config-Editor hinzufügen
+
+Dieser Weg funktioniert auch, wenn Du Deinen Server noch nie betreten hast.
+
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
+
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
+
+3. **Namen eintragen**\
+   Trage im Bereich **Zugang und Admins** in der Liste **Operatoren** Deinen In-Game-Namen ein, einen Namen pro Eintrag.
+
+4. **Speichern und starten**\
+   Speichere die Einstellung. Läuft Dein Server, stoppt die Verwaltung ihn dafür. Starte ihn danach wieder.
 
 ## Operator über die Konfigurationsdatei hinzufügen
 
@@ -101,7 +118,7 @@ Bist Du selbst Operator, vergibst Du weitere Rechte direkt im Spiel.
 
 ## Moderatoren
 
-Moderatoren dürfen Spieler verwalten – also kicken, bannen und stummschalten –, haben aber keinen vollen Operator-Zugriff.
+Moderatoren dürfen Spieler verwalten – also kicken, bannen und stummschalten –, haben aber keinen vollen Operator-Zugriff. Du trägst sie im **Config-Editor** in der Liste **Moderatoren** ein, im Spiel mit `/moderatorAdd` oder in der `SettingsServer.xml`:
 
 ```xml
 <server_moderators_list>Name1,Name2</server_moderators_list>
@@ -127,11 +144,11 @@ Moderatoren dürfen Spieler verwalten – also kicken, bannen und stummschalten 
 
 ## Was Operatoren zusätzlich dürfen
 
-Als Operator kannst Du im Spiel über das Menü (Taste `Esc`) und die Schaltfläche **Edit** unter anderem die Beschreibung, die Willkommensnachricht und die Spielraten Deines Servers anpassen, ohne Dateien zu bearbeiten.
+Als Operator kannst Du im Spiel über das Menü (Taste `Esc`) und die Schaltfläche **Edit** unter anderem die Willkommensnachricht und die Spielraten Deines Servers anpassen, ohne Dateien zu bearbeiten. Die Willkommensnachricht findest Du auch im **Config-Editor** im Feld **Willkommensnachricht**.
 
 > [!WARNING]
 > **Änderungen aus der Verwaltung**\
-> Servername, Beschreibung, Serverliste, maximale Spielerzahl, Speicherintervall und Anzahl der Speicherstände werden bei jedem Start aus der **Verwaltung** in die Datei `SettingsServer.xml` geschrieben. Änderst Du diese Werte in der Datei oder im Spiel, gehen sie beim nächsten Start verloren – stelle sie ausschließlich in der Verwaltung ein.
+> Servername, Beschreibung, Serverliste, maximale Spielerzahl, Speicherintervall und Anzahl der Speicherstände werden bei jedem Start aus der **Verwaltung** in die Datei `SettingsServer.xml` geschrieben. Änderst Du diese Werte in der Datei oder im Spiel, zum Beispiel die Beschreibung über **Edit**, gehen sie beim nächsten Start verloren – stelle sie ausschließlich in der Verwaltung im **Config-Editor** ein.
 
 > [!TIP]
 > Wie Du Spieler als Operator oder Moderator vom Server entfernst, erfährst Du unter [Spieler kicken & bannen](/tutorials/gameserver/cryofall/kick-ban-players).

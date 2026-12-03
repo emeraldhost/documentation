@@ -6,6 +6,7 @@ description: "Mods auf einem Counter-Strike 2 Server hinzufügen"
 tags: []
 date: "2026-04-03"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["counter-strike-2"]
 author: "EmeraldHost Team"
@@ -50,6 +51,9 @@ Um Plugins und Mods auf Deinem CS2 Server zu nutzen, benötigst Du **Metamod** u
    ```text
    Game	csgo/addons/metamod
    ```
+
+   > [!NOTE]
+   > Jedes CS2-Update bringt eine neue `gameinfo.gi` mit und entfernt diese Zeile. Ist Metamod installiert, trägt Dein Server die Zeile nach einem Update automatisch wieder ein. Beim ersten Einrichten fügst Du sie selbst hinzu.
 
 6. **Server starten**\
    Starte Deinen Server. Überprüfe mit dem Konsolenbefehl `meta list`, ob Metamod geladen wurde.

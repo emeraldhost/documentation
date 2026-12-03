@@ -36,11 +36,11 @@ tutorials/
           images/       # screenshots for this guide
           videos/       # short clips, only if a guide needs one
 categories/
-  <group>.yaml          # name and description of a group
+  <group>.yaml          # name, URL slug and description of a group
   <group>/
-    <section>.yaml      # name and description of a sub-section
+    <section>.yaml      # name, URL slug and description of a sub-section
     <section>/
-      <subcategory>.yaml  # name and description of a subcategory
+      <subcategory>.yaml  # name, URL slug and description of a subcategory
 ```
 
 Three rules follow from that layout:
@@ -52,7 +52,9 @@ Three rules follow from that layout:
    are optional: the segment directly below `gameserver/` is the game, under
    `rootserver/`, `domains/` and `general/` it groups a topic, for example `linux`, `account` or
    `dns-records`. A further optional subcategory may sit between the game and the
-   guide, for example `gameserver/minecraft/plugins/<guide>`.
+   guide, for example `gameserver/minecraft/plugins/<guide>`. Each category
+   file sets the URL slug per language (`slug: { en: "billing", de: "abrechnung" }`),
+   see [Category files](./CONTRIBUTING.md#category-files).
 3. **Both languages live side by side.** `de.md` and `en.md` share the same
    folder and the same `images/` folder.
 

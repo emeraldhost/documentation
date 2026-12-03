@@ -6,6 +6,7 @@ description: "Enable the allowlist on a Minecraft Bedrock Edition server"
 tags: []
 date: "2026-07-04"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-bedrock"]
 author: "EmeraldHost Team"
@@ -30,35 +31,24 @@ An allowlist is a feature in Minecraft that allows server administrators to crea
 
 ## Enable the allowlist
 
-1. **Select server**\
-   Go to your Minecraft Bedrock Edition server in the dashboard.
+1. **Open the dashboard**\
+   Open the dashboard of your Minecraft Bedrock Edition server.
 
-2. **Open the file browser**\
-   Open the file browser.
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-3. **Open the file**\
-   Open the file `server.properties`.
+3. **Switch the allowlist on**\
+   In the **Players and access** group, turn on the **Allowlist** switch.
 
-4. **Find the entry**\
-   Look for the following entry:
+4. **Save and restart**\
+   Click **Review and save** and choose **Restart**.
 
-   ```text
-   allow-list=false
-   ```
-
-5. **Change the value**\
-   Change the value to `true`:
-
-   ```text
-   allow-list=true
-   ```
-
-6. **Save the changes**\
-   Save the changes and restart the server.
+> [!WARNING]
+> The dashboard rewrites the `allow-list` entry in the `server.properties` with the value of the **Allowlist** switch on every server start. If you change it directly in the file, it has no effect.
 
 ## Add a player to the allowlist
 
-You can add players via the **server console** in the dashboard, or as a player with [OP rights](/tutorials/gameserver/minecraft-bedrock/grant-op-rights) directly in the **in-game chat**.
+The easiest way is to add players to the allowlist by gamertag on the **Players** page in the dashboard via **Add player**. Alternatively, you can add them via the **server console** in the dashboard, or as a player with [OP rights](/tutorials/gameserver/minecraft-bedrock/grant-op-rights) directly in the **in-game chat**.
 
 > [!WARNING]
 > In the server console, commands are entered **without** `/`; in the in-game chat **with** `/`.

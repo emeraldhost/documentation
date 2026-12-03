@@ -35,7 +35,7 @@ The **spawn protection** defines the area around the spawn in which only OPs can
 3. **Enter a value**\
    Enter the number of blocks you want for **Spawn protection**. Right below the name it says "Only OPs can build around the spawn. 0 turns the protection off.", below the input field the default "Default: 16".
 
-   ![Config editor, search "Spawnschutz", "World" card: the "Spawn protection" field with the value 32 is highlighted](images/01-spawnschutz.webp)
+   ![Config editor, search "Spawn protection", "World" card: the "Spawn protection" field with the value 32 is highlighted](images/01-spawnschutz.en.webp)
 
 4. **Review and save**\
    As soon as you change a value, the **Unsaved changes** bar appears. Click **Review and save** there.
@@ -50,7 +50,7 @@ The **spawn protection** defines the area around the spawn in which only OPs can
 
    You cannot choose **No restart** for the spawn protection, because the server overwrites the file with this setting when it stops.
 
-   !["Save changes" dialog with the change to the spawn protection, "When saving" with the chosen option "Restart" (1) and the "Stop, save and start" button (2)](images/02-aenderungen-speichern.webp)
+   !["Save changes" dialog with the change to the spawn protection, "When saving" with the chosen option "Restart" (1) and the "Stop, save and start" button (2)](images/02-aenderungen-speichern.en.webp)
 
 ## Allowed values
 

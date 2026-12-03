@@ -4,6 +4,10 @@ name:
   en: "TeamSpeak"
   de: "TeamSpeak"
 
+slug:
+  en: "teamspeak"
+  de: "teamspeak"
+
 description:
   en: "Tutorials for TeamSpeak server hosting."
   de: "Anleitungen für TeamSpeak-Server."

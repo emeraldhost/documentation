@@ -6,6 +6,7 @@ description: "Mods auf einem ARK Survival Evolved Server hinzufügen"
 tags: []
 date: "2026-03-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["ark-survival-evolved"]
 author: "EmeraldHost Team"
@@ -44,7 +45,7 @@ Du kannst Steam Workshop Mods auf Deinem Server hinzufügen, um das Spielerlebni
    Navigiere zum **Config-Editor**.
 
 3. **Mod-IDs eintragen**\
-   Trage im Feld **Mods** die Mod-IDs durch Komma getrennt ein.
+   Trage im Bereich **Server und Mods** im Feld **Mods** die Mod-IDs ein. Jede Mod-ID wird ein eigener Eintrag. Mehrere Mod-IDs kannst Du auch durch Komma getrennt auf einmal einfügen.
 
    > [!TIP]
    > **Beispiel**
@@ -60,4 +61,4 @@ Du kannst Steam Workshop Mods auf Deinem Server hinzufügen, um das Spielerlebni
 > Die Reihenfolge der Mod-IDs bestimmt die Ladereihenfolge. Der erste Mod wird als Hauptmod geladen.
 
 > [!IMPORTANT]
-> Alle Spieler müssen die **gleichen Mods** über den Steam Workshop abonniert haben, um dem Server beitreten zu können.
+> Spieler brauchen die **gleichen Mods** wie der Server. Sie werden beim Beitreten heruntergeladen.

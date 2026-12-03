@@ -6,6 +6,7 @@ description: "Savegame von einem Icarus Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["icarus"]
 author: "EmeraldHost Team"
@@ -33,7 +34,7 @@ Du kannst den Prospect Deines Servers jederzeit auf Deinen PC herunterladen, zum
    Wechsle in folgendes Verzeichnis:
 
    ```text
-   /ICARUS/Saved/PlayerData/DedicatedServer/Prospects/
+   /Icarus/Saved/PlayerData/DedicatedServer/Prospects/
    ```
 
 4. **Prospect-Datei herunterladen**\
@@ -43,13 +44,7 @@ Du kannst den Prospect Deines Servers jederzeit auf Deinen PC herunterladen, zum
    Starte Deinen Server wieder.
 
 > [!TIP]
-> Welcher Prospect aktuell geladen wird, siehst Du in folgender Datei:
->
-> ```text
-> /ICARUS/Saved/Config/WindowsServer/ServerSettings.ini
-> ```
->
-> Der Parameter `LoadProspect=` enthält den Dateinamen Deines Prospects (ohne `.json`).
+> Welcher Prospect beim Start geladen wird, siehst Du in der Verwaltung im **Config-Editor** im Bereich **Prospektionen** im Feld **Prospektion laden**. Es enthält den Dateinamen Deines Prospects ohne `.json`. Ist das Feld leer und der Schalter **Letzte Prospektion fortsetzen** eingeschaltet (Standard), setzt der Server den zuletzt gespielten Prospect fort. Dessen Namen zeigt Dir das Feld **Zuletzt gespielte Prospektion** im **Expertenmodus**.
 
 > [!TIP]
 > **Spielstand wieder einspielen**\

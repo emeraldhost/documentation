@@ -6,6 +6,7 @@ description: "Admin auf einem Mordhau Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["mordhau"]
 author: "EmeraldHost Team"
@@ -75,15 +76,25 @@ Die PlayFab-ID eines Spielers liest Du über RCON aus. Der Spieler muss dafür a
 
 ## Admin-Passwort setzen
 
-Zusätzlich zur Admin-Liste kennt Mordhau ein Admin-Passwort für Deinen Server. Es wird im selben Abschnitt der `Game.ini` gesetzt:
+Zusätzlich zur Admin-Liste kennt Mordhau ein Admin-Passwort für Deinen Server. Du legst es im **Config-Editor** fest:
 
-```ini
-[/Script/Mordhau.MordhauGameSession]
-AdminPassword=DeinAdminPasswort
-```
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
+
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
+
+3. **Passwort eintragen**\
+   Trage im Feld **Admin-Passwort** Dein Passwort ein. Leerzeichen sowie die Zeichen `"` und `\` sind nicht erlaubt.
+
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
+
+> [!NOTE]
+> Die Verwaltung schreibt das Passwort bei jedem Start als `AdminPassword` in die `Game.ini`. Ein Wert, den Du direkt in der Datei einträgst, wird dabei überschrieben.
 
 > [!WARNING]
-> Jeder, der das Admin-Passwort kennt, kann sich damit Adminrechte auf Deinem Server verschaffen. Gib es nur an Personen weiter, denen Du vertraust, und verwende ein anderes Passwort als das Server-Passwort. Lass den Wert leer, wenn Du ausschließlich über die `Admins=`-Liste arbeiten möchtest.
+> Jeder, der das Admin-Passwort kennt, kann sich damit Adminrechte auf Deinem Server verschaffen. Gib es nur an Personen weiter, denen Du vertraust, und verwende ein anderes Passwort als das Server-Passwort. Lass das Feld leer, wenn Du ausschließlich über die `Admins=`-Liste arbeiten möchtest.
 
 ## Admins über RCON verwalten
 
@@ -99,7 +110,7 @@ Wenn RCON eingerichtet ist, kannst Du Admins auch im laufenden Betrieb verwalten
 > Über RCON vergebene Adminrechte greifen sofort. Trage den Admin zusätzlich in die `Admins=`-Liste der `Game.ini` ein, wenn er dauerhaft eingetragen bleiben soll – mit `adminlist` prüfst Du nach einem Neustart, wer eingetragen ist.
 
 > [!NOTE]
-> Der Ordner `LinuxServer` und die `Game.ini` entstehen erst, nachdem Dein Server einmal vollständig gestartet ist. Findest Du die Datei nicht, starte Deinen Server einmal und stoppe ihn wieder.
+> Die `Game.ini` wird bereits bei der Installation Deines Servers angelegt, zunächst nur mit wenigen Einträgen. Die übrigen Einträge schreibt Mordhau hinein, wenn Dein Server einmal gestartet und wieder gestoppt wurde. Fehlt ein Eintrag, den Du ändern möchtest, starte Deinen Server einmal und stoppe ihn wieder.
 
 > [!TIP]
 > Welche Möglichkeiten Du als Admin hast und wie Du Spieler entfernst, erfährst Du unter [Spieler kicken & bannen](/tutorials/gameserver/mordhau/kick-ban-players).

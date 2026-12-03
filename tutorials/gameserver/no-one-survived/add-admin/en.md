@@ -6,6 +6,7 @@ description: "Add an admin to a No One Survived server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-one-survived"]
 author: "EmeraldHost Team"
@@ -25,38 +26,24 @@ No One Survived has **no admin list** and no way to grant rights via Steam IDs. 
 
 ## Set the admin password
 
-1. **Stop the server**\
-   Stop your server via the dashboard. The setting is only read on server start.
+1. **Open dashboard**\
+   Open the dashboard of your server.
 
-2. **Enter the admin password**\
-   Open the **dashboard** of your server and enter your desired password in the field for the admin password.
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-   > [!NOTE]
-   > **Alternatively in the configuration file**\
-   > If you cannot find a matching field in the dashboard, the value is stored in the following file:
-   >
-   > ```text
-   > /WRSH/Saved/Config/WindowsServer/Game.ini
-   > ```
-   >
-   > In the `[ServerSetting]` section you enter it like this:
-   >
-   > ```ini
-   > [ServerSetting]
-   > AdminPassword=MyAdminPassword
-   > ```
-   >
-   > If you enter the value manually, it gets overwritten from the dashboard field on the next server start. That is why you should primarily use the dashboard.
+3. **Enter the admin password**\
+   In the **General** section, enter your desired password in the **Admin password** field. It can be up to 64 characters long and must not contain spaces or any of the characters `"`, `'`, `` ` ``, `#`, `;` and `\`.
 
-3. **Start the server**\
-   Save the change and start your server.
+4. **Restart the server**\
+   Save the change and restart your server. The password is only read on server start.
 
 > [!WARNING]
-> The admin password is **not** the server password. All players need the server password to join, the admin password grants admin rights. Use two different passwords.
+> On every start, the dashboard writes the password as `AdminPassword` into the `[ServerSetting]` section of the file `/WRSH/Saved/Config/WindowsServer/Game.ini`. If you change the entry directly in the file, it is overwritten on the next start. That is why you always change the password in the **Config Editor**.
 
 > [!CAUTION]
 > **Change the default password**\
-> If a preset admin password is still stored in the dashboard, make sure to change it. A known default password means that any player can gain admin rights on your server.
+> After the installation, a preset password is stored in the **Admin password** field. Make sure to change it. A known default password means that any player can gain admin rights on your server.
 
 ## Open the admin panel in the game
 
@@ -70,7 +57,7 @@ No One Survived has **no admin list** and no way to grant rights via Steam IDs. 
    Enter the admin password and confirm your input.
 
 4. **Verify your admin rights**\
-   If the panel opens with the tabs for items, the game world and the blacklist, the server recognised you as an admin. If nothing happens, the password was not applied – check the entry in the dashboard and restart the server.
+   If the panel opens with the tabs for items, the game world and the blacklist, the server recognised you as an admin. If nothing happens, the password was not applied – check the **Admin password** field in the **Config Editor** and restart the server.
 
 > [!NOTE]
 > **Close the panel**\

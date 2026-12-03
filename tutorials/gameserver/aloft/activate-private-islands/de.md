@@ -6,7 +6,7 @@ description: "Schritt-für-Schritt-Anleitung, wie Du Private Inseln auf Deinem A
 tags: []
 date: "2025-10-13"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["aloft"]
 author: "EmeraldHost Team"
@@ -19,17 +19,16 @@ sort: 5
 related: ["gameserver/aloft/add-admin", "gameserver/aloft/add-savegame", "gameserver/aloft/change-number-of-islands", "gameserver/aloft/change-server-name"]
 ---
 
-1. **Dashboard öffnen**\
-   Öffne Dein Dashboard und wähle Deinen Aloft Server aus.
+Mit geschützten Heimatinseln kann auf der Heimatinsel, auf der ein Spieler startet, niemand anderes etwas verändern. Ab Werk ist die Einstellung aus.
 
-2. **Config-Editor öffnen**\
-   Gehe zum **Config-Editor**.
+1. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Aloft Servers und klicke in der linken Seitenleiste auf **Config-Editor**.
 
-3. **Private Islands finden**\
-   Scrolle nach unten zu „Private Islands“.
+2. **Einstellung finden**\
+   Klicke links unter **Einstellungen** auf die Kategorie **Allgemein**. Dort findest Du die Einstellung **Geschützte Heimatinseln**.
 
-4. **Wert setzen**\
-   Setze den Wert auf `true`.
+3. **Einstellung einschalten**\
+   Schalte **Geschützte Heimatinseln** ein.
 
-5. **Server neustarten**\
-   Starte Deinen Server neu, damit die Änderungen übernommen werden.
+4. **Prüfen und speichern**\
+   Klicke auf **Prüfen und speichern**. Läuft Dein Server, wähle im Dialog **Änderungen speichern** unter **Beim Speichern** die Option **Neu starten** und bestätige mit **Stoppen, speichern und starten**. Die Einstellung wird beim Start übergeben und gilt erst nach einem Neustart.

@@ -6,6 +6,7 @@ description: "Enable or disable the crosshair on a DayZ server"
 tags: []
 date: "2026-04-08"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -27,10 +28,10 @@ You can enable or disable the crosshair via the dashboard.
    Navigate to the **Config Editor**.
 
 3. **Toggle crosshair**\
-   Enable or disable the **Disable Crosshair** option:
+   Turn the **No crosshair** switch in the **Players and view** section on or off:
 
-   - **Enabled**: Players have no crosshair and must use iron sights or scopes
-   - **Disabled**: Players have a crosshair on screen
+   - **On**: Players have no crosshair and must use iron sights or scopes
+   - **Off**: Players have a crosshair on screen
 
 4. **Restart the server**\
    Save the setting and restart your server.

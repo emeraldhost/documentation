@@ -6,6 +6,7 @@ description: "Admin auf einem Fistful of Frags Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fistful-of-frags"]
 author: "EmeraldHost Team"
@@ -59,7 +60,7 @@ Für die Adminliste benötigst Du die SteamID im Format `STEAM_0:x:xxxxxxx`.
    "STEAM_0:1:16"		"bce"			// generic, kick, unban für diese SteamID, keine Immunität
    "STEAM_0:1:12345678"	"99:z"			// alle Rechte, Immunitätsstufe 99
    "[U:1:24691357]"	"z"			// gleiche Rechte über das Steam3-Format
-   "!127.0.0.1"		"5:z"			// alle Rechte für diese IP, Immunitätsstufe 5
+   "!169.254.169.254"		"5:z"			// alle Rechte für diese IP, Immunitätsstufe 5
    ```
 
 4. **Änderungen übernehmen**\
@@ -133,27 +134,19 @@ Admins
 
 Möchtest Du keine Plugins installieren, bleibt Dir die **Serverkonsole** in der Verwaltung. Dort führst Du alle Serverbefehle direkt aus, ohne im Spiel Admin zu sein.
 
-Zusätzlich lässt sich RCON aktivieren, um dieselben Befehle von außerhalb auszuführen:
+Zusätzlich kannst Du über RCON dieselben Befehle von außerhalb ausführen. RCON ist ab der Installation aktiv, mit dem voreingestellten Passwort `BitteAendereMich`. Setze deshalb unbedingt ein eigenes Passwort:
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Config-Editor öffnen**\
+   Navigiere in der Verwaltung Deines Servers zum **Config-Editor** und wechsle in den **Expertenmodus**.
 
-2. **server.cfg öffnen**\
-   Öffne per [SFTP](/tutorials/gameserver/establish-sftp-connection) folgende Datei:
+2. **Passwort setzen**\
+   Trage in der Gruppe **Server und Downloads** im Feld **RCON-Passwort** ein sicheres Passwort ein.
 
-   ```text
-   /fof/cfg/server.cfg
-   ```
+3. **Speichern und neu starten**\
+   Klicke auf **Prüfen und speichern** und wähle **Neu starten**.
 
-3. **Passwort setzen**\
-   Trage folgende Zeile ein und wähle ein sicheres Passwort:
-
-   ```text
-   rcon_password "dein-passwort"
-   ```
-
-4. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+> [!WARNING]
+> Die Zeile `rcon_password` in der `/fof/cfg/server.cfg` schreibt die Verwaltung bei jedem Serverstart mit dem Wert aus dem Feld **RCON-Passwort** neu. Änderst Du sie direkt in der Datei, hat das keine Wirkung. Das gilt auch für `hostname` und `sv_password`, die Du im **Config-Editor** in den Feldern **Servername** und **Server-Passwort** festlegst.
 
 > [!IMPORTANT]
 > RCON läuft bei Fistful of Frags über TCP auf derselben Portnummer wie das Spiel – einen eigenen RCON-Port gibt es nicht. Wer Dein RCON-Passwort kennt, hat die volle Kontrolle über Deinen Server. Nutze im Zweifel die eingebaute Konsole in der **Verwaltung** und vergib ein langes, einmaliges Passwort.

@@ -6,6 +6,7 @@ description: "Savegame von einem The Forest Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-forest"]
 author: "EmeraldHost Team"
@@ -19,6 +20,21 @@ related: ["gameserver/the-forest/add-savegame", "gameserver/the-forest/create-ba
 ---
 
 Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen – zum Beispiel als zusätzliche Sicherung oder um ihn auf einen anderen Server zu übertragen.
+
+## Spielstand in der Verwaltung herunterladen
+
+1. **Welten öffnen**\
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Welten**.
+
+2. **Herunterladen wählen**\
+   Wähle im Menü (**…**) des gewünschten Slots **Herunterladen**. Der Slot mit dem Status **Aktiv** ist der, den Dein Server lädt.
+
+3. **Archiv herunterladen**\
+   Klicke auf **Archiv erstellen** und anschließend auf **Herunterladen**. Läuft Dein Server, zeigt Dir der Dialog, ob die Verwaltung ihn für eine vollständige Kopie kurz stoppt oder ob im Archiv der Stand der letzten Speicherung steckt.
+
+Mehr zur Seite **Welten** erfährst Du unter [Welten verwalten](/tutorials/gameserver/manage-worlds).
+
+## Spielstand per SFTP herunterladen
 
 > [!WARNING]
 > Stoppe Deinen Server, bevor Du die Dateien herunterlädst. The Forest speichert in regelmäßigen Abständen automatisch – lädst Du währenddessen herunter, kann der Spielstand unvollständig sein.
@@ -44,7 +60,7 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 
 > [!NOTE]
 > **Welcher Slot ist der richtige?**\
-> Welchen Slot Dein Server verwendet, steht in der Datei `/TheForestDedicatedServer_Data/forest/config/config.cfg` beim Wert `slot`. Steht dort `slot 1`, ist `Slot1` Dein aktueller Spielstand.
+> Welchen Slot Dein Server verwendet, siehst Du im **Config-Editor** in der Kategorie **Spielstand und Welt** im Feld **Spielstand-Slot**. Steht dort **Slot 1**, ist `Slot1` Dein aktueller Spielstand.
 
 > [!WARNING]
 > Ein Spielstand ist immer der komplette `Slot#`-Ordner. Lade ihn stets vollständig herunter – einzelne Dateien daraus ergeben keinen nutzbaren Spielstand.

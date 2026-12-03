@@ -6,7 +6,7 @@ description: "Find and fix common problems on an Arma Reforger server – startu
 tags: []
 date: "2026-10-02"
 visibility: "public"
-updated: "2026-10-02"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-reforger"]
 author: "EmeraldHost Team"
@@ -182,12 +182,11 @@ How to add mods is shown in [Add Mods](/tutorials/gameserver/arma-reforger/add-m
 **Solution:**
 
 - Turn on the **Crossplay** switch in the Config Editor and restart your server.
-
 - Check in the [Arma Reforger Workshop](https://reforger.armaplatform.com/workshop) whether all mods of your server are available on your players' platform, and remove mods that are not.
 - If in doubt, briefly test without mods whether console players can join then. This shows you whether the mods are the cause.
 - Keep **BattlEye** switched on in the Config Editor. Without BattlEye, your server does not appear in the server browser on PlayStation 5.
 
-You can find more about this in [Enable Crossplay](/tutorials/gameserver/arma-reforger/enable-crossplay).
+You can find more about this in [Use Crossplay](/tutorials/gameserver/arma-reforger/enable-crossplay).
 
 ## RCON does not work
 
@@ -230,13 +229,13 @@ How to connect with RCON afterwards is shown in [Use RCON](/tutorials/gameserver
 How to log in as admin afterwards is shown in [Become Admin](/tutorials/gameserver/arma-reforger/become-admin).
 
 > [!TIP]
-> Players whose SteamID64 is listed in the `"admins"` list in `config.json` do not need the admin password to log in with `#login`. How to add them is shown in [Add Admin](/tutorials/gameserver/arma-reforger/add-admin).
+> Players listed in the **Admins without password** list in the **Players and permissions** area of the **Config Editor** do not need the admin password to log in with `#login`. How to add them is shown in [Add Admin](/tutorials/gameserver/arma-reforger/add-admin).
 
 ## Server shuts down when the backend connection is lost
 
-**Cause:** If the server loses the connection to the Arma Reforger backend, it shuts down automatically by default. This is triggered by errors in the so-called room requests – the server's requests to the backend.
+**Cause:** If the server loses the connection to the Arma Reforger backend, it shuts down automatically unless configured otherwise. This is triggered by errors in the so-called room requests – the server's requests to the backend.
 
-**Solution:** With the `disableServerShutdown` parameter in the `"operating"` section, you prevent the server from shutting down in this case.
+**Solution:** The `disableServerShutdown` entry in the `"operating"` section prevents the server from shutting down in this case. After the installation, it is already set to `true` in the `config.json`. If your server still shuts down, check the entry:
 
 1. **Stop the server**\
    Stop your server via the dashboard.
@@ -244,16 +243,14 @@ How to log in as admin afterwards is shown in [Become Admin](/tutorials/gameserv
 2. **Connect via SFTP**\
    Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
 
-3. **Add parameter**\
-   Open the file `config.json`. If there is no `"operating"` section yet, add it at the top level – e.g. directly after the `"game"` section, separated by a comma:
+3. **Check the entry**\
+   Open the file `config.json` and check whether the value `"disableServerShutdown": true` is set in the `"operating"` section. If it says `false`, set it to `true`. If the entry is missing, add it to the `"operating"` section. If there is no `"operating"` section yet, add it at the top level – e.g. directly after the `"game"` section, separated by a comma:
 
    ```json
    "operating": {
      "disableServerShutdown": true
    }
    ```
-
-   If the `"operating"` section already exists, only add the line `"disableServerShutdown": true` there.
 
    > [!TIP]
    > Check the file with a JSON formatter like [JSONLint](https://jsonlint.com/) after editing – a single missing or extra comma is enough to prevent the server from starting.
@@ -266,33 +263,21 @@ How to log in as admin afterwards is shown in [Become Admin](/tutorials/gameserv
 
 ## Wrong player count in the server browser
 
-**Cause:** If the player count shown in the server browser differs from the actual one, the `lobbyPlayerSynchronise` parameter in the `"operating"` section may be set to `false`. When it is enabled, the server regularly reports the list of connected players to the backend – exactly this fixes the discrepancy between the real and the reported player count.
+**Cause:** If the player count shown in the server browser differs from the actual one, the **Synchronise lobby players** switch (entry `lobbyPlayerSynchronise` in the `"operating"` section) may be turned off. When it is on, the server regularly reports the list of connected players to the backend – exactly this fixes the discrepancy between the real and the reported player count.
 
-**Solution:** The parameter is enabled by default. This is how you check whether it has been switched off in your `config.json`:
+**Solution:** After the installation, the switch is on. This is how you check whether it has been turned off:
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Open dashboard**\
+   Open the dashboard of your server.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-3. **Check lobbyPlayerSynchronise**\
-   Open the file `config.json` and check whether the value `"lobbyPlayerSynchronise": false` is set in the `"operating"` section. If so, set it to `true` or remove the line.
+3. **Check the switch**\
+   Switch to **Expert mode** and make sure the **Synchronise lobby players** switch is on in the **Operation and performance** area.
 
-   > [!TIP]
-   > **Example**
-   >
-   > ```json
-   > "operating": {
-   >   "lobbyPlayerSynchronise": true
-   > }
-   > ```
-
-   > [!TIP]
-   > Check the file with a JSON formatter like [JSONLint](https://jsonlint.com/) after editing – a single missing or extra comma is enough to prevent the server from starting.
-
-4. **Start the server**\
-   Save the file and start your server.
+4. **Restart the server**\
+   Save the setting and restart your server.
 
 ## Server is overloaded or lagging
 

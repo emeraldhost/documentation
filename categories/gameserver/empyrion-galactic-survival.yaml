@@ -4,6 +4,10 @@ name:
   en: "Empyrion: Galactic Survival"
   de: "Empyrion: Galactic Survival"
 
+slug:
+  en: "empyrion-galactic-survival"
+  de: "empyrion-galactic-survival"
+
 description:
   en: "Tutorials for the Empyrion: Galactic Survival game server."
   de: "Anleitungen für den Empyrion: Galactic Survival Gameserver."

@@ -6,6 +6,7 @@ description: "Download a savegame from a DayZ server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 9
 related: ["gameserver/dayz/configure-pvp", "gameserver/dayz/create-backup", "gameserver/dayz/enable-crosshair", "gameserver/dayz/enable-third-person"]
 ---
 
-You can download your server's savegame to your PC at any time – for example as an extra backup, to archive it, or to move it to another server. The savegame is located in the `storage_1` folder.
+You can download your server's savegame to your PC at any time – for example as an extra backup, to archive it, or to move it to another server. The savegame is located in the `storage_<number>` folder of the mission your server loads, `storage_1` after the installation.
 
 > [!NOTE]
 > DayZ saves are stored server-side only. The downloaded folder can therefore only be restored to another DayZ server, not to a singleplayer game.
@@ -54,7 +55,7 @@ You can download your server's savegame to your PC at any time – for example a
 
 > [!TIP]
 > **Finding the right mission**\
-> The `storage_1` folder is always located inside the mission folder of the map your server currently loads: `dayzOffline.chernarusplus` for Chernarus, `dayzOffline.enoch` for Livonia. If you run a different map, you will find the folder in that map's mission folder under `/mpmissions/`.
+> The `storage_1` folder is always located inside the mission folder of the map your server currently loads: `dayzOffline.chernarusplus` for Chernarus, `dayzOffline.enoch` for Livonia. If you run a different map, you will find the folder in that map's mission folder under `/mpmissions/`, e.g. `dayzOffline.sakhal` for Sakhal or `dayzOffline.nasdara` for Nasdara. You choose the map in the **Map** field of the **Config Editor**, the number of the folder is set in the **Instance id** field in **Expert mode**.
 
 > [!TIP]
 > **Restoring the save later**\

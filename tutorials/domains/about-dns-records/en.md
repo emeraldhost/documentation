@@ -1,7 +1,7 @@
 ---
 slug: "about-dns-records"
 language: "en"
-title: "DNS records"
+title: "DNS Records"
 description: "DNS stands for \"Domain Name System\" and is a system that is used to convert domain names such as \"www.emerald.game\" into IP addresses such as \"169.254.169.254\"."
 tags: []
 date: "2023-10-15"

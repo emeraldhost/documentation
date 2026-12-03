@@ -4,6 +4,10 @@ name:
   en: "Factorio"
   de: "Factorio"
 
+slug:
+  en: "factorio"
+  de: "factorio"
+
 description:
   en: "Tutorials for the Factorio game server."
   de: "Anleitungen für den Factorio Gameserver."

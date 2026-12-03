@@ -6,7 +6,7 @@ description: "Einem Black Mesa Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["black-mesa"]
 author: "EmeraldHost Team"
@@ -94,11 +94,11 @@ Hinterlegst Du Deinen Server in Steam, findest Du ihn dauerhaft wieder.
    Suche über das Suchfeld nach dem Namen Deines Servers oder wechsle in den Reiter **Favoriten**, wenn Du den Server zuvor in Steam hinterlegt hast.
 
 > [!WARNING]
-> Damit Dein Server in der öffentlichen Liste auftaucht, muss er erreichbar und gestartet sein – und je nach Konfiguration einen gültigen Login-Token besitzen (siehe unten). Die Direktverbindung über die Konsole funktioniert unabhängig davon.
+> Damit Dein Server in der öffentlichen Liste auftaucht, muss er erreichbar und gestartet sein. Die Direktverbindung über die Konsole funktioniert unabhängig davon.
 
 > [!NOTE]
 > **Server erscheint nicht in der öffentlichen Serverliste?**\
-> Ohne gültigen Steam Game Server Login Token (GSLT) wird ein Source-Server unter Umständen nicht in der öffentlichen Serverliste geführt. Einen Token erstellst Du unter [Steam Game Server Accounts](https://steamcommunity.com/dev/managegameservers) – dort gibst Du die App-ID von Black Mesa an. Trage den Token anschließend in der **Verwaltung** Deines Servers im Feld für den **GSL Token** ein und starte den Server neu. Jeder Server benötigt einen eigenen Token. Die Direktverbindung über IP und Game Port funktioniert auch ohne Token.
+> Viele Spieler filtern die Serverliste nach Region. Im **Config-Editor** legst Du in der Gruppe **Allgemein** im Feld **Region** fest, unter welcher Region Dein Server erscheint (Standard: **Weltweit**). Den Namen in der Liste bestimmst Du im Feld **Servername**. Die Direktverbindung über IP und Game Port funktioniert immer.
 
 > [!TIP]
 > Wie Du Dir auf Deinem Server Adminrechte gibst, erfährst Du unter [Admin hinzufügen](/tutorials/gameserver/black-mesa/add-admin).

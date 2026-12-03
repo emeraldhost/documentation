@@ -6,7 +6,7 @@ description: "Einem Necesse Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["necesse"]
 author: "EmeraldHost Team"
@@ -64,7 +64,10 @@ Necesse hat **keinen öffentlichen Serverbrowser**. Du trägst Deinen Server ein
 
 ## Passwortgeschützter Server
 
-Ist für Deinen Server ein Passwort gesetzt, fragt Necesse es beim Verbinden ab. Gib das Passwort genau so ein, wie es in Deiner Verwaltung hinterlegt ist – Groß- und Kleinschreibung müssen übereinstimmen.
+Ist für einen Server ein Passwort gesetzt, fragt Necesse es beim Verbinden ab. Groß- und Kleinschreibung müssen dabei übereinstimmen.
+
+> [!NOTE]
+> Ein Server-Passwort kannst Du derzeit nicht selbst in der Verwaltung setzen. Der Eintrag `password` in der Datei `/cfg/server.cfg` wird bei jedem Start von der Verwaltung überschrieben, eine Änderung direkt in der Datei hat deshalb keine Wirkung.
 
 ## Welchen Port nutzt Necesse?
 

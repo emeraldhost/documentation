@@ -6,6 +6,7 @@ description: "Join a Citadel Forged with Fire server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["citadel-forged-with-fire"]
 author: "EmeraldHost Team"
@@ -18,12 +19,15 @@ sort: 5
 related: ["gameserver/citadel-forged-with-fire/add-savegame", "gameserver/citadel-forged-with-fire/create-backup", "gameserver/citadel-forged-with-fire/download-savegame", "gameserver/citadel-forged-with-fire/kick-ban-players"]
 ---
 
-Citadel Forged with Fire has **no direct connection via IP address**. You can only reach your server through the in-game server browser by searching for the **name of your server**.
+You reach your Citadel Forged with Fire server through the in-game server browser by searching for the **name of your server**.
+
+> [!IMPORTANT]
+> Your server only appears in the public server list if the **Private server** switch in the **General** section is turned off in the dashboard in the **Config Editor**. After the installation it is turned on. Turn it off, click **Review and save** and choose **Restart**.
 
 ## Find connection details
 
 > [!IMPORTANT]
-> To join you need the **name of your server**. The IP address as well as the Game Port and Query Port can be found in the **dashboard** – you do not need them for the search inside the game, but they matter if your server does not show up in the list.
+> To join you need the **name of your server**. You set it in the **Config Editor** in the **Server name** field. The IP address as well as the Game Port and Query Port can be found in the **dashboard** – you do not need them for the search inside the game, but they matter if your server does not show up in the list.
 
 ## Join via the server browser
 
@@ -47,7 +51,7 @@ Citadel Forged with Fire has **no direct connection via IP address**. You can on
 
 > [!NOTE]
 > **Password protected server**\
-> If a join password is set for your server, you need it when connecting. Only share it with the players who are supposed to get onto your server.
+> If a join password is set in the **Config Editor** in the **Server password** field, you need it when connecting. Left empty, your server is open. Only share the password with the players who are supposed to get onto your server.
 
 ## Which ports does Citadel Forged with Fire use?
 
@@ -60,31 +64,18 @@ Citadel Forged with Fire has **no direct connection via IP address**. You can on
 > | `QueryPort` | Query Port – your server registers with the server list through this one and is found there |
 > | `SteamPort` | Communication with Steam |
 >
-> You can see which ports apply to your server in the **dashboard**. The Game Port and the Query Port must never be the same port.
+> You can see which ports apply to your server in the **dashboard**. EmeraldHost assigns the Game Port and the Query Port for your server and writes them to `Game.ini` on every start. You cannot change these values.
 
 ## Server cannot be found
 
 > [!WARNING]
 > **Server does not appear in the list**\
-> If your server does not show up in the server browser, the Query Port is usually the reason – the server only registers with the list through that port. Check in the **dashboard** whether the Game Port and the Query Port are different ports and restart your server afterwards. Right after the first start it can also take a few minutes until the server appears in the list.
+> If your server does not show up in the server browser, first check whether the **Private server** switch is turned off in the **Config Editor**. Restart your server afterwards. Right after the first start it can also take a few minutes until the server appears in the list.
 
 > [!CAUTION]
 > **The join button cannot be clicked**\
-> If your server is displayed but joining does not work, the port in `Engine.ini` does not match the Game Port. Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection) and create the following file if it does not exist yet:
->
-> ```text
-> /Config/Engine.ini
-> ```
->
-> Add this section to it and enter the **Game Port** from your dashboard as the port:
->
-> ```ini
-> [URL]
-> Port=<Game Port>
-> ```
->
-> Save the file and restart your server.
+> The port in `Engine.ini` must match the Game Port. The dashboard writes it on every start as `Port=` to the `[URL]` section of the file `/Citadel/Saved/Config/WindowsServer/Engine.ini`, you do not need to enter anything there. Restart your server. If joining still does not work afterwards, contact support.
 
 > [!NOTE]
 > **Where is the configuration?**\
-> The configuration files of your server are located in the `/Config/` folder. The path `/Citadel/Saved/Config/LinuxServer/` points to the same folder – you can use either way, they are the same files.
+> The configuration files of your server are located in the `/Citadel/Saved/Config/WindowsServer/` folder.

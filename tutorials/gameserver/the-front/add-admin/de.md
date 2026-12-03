@@ -6,6 +6,7 @@ description: "Admin auf einem The Front Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-front"]
 author: "EmeraldHost Team"
@@ -18,63 +19,27 @@ sort: 1
 related: ["gameserver/the-front/add-savegame", "gameserver/the-front/create-backup", "gameserver/the-front/download-savegame", "gameserver/the-front/join-server"]
 ---
 
-Admins werden auf einem The Front Server über ihre **SteamID64** eingetragen – eine 17-stellige Zahl, die mit `7656` beginnt. Du kannst sie entweder als Startparameter setzen oder in die Konfigurationsdatei Deines Servers schreiben.
+Admins werden auf einem The Front Server über ihre **SteamID64** eingetragen – eine 17-stellige Zahl, die mit `7656` beginnt. Du trägst sie in der Verwaltung im **Config-Editor** ein.
 
 > [!TIP]
 > Hier findest Du eine Anleitung, wie Du Deine [SteamID64](/tutorials/gameserver/steamid64-find-out) herausfindest.
 
 > [!IMPORTANT]
-> Mehrere SteamID64 trennst Du durch ein **Semikolon** (`;`) – ohne Leerzeichen dazwischen. Ein eingetragener Admin erhält automatisch die höchste GM-Stufe (Stufe 25).
+> Ein eingetragener Admin erhält automatisch die höchste GM-Stufe (Stufe 25).
 
-## Weg 1: Über die Verwaltung
+## Admin in der Verwaltung eintragen
 
 1. **Verwaltung öffnen**\
    Öffne die **Verwaltung** Deines Servers und wechsle zum **Config-Editor**.
 
 2. **Admin-IDs eintragen**\
-   Trage Deine SteamID64 in das Feld für die Admin-Accounts ein. Bietet Deine Verwaltung nur ein Feld für zusätzliche Startparameter, ergänzt Du dort:
-
-   ```text
-   -ServerAdminAccounts="76561198012345678;76561198087654321"
-   ```
+   Trage im Bereich **Admins und Schutz** in der Liste **Server-Admins** Deine SteamID64 ein. Für mehrere Admins legst Du für jede SteamID64 einen eigenen Eintrag an.
 
 3. **Server neu starten**\
    Speichere die Änderung und starte Deinen Server neu. Die Admin-Liste wird nur beim Serverstart eingelesen.
 
-## Weg 2: Über die Konfigurationsdatei
-
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
-
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
-
-3. **Konfigurationsdatei öffnen**\
-   Öffne folgende Datei. Existiert sie noch nicht, lege sie an:
-
-   ```text
-   /TheFrontManager/ServerConfig_<Konfigurationsname>.ini
-   ```
-
-   > [!NOTE]
-   > **Welcher Konfigurationsname?**\
-   > Der Name kommt vom Startparameter `-ConfigServerName=` Deines Servers – das ist nicht der Servername aus der Serverliste. Steht dort `new`, lautet die Datei `ServerConfig_new.ini`. Ist kein Name gesetzt, heißt sie schlicht `ServerConfig_.ini`.
-   >
-   > Ordner- und Dateiname müssen exakt so geschrieben werden – sonst lädt der Server die Konfiguration nicht.
-
-4. **SteamID64 eintragen**\
-   Trage die IDs im Abschnitt `[BaseServerConfig]` ein:
-
-   ```text
-   [BaseServerConfig]
-   ServerAdminAccounts=76561198012345678;76561198087654321
-   ```
-
-   > [!NOTE]
-   > Der Abschnitt `[BaseServerConfig]` muss in der Datei stehen, sonst wird kein Wert übernommen. Legst Du die Datei neu an, ist das die minimale Struktur.
-
-5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+> [!NOTE]
+> Die Verwaltung übergibt die Liste bei jedem Start als Startparameter `-ServerAdminAccounts` an Deinen Server. Eine Konfigurationsdatei musst Du dafür nicht anlegen oder bearbeiten.
 
 ## Admin im Spiel nutzen
 
@@ -107,7 +72,7 @@ Bist Du bereits Admin, kannst Du weitere Admins direkt im Spiel vergeben – ohn
 | `ToggleGMTitleShow 1` | Admin-Kennzeichnung im Spiel einblenden |
 
 > [!NOTE]
-> Ob Dein Admin-Titel für andere Spieler sichtbar ist, steuerst Du zusätzlich über den Wert `IsShowGmTitle=` in der Konfigurationsdatei beziehungsweise den Startparameter `-IsShowGmTitle`.
+> Ob Dein Admin-Titel für andere Spieler sichtbar ist, steuerst Du zusätzlich in der Verwaltung im **Config-Editor** im Bereich **Admins und Schutz** mit der Einstellung **Admin-Titel anzeigen** (Standard: aus). Sie setzt den Startparameter `-IsShowGmTitle`.
 
 > [!TIP]
 > Wie Du Spieler als Admin vom Server entfernst, erfährst Du unter [Spieler kicken & bannen](/tutorials/gameserver/the-front/kick-ban-players).

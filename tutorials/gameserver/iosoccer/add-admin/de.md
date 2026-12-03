@@ -6,6 +6,7 @@ description: "Admin auf einem IOSoccer Server hinzufügen"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["iosoccer"]
 author: "EmeraldHost Team"
@@ -139,16 +140,18 @@ Möchtest Du keine Plugins installieren, bleibt Dir die **Serverkonsole** in der
 Zusätzlich lässt sich RCON nutzen, um dieselben Befehle von außerhalb auszuführen. Das RCON-Passwort bekommt Dein Server bei jedem Start übergeben – Du setzt es deshalb in der Verwaltung:
 
 1. **Verwaltung öffnen**\
-   Öffne die **Verwaltung** Deines Servers und wechsle zum **Config-Editor**.
+   Öffne die **Verwaltung** Deines Servers, wechsle zum **Config-Editor** und dort in den **Expertenmodus**.
 
 2. **Passwort eintragen**\
-   Trage im Feld **RCON Passwort** ein langes, einmaliges Passwort ein.
+   Trage im Bereich **Server** im Feld **RCON-Passwort** ein langes, einmaliges Passwort ein. Leerzeichen, die Zeichen `"`, `;`, `*`, `?` und `[` sowie `//` sind nicht erlaubt, und das Passwort darf nicht mit `+` oder `-` beginnen.
 
 3. **Server neu starten**\
    Speichere die Änderung und starte Deinen Server neu. Das Passwort wird beim Start übergeben und gilt daher erst nach einem Neustart.
 
 > [!IMPORTANT]
 > Ab Werk ist ein Standardpasswort hinterlegt. Ändere es unbedingt, bevor Dein Server öffentlich erreichbar ist. RCON läuft bei IOSoccer über TCP auf derselben Portnummer wie das Spiel – einen eigenen RCON-Port gibt es nicht. Wer Dein RCON-Passwort kennt, hat die volle Kontrolle über Deinen Server. Nutze im Zweifel einfach die eingebaute Konsole in der **Verwaltung**.
+>
+> Trage `rcon_password` nicht selbst in die `server.cfg` ein: Ein Wert dort würde das Passwort aus dem **Config-Editor** überschreiben.
 
 ### RCON absichern
 

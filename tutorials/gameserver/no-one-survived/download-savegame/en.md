@@ -6,6 +6,7 @@ description: "Download the savegame from a No One Survived server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-one-survived"]
 author: "EmeraldHost Team"
@@ -41,7 +42,7 @@ You can download your server's savegame to your PC at any time – for example a
 
    > [!NOTE]
    > **Which savegame is the active one?**\
-   > Which savegame is currently loaded is shown by the save name in the **dashboard**. The server uses the files whose name before the first underscore matches that entry exactly.
+   > Which savegame is currently loaded is shown in the dashboard in the **Save** field of the **Config Editor** or on the **Saves** page by the **Active** status. The server uses the files whose name before the first underscore matches that entry exactly.
 
 5. **Download the automatic saves (optional)**\
    If you also want to secure the server's intermediate saves, change into the following directory and download the files there as well:
@@ -59,6 +60,10 @@ You can download your server's savegame to your PC at any time – for example a
 
 7. **Start the server**\
    Start your server again.
+
+> [!TIP]
+> **Download via the Saves page**\
+> Alternatively, you download a savegame in the dashboard on the **Saves** page via the menu (**…**) of its row, see [Manage Worlds and Saves](/tutorials/gameserver/manage-worlds).
 
 > [!TIP]
 > **Load the savegame back in**\

@@ -6,6 +6,7 @@ description: "Spieler auf einem Craftopia Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["craftopia"]
 author: "EmeraldHost Team"
@@ -109,4 +110,4 @@ Nimm die IP-Adresse genau so, wie sie Dir `banlist` anzeigt.
 ## Keine Whitelist
 
 > [!WARNING]
-> Craftopia hat **keine Whitelist-Funktion**. Möchtest Du Deinen Server nur bestimmten Spielern zugänglich machen, setze ein Server-Passwort und gib es nur an diese Spieler weiter. Beachte dabei, dass das Passwort in Craftopia eine reine Zahl mit maximal acht Stellen ist.
+> Craftopia hat **keine Whitelist-Funktion**. Möchtest Du Deinen Server nur bestimmten Spielern zugänglich machen, setze im **Config-Editor** ein Server-Passwort (**Passwort verlangen** und **Server-Passwort**) und gib es nur an diese Spieler weiter. Beachte dabei, dass das Passwort in Craftopia eine reine Zahl mit maximal acht Stellen ist.

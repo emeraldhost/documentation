@@ -6,6 +6,7 @@ description: "Mods, eigene Karten und Skripte auf einem Soldat 2 Server hinzufü
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soldat-2"]
 author: "EmeraldHost Team"
@@ -29,7 +30,7 @@ Alle Ordner liegen im Hauptverzeichnis Deines Servers:
 
 | Ordner | Inhalt |
 |--------|--------|
-| `Levels/` | Karten als JSON-Dateien, jeweils in einem eigenen Unterordner |
+| `Levels/Custom/` | Deine eigenen Karten als JSON-Dateien |
 | `Modifiers/Custom/` | Modifier – verändern Objekte, Waffenwerte und Spielparameter |
 | `Rules/Custom/` | Spielmodi und Rundenregeln |
 | `Scripts/Custom/` | Eigene C#-Skripte |
@@ -47,11 +48,17 @@ Alle Ordner liegen im Hauptverzeichnis Deines Servers:
    Stoppe Deinen Server über die **Verwaltung**.
 
 3. **Karte hochladen**\
-   Lade die Karte per [SFTP](/tutorials/gameserver/establish-sftp-connection) in einen Unterordner von `Levels/` hoch – so, wie die Karte ausgeliefert wird:
+   Lade die `.json`-Datei der Karte per [SFTP](/tutorials/gameserver/establish-sftp-connection) direkt in den Ordner `Levels/Custom/` hoch, ohne weiteren Unterordner:
 
    ```text
-   Levels/<Ordner>/<Kartenname>.json
+   Levels/Custom/<Kartenname>.json
    ```
+
+   > [!WARNING]
+   > Liegt die Karte in einem Unterordner wie `Levels/Custom/<Ordner>/`, findet der Server sie nicht. Steht sie in Deiner Kartenrotation, startet der Server dann nicht fertig. Die mitgelieferten Kartenordner ersetzt jedes Update, nur `Levels/Custom/` bleibt erhalten.
+
+   > [!TIP]
+   > Ohne SFTP geht es in der Verwaltung unter **Welten**: Dort lädst Du Karten als `.json`- oder `.zip`-Datei über **Hochladen** hoch, siehe [Welten verwalten](/tutorials/gameserver/manage-worlds).
 
 4. **Server starten**\
    Starte Deinen Server.
@@ -64,7 +71,7 @@ Alle Ordner liegen im Hauptverzeichnis Deines Servers:
    ```
 
 > [!WARNING]
-> Der Kartenname wird **ohne Pfad und ohne die Endung `.json`** angegeben. Die Schreibweise unterscheidet Groß- und Kleinschreibung – auf Deinem Linux-Server ist das entscheidend. Welche Karten der Server kennt, zeigt Dir `rcon listmaps`.
+> Der Kartenname ist der Dateiname **ohne Pfad und ohne die Endung `.json`**. Die Schreibweise unterscheidet Groß- und Kleinschreibung – auf Deinem Linux-Server ist das entscheidend. Welche Karten der Server kennt, zeigt Dir `rcon listmaps`.
 
 ## Modifier hinzufügen
 
@@ -197,19 +204,21 @@ Eine Kartenrotation legst Du als Cycle-Datei an. Der Server arbeitet die darin a
    ```
 
 4. **Rotation aktivieren**\
-   Trage in der `autoconfig.ini` folgende Werte ein:
+   Öffne in der Verwaltung den **Config-Editor** und stelle im Bereich **Gameplay und Bots** folgende Felder ein:
 
-   ```text
-   GamesCycleFile=Cycles/Custom/MeineRotation.json
-   UseLobby=False
-   AllowVoting=False
-   ```
+   | Feld | Wert |
+   |------|------|
+   | **Kartenrotation** | `Cycles/Custom/MeineRotation.json` |
+   | **Lobby-Modus** | ausgeschaltet |
+   | **Abstimmungen** | ausgeschaltet |
+
+   Die Felder schreiben ihre Werte in die `autoconfig.ini` (`GamesCycleFile`, `UseLobby` und `AllowVoting`).
 
 5. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+   Speichere die Einstellung und starte Deinen Server.
 
 > [!WARNING]
-> Ohne `UseLobby=False` und `AllowVoting=False` übersteuern Lobby und Spielerabstimmung Deine Rotation – der Server springt dann auf andere Karten, als in der Cycle-Datei stehen.
+> Ohne ausgeschalteten **Lobby-Modus** und ausgeschaltete **Abstimmungen** übersteuern Lobby und Spielerabstimmung Deine Rotation – der Server springt dann auf andere Karten, als in der Cycle-Datei stehen.
 
 > [!TIP]
 > Eine Rotation lässt sich auch im laufenden Betrieb laden:
@@ -237,7 +246,7 @@ Eine Kartenrotation legst Du als Cycle-Datei an. Der Server arbeitet die darin a
 > Die `autoconfig.ini` wird beim **Stoppen** des Servers komplett neu geschrieben. Änderungen, die Du bei laufendem Server in die Datei schreibst, gehen dabei verloren. Bearbeite die Datei deshalb ausschließlich, wenn der Server gestoppt ist.
 
 > [!WARNING]
-> Die Werte `Name`, `Port`, `WebSocketsPort`, `WebSocketsRconPort`, `RconPassword`, `MaxPlayers`, `GreetMessage`, `AdminPlayfabId` und `ServerPassword` werden bei **jedem Serverstart** aus der **Verwaltung** in die `autoconfig.ini` geschrieben. Diese Werte gehören deshalb in die Verwaltung und nicht in die Datei.
+> Die Werte `Port`, `WebSocketsPort`, `WebSocketsRconPort`, `RconPassword`, `MaxPlayers`, `AdminPlayfabId` und `ServerPassword` im Abschnitt `[GameServerConfig]` werden bei **jedem Serverstart** aus der **Verwaltung** in die `autoconfig.ini` geschrieben. Den Servernamen übergibt die Verwaltung beim Start zusätzlich direkt an den Server. Diese Werte änderst Du deshalb im **Config-Editor** und nicht in der Datei.
 
 > [!TIP]
 > Sichere Deine Konfiguration und Deine eigenen Inhalte, bevor Du größere Änderungen vornimmst: [Backup erstellen](/tutorials/gameserver/soldat-2/create-backup).

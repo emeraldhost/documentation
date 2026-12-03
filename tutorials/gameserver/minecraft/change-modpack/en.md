@@ -48,7 +48,7 @@ A modpack is a ready-made collection of mods and settings. On the **Modpacks** p
 
    **Reset filters** resets all filters. The list loads more results automatically as you scroll.
 
-   !["Modpacks" page with the search term "Create" in the "Search" field (1), the source CurseForge (2) and the "View Details" button of the "All of Create" modpack (3)](images/01-modpack-suchen.webp)
+   !["Modpacks" page with the search term "Create" in the "Search" field (1), the source CurseForge (2) and the "View Details" button of the "All of Create" modpack (3)](images/01-modpack-suchen.en.webp)
 
 3. **Open the details**\
    Click **View Details** on the modpack you want. The **Install Modpack** window opens. On the left you see the downloads, the last update and the number of versions.
@@ -59,7 +59,7 @@ A modpack is a ready-made collection of mods and settings. On the **Modpacks** p
 5. **Click Install**\
    Click **Install** at the bottom right.
 
-   !["Install Modpack" window of "All of Create" with the NeoForge tab (1), the selected version v2.9 marked "Matches your server" (2) and the "Install" button (3)](images/02-modpack-installieren.webp)
+   !["Install Modpack" window of "All of Create" with the NeoForge tab (1), the selected version v2.9 marked "Matches your server" (2) and the "Install" button (3)](images/02-modpack-installieren.en.webp)
 
 6. **Confirm the installation**\
    The **Confirm Installation** dialog opens with the hint "Installing a modpack will trigger a REINSTALLATION of your server!". Below it says:
@@ -71,7 +71,7 @@ A modpack is a ready-made collection of mods and settings. On the **Modpacks** p
 
    Click **Yes, install modpack** to continue, or **Cancel**.
 
-   !["Confirm Installation" dialog with the four notes on the reinstallation, the "Yes, install modpack" button is highlighted](images/03-installation-bestaetigen.webp)
+   !["Confirm Installation" dialog with the four notes on the reinstallation, the "Yes, install modpack" button is highlighted](images/03-installation-bestaetigen.en.webp)
 
 A message confirms the start, and the page reloads after about two seconds. While the server is being set up again, your dashboard shows "Your server is being set up again" and "The modpack change is being applied. Depending on the modpack this takes a few minutes." As soon as everything is done, it continues on its own. Depending on the notification settings, the team owner also receives the notification "Modpack installation started".
 
@@ -104,7 +104,7 @@ A version switch works exactly like an installation and also deletes all files o
 1. **Click Uninstall**\
    At the top of the **Modpacks** page, click **Uninstall** in the **Currently Installed Modpack** box.
 
-   !["Currently Installed Modpack" box with "All of Create - All of Create 1.21.1 - v2.9", NEOFORGE and 1.21.1, the "Uninstall" button is highlighted](images/04-installiertes-modpack.webp)
+   !["Currently Installed Modpack" box with "All of Create - All of Create 1.21.1 - v2.9", NEOFORGE and 1.21.1, the "Uninstall" button is highlighted](images/04-installiertes-modpack.en.webp)
 
 2. **Read the notes**\
    The **Uninstall Modpack** dialog opens with the hint "Uninstalling the modpack will trigger a REINSTALLATION of your server!". Below it says:
@@ -118,7 +118,7 @@ A version switch works exactly like an installation and also deletes all files o
 3. **Confirm the uninstall**\
    Click **Yes, uninstall modpack** to continue, or **Cancel**.
 
-   !["Uninstall Modpack" dialog with the five notes on the reinstallation, the "Yes, uninstall modpack" button is highlighted](images/05-modpack-deinstallieren.webp)
+   !["Uninstall Modpack" dialog with the five notes on the reinstallation, the "Yes, uninstall modpack" button is highlighted](images/05-modpack-deinstallieren.en.webp)
 
 A message confirms the start, the page reloads after about two seconds and your server is set up again. Server platform and Minecraft version stay as the modpack set them.
 

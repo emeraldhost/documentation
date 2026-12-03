@@ -6,7 +6,7 @@ description: "Set up automatic backups on a Space Engineers server"
 tags: []
 date: "2026-07-08"
 visibility: "public"
-updated: "2026-09-27"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -27,17 +27,17 @@ Your server automatically saves the world at regular intervals and creates a bac
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Set the interval**\
-   Enter the desired interval in minutes in the **Automatic Backup Interval** field – this is how often the server saves the world (default: `5`). After every successful save, the server creates a backup in the `/config/Saves/World/Backup/` folder.
+3. **Turn on auto save**\
+   In the **Server** section, the **Auto save** switch must be turned on. This is the default. Only then does the Config Editor show the **Save every** field.
 
-4. **Restart the server**\
+4. **Set the interval**\
+   Enter the desired interval in minutes in the **Save every** field – this is how often the server saves the world (`1` to `999`, default: `5`). After every successful save, the server creates a backup in the `/config/Saves/World/Backup/` folder.
+
+5. **Restart the server**\
    Save the settings and restart your server for the changes to take effect.
 
-> [!WARNING]
-> With the value `0`, the server no longer saves the world automatically and therefore no longer creates automatic backups either. If the server crashes, everything that happened since the last save is lost.
-
 > [!NOTE]
-> The **Automatic Backup** option does **not** turn off automatic saving – even with `false`, the server keeps saving at the set interval. It sets the `EnableSaving` value, which Keen calls "Enable Saving from Menu". This value only controls whether saving via the menu is possible in a self-hosted game. Leave the option at its default value `true`.
+> The dashboard writes **Auto save** and **Save every** into the configuration and into your world as `EnableSaving` and `AutoSaveInMinutes` on every start. Changing these entries directly in a file therefore has no effect. Keep **Auto save** turned on so your server saves regularly.
 
 To learn how to restore your world from one of these backups and how many backups your server keeps, see [Restore an Automatic Backup](/tutorials/gameserver/space-engineers/restore-automatic-backup).
 

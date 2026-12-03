@@ -6,7 +6,7 @@ description: "Add mods and plugins to an IOSoccer server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["iosoccer"]
 author: "EmeraldHost Team"
@@ -130,7 +130,7 @@ The map rotation is a text file with one map name per line, each without the `.b
 /iosoccer/mapcycle.txt
 ```
 
-Which file is used is defined in `/iosoccer/cfg/server.cfg`:
+You choose which file is used in the **Config Editor** of your dashboard in the **General** section in the **Map cycle** field. Besides **Default** (`mapcycle.txt`) it offers the included lists for 4v4, 5v5, 6v6, 8v8 and 11v11 (`mapcycle_4v4.txt` to `mapcycle_11v11.txt`). The field writes the `mapcyclefile` value into `/iosoccer/cfg/server.cfg`:
 
 ```text
 mapcyclefile "mapcycle.txt"
@@ -143,7 +143,7 @@ mapcyclefile "mapcycle.txt"
 > Also add your custom maps to the mapcycle file in use so they show up in the regular rotation instead of being reachable only through `changelevel`.
 
 > [!NOTE]
-> Which map your server starts on is defined by the **Map** field in the **dashboard** – that value is passed on every start. The mapcycle file only determines which map comes next afterwards.
+> Which map your server starts on is defined by the **Start map** field in the **Config Editor** of your dashboard (default `8v8_vienna`) – that value is passed on every start. The map prefix must match the player count, for example `8v8`. The mapcycle file only determines which map comes next afterwards.
 
 ## Deliver custom maps to players
 

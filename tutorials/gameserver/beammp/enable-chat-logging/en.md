@@ -6,6 +6,7 @@ description: "Enable or disable chat logging on a BeamMP server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["beammp"]
 author: "EmeraldHost Team"
@@ -25,12 +26,12 @@ related: ["gameserver/beammp/create-backup", "gameserver/beammp/download-savegam
    Navigate to the **Config Editor**.
 
 3. **Configure chat logging**\
-   Enter the desired value in the **Chat Logging** field:
+   In the **Server** section, set the **Log chat** switch:
 
-   | Value | Description |
+   | Switch | Description |
    |-------|-------------|
-   | `true` | Chat logging enabled |
-   | `false` | Chat logging disabled |
+   | on | All chat messages are written to the server log (default) |
+   | off | Chat messages are not logged |
 
 4. **Restart the server**\
    Save the setting and restart your server.

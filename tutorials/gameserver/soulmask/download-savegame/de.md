@@ -6,6 +6,7 @@ description: "Savegame von einem Soulmask Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -51,7 +52,11 @@ Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – 
 
 > [!TIP]
 > **Den richtigen Ordner finden**\
-> Der Ordner `Level01_Main` entspricht der Standard-Map Cloud Mist Forest. Läuft Dein Server mit einer anderen Map, liegt die `world.db` in dem Ordner, der dem Wert der Map-Einstellung in der Verwaltung entspricht (z.B. `DLC_Level01_Main` für Shifting Sands).
+> Der Ordner `Level01_Main` entspricht der Standard-Map Cloud Mist Forest. Hast Du im **Config-Editor** im Feld **Karte** die Map **Shifting Sands** gewählt, liegt die `world.db` im Ordner `DLC_Level01_Main`.
+
+> [!TIP]
+> **Ohne SFTP**\
+> Auf der Seite **Welten** Deiner Verwaltung kannst Du die Welt jeder Map auch direkt über **Herunterladen** sichern.
 
 > [!TIP]
 > **Spielstand wieder einspielen**\

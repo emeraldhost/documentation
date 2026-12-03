@@ -6,6 +6,7 @@ description: "Mods über mod.io auf einem Mordhau Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["mordhau"]
 author: "EmeraldHost Team"
@@ -69,7 +70,7 @@ Mods für Mordhau werden über **mod.io** bereitgestellt – nicht über den Ste
 
 ## Karten-Mods in die Rotation aufnehmen
 
-Eine Karten-Mod wird durch den `Mods=`-Eintrag nur heruntergeladen – gespielt wird sie erst, wenn die Karte auch in der Rotation steht. Ergänze dazu im Abschnitt `[/Script/Mordhau.MordhauGameMode]` eine `MapRotation=`-Zeile mit dem Kartennamen aus der Mod-Beschreibung:
+Eine Karten-Mod wird durch den `Mods=`-Eintrag nur heruntergeladen – gespielt wird sie erst, wenn die Karte auch in der Rotation steht. Ergänze dazu in der Verwaltung im **Config-Editor** im Feld **Kartenrotation** einen Eintrag mit dem Kartennamen aus der Mod-Beschreibung, zum Beispiel `HRD_Catacombs`. Der Config-Editor schreibt jeden Eintrag als eigene `MapRotation=`-Zeile in den Abschnitt `[/Script/Mordhau.MordhauGameMode]` der `Game.ini`:
 
 ```ini
 [/Script/Mordhau.MordhauGameSession]
@@ -105,7 +106,7 @@ SpawnServerActorsOnMapLoad=/ServerSideCmds/BP_ServerSideCMDs.BP_ServerSideCMDs_C
 
 Ob die Spieler eine Mod ebenfalls benötigen, hängt von der Mod ab: Reine Server-Mods laufen ausschließlich auf dem Server, Karten- und Content-Mods brauchen die Spieler auch lokal. Was für Deine Mod gilt, steht in ihrer Beschreibung auf mod.io.
 
-Ob clientseitige Mods auf Deinem Server überhaupt erlaubt sind, steuerst Du über folgenden Eintrag im Abschnitt `[/Script/Mordhau.MordhauGameMode]`:
+Ob clientseitige Mods auf Deinem Server überhaupt erlaubt sind, steuerst Du in der Verwaltung im **Config-Editor** mit dem Schalter **Client-Mods verbieten**. Er setzt folgenden Eintrag im Abschnitt `[/Script/Mordhau.MordhauGameMode]`:
 
 ```ini
 [/Script/Mordhau.MordhauGameMode]
@@ -114,8 +115,8 @@ bDisableClientMods=False
 
 | Wert | Bedeutung |
 |------|-----------|
-| `False` | Clientseitige Mods sind erlaubt |
-| `True` | Clientseitige Mods werden auf Deinem Server unterbunden |
+| `False` | Schalter aus: Clientseitige Mods sind erlaubt |
+| `True` | Schalter ein: Clientseitige Mods werden auf Deinem Server unterbunden |
 
 ## Mod entfernen
 
@@ -123,13 +124,13 @@ bDisableClientMods=False
    Stoppe Deinen Server über die **Verwaltung**.
 
 2. **Einträge löschen**\
-   Entferne die `Mods=`-Zeile der Mod aus der `Game.ini` – und, falls vorhanden, auch die zugehörigen Einträge unter `MapRotation=` und `SpawnServerActorsOnMapLoad=`.
+   Entferne die `Mods=`-Zeile der Mod aus der `Game.ini` und, falls vorhanden, auch den zugehörigen Eintrag unter `SpawnServerActorsOnMapLoad=`. Die Karte der Mod entfernst Du im **Config-Editor** aus dem Feld **Kartenrotation**.
 
 3. **Server starten**\
    Speichere die Datei und starte Deinen Server.
 
 > [!WARNING]
-> Bleibt eine Karte in der `MapRotation=` stehen, deren Mod Du entfernt hast, versucht der Server auf eine nicht vorhandene Karte zu wechseln. Räume beide Einträge immer gemeinsam auf.
+> Bleibt eine Karte in der **Kartenrotation** stehen, deren Mod Du entfernt hast, versucht der Server auf eine nicht vorhandene Karte zu wechseln. Räume beide Einträge immer gemeinsam auf.
 
 > [!NOTE]
-> Der Ordner `LinuxServer` und die `Game.ini` entstehen erst, nachdem Dein Server einmal vollständig gestartet ist. Findest Du die Datei nicht, starte Deinen Server einmal und stoppe ihn wieder.
+> Die `Game.ini` wird bereits bei der Installation Deines Servers angelegt, zunächst nur mit wenigen Einträgen. Die übrigen Einträge schreibt Mordhau hinein, wenn Dein Server einmal gestartet und wieder gestoppt wurde. Fehlt ein Eintrag, den Du ändern möchtest, starte Deinen Server einmal und stoppe ihn wieder.

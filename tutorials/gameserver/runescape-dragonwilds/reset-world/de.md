@@ -6,6 +6,7 @@ description: "Welt eines RuneScape Dragonwilds Servers zurücksetzen"
 tags: []
 date: "2026-09-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["runescape-dragonwilds"]
 author: "EmeraldHost Team"
@@ -17,7 +18,7 @@ short_title: "Welt zurücksetzen"
 sort: 13
 related: ["gameserver/runescape-dragonwilds/create-backup", "gameserver/runescape-dragonwilds/download-savegame", "gameserver/runescape-dragonwilds/add-savegame", "gameserver/runescape-dragonwilds/create-custom-world"]
 ---
-In der Verwaltung gibt es keinen Knopf zum Zurücksetzen der Welt. Beim Start lädt der Server immer die neueste `.sav`-Datei aus dem Ordner `RSDragonwilds/Saved/SaveGames`. Findet er dort keine, legt er automatisch eine neue Standard-Welt an. Eine frische Welt bekommst Du also, indem Du diesen Ordner leerst.
+In der Verwaltung gibt es keinen eigenen Knopf zum Zurücksetzen der Welt. Beim Start lädt der Server immer die neueste `.sav`-Datei aus dem Ordner `RSDragonwilds/Saved/SaveGames`. Findet er dort keine, legt er automatisch eine neue Standard-Welt an. Eine frische Welt bekommst Du also, indem Du diesen Ordner leerst.
 
 > [!IMPORTANT]
 > Beim Zurücksetzen ist Deine bisherige Welt unwiederbringlich weg: alle Gebäude und platzierten Objekte und damit der gesamte Fortschritt in dieser Welt. Es gibt keine Rückgängig-Funktion. Erstelle deshalb **zuerst** ein Backup – ohne Sicherung kommst Du an Deinen alten Stand nie wieder heran.
@@ -38,10 +39,13 @@ In der Verwaltung gibt es keinen Knopf zum Zurücksetzen der Welt. Beim Start l�
    ```
 
 4. **Spielstände löschen**\
-   Lösche alle Dateien in diesem Verzeichnis. Den Ordner `SaveGames` selbst lässt Du stehen – lösche nur seinen Inhalt.
+   Lösche alle Dateien in diesem Verzeichnis. Den Ordner `SaveGames` selbst lässt Du stehen, lösche nur seinen Inhalt.
+
+   > [!TIP]
+   > Ohne SFTP geht es in der Verwaltung unter **Spielstände**: Dort entfernst Du jeden Spielstand über **Löschen**.
 
 5. **Welt-Namen festlegen**\
-   Optional: Öffne den **Config-Editor** in der Verwaltung und trage im Feld **Server Name** den Namen ein, den die neue Welt bekommen soll. Lässt Du das Feld unverändert, bekommt die neue Welt den Namen, der dort aktuell eingetragen ist.
+   Optional: Öffne den **Config-Editor** in der Verwaltung und trage im Bereich **Allgemein** im Feld **Weltname** den Namen ein, den die neue Welt bekommen soll. Lässt Du das Feld unverändert, bekommt die neue Welt den Namen, der dort aktuell eingetragen ist.
 
 6. **Server starten**\
    Starte Deinen Server über die Verwaltung. Beim Hochfahren legt er eine neue Standard-Welt mit diesem Namen an.
@@ -63,7 +67,7 @@ In der Verwaltung gibt es keinen Knopf zum Zurücksetzen der Welt. Beim Start l�
 
 ## Andere Welt laden
 
-Liegen mehrere `.sav`-Dateien im Ordner `SaveGames`, lädt der Server immer die **neueste** davon – das Feld **Server Name** allein reicht nicht, um zwischen vorhandenen Welten zu wechseln. Die gewünschte Welt muss allein im Ordner liegen.
+Liegen mehrere `.sav`-Dateien im Ordner `SaveGames`, lädt der Server immer die **neueste** davon. Das Feld **Weltname** allein reicht nicht, um zwischen vorhandenen Welten zu wechseln. Die gewünschte Welt muss allein im Ordner liegen.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -75,7 +79,7 @@ Liegen mehrere `.sav`-Dateien im Ordner `SaveGames`, lädt der Server immer die 
    Lade alle `.sav`-Dateien, die nicht geladen werden sollen, auf Deinen PC herunter und lösche sie anschließend aus dem Ordner. Am Ende liegt nur noch die `.sav`-Datei der gewünschten Welt darin.
 
 4. **Welt-Namen eintragen**\
-   Öffne den **Config-Editor** in der Verwaltung und trage im Feld **Server Name** den Dateinamen dieser Welt ohne die Endung `.sav` ein. So stimmt der Welt-Name in der Verwaltung mit der geladenen Welt überein.
+   Öffne den **Config-Editor** in der Verwaltung und trage im Feld **Weltname** den Dateinamen dieser Welt ohne die Endung `.sav` ein. So stimmt der Welt-Name in der Verwaltung mit der geladenen Welt überein.
 
 5. **Server starten**\
    Starte Deinen Server. Er lädt nun die verbliebene Welt.

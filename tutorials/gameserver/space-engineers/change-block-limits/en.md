@@ -6,6 +6,7 @@ description: "Change the block and PCU limits on a Space Engineers server"
 tags: []
 date: "2026-09-27"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -17,7 +18,7 @@ short_title: "Change Block and PCU Limits"
 sort: 19
 related: ["gameserver/space-engineers/change-world-settings", "gameserver/space-engineers/configure-trash-removal", "gameserver/space-engineers/enable-crossplay", "gameserver/space-engineers/enable-experimental-mode"]
 ---
-In Space Engineers, every block costs **PCU** (Performance Cost Units). Once the PCU budget is used up, the game shows `PCU limit reached.` and nothing more can be built. How much PCU there is, how it is split up and how many blocks are allowed is set in your world's config file. There is no field for this in the dashboard – but the dashboard does not overwrite these entries on startup either, so your change is kept.
+In Space Engineers, every block costs **PCU** (Performance Cost Units). Once the PCU budget is used up, the game shows `PCU limit reached.` and nothing more can be built. How much PCU there is, how it is split up and how many blocks are allowed is set in your world's config file. You also find the two most important values, `BlockLimitsEnabled` and `TotalPCU`, in the dashboard in the **Config Editor** in the **Limits and performance** section: **Block limits** (**None**, **Global**, **Per faction** or **Per player**) and **Total PCU** (`0` to `10000000`). The Config Editor writes them into the same file. You change all other entries directly in the file. The dashboard does not overwrite any of these entries on startup, so your change is kept.
 
 > [!WARNING]
 > Stop your server before editing the config file. A running server can overwrite your changes when it saves or stops.
@@ -28,8 +29,8 @@ All settings are in your world's `Sandbox_config.sbc` file:
 
 | Entry | Meaning | Preinstalled world |
 | --- | --- | --- |
-| `BlockLimitsEnabled` | How the PCU budget is split up (see below) | `GLOBALLY` |
-| `TotalPCU` | The PCU budget. `0` removes the PCU limit | `100000` |
+| `BlockLimitsEnabled` | How the PCU budget is split up (see below), **Block limits** in the Config Editor | `GLOBALLY` |
+| `TotalPCU` | The PCU budget. `0` removes the PCU limit, **Total PCU** in the Config Editor | `100000` |
 | `PiratePCU` | PCU budget of the NPC factions, for example the pirates | `50000` |
 | `MaxGridSize` | Maximum number of blocks per grid (ship or station), `0` = unlimited | `0` |
 | `MaxBlocksPerPlayer` | Maximum number of blocks per player, `0` = unlimited | `0` |
@@ -44,7 +45,7 @@ All settings are in your world's `Sandbox_config.sbc` file:
 | Value | Distribution |
 | --- | --- |
 | `GLOBALLY` | All players **share** one budget of `TotalPCU`. `MaxBlocksPerPlayer` and `BlockTypeLimits` then also count for all players together. |
-| `PER_PLAYER` | Each player gets `TotalPCU` divided by **Max Players** from the dashboard – with `100000` PCU and 10 players, that is `10000` PCU per player. |
+| `PER_PLAYER` | Each player gets `TotalPCU` divided by **Maximum players** from the Config Editor – with `100000` PCU and 10 players, that is `10000` PCU per player. |
 | `PER_FACTION` | Each faction gets `TotalPCU` divided by `MaxFactionsCount`. Players without a faction **cannot build**. |
 | `NONE` | No block and PCU limits – see [Remove the limits entirely](#remove-the-limits-entirely). |
 
@@ -147,7 +148,7 @@ For an unlimited PCU budget, you have two options:
 - **`<BlockLimitsEnabled>NONE</BlockLimitsEnabled>`** turns off all block and PCU limits.
 
 > [!IMPORTANT]
-> If `BlockLimitsEnabled` is set to `NONE` or `TotalPCU` is above `600000`, the server automatically turns on [experimental mode](/tutorials/gameserver/space-engineers/enable-experimental-mode) when loading – even if it is set to `false` in the dashboard. The server console shows the reason on startup, for example `Experimental mode reason: ExperimentalMode, TotalPCU`. To hand out more PCU without experimental mode, set `TotalPCU` to at most `600000`.
+> If `BlockLimitsEnabled` is set to `NONE` or `TotalPCU` is above `600000`, the server automatically turns on [experimental mode](/tutorials/gameserver/space-engineers/enable-experimental-mode) when loading – even if the **Experimental mode** switch in the Config Editor is off. The server console shows the reason on startup, for example `Experimental mode reason: ExperimentalMode, TotalPCU`. To hand out more PCU without experimental mode, set `TotalPCU` to at most `600000`.
 
 > [!WARNING]
 > **Crossplay servers**\

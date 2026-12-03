@@ -6,6 +6,7 @@ description: "Enable or disable Voice over Network (VoN) on a DayZ server"
 tags: []
 date: "2026-04-08"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -27,10 +28,10 @@ With **Voice over Network (VoN)**, players can communicate with other players in
    Navigate to the **Config Editor**.
 
 3. **Toggle VoN**\
-   Enable or disable the **Disable VoN** option:
+   Turn the **Voice chat off** switch in the **Players and view** section on or off:
 
-   - **Enabled**: Players cannot speak via the game
-   - **Disabled**: Players can communicate with each other via VoN
+   - **On**: Players cannot speak via the game
+   - **Off**: Players can communicate with each other via VoN
 
 4. **Restart the server**\
    Save the setting and restart your server.

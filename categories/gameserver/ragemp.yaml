@@ -4,6 +4,10 @@ name:
   en: "RAGE:MP"
   de: "RAGE:MP"
 
+slug:
+  en: "ragemp"
+  de: "ragemp"
+
 description:
   en: "Tutorials for the RAGE:MP game server."
   de: "Anleitungen für den RAGE:MP Gameserver."

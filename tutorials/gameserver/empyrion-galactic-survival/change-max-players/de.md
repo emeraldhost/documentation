@@ -6,6 +6,7 @@ description: "Maximale Spielerzahl auf einem Empyrion Server ändern"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["empyrion-galactic-survival"]
 author: "EmeraldHost Team"
@@ -27,7 +28,7 @@ Du kannst festlegen, wie viele Spieler gleichzeitig auf Deinem Server spielen k�
    Navigiere zum **Config-Editor**.
 
 3. **Maximale Spieler ändern**\
-   Trage den gewünschten Wert im Feld **Maximale Spieler** ein und speichere die Einstellung.
+   Trage im Bereich **Allgemein** den gewünschten Wert im Feld **Maximale Spieler** ein (`1` bis `100`) und speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Änderung übernommen wird.

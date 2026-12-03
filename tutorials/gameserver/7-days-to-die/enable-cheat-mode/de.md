@@ -6,6 +6,7 @@ description: "Cheat-Modus auf einem 7 Days to Die Server aktivieren"
 tags: []
 date: "2026-03-18"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["7-days-to-die"]
 author: "EmeraldHost Team"
@@ -24,6 +25,19 @@ Der Cheat-Modus gibt Dir Zugriff auf das Kreativmenü und Debug-Optionen.
 
 > [!WARNING]
 > Diese Einstellung aktiviert den Cheat-Modus für **alle Spieler** auf dem Server.
+
+Im **Config-Editor** heißt die Einstellung **Kreativmodus für alle**:
+
+1. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Config-Editor**.
+
+2. **Einstellung einschalten**\
+   Wechsle oben in den **Expertenmodus**, klicke links unter **Einstellungen** auf die Kategorie **Gameplay** und schalte **Kreativmodus für alle** ein. Standardmäßig ist die Einstellung aus.
+
+3. **Prüfen und speichern**\
+   Klicke auf **Prüfen und speichern**. Läuft Dein Server, wähle im Dialog **Änderungen speichern** unter **Beim Speichern** die Option **Neu starten** und bestätige mit **Stoppen, speichern und starten**.
+
+Alternativ änderst Du den Eintrag direkt in der Datei:
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -48,7 +62,7 @@ Im Spiel kannst Du nun mit `U` das Kreativmenü öffnen.
 
 ## Cheat-Modus nur für Admins
 
-Wenn Du den Cheat-Modus **nur für Admins** aktivieren möchtest, lasse `BuildCreate` auf `false` und nutze stattdessen die Konsolenbefehle. Du benötigst dafür Berechtigungsstufe `0` (siehe [Admin hinzufügen](/tutorials/gameserver/7-days-to-die/add-admin)).
+Wenn Du den Cheat-Modus **nur für Admins** aktivieren möchtest, lasse **Kreativmodus für alle** (`BuildCreate`) aus und nutze stattdessen die Konsolenbefehle. Du benötigst dafür Berechtigungsstufe `0` (siehe [Admin hinzufügen](/tutorials/gameserver/7-days-to-die/add-admin)).
 
 Drücke `F1`, um die Konsole zu öffnen:
 

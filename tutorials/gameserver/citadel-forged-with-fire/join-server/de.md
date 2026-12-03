@@ -6,6 +6,7 @@ description: "Einem Citadel Forged with Fire Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["citadel-forged-with-fire"]
 author: "EmeraldHost Team"
@@ -18,12 +19,15 @@ sort: 5
 related: ["gameserver/citadel-forged-with-fire/add-savegame", "gameserver/citadel-forged-with-fire/create-backup", "gameserver/citadel-forged-with-fire/download-savegame", "gameserver/citadel-forged-with-fire/kick-ban-players"]
 ---
 
-Citadel Forged with Fire kennt **keine Direktverbindung über die IP-Adresse**. Du erreichst Deinen Server ausschließlich über den Serverbrowser im Spiel, indem Du dort nach dem **Namen Deines Servers** suchst.
+Deinen Citadel Forged with Fire Server erreichst Du über den Serverbrowser im Spiel, indem Du dort nach dem **Namen Deines Servers** suchst.
+
+> [!IMPORTANT]
+> In der öffentlichen Serverliste erscheint Dein Server nur, wenn in der Verwaltung im **Config-Editor** der Schalter **Privater Server** im Bereich **Allgemein** ausgeschaltet ist. Nach der Installation ist er eingeschaltet. Schalte ihn aus, klicke auf **Prüfen und speichern** und wähle **Neu starten**.
 
 ## Verbindungsdaten finden
 
 > [!IMPORTANT]
-> Für den Beitritt brauchst Du den **Namen Deines Servers**. Die IP-Adresse sowie den Game Port und den Query Port findest Du in der **Verwaltung** – sie sind für die Suche im Spiel selbst nicht nötig, aber wichtig, falls Dein Server nicht in der Liste auftaucht.
+> Für den Beitritt brauchst Du den **Namen Deines Servers**. Du legst ihn im **Config-Editor** im Feld **Servername** fest. Die IP-Adresse sowie den Game Port und den Query Port findest Du in der **Verwaltung** – sie sind für die Suche im Spiel selbst nicht nötig, aber wichtig, falls Dein Server nicht in der Liste auftaucht.
 
 ## Über den Serverbrowser beitreten
 
@@ -47,7 +51,7 @@ Citadel Forged with Fire kennt **keine Direktverbindung über die IP-Adresse**. 
 
 > [!NOTE]
 > **Passwortgeschützter Server**\
-> Ist für Deinen Server ein Beitrittspasswort gesetzt, benötigst Du es beim Verbinden. Gib es nur an die Spieler weiter, die auf Deinen Server sollen.
+> Ist im **Config-Editor** im Feld **Server-Passwort** ein Beitrittspasswort gesetzt, benötigst Du es beim Verbinden. Leer gelassen ist Dein Server offen. Gib das Passwort nur an die Spieler weiter, die auf Deinen Server sollen.
 
 ## Welche Ports nutzt Citadel Forged with Fire?
 
@@ -60,31 +64,18 @@ Citadel Forged with Fire kennt **keine Direktverbindung über die IP-Adresse**. 
 > | `QueryPort` | Query Port – über ihn meldet sich Dein Server an der Serverliste an und wird dort gefunden |
 > | `SteamPort` | Kommunikation mit Steam |
 >
-> Welche Ports für Deinen Server gelten, siehst Du in der **Verwaltung**. Game Port und Query Port dürfen nie derselbe Port sein.
+> Welche Ports für Deinen Server gelten, siehst Du in der **Verwaltung**. Game Port und Query Port legt EmeraldHost für Deinen Server fest und schreibt sie bei jedem Start in die `Game.ini`. Diese Werte kannst Du nicht ändern.
 
 ## Server wird nicht gefunden
 
 > [!WARNING]
 > **Server erscheint nicht in der Liste**\
-> Taucht Dein Server im Serverbrowser nicht auf, liegt es meist am Query Port – nur über ihn meldet sich der Server an der Liste an. Prüfe in der **Verwaltung**, ob Game Port und Query Port unterschiedliche Ports sind, und starte Deinen Server anschließend neu. Direkt nach dem ersten Start kann es außerdem einige Minuten dauern, bis der Server in der Liste erscheint.
+> Taucht Dein Server im Serverbrowser nicht auf, prüfe zuerst, ob im **Config-Editor** der Schalter **Privater Server** ausgeschaltet ist. Starte Deinen Server danach neu. Direkt nach dem ersten Start kann es außerdem einige Minuten dauern, bis der Server in der Liste erscheint.
 
 > [!CAUTION]
 > **Join-Schaltfläche lässt sich nicht anklicken**\
-> Wird Dein Server zwar angezeigt, der Beitritt aber nicht ausgelöst, stimmt der Port in der `Engine.ini` nicht mit dem Game Port überein. Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server und lege folgende Datei an, falls sie noch nicht existiert:
->
-> ```text
-> /Config/Engine.ini
-> ```
->
-> Ergänze darin diesen Abschnitt und trage als Port den **Game Port** aus Deiner Verwaltung ein:
->
-> ```ini
-> [URL]
-> Port=<Game Port>
-> ```
->
-> Speichere die Datei und starte Deinen Server neu.
+> Der Port in der `Engine.ini` muss dem Game Port entsprechen. Die Verwaltung schreibt ihn bei jedem Start als `Port=` in den Abschnitt `[URL]` der Datei `/Citadel/Saved/Config/WindowsServer/Engine.ini`, Du musst dort nichts eintragen. Starte Deinen Server neu. Lässt sich der Beitritt danach immer noch nicht auslösen, wende Dich an den Support.
 
 > [!NOTE]
 > **Wo liegt die Konfiguration?**\
-> Die Konfigurationsdateien Deines Servers liegen im Ordner `/Config/`. Der Pfad `/Citadel/Saved/Config/LinuxServer/` verweist auf denselben Ordner – Du kannst also beide Wege nutzen, es sind dieselben Dateien.
+> Die Konfigurationsdateien Deines Servers liegen im Ordner `/Citadel/Saved/Config/WindowsServer/`.

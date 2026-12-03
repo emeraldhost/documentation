@@ -4,6 +4,10 @@ name:
   en: "Icarus"
   de: "Icarus"
 
+slug:
+  en: "icarus"
+  de: "icarus"
+
 description:
   en: "Tutorials for the Icarus game server."
   de: "Anleitungen für den Icarus Gameserver."

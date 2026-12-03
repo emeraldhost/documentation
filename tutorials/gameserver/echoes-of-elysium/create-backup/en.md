@@ -6,7 +6,7 @@ description: "Create a backup of an Echoes of Elysium server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["echoes-of-elysium"]
 author: "EmeraldHost Team"
@@ -44,14 +44,13 @@ You can find the exact process for creating, managing and restoring a backup in 
 
 ## Server-side backups
 
-Echoes of Elysium also comes with its own backup feature. In the **dashboard** in the **Config Editor** you will find the following fields for it:
+Echoes of Elysium also creates a backup of the world by itself on every save. The backups are stored as `WorldSave-*.zip` in the `Saves` folder inside your world under `world/`. In the **dashboard** in the **Config Editor** you will find the following fields for it in the **Saving and backups** section:
 
 | Field | Meaning |
 |-------|---------|
-| **Enable Auto Server Backup** | Defines whether the server creates its own backups (`true` or `false`). |
-| **Backup Interval** | Time between two backups in minutes. |
-| **Max Backups** | Number of backups the server keeps. |
-| **Save Interval** | Interval in minutes at which the server saves the running world. |
+| **Save every** | Interval in minutes at which the server saves the running world and creates a backup (`1` to `1440`, default: `5`). |
+| **Limit the number of backups** | Switch: when on, the server only keeps the newest backups; when off, the game keeps 15 backups. |
+| **Kept backups** | How many backups the server keeps, older ones are deleted (`1` to `100`, default: `5`). The field only appears once **Limit the number of backups** is turned on. |
 
 After changing a value, restart your server so the new values are applied.
 
@@ -59,7 +58,7 @@ After changing a value, restart your server so the new values are applied.
 > These server-side backups are stored on the same server as your world. They are no replacement for a full backup created via the dashboard – for important states always use the backup function in addition and download it to your PC.
 
 > [!NOTE]
-> **Enable Auto Server Backup** is disabled by default. If you want to use the server-side backups, you first have to set the field to `true`.
+> There is no separate interval for the backups: the server backs up on every save, so at the interval set in **Save every**. **Limit the number of backups** is turned off by default.
 
 > [!NOTE]
 > Since EmeraldHost 2.0, you can set up automatic backups and restarts yourself in the dashboard under **Schedules**, see [Set Up Scheduled Tasks](/tutorials/gameserver/set-up-scheduled-tasks).

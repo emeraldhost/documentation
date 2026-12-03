@@ -6,6 +6,7 @@ description: "Automatische Updates auf einem Stormforge Server steuern und eine 
 tags: []
 date: "2026-11-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["stormforge"]
 author: "EmeraldHost Team"
@@ -18,18 +19,18 @@ sort: 1
 related: ["gameserver/stormforge/join-server", "gameserver/stormforge/create-backup", "gameserver/stormforge/download-savegame", "gameserver/stormforge/change-world-settings"]
 ---
 
-Dein Stormforge Server kann sich bei jedem Start selbst auf die aktuelle Version bringen. Ob das passiert, entscheidest Du in der Verwaltung über das Feld **Auto Update**.
+Dein Stormforge Server kann sich bei jedem Start selbst auf die aktuelle Version bringen. Ob das passiert, entscheidest Du in der Verwaltung im **Config-Editor** mit dem Schalter **Automatische Updates**.
 
-| Feld | Werte | Standard | Bedeutung |
+| Schalter | Werte | Standard | Bedeutung |
 | ---- | ----- | -------- | --------- |
-| **Auto Update** | `1` / `0` | `1` | `1` = der Server sucht bei jedem Start bei Steam nach einer neuen Serverversion und installiert sie, `0` = kein Update, die installierte Version bleibt unverändert |
+| **Automatische Updates** | ein / aus | ein | Eingeschaltet sucht der Server bei jedem Start bei Steam nach einer neuen Serverversion und installiert sie, ausgeschaltet bleibt die installierte Version unverändert |
 
-Stormforge ist im Early Access und bekommt häufig Updates. Laut offizieller FAQ müssen alle Spieler dieselbe Spielversion haben wie der Server. Lass **Auto Update** deshalb im Normalfall auf `1`.
+Stormforge ist im Early Access und bekommt häufig Updates. Laut offizieller FAQ müssen alle Spieler dieselbe Spielversion haben wie der Server. Lass **Automatische Updates** deshalb im Normalfall eingeschaltet.
 
 > [!TIP]
 > Erstelle vor einem Update ein Backup: [Backup erstellen](/tutorials/gameserver/stormforge/create-backup). So kannst Du Deine Welt und Deine Einstellungen wiederherstellen, falls dabei etwas schiefgeht.
 
-## Auto Update ein- oder ausschalten
+## Automatische Updates ein- oder ausschalten
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -37,8 +38,8 @@ Stormforge ist im Early Access und bekommt häufig Updates. Laut offizieller FAQ
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Wert eintragen**\
-   Trage im Feld **Auto Update** den gewünschten Wert ein: `1` für automatische Updates, `0` um sie abzuschalten. Speichere die Einstellung.
+3. **Schalter umstellen**\
+   Schalte im Bereich **Server** den Schalter **Automatische Updates** ein, um automatische Updates zu nutzen, oder aus, um sie abzuschalten. Speichere die Einstellung.
 
 4. **Server neu starten**\
    Starte Deinen Server neu, damit die Einstellung greift.
@@ -47,8 +48,8 @@ Stormforge ist im Early Access und bekommt häufig Updates. Laut offizieller FAQ
 
 Dein Server startet nie von selbst neu. Eine neue Version kommt erst mit Deinem nächsten Neustart auf den Server.
 
-1. **Auto Update prüfen**\
-   Öffne in der Verwaltung den **Config-Editor** und prüfe, ob im Feld **Auto Update** der Wert `1` steht.
+1. **Automatische Updates prüfen**\
+   Öffne in der Verwaltung den **Config-Editor** und prüfe, ob der Schalter **Automatische Updates** eingeschaltet ist.
 
 2. **Server neu starten**\
    Starte Deinen Server neu. Beim Start wird die aktuelle Serverversion gesucht und installiert.
@@ -65,15 +66,15 @@ Deine Spielstände und Einstellungen bleiben bei einem Update erhalten.
 > **Regelmäßiger Neustart**\
 > Unter **Geplante Aufgaben** kannst Du einen regelmäßigen Neustart einrichten, zum Beispiel jede Nacht. So holt sich Dein Server neue Versionen, ohne dass Du daran denken musst: [Geplante Aufgaben einrichten](/tutorials/gameserver/set-up-scheduled-tasks).
 
-## Wann Du Auto Update abschalten kannst
+## Wann Du automatische Updates abschalten kannst
 
 - **Kein Versionssprung mitten in einer Session**\
-  Jeder Neustart installiert sonst eine bereits erschienene neue Version. Solange **Auto Update** auf `0` steht, bleibt Dein Server auf der Version, die gerade installiert ist.
+  Jeder Neustart installiert sonst eine bereits erschienene neue Version. Solange **Automatische Updates** ausgeschaltet ist, bleibt Dein Server auf der Version, die gerade installiert ist.
 
 - **Ein Update macht Dir Probleme**\
-  Läuft Dein Server auf einer Version, mit der alles funktioniert, hältst Du ihn mit `0` genau dort fest. `0` verhindert allerdings nur kommende Updates: Ein bereits installiertes Update lässt sich darüber nicht rückgängig machen.
+  Läuft Dein Server auf einer Version, mit der alles funktioniert, hältst Du ihn mit ausgeschalteten **Automatischen Updates** genau dort fest. Das verhindert allerdings nur kommende Updates: Ein bereits installiertes Update lässt sich darüber nicht rückgängig machen.
 
 > [!WARNING]
-> Lass **Auto Update** nur vorübergehend auf `0`. Deine Mitspieler bekommen die neue Version über Steam automatisch. Läuft Dein Server dann noch auf der alten Version, können sie ihm nicht mehr beitreten, bis Server und Spiel wieder auf derselben Version sind. Setze den Wert deshalb rechtzeitig wieder auf `1` und starte Deinen Server neu.
+> Lass **Automatische Updates** nur vorübergehend ausgeschaltet. Deine Mitspieler bekommen die neue Version über Steam automatisch. Läuft Dein Server dann noch auf der alten Version, können sie ihm nicht mehr beitreten, bis Server und Spiel wieder auf derselben Version sind. Schalte **Automatische Updates** deshalb rechtzeitig wieder ein und starte Deinen Server neu.
 
 Wenn der Beitritt trotz gleicher Version nicht klappt, hilft Dir die Anleitung [Server beitreten](/tutorials/gameserver/stormforge/join-server) weiter.

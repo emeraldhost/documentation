@@ -4,6 +4,10 @@ name:
   en: "Astroneer"
   de: "Astroneer"
 
+slug:
+  en: "astroneer"
+  de: "astroneer"
+
 description:
   en: "Tutorials for the Astroneer game server."
   de: "Anleitungen für den Astroneer Gameserver."

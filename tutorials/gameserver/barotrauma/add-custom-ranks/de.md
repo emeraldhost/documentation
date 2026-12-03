@@ -6,6 +6,7 @@ description: "Benutzerdefinierte Ränge auf einem Barotrauma Server hinzufügen"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -33,7 +34,7 @@ Du kannst eigene Ränge mit individuellen Berechtigungen über die Datei `permis
    Öffne die Datei `permissionpresets.xml` unter:
 
    ```text
-   /config/permissionpresets.xml
+   /Data/permissionpresets.xml
    ```
 
 4. **Eigenen Rang hinzufügen**\

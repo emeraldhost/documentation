@@ -6,7 +6,7 @@ description: "Kick and ban players on a Soldat server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soldat"]
 author: "EmeraldHost Team"
@@ -26,20 +26,6 @@ You remove players from a Soldat server with chat commands inside the game. Ever
 
 > [!NOTE]
 > Soldat bans by **IP address**. There is no Steam ID or player UUID here.
-
-> [!WARNING]
-> **Two server versions**\
-> The commands in this guide are the ones of the **classic** Soldat server. **OpenSoldat** uses different names for some of them:
->
-> | Classic | OpenSoldat |
-> |---------|------------|
-> | `/mute` / `/unmute` | `/gmute` / `/ungmute` – mutes the player server-wide |
-> | `/tempban <minutes> <IP>` | not available |
-> | `/banlast` | not available |
-> | – | `/banhw <HWID>` – ban by hardware ID |
-> | – | `/banlist` – print the ban list |
->
-> `/kick`, `/kicklast`, `/ban`, `/banip`, `/unban` and `/unbanlast` exist in both versions. You can tell which version you are running by whether the main directory holds a `soldat.ini` or a `configs` folder with a `server.cfg`.
 
 ## Use commands in the game
 
@@ -151,11 +137,10 @@ All bans are stored in the file `banned.txt` in the main directory of your serve
 xxx.xxx.xxx.xxx:duration:reason
 ```
 
-Examples:
+Example:
 
 ```text
 169.254.169.254:132760800:Banned by an admin
-203.0.113.11:-1000:Banned by an admin
 ```
 
 | Field | Meaning |
@@ -183,18 +168,18 @@ Examples:
 
 ## Automatic kicks and bans
 
-Soldat can also remove players on its own. On the classic server these settings are spread across two files, on OpenSoldat they all live in `configs/server.cfg`.
+Soldat can also remove players on its own. These settings are spread across the files `server.ini` and `soldat.ini` in the main directory of your server.
 
-| Classic | File | OpenSoldat | Purpose |
-|---------|------|------------|---------|
-| `PunishTK` | `server.ini` | `sv_punishtk` | Punishment for killing teammates |
-| `TKWarnings_Before_TempBan` | `server.ini` | `sv_warnings_tk` | Number of teamkills before a temporary ban is handed out – only works with `PunishTK=1` |
-| `Max_Flood_Warnings` | `soldat.ini` | `sv_warnings_flood` | Warnings for chat spam, followed by a kick for 20 minutes |
-| `Max_Ping_Warnings` | `soldat.ini` | `sv_warnings_ping` | Warnings for a high ping, followed by a kick for 15 minutes |
-| `Disable_AntiCheat_Kick` | `soldat.ini` | `sv_anticheatkick` | Controls whether the anti-cheat protection kicks players automatically |
+| Setting | File | Purpose |
+|---------|------|---------|
+| `PunishTK` | `server.ini` | Punishment for killing teammates |
+| `TKWarnings_Before_TempBan` | `server.ini` | Number of teamkills before a temporary ban is handed out – only works with `PunishTK=1` |
+| `Max_Flood_Warnings` | `soldat.ini` | Warnings for chat spam, followed by a kick for 20 minutes |
+| `Max_Ping_Warnings` | `soldat.ini` | Warnings for a high ping, followed by a kick for 15 minutes |
+| `Disable_AntiCheat_Kick` | `soldat.ini` | Controls whether the anti-cheat protection kicks players automatically |
 
 > [!NOTE]
 > Changes to these files only take effect after restarting the server.
 
-> [!WARNING]
-> Hardware ID (HWID) bans only exist on **OpenSoldat**, through the command `/banhw`. The classic Soldat server has no HWID ban – commands you may find for it come from a discontinued community script. Use the IP-based bans there.
+> [!NOTE]
+> Next to `banned.txt`, the main directory of your server also holds the file `bannedhw.txt`, the ban list for hardware IDs. The way described in this guide is banning by IP address.

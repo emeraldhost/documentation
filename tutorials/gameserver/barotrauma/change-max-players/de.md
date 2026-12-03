@@ -6,6 +6,7 @@ description: "Maximale Spieleranzahl auf einem Barotrauma Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ related: ["gameserver/barotrauma/add-savegame", "gameserver/barotrauma/change-ga
    Navigiere zum **Config-Editor**.
 
 3. **Spieleranzahl anpassen**\
-   Trage die gewünschte Anzahl im Feld **Maximale Spieler** ein.
+   Trage die gewünschte Anzahl im Feld **Maximale Spieler** ein. Barotrauma lässt höchstens 16 Spieler zu.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

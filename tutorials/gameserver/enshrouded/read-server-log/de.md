@@ -6,6 +6,7 @@ description: "Server Log eines Enshrouded Servers auslesen"
 tags: []
 date: "2026-08-13"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["enshrouded"]
 author: "EmeraldHost Team"
@@ -34,7 +35,7 @@ Du kommst auf zwei Wegen an das Log: live in der Konsole der Verwaltung oder als
    Lies die Meldungen von oben nach unten mit. Achte besonders auf die Zeilen kurz vor einem Absturz oder einem fehlgeschlagenen Beitritt – dort steht meistens die Ursache.
 
 > [!NOTE]
-> Die Konsole zeigt die Ausgabe des laufenden Server-Prozesses. Möchtest Du einen Vorfall nachlesen, der länger zurückliegt, nutze die Log-Datei.
+> Die Konsole zeigt die Ausgabe des laufenden Server-Prozesses. Möchtest Du einen Vorfall in Ruhe nachlesen oder an den Support schicken, nutze die Log-Datei.
 
 ## Log-Datei herunterladen
 
@@ -48,7 +49,7 @@ Du kommst auf zwei Wegen an das Log: live in der Konsole der Verwaltung oder als
    Lade die Datei `enshrouded_server.log` auf Deinen PC herunter. Sie enthält dieselbe Ausgabe, die Du auch in der Konsole siehst.
 
 > [!TIP]
-> Ältere Logs archiviert Enshrouded im Unterordner `logs/backup`. Sieh dort nach, wenn Du einen länger zurückliegenden Vorfall suchst – findest Du den Ordner nicht, liegt nur das aktuelle Log vor. Lade die Datei deshalb am besten direkt nach einem Problem herunter, dann hast Du die Ausgabe zum Vorfall auf jeden Fall gesichert.
+> Bei jedem Start Deines Servers wird die `enshrouded_server.log` gelöscht und neu angelegt. Das Log des vorherigen Laufs ist danach weg. Lade die Datei deshalb direkt nach einem Problem herunter, bevor Du den Server neu startest. Hast Du den Enshrouded Mod Loader aktiviert, schreibt er sein eigenes Log als `<Datum>.eml.log` in denselben Ordner, siehe [Mods installieren](/tutorials/gameserver/enshrouded/install-mods).
 
 ## Typische Meldungen einordnen
 

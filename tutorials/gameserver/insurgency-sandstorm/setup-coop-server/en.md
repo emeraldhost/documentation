@@ -6,6 +6,7 @@ description: "Set up a co-op server on an Insurgency: Sandstorm server"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 21
 related: ["gameserver/insurgency-sandstorm/set-map-cycle", "gameserver/insurgency-sandstorm/set-server-password", "gameserver/insurgency-sandstorm/team-kill-settings", "gameserver/insurgency-sandstorm/use-rcon"]
 ---
 
-In co-op mode (e.g. **Checkpoint**) you play together with other players against AI enemies. To do this you set a co-op scenario and adjust the bot and mode settings in `Game.ini`.
+In co-op mode (e.g. **Checkpoint**) you play together with other players against AI enemies. To do this you set a co-op scenario and adjust the bot settings in the **Config Editor**. You enter further mode settings in `Game.ini`.
 
 ## Step 1: Set the co-op scenario
 
@@ -26,50 +27,49 @@ In co-op mode (e.g. **Checkpoint**) you play together with other players against
    Open the dashboard of your server and navigate to the **Config Editor**.
 
 2. **Set scenario and map**\
-   In the **Scenario Name** field, enter a checkpoint scenario, e.g.:
+   In the **General** group, enter a checkpoint scenario in the **Scenario** field, e.g.:
 
    ```text
    Scenario_Refinery_Checkpoint_Security
    ```
 
-   Set the matching map in the **Map** field (here `Refinery`). A full list can be found in [Change Scenario](/tutorials/gameserver/insurgency-sandstorm/change-scenario).
+   Set the matching map in the **Start map** field (here `Refinery`). A full list can be found in [Change Scenario](/tutorials/gameserver/insurgency-sandstorm/change-scenario).
 
 ## Step 2: Adjust the co-op settings
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Adjust the bot settings**\
+   In the **Config Editor**, adjust the fields you want in the **Coop and bots** group and save the settings:
 
-2. **Connect via SFTP**\
+   | Field | Default | Description |
+   |-------|---------|-------------|
+   | **AI difficulty** | `0.5` | How well AI enemies aim and react, from `0` (easy) to `1` (hard) |
+   | **Friendly bots** | `4` | How many AI teammates fight on your side when slots are free |
+   | **Minimum enemies** | `6` | How many AI enemies are at least active at the same time |
+   | **Maximum enemies** | `12` | How many AI enemies are at most active at the same time |
+   | **Vehicle insertion** (Expert mode) | on | Players start with a vehicle ride into the area on maps that support it |
+
+2. **Stop the server**\
+   There is no field for the following values. Stop your server via the dashboard.
+
+3. **Connect via SFTP**\
    Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
 
-3. **Open Game.ini**\
+4. **Open Game.ini**\
    The `Game.ini` file is located in the `Insurgency/Saved/Config/LinuxServer/` directory. Open it.
 
-4. **Add the co-op settings**\
-   Add the following section and adjust the values:
+5. **Scale the enemy count (optional)**\
+   Add the following value to the `[/Script/Insurgency.INSCoopMode]` section. If the section is missing, add it:
 
    ```ini
    [/Script/Insurgency.INSCoopMode]
-   AIDifficulty=1
-   bUseVehicleInsertion=True
-   MinimumEnemies=5
-   MaximumEnemies=40
-   bBots=True
-   FriendlyBotQuota=8
    MaxPlayersToScaleEnemyCount=8
    ```
 
    | Setting | Default | Description |
    |---------|---------|-------------|
-   | `AIDifficulty` | `1` | AI difficulty from easy (`0`) to hard (`1`) |
-   | `bUseVehicleInsertion` | `True` | Enemies arrive by vehicle |
-   | `MinimumEnemies` | `5` | Minimum number of enemy bots |
-   | `MaximumEnemies` | `40` | Maximum number of enemy bots |
-   | `bBots` | `True` | Enables AI bots in co-op mode |
-   | `FriendlyBotQuota` | `8` | Fills the player team with bots |
    | `MaxPlayersToScaleEnemyCount` | `8` | Scales the enemy count to the player/bot count |
 
-5. **Adjust checkpoint settings (optional)**\
+6. **Adjust checkpoint settings (optional)**\
    For the Checkpoint mode you can additionally use the following section:
 
    ```ini
@@ -93,7 +93,7 @@ In co-op mode (e.g. **Checkpoint**) you play together with other players against
    | `PostCaptureRushTimer` | `30` | Time bots rush the cache after destruction |
    | `bForceSoloWaves` | `True` | Enables the reinforcement waves system from local play |
 
-6. **Start the server**\
+7. **Start the server**\
    Save the file and start your server.
 
 > [!TIP]

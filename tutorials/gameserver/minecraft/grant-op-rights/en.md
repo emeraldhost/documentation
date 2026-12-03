@@ -32,12 +32,12 @@ For this way you don't need OP rights in the game yourself.
    Click **Add player**, enter the **Minecraft name**, choose **Operator** under **Where to?** and click **Make op**.\
    If your server is stopped, we add the player to the `ops.json` file with level 4. If your server is running, the entry goes to the console as the command `op` and the player gets the level set under `op-permission-level` in the `server.properties` file.
 
-   !["Add player" dialog with the Minecraft name Emma (1), the "Operator" option picked under "Where to?" (2) and the "Make op" button (3)](images/01-op-geben.webp)
+   !["Add player" dialog with the Minecraft name Emma (1), the "Operator" option picked under "Where to?" (2) and the "Make op" button (3)](images/01-op-geben.en.webp)
 
 3. **Adjust the level (optional)**\
    Open the player's detail page and choose a level from 1 to 4 under **Operator level** in the **Permissions and access** box. In the **…** menu of the player list you can also use **Change op level** or **Remove op**.
 
-   ![Player list with the menu of Jonas open, the "Change op level" entry is highlighted](images/02-op-level-aendern.webp)
+   ![Player list with the menu of Jonas open, the "Change op level" entry is highlighted](images/02-op-level-aendern.en.webp)
 
 > [!IMPORTANT]
 > The operator level is stored in the `ops.json` file and can only be changed while the server is stopped. If the server is running, Minecraft overwrites the change again.
@@ -45,7 +45,7 @@ For this way you don't need OP rights in the game yourself.
 > [!TIP]
 > You set the level new operators get in the **Config Editor** in **Expert mode** under **Level of new OPs**. This is the `op-permission-level` entry in the `server.properties` file, the default is `4`.
 
-![Config editor in expert mode, search "Stufe für neue OPs", "Players and access" card: the "Level of new OPs" setting with level 4 is highlighted](images/03-stufe-neue-ops.webp)
+![Config editor in expert mode, search "Level of new OPs", "Players and access" card: the "Level of new OPs" setting with level 4 is highlighted](images/03-stufe-neue-ops.en.webp)
 
 You can find all features of the page under [Manage players](/tutorials/gameserver/minecraft/manage-players). Alternatively, you can still assign OP rights by command or via the `ops.json` file.
 
@@ -93,7 +93,7 @@ You can find all features of the page under [Manage players](/tutorials/gameserv
    op <playername>
    ```
 
-   !["Live Console" card with the start lines of the server, the input with the command op Jonas is highlighted](images/04-konsole-op.webp)
+   !["Live Console" card with the start lines of the server, the input with the command op Jonas is highlighted](images/04-konsole-op.en.webp)
 
 <a name="ops-json"></a>
 

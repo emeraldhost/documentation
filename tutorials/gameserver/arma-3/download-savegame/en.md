@@ -6,6 +6,7 @@ description: "Download a savegame from an Arma 3 server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["arma-3"]
 author: "EmeraldHost Team"
@@ -34,17 +35,17 @@ If your server runs a persistent mission such as Antistasi, Vindicta, KP Liberat
    Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
 
 3. **Open the profile directory**\
-   Change to the following directory. The folder inside carries the profile name of your server:
+   Change to the following directory. The `server` folder inside is the profile of your server:
 
    ```text
-   /serverprofile/home/
+   /.local/share/Arma 3 - Other Profiles/
    ```
 
 4. **Download the file**\
    Download the file ending in `.vars.Arma3Profile` from the profile folder to your PC:
 
    ```text
-   /serverprofile/home/<profileName>/<profileName>.vars.Arma3Profile
+   /.local/share/Arma 3 - Other Profiles/server/server.vars.Arma3Profile
    ```
 
 5. **Start the server**\

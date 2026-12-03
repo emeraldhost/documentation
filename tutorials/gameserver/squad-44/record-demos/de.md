@@ -6,6 +6,7 @@ description: "Demo-Aufzeichnung auf einem Squad 44 Server aktivieren"
 tags: []
 date: "2026-04-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["squad-44"]
 author: "EmeraldHost Team"
@@ -27,9 +28,9 @@ Demos sind Aufnahmen von Matches, die Du nachträglich anschauen oder zur Überp
    Navigiere zum **Config-Editor**.
 
 3. **Demos aufzeichnen anpassen**\
-   Setze das Feld **Demos aufzeichnen** auf den gewünschten Wert:
-   - `true` – Demo-Aufzeichnung ist aktiviert
-   - `false` – Demo-Aufzeichnung ist deaktiviert
+   Stelle im Bereich **Allgemein** den Schalter **Demos aufzeichnen** ein:
+   - Eingeschaltet (Standard): Demo-Aufzeichnung ist aktiviert
+   - Ausgeschaltet: Demo-Aufzeichnung ist deaktiviert
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

@@ -39,7 +39,7 @@ As long as you have a page of your server's dashboard open, it reads the server'
 | **Unsupported Java version** | The Java version doesn't match your Minecraft version or server software. | Choose a version under **Select Java version** and click **Update Docker Image**. The server then restarts. |
 | **Not enough memory** | The server needs more memory (RAM) than it has been allocated. | The dialog is a hint only. See "If the RAM is not enough" further below. |
 
-!["Unsupported Java version" dialog with the "Select Java version" selection set to Java 21 (1) and the "Update Docker Image" button (2)](images/01-java-version-dialog.webp)
+!["Unsupported Java version" dialog with the "Select Java version" selection set to Java 21 (1) and the "Update Docker Image" button (2)](images/01-java-version-dialog.en.webp)
 
 For **Accept** you need the team permissions **File Browser** and **Start & Stop**, for **Update Docker Image** the permissions **Change Version** and **Start & Stop**. [Understand Startup Errors](/tutorials/gameserver/understand-startup-errors) explains all dialogs in detail.
 
@@ -53,7 +53,7 @@ The logs are your most important troubleshooting tool: they almost always tell y
 - **Log file**: Open the **File Manager** in the left sidebar or connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection). The `logs` folder contains the file `latest.log` with the complete log of the last start. Older logs sit in the same folder as compressed `.log.gz` files.
 - **Crash reports**: For many crashes, the server additionally creates a detailed report in the `crash-reports` folder, with a timestamp in the file name, e.g. `crash-2026-08-20_14.30.05-server.txt`. You can reach this folder through the **File Manager** or via SFTP as well. If there is a file matching the time of your crash, start with it.
 
-![File browser in the logs folder with older logs as .log.gz, the file latest.log is highlighted](images/02-logs-ordner.webp)
+![File browser in the logs folder with older logs as .log.gz, the file latest.log is highlighted](images/02-logs-ordner.en.webp)
 
 [Use File Manager](/tutorials/gameserver/use-file-browser) shows how to open and download files in the File Manager.
 
@@ -116,7 +116,7 @@ If the log doesn't point to a clear culprit, you can find it by systematically h
 4. **Move half of the files**\
    Move half of the `.jar` files into the subfolder. The server only loads files that sit directly in the `plugins` or `mods` folder. Don't delete anything!
 
-   ![File browser in the plugins folder with the new subfolder deaktiviert, the "New Folder" button (1) and the folder deaktiviert (2) are highlighted](images/03-plugins-deaktiviert.webp)
+   ![File browser in the plugins folder with the new subfolder disabled, the "New Folder" button (1) and the folder disabled (2) are highlighted](images/03-plugins-deaktiviert.en.webp)
 
 5. **Start the server and test**\
    Start the server and check whether the crash still occurs.
@@ -150,7 +150,7 @@ For a `Ticking entity` crash, the crash report names the entity type and its exa
 kill @e[type=minecraft:villager,x=123,y=64,z=-45,distance=..3]
 ```
 
-!["Live Console" card with the start lines of the server, the input with the command kill @e[type=minecraft:villager,x=123,y=64,z=-45,distance=..3] is highlighted](images/04-konsole-kill-entity.webp)
+!["Live Console" card with the start lines of the server, the input with the command kill @e[type=minecraft:villager,x=123,y=64,z=-45,distance=..3] is highlighted](images/04-konsole-kill-entity.en.webp)
 
 > [!WARNING]
 > In the console, all commands must be entered without `/`!

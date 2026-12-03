@@ -6,6 +6,7 @@ description: "Enable cheat mode on a 7 Days to Die server"
 tags: []
 date: "2026-03-18"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["7-days-to-die"]
 author: "EmeraldHost Team"
@@ -24,6 +25,19 @@ Cheat mode gives you access to the creative menu and debug options.
 
 > [!WARNING]
 > This setting enables cheat mode for **all players** on the server.
+
+In the **Config Editor**, the setting is called **Creative mode for everyone**:
+
+1. **Open the Config Editor**\
+   Open your server's dashboard and click **Config Editor** in the left sidebar.
+
+2. **Turn on the setting**\
+   Switch to **Expert mode** at the top, click the **Gameplay** category on the left under **Settings** and turn on **Creative mode for everyone**. It is off by default.
+
+3. **Review and save**\
+   Click **Review and save**. If your server is running, choose **Restart** under **When saving** in the **Save changes** dialog and confirm with **Stop, save and start**.
+
+Alternatively, you can change the entry directly in the file:
 
 1. **Stop the server**\
    Stop your server via the dashboard.
@@ -48,7 +62,7 @@ In-game you can now open the creative menu with `U`.
 
 ## Cheat mode for admins only
 
-If you only want cheat mode **for admins**, leave `BuildCreate` set to `false` and use console commands instead. You need permission level `0` for this (see [Add Admin](/tutorials/gameserver/7-days-to-die/add-admin)).
+If you only want cheat mode **for admins**, leave **Creative mode for everyone** (`BuildCreate`) off and use console commands instead. You need permission level `0` for this (see [Add Admin](/tutorials/gameserver/7-days-to-die/add-admin)).
 
 Press `F1` to open the console:
 

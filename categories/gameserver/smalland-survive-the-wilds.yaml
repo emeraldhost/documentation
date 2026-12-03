@@ -4,6 +4,10 @@ name:
   en: "Smalland: Survive the Wilds"
   de: "Smalland: Survive the Wilds"
 
+slug:
+  en: "smalland-survive-the-wilds"
+  de: "smalland-survive-the-wilds"
+
 description:
   en: "Tutorials for the Smalland: Survive the Wilds game server."
   de: "Anleitungen für den Smalland: Survive the Wilds Gameserver."

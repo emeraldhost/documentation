@@ -6,6 +6,7 @@ description: "Add an admin on a Palworld server"
 tags: []
 date: "2026-02-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["palworld"]
 author: "EmeraldHost Team"
@@ -18,24 +19,24 @@ sort: 1
 related: ["gameserver/palworld/broadcast-message", "gameserver/palworld/adjust-hunger-stamina", "gameserver/palworld/change-day-night-speed", "gameserver/palworld/change-drop-rate"]
 ---
 
-You can grant admin rights to yourself and other players using an Admin Password.
+You can grant admin rights to yourself and other players using an admin password.
 
 ## Set Admin Password
 
-1. **Open dashboard**\
-   Open the dashboard of your server.
+1. **Open the Config Editor**\
+   Open your server's dashboard and click **Config Editor** in the left sidebar.
 
-2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
+2. **Find the admin password**\
+   On the left under **Settings**, click the **General** category. There you find the **Admin password** field.
 
-3. **Set Admin Password**\
-   Enter the desired Admin Password and save the setting.
+3. **Set the admin password**\
+   Enter the admin password you want. Only letters, digits, `-` and `_` are allowed. A default password is set out of the box, so be sure to change it.
 
-4. **Restart the server**\
-   Restart your server for the change to take effect.
+4. **Review and save**\
+   Click **Review and save**. If your server is running, choose **Restart** under **When saving** in the **Save changes** dialog and confirm with **Stop, save and start**.
 
 > [!WARNING]
-> Do not set the Admin Password directly in the `PalWorldSettings.ini`, as it will be overwritten by the dashboard on the next server start.
+> Do not set the admin password directly in the `PalWorldSettings.ini`, as it will be overwritten by the dashboard on the next server start.
 
 ## Log in as admin
 
@@ -56,4 +57,4 @@ You can grant admin rights to yourself and other players using an Admin Password
 > The admin login only lasts for the current session. After reconnecting you need to enter the command again.
 
 > [!TIP]
-> Only share the Admin Password with trusted players. Anyone with the password can grant themselves admin rights.
+> Only share the admin password with trusted players. Anyone with the password can grant themselves admin rights.

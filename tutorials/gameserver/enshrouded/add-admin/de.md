@@ -6,7 +6,7 @@ description: "Admin auf einem Enshrouded Server hinzufügen"
 tags: []
 date: "2026-04-11"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["enshrouded"]
 author: "EmeraldHost Team"
@@ -19,52 +19,30 @@ sort: 1
 related: ["gameserver/enshrouded/add-savegame", "gameserver/enshrouded/adjust-difficulty", "gameserver/enshrouded/change-server-password", "gameserver/enshrouded/control-automatic-updates"]
 ---
 
-Enshrouded kennt keinen Admin, den Du in der Verwaltung einträgst. Adminrechte werden über **Usergruppen** im Abschnitt `userGroups` der Datei `enshrouded_server.json` vergeben. Jede Gruppe hat eigene Rechte und ein eigenes Passwort – wer beim Beitritt das Passwort der Admin-Gruppe eingibt, spielt mit deren Rechten.
+Enshrouded kennt keinen Admin, den Du per Name oder ID einträgst. Adminrechte hängen an **Rollen**: Jede Rolle hat eigene Rechte und ein eigenes Passwort. Wer beim Beitritt das Passwort der Admin-Rolle eingibt, spielt mit deren Rechten. Die Rollen stellst Du in der Verwaltung im **Config-Editor** ein, sie stehen im Abschnitt `userGroups` der Datei `enshrouded_server.json`.
 
 > [!NOTE]
-> In der Verwaltung gibt es kein Feld für ein Admin-Passwort. Die Rechtevergabe läuft ausschließlich über die `enshrouded_server.json`.
+> Ein eigenes Server-Passwort oder Admin-Passwort gibt es bei Enshrouded nicht. Die Passwörter der Rollen sind gleichzeitig die Passwörter zum Beitreten.
 
 ## Adminrechte vergeben
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Servers und navigiere zum **Config-Editor**.
 
-2. **Per SFTP verbinden**\
-   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Rollen öffnen**\
+   Wähle die Kategorie **Rollen und Passwörter**. Unter **Rollen** findest Du nach der Installation die Rollen `Admin`, `Friend`, `Guest` und `Visitor`.
 
-3. **enshrouded_server.json öffnen**\
-   Öffne die Datei `enshrouded_server.json` im Hauptverzeichnis und suche den Abschnitt `userGroups`. Die Datei bringt bereits fertige Gruppen mit, unter anderem `Admin`.
+3. **Rechte der Admin-Rolle prüfen**\
+   In der Rolle `Admin` sollten alle Schalter eingeschaltet sein: **Kicken und bannen**, **Truhen öffnen**, **Welt bearbeiten**, **Basis bearbeiten** und **Basis erweitern**.
 
-4. **Rechte der Admin-Gruppe prüfen**\
-   In der Gruppe `Admin` sollten alle Rechte auf `true` stehen:
+4. **Passwort vergeben**\
+   Im Feld **Passwort** steht nach der Installation ein Platzhalter wie `AdminXXXXXXXX`. Ersetze ihn unbedingt durch ein Passwort, das nur Deine Admins kennen. Jede Rolle braucht ein anderes Passwort. Mehr dazu unter [Server Passwort ändern](/tutorials/gameserver/enshrouded/change-server-password).
 
-   ```json
-   {
-       "name": "Admin",
-       "password": "DEIN_ADMIN_PASSWORT",
-       "canKickBan": true,
-       "canAccessInventories": true,
-       "canEditWorld": true,
-       "canEditBase": true,
-       "canExtendBase": true,
-       "reservedSlots": 0
-   }
-   ```
-
-   > [!TIP]
-   > Prüfe die Datei nach dem Bearbeiten mit einem JSON-Formatter wie [JSONLint](https://jsonlint.com/) – ein fehlendes oder überzähliges Komma reicht, damit der Server Deine Usergruppen verwirft.
-
-5. **Passwort vergeben**\
-   Im Feld `password` steht standardmäßig ein zufällig erzeugtes Passwort. Ersetze es durch eines, das nur Deine Admins kennen. Mehr dazu unter [Server Passwort ändern](/tutorials/gameserver/enshrouded/change-server-password).
-
-6. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
-
-> [!WARNING]
-> Änderungen in der `enshrouded_server.json` werden überschrieben, wenn der Server beim Speichern läuft. Stoppe den Server immer vor dem Bearbeiten.
+5. **Speichern**\
+   Speichere Deine Änderungen. Enshrouded schreibt die `enshrouded_server.json` beim Beenden selbst neu, deshalb stoppt der Config-Editor einen laufenden Server zum Speichern. Wie das Speichern abläuft, erfährst Du unter [Config-Editor nutzen](/tutorials/gameserver/use-config-editor).
 
 > [!IMPORTANT]
-> Lass das Feld `password` der Admin-Gruppe niemals leer. Eine Gruppe ohne Passwort steht jedem offen – jeder Spieler, der Deinen Server findet, bekäme damit volle Adminrechte.
+> Lass das Feld **Passwort** der Admin-Rolle niemals leer. Eine Rolle ohne Passwort steht jedem offen – jeder Spieler, der Deinen Server findet, bekäme damit volle Adminrechte.
 
 ## Als Admin beitreten
 
@@ -72,50 +50,37 @@ Enshrouded kennt keinen Admin, den Du in der Verwaltung einträgst. Adminrechte 
    Verbinde Dich wie unter [Server beitreten](/tutorials/gameserver/enshrouded/join-server) beschrieben mit Deinem Server.
 
 2. **Admin-Passwort eingeben**\
-   Gib im Passwort-Fenster das Passwort der Gruppe `Admin` ein. Das eingegebene Passwort entscheidet, in welche Gruppe Du eingeordnet wirst und welche Rechte Du bekommst.
+   Gib im Passwort-Fenster das Passwort der Rolle `Admin` ein. Das eingegebene Passwort entscheidet, in welche Rolle Du eingeordnet wirst und welche Rechte Du bekommst.
 
 > [!TIP]
-> Setzt Du bei einer Gruppe `reservedSlots` auf `1` oder höher, wird der Server für Spieler anderer Gruppen als voll angezeigt, sobald sie den letzten freien Platz belegen würden. So kommst Du als Admin auch dann noch auf Deinen Server, wenn er gut besucht ist.
+> Setzt Du bei einer Rolle **Reservierte Plätze** auf `1` oder höher, bleiben so viele Plätze für diese Rolle frei. Der Server wird für Spieler anderer Rollen als voll angezeigt, sobald sie einen dieser Plätze belegen würden. So kommst Du als Admin auch dann noch auf Deinen Server, wenn er gut besucht ist.
 
-## Rechte einer Gruppe
+## Rechte einer Rolle
 
-| Schlüssel | Werte | Bedeutung |
+| Feld im Config-Editor | Schlüssel in der Datei | Bedeutung |
 |-----------|-------|-----------|
-| `name` | Text | Name der Gruppe |
-| `password` | Text | Passwort, mit dem Spieler dieser Gruppe beitreten |
-| `canKickBan` | `true` / `false` | Spieler kicken und bannen |
-| `canAccessInventories` | `true` / `false` | Truhen und andere Behälter nutzen |
-| `canEditWorld` | `true` / `false` | Terraforming und andere Eingriffe in die Welt außerhalb der Basen |
-| `canEditBase` | `true` / `false` | Blöcke und Objekte in Basen setzen und entfernen |
-| `canExtendBase` | `true` / `false` | Flammenaltäre setzen, aufwerten und entfernen – also das Basisgebiet erweitern |
-| `reservedSlots` | Zahl | Slots, die für diese Gruppe freigehalten werden |
+| **Name** | `name` | Name der Rolle |
+| **Passwort** | `password` | Passwort, mit dem Spieler in dieser Rolle beitreten |
+| **Kicken und bannen** | `canKickBan` | Spieler kicken und bannen |
+| **Truhen öffnen** | `canAccessInventories` | Truhen und Lager in Basen öffnen und Dinge herausnehmen |
+| **Welt bearbeiten** | `canEditWorld` | Terraforming und andere Eingriffe in die Welt außerhalb der Basen |
+| **Basis bearbeiten** | `canEditBase` | In Basen bauen, abreißen und Dinge umstellen |
+| **Basis erweitern** | `canExtendBase` | Flammenaltäre setzen und Basen vergrößern |
+| **Reservierte Plätze** | `reservedSlots` | Plätze, die für diese Rolle freigehalten werden (`0` bis `16`) |
 
-Diese Rechte steuern nur Basen, Behälter, die Welt außerhalb der Basen und die Moderation. Kämpfen, Looten, Erkunden und der Fortschritt in der Spielwelt sind in den Gruppen `Admin` und `Friend` ausdrücklich erlaubt.
+Diese Rechte steuern nur Basen, Behälter, die Welt außerhalb der Basen und die Moderation. Kämpfen, Looten, Erkunden und der Fortschritt in der Spielwelt sind in den Rollen `Admin` und `Friend` ausdrücklich erlaubt.
 
-## Eigene Gruppe anlegen
+## Eigene Rolle anlegen
 
-Du kannst zusätzlich eigene Gruppen anlegen, zum Beispiel eine Moderator-Gruppe, die zwar kicken darf, aber keine Flammenaltäre setzen kann. Füge dazu im Abschnitt `userGroups` einen weiteren Eintrag mit eigenem `name`, eigenem `password` und den gewünschten Rechten hinzu:
-
-```json
-{
-    "name": "Moderator",
-    "password": "DEIN_MODERATOR_PASSWORT",
-    "canKickBan": true,
-    "canAccessInventories": true,
-    "canEditWorld": true,
-    "canEditBase": true,
-    "canExtendBase": false,
-    "reservedSlots": 0
-}
-```
+Du kannst zusätzlich eigene Rollen anlegen, zum Beispiel eine Moderator-Rolle, die zwar kicken darf, aber keine Flammenaltäre setzen kann. Füge dazu unter **Rollen** einen weiteren Eintrag hinzu, gib ihm unter **Name** z.B. `Moderator`, ein eigenes **Passwort** und schalte die gewünschten Rechte ein. Insgesamt sind bis zu 16 Rollen möglich.
 
 > [!TIP]
-> Vergib für jede Gruppe ein eigenes Passwort. Nur so ist eindeutig, welche Rechte ein Spieler mit seinem Passwort bekommt.
+> Vergib für jede Rolle ein eigenes Passwort. Nur so ist eindeutig, welche Rechte ein Spieler mit seinem Passwort bekommt.
 
 > [!IMPORTANT]
-> Das Feld `password` ganz oben in der Datei stammt aus der Zeit vor den Usergruppen. Steht dort ein Passwort, legt das Spiel daraus eine Gruppe namens `default` an, die die Rechte der Gruppe `Friend` bekommt – also keine Adminrechte und kein Kick/Ban. Wird die Datei mit einem gesetzten Passwort neu erzeugt, entsteht ausschließlich diese Gruppe `default`; die mitgelieferten Gruppen wie `Admin` fehlen dann. Lass dieses Feld leer (`""`) und vergib Adminrechte ausschließlich über den Abschnitt `userGroups`.
+> Das Feld `password` ganz oben in der Datei stammt aus der Zeit vor den Rollen und ist nach der Installation nicht vorhanden. Steht dort ein Passwort, legt das Spiel daraus eine Rolle namens `default` an, die die Rechte der Rolle `Friend` bekommt – also keine Adminrechte und kein Kick/Ban. Füge dieses Feld nicht hinzu und vergib Adminrechte ausschließlich über die Rollen.
 
 > [!NOTE]
-> Beim Serverstart schreibt die Verwaltung nur die Werte `name`, `slotCount`, `queryPort` und `gameSettingsPreset` neu. Dein Abschnitt `userGroups` bleibt dabei erhalten.
+> Beim Serverstart schreibt die Verwaltung nur die Werte `name`, `slotCount`, `queryPort` und `gameSettingsPreset` neu. Deine Rollen bleiben dabei erhalten. Bearbeitest Du die `enshrouded_server.json` lieber per [SFTP](/tutorials/gameserver/establish-sftp-connection), stoppe Deinen Server vorher, sonst überschreibt er Deine Änderungen beim Beenden.
 
-Was ein Admin mit dem Recht `canKickBan` im Spiel tun kann, liest Du unter [Spieler kicken und bannen](/tutorials/gameserver/enshrouded/kick-ban-players).
+Was ein Admin mit dem Recht **Kicken und bannen** im Spiel tun kann, liest Du unter [Spieler kicken und bannen](/tutorials/gameserver/enshrouded/kick-ban-players).

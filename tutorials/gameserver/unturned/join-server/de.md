@@ -6,6 +6,7 @@ description: "Einem Unturned Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["unturned"]
 author: "EmeraldHost Team"
@@ -23,7 +24,7 @@ Unturned bietet Dir zwei zuverlässige Wege auf Deinen Server: die **Direktverbi
 ## Verbindungsdaten finden
 
 > [!IMPORTANT]
-> Die IP-Adresse und die Ports Deines Servers findest Du in der **Verwaltung**. Im Spiel trägst Du immer den **Query Port** ein – nicht den Game Port. Das ist der häufigste Grund, warum ein Beitritt scheitert.
+> Die IP-Adresse und den Port Deines Servers findest Du in der **Verwaltung** in der Adresse Deines Servers. Diesen Port nennt Unturned **Query Port**, und genau ihn trägst Du im Spiel ein – nicht den Game Port. Das ist der häufigste Grund, warum ein Beitritt scheitert.
 
 ## Direkt über die IP verbinden
 
@@ -75,26 +76,13 @@ Server ohne GSLT gelten als „anonym“ und werden in der öffentlichen Interne
    Stoppe Deinen Server über die Verwaltung.
 
 3. **Token hinterlegen**\
-   Gibt es in der Verwaltung im **Config-Editor** ein Feld für das Login Token, trage es dort ein. Andernfalls verbindest Du Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) und trägst das Token als Befehl in der `Commands.dat` ein:
-
-   ```text
-   /Servers/<ServerID>/Server/Commands.dat
-   ```
-
-   ```text
-   GSLT DEIN_TOKEN
-   ```
+   Trage das Token in der Verwaltung im **Config-Editor** im Bereich **Server** im Feld **Game Server Login Token** ein.
 
    > [!NOTE]
-   > **Alternative**\
-   > Du kannst das Token auch in der Datei `/Servers/<ServerID>/Config.txt` hinterlegen. Suche dort im Abschnitt `Browser` den Eintrag `Login_Token` und trage Dein Token als Wert ein. Übernimm dabei die Schreibweise, die in der Datei bereits vorgegeben ist.
+   > Die Verwaltung übergibt das Token bei jedem Start als Startparameter an Deinen Server. Ein Eintrag `GSLT` in der `Commands.dat` hat deshalb keine Wirkung.
 
 4. **Server starten**\
    Speichere die Änderung und starte Deinen Server. Er erscheint nun in der Internet-Serverliste.
-
-> [!NOTE]
-> **Wo liegt mein Server-Ordner?**\
-> `<ServerID>` ist der Name des Ordners unter `/Servers/`. Er wird über den Startparameter Deines Servers festgelegt – verbinde Dich per SFTP und sieh nach, welcher Ordner dort liegt. In der Regel ist es genau einer.
 
 ## Welche Ports nutzt Unturned?
 
@@ -106,7 +94,7 @@ Server ohne GSLT gelten als „anonym“ und werden in der öffentlichen Interne
 > | **Query Port** | Serverabfragen und Serverliste – diesen Port trägst Du im Spiel ein |
 > | **Game Port** | Der Spielverkehr selbst. Er liegt immer genau einen Port über dem Query Port |
 >
-> Beide Ports sind für Deinen Server bereits freigegeben. Welche Werte für Dich gelten, siehst Du in der **Verwaltung**.
+> In der **Verwaltung** siehst Du in der Adresse Deines Servers den Query Port.
 
 > [!WARNING]
 > **Server wird nicht gefunden**\

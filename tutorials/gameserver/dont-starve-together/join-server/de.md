@@ -6,7 +6,7 @@ description: "Einem Don’t Starve Together Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dont-starve-together"]
 author: "EmeraldHost Team"
@@ -24,7 +24,7 @@ Du kannst Deinem Server auf zwei Wegen beitreten: über die Serversuche im Spiel
 ## Verbindungsdaten finden
 
 > [!WARNING]
-> Für die Direktverbindung benötigst Du die **IP-Adresse** und den **Game Port** Deines Servers. Beide findest Du in der Verwaltung Deines Servers. Die Ports `master_server_port` und `authentication_port` aus dem Abschnitt `[STEAM]` der Datei `server.ini` sind interne Steam-Ports und werden **nicht** für die Verbindung verwendet.
+> Für die Direktverbindung benötigst Du die **IP-Adresse** und den **Game Port** Deines Servers. Beide findest Du in der Verwaltung Deines Servers. Andere Ports, etwa die interne Verbindung zwischen Oberwelt und Höhlen, werden **nicht** für die Verbindung verwendet.
 
 ## Über die Serversuche im Spiel
 
@@ -35,13 +35,13 @@ Du kannst Deinem Server auf zwei Wegen beitreten: über die Serversuche im Spiel
    Klicke im Hauptmenü auf **Browse Games**.
 
 3. **Nach dem Server suchen**\
-   Gib im Suchfeld den exakten Namen Deines Servers ein. Das ist der Wert, der in der Datei `cluster.ini` unter `cluster_name` steht.
+   Gib im Suchfeld den exakten Namen Deines Servers ein. Das ist der Wert aus dem Feld **Servername** im **Config-Editor** der Verwaltung.
 
 4. **Server beitreten**\
-   Wähle Deinen Server aus der Liste aus und tritt bei. Ist ein Server Passwort gesetzt, wirst Du anschließend zur Eingabe aufgefordert.
+   Wähle Deinen Server aus der Liste aus und tritt bei. Ist im **Config-Editor** ein **Server-Passwort** gesetzt, wirst Du anschließend zur Eingabe aufgefordert.
 
 > [!NOTE]
-> Nach einem Start kann es bis zu 10 Minuten dauern, bis Dein Server in der Serversuche auftaucht. Voraussetzung für die Listung ist außerdem ein gültiges Cluster Token in der Datei `cluster_token.txt`. Dein Token erstellst Du in Deinem [Klei-Account](https://accounts.klei.com/account/game/servers?game=DontStarveTogether).
+> Nach einem Start kann es bis zu 10 Minuten dauern, bis Dein Server in der Serversuche auftaucht. Voraussetzung für die Listung ist außerdem ein gültiges Cluster Token. Dein Token erstellst Du in Deinem [Klei-Account](https://accounts.klei.com/account/game/servers?game=DontStarveTogether) und trägst es in der Verwaltung im **Config-Editor** im Bereich **Server** im Feld **Cluster-Token** ein. Es landet in der Datei `cluster_token.txt`.
 
 ## Über die Konsole direkt verbinden
 

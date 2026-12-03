@@ -6,6 +6,7 @@ description: "Change the game mode (Survival/Creative) on a Space Engineers serv
 tags: []
 date: "2026-07-08"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -30,7 +31,10 @@ The game mode determines which mode your server runs in.
    Navigate to the **Config Editor**.
 
 3. **Change game mode**\
-   Select the desired value (`Survival` or `Creative`) in the **Game Mode** field and save the setting.
+   In the **General** section, select the desired value (**Survival** or **Creative**) in the **Game mode** field and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.
+
+> [!NOTE]
+> The dashboard writes the game mode into the configuration and into your world on every start. Changing `GameMode` directly in a file therefore has no effect.

@@ -6,7 +6,7 @@ description: "Join a Minecraft Endstone Edition server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -27,6 +27,9 @@ Endstone runs the official Bedrock Dedicated Server in the background. You there
 
 > [!IMPORTANT]
 > The server answers server queries on the same UDP port the game itself runs on. There is no separate Query Port to connect to – if you enter a different port, you will not reach your server.
+
+> [!WARNING]
+> If the **Allowlist** switch is turned on in the **Config Editor** in the **Players and access** section, only players on the allowlist may join. Everyone else is rejected. In that case add yourself and your fellow players to the **Allowlist** list on the **Players** page, or turn the **Allowlist** off.
 
 ## Add the server in the game
 

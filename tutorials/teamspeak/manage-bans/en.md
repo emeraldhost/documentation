@@ -36,12 +36,12 @@ A **ban** locks a user out of your TeamSpeak server, e.g. by their IP address or
 2. **Open bans**\
    In the left sidebar, click **Bans**.
 
-   ![Sidebar of the TeamSpeak server with the "Management" group and the "Bans" entry highlighted (1)](images/02-bans-oeffnen.webp)
+   ![Sidebar of the TeamSpeak server with the "Management" group and the "Bans" entry highlighted (1)](images/02-bans-oeffnen.en.webp)
 
 3. **Check the list**\
    The table shows all active bans. If there are many entries, the **Search bans...** field helps you.
 
-   ![Ban list with three active bans, one of them permanent ("Never"), and the "Search bans..." field highlighted (1)](images/03-bans-liste.webp)
+   ![Ban list with three active bans, one of them permanent ("Never"), and the "Search bans..." field highlighted (1)](images/03-bans-liste.en.webp)
 
 | Column | Meaning |
 | --- | --- |
@@ -51,7 +51,7 @@ A **ban** locks a user out of your TeamSpeak server, e.g. by their IP address or
 | **Created** | When the ban was created. |
 | **Expires** | When the ban ends by itself. **Never** means the ban applies permanently until you lift it. |
 
-The times under **Created** and **Expires** are shown in UTC.
+Under **Created** and **Expires** the time is shown relative, e.g. "2 days ago" or "tomorrow". Hover over it to see the exact date and time.
 
 > [!WARNING]
 > If the page shows **No bans** although you are sure there are some, your server probably cannot be reached right now, e.g. because it is stopped. Check in the **Overview** whether it is running and reload the page afterwards.
@@ -61,12 +61,12 @@ The times under **Created** and **Expires** are shown in UTC.
 1. **Open the menu**\
    In the row of the ban, click the menu (**…**) on the right and choose **Delete**.
 
-   ![Ban list with the menu of the ban "Ruhestörer" open and the "Delete" entry highlighted (1)](images/04-ban-loeschen.webp)
+   ![Ban list with the menu of the ban "Troublemaker" open and the "Delete" entry highlighted (1)](images/04-ban-loeschen.en.webp)
 
 2. **Check the ban**\
    The **Delete Ban** dialog opens. It shows you **Target**, **Reason** and **Banned by** once more, so you lift the right ban.
 
-   !["Delete Ban" dialog with the target, reason and creator of the ban highlighted (1)](images/05-ban-pruefen.webp)
+   !["Delete Ban" dialog with the target, reason and creator of the ban highlighted (1)](images/05-ban-pruefen.en.webp)
 
 3. **Confirm**\
    Click **Delete Ban**. You receive the message "The ban has been lifted." The user can join your server again right away.

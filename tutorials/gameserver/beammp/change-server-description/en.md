@@ -6,6 +6,7 @@ description: "Change server description on a BeamMP server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["beammp"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ related: ["gameserver/beammp/change-max-cars", "gameserver/beammp/change-max-pla
    Navigate to the **Config Editor**.
 
 3. **Enter description**\
-   Enter the desired description in the **Server Description** field.
+   In the **General** section, enter the desired description in the **Description** field. It can be up to 512 characters long but must not contain quotation marks `"` or a backslash `\`.
 
 4. **Restart the server**\
    Save the setting and restart your server.

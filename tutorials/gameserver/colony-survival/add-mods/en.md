@@ -6,7 +6,7 @@ description: "Add mods to a Colony Survival server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["colony-survival"]
 author: "EmeraldHost Team"
@@ -79,7 +79,7 @@ Your server has no Workshop integration that downloads mods on its own. So you d
 Uploaded mods are not active yet. They are enabled per world in the file `worldconfig.json`.
 
 1. **Open the file**\
-   Open the following file via SFTP. `<worldname>` is the folder name of your world – it matches the **World Name** field in the dashboard:
+   Open the following file via SFTP. `<worldname>` is the folder name of your world – it matches the **World name** field in the **Config Editor** of the dashboard:
 
    ```text
    /gamedata/savegames/<worldname>/worldconfig.json
@@ -121,8 +121,8 @@ Uploaded mods are not active yet. They are enabled per world in the file `worldc
 4. **Check the result**\
    Look at the console in the dashboard to see whether the mods were loaded. Errors during loading almost always point to a wrong folder structure or an incompatible mod.
 
-> [!WARNING]
-> The file `modstate.json` mentioned in older guides no longer exists. Mods are enabled exclusively through the `worldconfig.json` of the respective world.
+> [!NOTE]
+> The server also creates the file `modstate.json` in the folder of your world. You also find it in the dashboard in the **Config Editor** in **Expert mode** under **World mods**. Only change something there if you know what the respective entry does.
 
 ## Do players have to install the mods?
 

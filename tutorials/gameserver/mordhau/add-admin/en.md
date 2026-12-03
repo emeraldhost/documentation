@@ -6,6 +6,7 @@ description: "Add an admin to a Mordhau server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["mordhau"]
 author: "EmeraldHost Team"
@@ -75,15 +76,25 @@ You read a player's PlayFab ID through RCON. The player has to be online on your
 
 ## Set an admin password
 
-In addition to the admin list, Mordhau supports an admin password for your server. It is set in the same section of the `Game.ini`:
+In addition to the admin list, Mordhau supports an admin password for your server. You set it in the **Config Editor**:
 
-```ini
-[/Script/Mordhau.MordhauGameSession]
-AdminPassword=YourAdminPassword
-```
+1. **Open the dashboard**\
+   Open the dashboard of your server.
+
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
+
+3. **Enter the password**\
+   Enter your password in the **Admin password** field. Spaces and the characters `"` and `\` are not allowed.
+
+4. **Restart the server**\
+   Save the setting and restart your server.
+
+> [!NOTE]
+> The dashboard writes the password into the `Game.ini` as `AdminPassword` on every start. A value you enter directly in the file is overwritten.
 
 > [!WARNING]
-> Anyone who knows the admin password can gain admin rights on your server with it. Only pass it on to people you trust and use a different password than your server password. Leave the value empty if you only want to work with the `Admins=` list.
+> Anyone who knows the admin password can gain admin rights on your server with it. Only pass it on to people you trust and use a different password than your server password. Leave the field empty if you only want to work with the `Admins=` list.
 
 ## Manage admins through RCON
 
@@ -99,7 +110,7 @@ Once RCON is set up you can also manage admins while the server is running – w
 > Admin rights granted through RCON take effect immediately. Also add the admin to the `Admins=` list in the `Game.ini` if the entry is meant to be permanent – with `adminlist` you can check who is registered after a restart.
 
 > [!NOTE]
-> The folder `LinuxServer` and the `Game.ini` are only created after your server has fully started once. If you cannot find the file, start your server once and stop it again.
+> The `Game.ini` is already created when your server is installed, at first with only a few entries. Mordhau writes the remaining entries into it once your server has been started and stopped again. If an entry you want to change is missing, start your server once and stop it again.
 
 > [!TIP]
 > To learn what you can do as an admin and how to remove players, see [Kick & Ban Players](/tutorials/gameserver/mordhau/kick-ban-players).

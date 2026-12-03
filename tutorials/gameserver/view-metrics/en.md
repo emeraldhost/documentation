@@ -37,7 +37,7 @@ If your server has not collected values for long enough yet, a chart shows "Not 
 
 Use the buttons **Hour** to **Year** to choose which time range the charts show. **Week** is selected when you open the page.
 
-![Header of the "Metrics" page with "Last 7 days", the buttons Hour to Year with "Week" selected (1) and Ø, Max and Min with "Max" selected (2)](images/01-zeitraum-und-werte.webp)
+![Header of the "Metrics" page with "Last 7 days", the buttons Hour to Year with "Week" selected (1) and Ø, Max and Min with "Max" selected (2)](images/01-zeitraum-und-werte.en.webp)
 
 | Button | Time range |
 | ------ | ---------- |
@@ -60,7 +60,7 @@ With the buttons **Ø**, **Max** and **Min**, you choose which value the charts 
 
 ## The charts
 
-Below the title of the CPU, memory, storage and player charts you also see the average (Ø), minimum (Min) and maximum (Max) for the selected time range. If your server was at the limit in that range, it shows instead how often and for how long in total, e.g. "At the limit 2 times in the last 7 days • 4 h 22 min in total".
+Below the title of the CPU, memory, storage and player charts you also see the average (Ø), minimum (Min) and maximum (Max) for the selected time range. If your server was at the limit in that range, it shows instead how often and for how long in total, e.g. "At the limit 2 times in the last 7 days • 4 hrs 22 min in total".
 
 | Chart | What it shows |
 | ----- | ------------- |
@@ -81,7 +81,7 @@ For the time ranges **Day**, **Week** and **Month**, the charts mark the moments
 - **Storage:** An area shows since when your storage has been almost full. Its label names the threshold in percent.
 - **Players online:** Dashed lines mark the moments when the CPU was at the limit. This shows you how many players were online at that time.
 
-!["Computing power (CPU)" chart of the last 7 days with the line "At the limit 2 times in the last 7 days", the total time, two areas shaded orange and the highlighted legend with the "At the limit" entry](images/02-cpu-am-limit.webp)
+!["Computing power (CPU)" chart of the last 7 days with the line "At the limit 2 times in the last 7 days", the total time, two numbered areas shaded orange and the highlighted legend with the "At the limit" entry](images/02-cpu-am-limit.en.webp)
 
 Hover over a marker to see the time, duration and further details. On a smartphone, tap the numbered marker instead.
 

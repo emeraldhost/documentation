@@ -6,6 +6,7 @@ description: "Add a savegame to a Smalland Survive the Wilds server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["smalland-survive-the-wilds"]
 author: "EmeraldHost Team"
@@ -62,7 +63,7 @@ If you want to transfer a world from your PC to the server, you find it here:
    Upload your `.wld` file into this directory. If a file with the same name already exists there, delete it first or rename your uploaded file.
 
 5. **Set the world name in the dashboard**\
-   Open the **dashboard** of your server and enter the file name **without the** `.wld` **extension** in the world name field (**World Name**).
+   Navigate to the **Config Editor** in the dashboard of your server and enter the file name **without the** `.wld` **extension** in the **World name** field of the **World** group.
 
    > [!TIP]
    > **Example**
@@ -78,9 +79,12 @@ If you want to transfer a world from your PC to the server, you find it here:
 > [!IMPORTANT]
 > The world name has to match the file name exactly, including upper and lower case. If it does not match, the server simply creates a **new, empty world** under the name you entered. Your uploaded file is kept, but it is not loaded.
 
+> [!TIP]
+> Alternatively, upload the `.wld` file (also as a `.zip`) in the dashboard on the **Worlds** page via **Upload** and set it as the standard there. The dashboard then fills in the world name itself.
+
 > [!WARNING]
 > **No spaces in the world name**\
-> The world name must **not contain spaces**. If your uploaded file contains any, rename it first – for example `My World.wld` to `MyWorld.wld` – and then enter the new name in the dashboard.
+> The world name must **not contain spaces**. At most 32 characters made of letters without accents, digits, `_` and `-` are allowed. If the name of your file contains other characters, rename it first – for example `My World.wld` to `MyWorld.wld` – and then enter the new name in the dashboard.
 
 ## Create a new world
 
@@ -90,7 +94,7 @@ If you want to start fresh without deleting your current savegame:
    Stop your server via the dashboard.
 
 2. **Enter a new world name**\
-   Enter a world name in the dashboard that has not been used yet.
+   Enter a world name that has not been used yet in the **World name** field in the **Config Editor**.
 
 3. **Start the server**\
    On the next start the server creates a new world with that name. Your old `.wld` file stays in the `Worlds` folder – you can switch back at any time by entering the old world name again.

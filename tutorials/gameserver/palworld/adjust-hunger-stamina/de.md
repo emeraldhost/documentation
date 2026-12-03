@@ -6,6 +6,7 @@ description: "Hunger und Ausdauer auf einem Palworld Server anpassen"
 tags: []
 date: "2026-02-28"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["palworld"]
 author: "EmeraldHost Team"
@@ -18,7 +19,37 @@ sort: 14
 related: ["gameserver/palworld/add-admin", "gameserver/palworld/broadcast-message", "gameserver/palworld/change-day-night-speed", "gameserver/palworld/change-drop-rate"]
 ---
 
-Du kannst einstellen, wie schnell Hunger und Ausdauer bei Spielern und Pals abnehmen.
+Du kannst einstellen, wie schnell Hunger und Ausdauer bei Spielern und Pals abnehmen. Die Einstellungen stehen im **Expertenmodus**.
+
+## Hunger und Ausdauer im Config-Editor ändern
+
+1. **Config-Editor öffnen**\
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Config-Editor**.
+
+2. **Einstellungen finden**\
+   Wechsle oben in den **Expertenmodus** und klicke links unter **Einstellungen** auf die Kategorie **Spielraten**. Dort findest Du die Einstellungen **Hunger der Spieler**, **Ausdauerverbrauch der Spieler**, **Hunger der Pals** und **Ausdauerverbrauch der Pals**. Alternativ suchst Du oben im Suchfeld nach „Hunger“ oder nach dem Schlüssel `PlayerStomachDecreaceRate`.
+
+3. **Werte ändern**\
+   Trage die gewünschten Werte ein:
+
+   | Einstellung | Erlaubt | Standard |
+   |-------------|---------|----------|
+   | **Hunger der Spieler** | `0,1` bis `5` | `1` |
+   | **Ausdauerverbrauch der Spieler** | `0,1` bis `5` | `1` |
+   | **Hunger der Pals** | `0,1` bis `5` | `1` |
+   | **Ausdauerverbrauch der Pals** | `0,1` bis `5` | `1` |
+
+   Unten erscheint die Leiste **Ungespeicherte Änderungen**.
+
+4. **Prüfen und speichern**\
+   Klicke auf **Prüfen und speichern**. Läuft Dein Server, öffnet sich der Dialog **Änderungen speichern**.
+
+5. **Speicherart wählen**\
+   Wähle unter **Beim Speichern** entweder **Neu starten** oder **Gestoppt lassen** und bestätige mit **Stoppen, speichern und starten** bzw. **Stoppen und speichern**. **Ohne Neustart** ist hier nicht möglich, weil der Server die `PalWorldSettings.ini` beim Stoppen überschreibt.
+
+Ist Dein Server bereits gestoppt, entfällt der Dialog: Die Änderung wird direkt gespeichert und gilt beim nächsten Start. Mehr dazu findest Du in [So nutzt Du den Config-Editor](/tutorials/gameserver/use-config-editor).
+
+## Hunger und Ausdauer per SFTP ändern
 
 > [!WARNING]
 > Stelle sicher, dass Dein Server gestoppt ist, bevor Du die Config-Datei bearbeitest. Änderungen an der `PalWorldSettings.ini` werden sonst vom Spiel überschrieben.
@@ -37,32 +68,17 @@ Du kannst einstellen, wie schnell Hunger und Ausdauer bei Spielern und Pals abne
    ```
 
 4. **Werte anpassen**\
-   **Spieler-Hunger:**
+   Alle Einstellungen stehen in einer einzigen Zeile `OptionSettings=(...)`. Suche darin die folgenden Einträge und ändere nur die Werte:
 
    ```text
    PlayerStomachDecreaceRate=1.000000
-   ```
-
-   **Spieler-Ausdauer:**
-
-   ```text
    PlayerStaminaDecreaceRate=1.000000
-   ```
-
-   **Pal-Hunger:**
-
-   ```text
    PalStomachDecreaceRate=1.000000
-   ```
-
-   **Pal-Ausdauer:**
-
-   ```text
    PalStaminaDecreaceRate=1.000000
    ```
 
 5. **Server starten**\
-   Starte Deinen Server.
+   Speichere die Datei und starte Deinen Server.
 
 **Beispiele:**
 

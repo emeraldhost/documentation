@@ -6,6 +6,7 @@ description: "Add an admin to a BATTALION Legacy server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["battalion-legacy"]
 author: "EmeraldHost Team"
@@ -26,13 +27,13 @@ BATTALION Legacy has **no admin list with SteamIDs**. Instead there is a single 
 ## Set the admin password
 
 1. **Open the dashboard**\
-   Open the **dashboard** of your server and switch to the **Config Editor**.
+   Open the **dashboard** of your server and click **Config Editor** in the left sidebar.
 
 2. **Enter the password**\
-   Enter the password you want in the **Admin Password** field.
+   In the **General** category, enter the password you want in the **Admin password** field, at most 64 characters. Spaces, quotation marks, commas and closing brackets are not allowed.
 
-3. **Restart the server**\
-   Save the change and restart your server. The password is passed on at startup and therefore only takes effect after a restart.
+3. **Review and save**\
+   Click **Review and save**. If your server is running, choose **Restart** under **When saving** in the **Save changes** dialog and confirm with **Stop, save and start**. The password is passed on at startup and therefore only takes effect after a restart.
 
 > [!IMPORTANT]
 > A default password is set out of the box. Make sure to change it before your server is publicly reachable – otherwise anyone who knows the default password can gain admin rights.

@@ -6,6 +6,7 @@ description: "Enable or disable Public Server on a Renown server"
 tags: []
 date: "2026-05-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["renown"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 4
 related: ["gameserver/renown/change-max-players", "gameserver/renown/change-private-session", "gameserver/renown/change-server-name", "gameserver/renown/create-backup"]
 ---
 
-This setting determines whether your server is listed in the public server browser.
+This setting determines whether your server is listed in the public server list.
 
 1. **Open dashboard**\
    Open the dashboard of your server.
@@ -26,13 +27,13 @@ This setting determines whether your server is listed in the public server brows
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Adjust Public Server**\
-   Set the **Public Server** field to the desired value:
-   - `True` – public server is enabled
-   - `False` – public server is disabled
+3. **Adjust Listed in the server list**\
+   Set the **Listed in the server list** switch as desired:
+   - on – your server is shown in the public server list (default)
+   - off – your server is not shown there
 
 4. **Restart the server**\
    Save the setting and restart your server.
 
 > [!WARNING]
-> If **Public Server** is set to `True`, [Private Session](/tutorials/gameserver/renown/change-private-session) must be set to `False`. The two settings are mutually exclusive.
+> For your server to appear in the server list, [Private session](/tutorials/gameserver/renown/change-private-session) must also be off.

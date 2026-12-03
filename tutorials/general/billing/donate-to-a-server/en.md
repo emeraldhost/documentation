@@ -33,17 +33,17 @@ If the owner has linked a server, you see it in the **Supported server** box. If
 1. **Choose an amount**\
    In the **Donate now** box, under **Choose an amount**, pick one of the fixed amounts (€10, €20, €50, €100, €200 or €250) or enter your own amount between €1 and €250 under **Custom amount**. **Donation amount** shows how much you donate.
 
-   !["Donate now" box of a donation page with the fixed amounts under "Choose amount" (1), the "Custom amount" field (2) and the "Continue to billing details" button (3)](images/01-betrag-waehlen.webp)
+   !["Donate now" box of a donation page with the fixed amounts under "Choose an amount" (1), the "Custom amount" field (2) and the "Continue to billing details" button (3)](images/01-betrag-waehlen.en.webp)
 
 2. **Enter a display name (optional)**\
    Under **Your display name (optional)** you enter the name shown publicly on the leaderboard and in recent donations. If you leave the field empty, you donate anonymously. If you are signed in, your username is already filled in. Delete it if you want to donate anonymously.
 
-   ![Field "Your display name (optional)" with the prefilled username noah and the hint that an empty field donates anonymously (1)](images/02-anzeigename-angeben.webp)
+   ![Field "Your display name (optional)" with the prefilled username noah and the hint that an empty field donates anonymously (1)](images/02-anzeigename-angeben.en.webp)
 
 3. **Write a message (optional)**\
    Under **Message (optional)** you write the recipient a message of up to 200 characters. If the donation page shows the **Recent donations** box, your message appears there publicly together with your display name.
 
-   ![Field "Message (optional)" with an example message and the hint that it holds at most 200 characters and is shown to the recipient (1)](images/03-nachricht-schreiben.webp)
+   ![Field "Message (optional)" with an example message and the hint that it holds at most 200 characters and is shown to the recipient (1)](images/03-nachricht-schreiben.en.webp)
 
 4. **Continue**\
    Click **Continue to billing details**.
@@ -54,7 +54,7 @@ In the **Billing details** step, enter under **Email address** where we send you
 
 If you see "We cannot currently issue invoices for the selected country. Please contact support.", you cannot donate with this country. Otherwise click **Continue to payment method**.
 
-!["Billing details" step of the donation page with the prefilled email address and the billing address of Max Mustermann at Musterstraße 1, 12345 Musterstadt (1) and the "Continue to payment method" button in the donation summary (2)](images/04-rechnungsdaten-angeben.webp)
+!["Billing details" step of the donation page with the prefilled email address and the billing address of Max Mustermann at Musterstraße 1, 12345 Musterstadt (1) and the "Continue to payment method" button in the donation summary (2)](images/04-rechnungsdaten-angeben.en.webp)
 
 ## Pay
 
@@ -71,12 +71,12 @@ Not all of your balance can be donated. Balance from gift codes, balance credite
 1. **Choose a payment method**\
    Pick a payment method under **Or pay directly**. Click **Continue to confirmation**.
 
-   !["Payment" step of the donation page with the option "Donate from balance" and the donatable balance (1), the payment methods under "Or pay directly" with credit card selected and PayPal (2) and the "Continue to confirmation" button in the donation summary (3)](images/05-zahlung-waehlen.webp)
+   !["Payment" step of the donation page with the option "Donate from balance" and the donatable balance (1), the payment methods under "Or pay directly" with credit card selected and PayPal (2) and the "Continue to confirmation" button in the donation summary (3)](images/05-zahlung-waehlen.en.webp)
 
 2. **Confirm**\
    In the **Legal** step, tick the boxes of the confirmations shown. Only then can the donation be sent.
 
-   !["Legal" step of the donation page with the boxes for the terms and the immediate start of the service ticked (1) and the "Donate €10.00 now" button in the "Donation summary" (2)](images/06-bestaetigen.webp)
+   !["Legal" step of the donation page with the boxes for the terms and the immediate start of the service ticked (1) and the "Donate €10.00 now" button in the "Donation summary" (2)](images/06-bestaetigen.en.webp)
 
 3. **Send the donation**\
    Click **Donate … now**. We forward you to the payment provider. You complete the payment there and then return to EmeraldHost.

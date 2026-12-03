@@ -6,7 +6,7 @@ description: "Step-by-step instructions on how to add a savegame to your V Risin
 tags: []
 date: "2025-11-04"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -26,20 +26,25 @@ related: ["gameserver/v-rising/download-savegame", "gameserver/v-rising/install-
 > [!NOTE]
 > You can find a local save game in the following directory on your PC: ```C:\Users\<username>\AppData\LocalLow\Stunlock Studios\VRising\Saves```
 
-1. **Open dashboard**\
-   Open your dashboard and select your V Rising server.
+Your server stores every save in its own folder under `save-data/Saves/v4`. Which folder it loads is set by the **Save name** field in the **Config Editor** under **Server and saving** (default: `world1`).
+
+1. **Open the dashboard**\
+   Open the dashboard of your V Rising server.
 
 2. **Stop server**\
    Stop your V Rising server.
 
 3. **Navigate to folder**\
-   Navigate to the ```Saves/v1``` folder.
+   Open the **File Manager** or connect via [SFTP](/tutorials/gameserver/establish-sftp-connection) and navigate to the ```save-data/Saves/v4``` folder.
 
 4. **Open savegame folder**\
-   Open the folder for your save game.
+   Open the folder whose name is shown in the **Save name** field.
 
 5. **Upload files**\
    Delete the existing files and upload the new files for your desired save game.
 
 6. **Restart server**\
    Restart your server for the changes to take effect.
+
+> [!TIP]
+> If you want to keep your current save, upload the savegame into a new folder under `save-data/Saves/v4` instead and enter its name in the **Save name** field. Letters, digits, `_`, `.` and `-` are allowed. The old save is kept.

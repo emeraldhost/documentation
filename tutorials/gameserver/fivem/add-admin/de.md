@@ -6,6 +6,7 @@ description: "Administratoren auf einem FiveM Server einrichten"
 tags: []
 date: "2026-08-07"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -28,7 +29,7 @@ Auf einem FiveM Server gibt es zwei voneinander unabhängige Rechtesysteme:
 
 ## Weg 1: Admin in txAdmin anlegen
 
-txAdmin ist in FXServer bereits enthalten. Damit es startet, muss in der Verwaltung Deines Servers im **Config-Editor** das Feld **txAdmin** auf `1` stehen.
+txAdmin ist in FXServer bereits enthalten. Damit es startet, muss in der Verwaltung Deines Servers im **Config-Editor** in der Gruppe **Server und txAdmin** der Schalter **txAdmin** eingeschaltet sein.
 
 Der erste Admin (der **Master Admin**) entsteht bei der Ersteinrichtung von txAdmin und wird dabei mit einem Cfx.re Account verknüpft – der Ablauf steht unter [txAdmin aktivieren](/tutorials/gameserver/fivem/enable-txadmin). Alle weiteren Admins legst Du danach im **Admin Manager** an.
 
@@ -148,9 +149,12 @@ Es gibt zwei Wege, an den Identifier eines Spielers zu kommen:
 > Läuft Dein Server mit txAdmin, gibst Du Befehle wie `status` in der **Live Console** der txAdmin Web-Oberfläche ein. Ohne txAdmin nutzt Du die Konsole in der Verwaltung Deines Servers.
 
 > [!NOTE]
-> Der `steam:` Identifier wird nur zurückgegeben, wenn ein **Steam Web API Key** hinterlegt ist. Das Feld dafür findest Du in der Verwaltung Deines Servers im **Config-Editor**.
+> Der `steam:` Identifier wird nur zurückgegeben, wenn ein Steam Web API Key hinterlegt ist. Ohne txAdmin trägst Du ihn in der Verwaltung Deines Servers im **Config-Editor** im Feld **Steam-Web-API-Key** ein, mit txAdmin in der `server.cfg` Deines txAdmin-Profils, siehe [Steam Web API Key hinterlegen](/tutorials/gameserver/fivem/set-steam-web-api-key).
 
 ### Admin in der server.cfg eintragen
+
+> [!TIP]
+> Ohne txAdmin geht es auch ohne Datei: In der Verwaltung trägst Du auf der Seite **Spieler** über **Spieler hinzufügen** einen Spieler in die Liste **Admins** ein. Die Verwaltung schreibt dann die passende Zeile `add_principal identifier.… group.admin` in die `server.cfg` im Hauptverzeichnis. Dort kannst Du Kennungen vom Typ `license`, `discord` und `xbl` eintragen, Steam-Kennungen nicht. Die Änderung wirkt nach einem Neustart. Mehr dazu unter [Spieler verwalten](/tutorials/gameserver/manage-players).
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -172,6 +176,8 @@ Es gibt zwei Wege, an den Identifier eines Spielers zu kommen:
 
    Die erste Zeile erlaubt der Gruppe `group.admin` alle Befehle, die zweite nimmt den Befehl `quit` (Server beenden) wieder heraus. Die dritte Zeile macht einen bestimmten Spieler zum Mitglied der Gruppe.
 
+   In der vorinstallierten `server.cfg` im Hauptverzeichnis stehen die beiden `add_ace` Zeilen bereits, zusammen mit der Beispielzeile `add_principal identifier.fivem:1 group.admin`. Dort ergänzt Du nur noch Deine eigene `add_principal` Zeile.
+
    > [!NOTE]
    > Vor den Identifier gehört immer das Präfix `identifier.`. In der Cfx.re Dokumentation sieht ein vollständiger Eintrag zum Beispiel so aus: `add_principal identifier.steam:110000112345678 group.admin`. Genauso funktionieren `identifier.discord:...`, `identifier.fivem:...` und `identifier.license:...`.
 
@@ -190,7 +196,7 @@ Es gibt zwei Wege, an den Identifier eines Spielers zu kommen:
 > Du kannst die `server.cfg` auch direkt über den **CFG Editor** in der txAdmin Web-Oberfläche bearbeiten. Dafür brauchst Du die Berechtigung `server.cfg.editor`.
 
 > [!NOTE]
-> Beim Start schreibt die Verwaltung einige Zeilen der `server.cfg` neu – unter anderem `endpoint_add_tcp`, `endpoint_add_udp`, `sv_hostname`, `set sv_licenseKey`, `set steam_webApiKey` und `sv_maxclients`. Deine `add_ace` und `add_principal` Zeilen sind davon nicht betroffen und bleiben erhalten.
+> Beim Start schreibt die Verwaltung einige Zeilen der `server.cfg` im Hauptverzeichnis neu – unter anderem `endpoint_add_tcp`, `endpoint_add_udp`, `sv_hostname`, `set sv_licenseKey`, `set steam_webApiKey` und `sv_maxclients`. Deine `add_ace` und `add_principal` Zeilen sind davon nicht betroffen und bleiben erhalten.
 
 > [!TIP]
 > Wird die Liste Deiner Admins länger, kannst Du sie in eine eigene Datei auslagern (z.B. `permissions.cfg`) und diese in der `server.cfg` mit `exec permissions.cfg` laden. Der Pfad wird dabei relativ zum Serverdatenverzeichnis angegeben.

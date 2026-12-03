@@ -6,6 +6,7 @@ description: "Add a savegame to an Avorion server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["avorion"]
 author: "EmeraldHost Team"
@@ -67,25 +68,25 @@ Always upload the folder **completely** – individual files taken from it do no
    You can recognise it by the fact that it already contains a folder named after your current galaxy – with the files `server.ini`, `admin.xml` and `modconfig.lua` inside.
 
    > [!NOTE]
-   > Which directory your server uses is defined by the startup parameter `--datapath`; the galaxy folder sits inside it under its own name (`<data directory>/<galaxy name>`). If no galaxy folder exists at all yet, start the server once – the folder structure and the `server.ini` are only created on the first start. Stop it again afterwards.
+   > Your galaxies are always stored in the `galaxy` folder, each in its own subfolder named after it (`/galaxy/<galaxy name>`). The installation already creates the folder of your first galaxy including its `server.ini`.
 
 4. **Upload the galaxy folder**\
    Upload the complete folder of your galaxy with all its files into this directory.
 
    > [!WARNING]
-   > Use a folder name without spaces and special characters and keep it short. It is best to replace spaces with underscores, for example `My_Galaxy` – otherwise spaces in the folder name cause problems on startup.
+   > Use a folder name without spaces and special characters and keep it short. It is best to replace spaces with underscores, for example `My_Galaxy` – the **Galaxy** field in the **Config Editor** does not allow spaces.
 
 5. **Enter the galaxy name**\
-   Open the **dashboard**, switch to the **Config Editor** and enter the folder name of your uploaded galaxy in the field for the galaxy name (**Galaxy Name**) – exactly as it is written, including capitalisation.
+   Open the **dashboard**, switch to the **Config Editor** and enter the folder name of your uploaded galaxy in the **Galaxy** field in the **New galaxy** group – exactly as it is written, including capitalisation. The field only allows letters, digits, `_` and `-`.
 
 6. **Start the server**\
    Save all changes and start your server. On startup your uploaded galaxy is now loaded.
 
 > [!IMPORTANT]
-> The folder name and the configured galaxy name have to match **exactly**. If they do not, your server simply creates a new, empty galaxy under the configured name on startup – your uploaded galaxy is then left untouched and is not loaded.
+> The folder name and the configured galaxy name have to match **exactly**. If they do not, your server creates a new, empty galaxy under the configured name on startup (provided an admin is set) – your uploaded galaxy is then left untouched and is not loaded.
 
 > [!WARNING]
-> Only change server settings while the server is stopped. Values your server receives as startup parameters – such as the galaxy name – are written into the `server.ini` on startup and overwrite differing entries there.
+> Only change server settings while the server is stopped. For the entries `name`, `maxPlayers`, `isListed` and `rconPassword`, the dashboard sets the values from the **Config Editor** on every start, so differing entries in the `server.ini` have no effect. Change the server name, maximum players, server list visibility and RCON password there instead.
 
 > [!TIP]
 > If you want to save your galaxy first or move it to another server, you can find the other direction under [Download savegame](/tutorials/gameserver/avorion/download-savegame).

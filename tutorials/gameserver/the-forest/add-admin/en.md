@@ -6,6 +6,7 @@ description: "Add an admin to a The Forest server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-forest"]
 author: "EmeraldHost Team"
@@ -29,7 +30,7 @@ The Forest has **no admin list with SteamIDs**. Instead there is a single **admi
    Open the **dashboard** of your server and switch to the **Config Editor**.
 
 2. **Enter the admin password**\
-   Enter the password you want in the **Admin Password** field.
+   In the **General** category, enter the password you want in the **Admin password** field. It may be at most 20 characters long and must not contain spaces.
 
 3. **Restart the server**\
    Save the change and restart your server so the new password is applied.
@@ -39,7 +40,7 @@ The Forest has **no admin list with SteamIDs**. Instead there is a single **admi
 
 > [!NOTE]
 > **Why not in the configuration file?**\
-> The matching configuration value is called `serverPasswordAdmin`. However, your server passes the admin password as a start parameter, and start parameters override matching entries from the configuration file. An entry in `config.cfg` would therefore have no effect – only set the password in the dashboard.
+> The matching configuration value is called `serverPasswordAdmin` and lives in `config.cfg`. The dashboard rewrites it with the value from the **Config Editor** on every server start. A change made directly in the file would therefore be overwritten on the next start – only set the password in the dashboard.
 
 ## Join as an admin
 

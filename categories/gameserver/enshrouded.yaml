@@ -4,6 +4,10 @@ name:
   en: "Enshrouded"
   de: "Enshrouded"
 
+slug:
+  en: "enshrouded"
+  de: "enshrouded"
+
 description:
   en: "Tutorials for the Enshrouded game server."
   de: "Anleitungen für den Enshrouded Gameserver."

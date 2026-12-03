@@ -6,7 +6,7 @@ description: "Einem Conan Exiles Server beitreten"
 tags: []
 date: "2026-04-09"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["conan-exiles"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/conan-exiles/enable-battleye", "gameserver/conan-exiles/en
 ## Verbindungsdaten finden
 
 > [!WARNING]
-> Für die Verbindung benötigst Du die **IP-Adresse** und den **Query Port** Deines Servers. Den Query Port findest Du im **Config-Editor** Deines Servers in der Verwaltung. Verwende **nicht** den Game Port, sondern den Query Port!
+> Für die Verbindung benötigst Du die **IP-Adresse** und den **Query Port** Deines Servers. Den Query Port findest Du in der Verwaltung Deines Servers im **Config-Editor** im **Expertenmodus** im Feld **Query-Port** (Bereich **Server und RCON**). Verwende **nicht** den Game Port, sondern den Query Port!
 
 ## Über den Steam-Server-Browser
 

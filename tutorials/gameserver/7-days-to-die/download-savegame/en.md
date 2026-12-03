@@ -6,6 +6,7 @@ description: "Download the savegame from a 7 Days to Die server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["7-days-to-die"]
 author: "EmeraldHost Team"
@@ -42,16 +43,16 @@ You can download your server's savegame to your PC at any time – for example a
    Then navigate to the following directory:
 
    ```text
-   /Saves/
+   /.local/share/7DaysToDie/Saves/
    ```
 
-   Download the complete folder of your save (player progress, placements) to your PC.
+   It contains one folder per world with its saves. Download the complete folder of your world with your save (player progress, placements) to your PC.
 
 5. **Start the server**\
    Start your server again.
 
 > [!TIP]
-> The file `serverconfig.xml` tells you which folders are the right ones: the value of `GameWorld` is the name of your world folder in `GeneratedWorlds/`, the value of `GameName` is the name of your save folder in `/Saves/`.
+> You can see which folders are the right ones in the **Config Editor** in the **World** category (or in the file `serverconfig.xml`): the **World** field (`GameWorld`) names the map, the **Save name** field (`GameName`) the name of your save folder under `/.local/share/7DaysToDie/Saves/`. For a randomly generated world (`RWG`), the world folder is named like the generated world in `GeneratedWorlds/`.
 
 > [!WARNING]
 > Always download both folders. Without the matching world data, the save cannot be restored later.

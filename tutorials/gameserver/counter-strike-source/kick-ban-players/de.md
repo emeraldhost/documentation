@@ -6,7 +6,7 @@ description: "Spieler auf einem Counter-Strike Source Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["counter-strike-source"]
 author: "EmeraldHost Team"
@@ -80,7 +80,7 @@ Die Dauer steht in Minuten vor der SteamID, `0` bannt dauerhaft. Der Zusatz `kic
 > In die Dateien geschrieben werden ausschließlich dauerhafte Banns, also Einträge mit der Dauer `0`. Zeitlich begrenzte Banns bleiben nur bis zum nächsten Neustart bestehen. Wer dauerhaft gesperrt bleiben soll, wird deshalb mit `banid 0 <SteamID> kick` gebannt.
 
 > [!NOTE]
-> Damit gespeicherte Banns nach einem Neustart wieder gelten, müssen die Dateien beim Serverstart ausgeführt werden. Trage dafür in `/cstrike/cfg/server.cfg` folgende Zeilen ein:
+> Damit gespeicherte Banns nach einem Neustart wieder gelten, müssen die Dateien beim Serverstart ausgeführt werden. Trage dafür per [SFTP](/tutorials/gameserver/establish-sftp-connection) in `/cstrike/cfg/server.cfg` folgende Zeilen ein. Fehlt die Datei noch, speichere zuerst eine beliebige Einstellung im **Config-Editor**, dann legt die Verwaltung sie an:
 >
 > ```text
 > exec banned_ip.cfg
@@ -91,25 +91,17 @@ Die Dauer steht in Minuten vor der SteamID, `0` bannt dauerhaft. Der Zusatz `kic
 
 Über RCON führst Du dieselben Befehle auch von außerhalb der Verwaltung aus.
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-2. **server.cfg öffnen**\
-   Öffne per [SFTP](/tutorials/gameserver/establish-sftp-connection) folgende Datei:
-
-   ```text
-   /cstrike/cfg/server.cfg
-   ```
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
 3. **Passwort setzen**\
-   Trage folgende Zeile ein und wähle ein sicheres Passwort:
+   Trage im Feld **RCON-Passwort** ein sicheres Passwort ein. Leerzeichen, Anführungszeichen und Semikolons sind nicht erlaubt. Lässt Du das Feld leer, ist RCON ausgeschaltet.
 
-   ```text
-   rcon_password "dein-passwort"
-   ```
-
-4. **Server starten**\
-   Speichere die Datei und starte Deinen Server.
+4. **Speichern und neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu. Der Config-Editor schreibt das Passwort als `rcon_password` in die Datei `/cstrike/cfg/server.cfg`.
 
 > [!NOTE]
 > RCON läuft über denselben Port wie das Spiel – einen eigenen RCON-Port gibt es nicht. Befehle setzt Du anschließend über `rcon <Befehl>` ab.

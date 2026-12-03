@@ -6,6 +6,7 @@ description: "Admin auf einem Conan Exiles Server hinzufügen"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["conan-exiles"]
 author: "EmeraldHost Team"
@@ -26,8 +27,8 @@ related: ["gameserver/conan-exiles/add-mods", "gameserver/conan-exiles/add-saveg
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Admin Passwort setzen**\
-   Trage das gewünschte Passwort im Feld **Admin Passwort** ein.
+3. **Admin-Passwort setzen**\
+   Trage das gewünschte Passwort im Feld **Admin-Passwort** ein. Leerzeichen und die Zeichen `"`, `\`, `#`, `;` und `` ` `` sind nicht erlaubt.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

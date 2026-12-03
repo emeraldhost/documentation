@@ -6,6 +6,7 @@ description: "Einem StarRupture Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["starrupture"]
 author: "EmeraldHost Team"
@@ -67,7 +68,7 @@ StarRupture besitzt **keinen Serverbrowser**. Du verbindest Dich ausschließlich
 
 > [!CAUTION]
 > **Warum kein TCP freigegeben wird**\
-> Der Dedicated Server bringt eine HTTP-Fernsteuerung mit (im Spiel als **Manage Server** sichtbar), die eine bekannte, nicht authentifizierte Sicherheitslücke enthält: Angreifer könnten darüber Passwörter ändern, Spielstände manipulieren oder den Server zum Absturz bringen. Dein Server wird deshalb mit den Startparametern `-RCWebControlDisable` und `-RCWebInterfaceDisable` betrieben und ist ausschließlich über UDP erreichbar. **Manage Server** steht dadurch bewusst nicht zur Verfügung – die Servereinstellungen änderst Du stattdessen über die Verwaltung beziehungsweise über die Datei `DSSettings.txt`.
+> Der Dedicated Server bringt eine HTTP-Fernsteuerung mit (im Spiel als **Manage Server** sichtbar), die eine bekannte, nicht authentifizierte Sicherheitslücke enthält: Angreifer könnten darüber Passwörter ändern, Spielstände manipulieren oder den Server zum Absturz bringen. Dein Server wird deshalb mit den Startparametern `-RCWebControlDisable` und `-RCWebInterfaceDisable` betrieben und ist ausschließlich über UDP erreichbar. **Manage Server** steht dadurch bewusst nicht zur Verfügung – die Einstellungen zu Spielstand und Speicherintervall änderst Du stattdessen in der Verwaltung im **Config-Editor**.
 
 ## Verbindungsprobleme
 

@@ -6,6 +6,7 @@ description: "Download a savegame from a Voyagers of Nera server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["voyagers-of-nera"]
 author: "EmeraldHost Team"
@@ -23,7 +24,7 @@ You can download your server's savegame to your PC at any time – for example a
 In Voyagers of Nera a savegame is always a **complete folder** named after the server ID. That ID is a random string your server generates itself on the first start.
 
 > [!WARNING]
-> Stop your server before downloading the files. The server saves automatically at regular intervals – if you download while it does, the savegame can be incomplete.
+> Stop your server before downloading the files. The server saves automatically at regular intervals – if you download while it does, the savegame can be incomplete. The server does not save when it stops, so you download the state of the last automatic save.
 
 1. **Stop the server**\
    Stop your server via the dashboard.

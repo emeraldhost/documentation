@@ -6,6 +6,7 @@ description: "Add bots to an Insurgency: Sandstorm server"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -18,9 +19,34 @@ sort: 2
 related: ["gameserver/insurgency-sandstorm/add-admins", "gameserver/insurgency-sandstorm/add-mods", "gameserver/insurgency-sandstorm/add-mutators", "gameserver/insurgency-sandstorm/additional-parameters"]
 ---
 
-Bots (AI enemies and teammates) are useful for filling co-op modes such as Checkpoint or adjusting the difficulty. The bot settings are configured in the `Game.ini` file.
+Bots (AI enemies and teammates) are useful for filling co-op modes such as Checkpoint or adjusting the difficulty. You set the most important bot settings in the **Config Editor**, which writes them into the `Game.ini` file.
 
-## Configure bots
+## Set up bots in the Config Editor
+
+1. **Open dashboard**\
+   Open the dashboard of your server.
+
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor** and open the **Coop and bots** group.
+
+3. **Adjust the values**\
+   Adjust the fields you want:
+
+   | Field | Default | Description |
+   |-------|---------|-------------|
+   | **AI difficulty** | `0.5` | How well AI enemies aim and react in co-op, from `0` (easy) to `1` (hard) |
+   | **Friendly bots** | `4` | How many AI teammates fight on your side in co-op when slots are free |
+   | **Minimum enemies** | `6` | How many AI enemies are at least active at the same time in co-op |
+   | **Maximum enemies** | `12` | How many AI enemies are at most active at the same time in co-op. More enemies need more performance. |
+   | **Bots in versus** | off | Also fills free slots with bots in versus modes |
+   | **Vehicle insertion** (Expert mode) | on | In co-op, players start with a vehicle ride into the area on maps that support it |
+
+4. **Save**\
+   Save the settings. The **Config Editor** stops your server first, because the server rewrites `Game.ini` itself on shutdown.
+
+## Bot count in versus (Game.ini)
+
+There is no field for the number of bots per team in versus modes. You enter this value directly in `Game.ini`.
 
 1. **Stop the server**\
    Stop your server via the dashboard.
@@ -31,41 +57,17 @@ Bots (AI enemies and teammates) are useful for filling co-op modes such as Check
 3. **Open Game.ini**\
    The `Game.ini` file is located in the `Insurgency/Saved/Config/LinuxServer/` directory. Open it.
 
-4. **Add the co-op settings**\
-   Add the following section and adjust the values:
-
-   ```ini
-   [/Script/Insurgency.INSCoopMode]
-   bUseVehicleInsertion=True
-   MinimumEnemies=5
-   MaximumEnemies=40
-   bBots=True
-   FriendlyBotQuota=8
-   ```
-
-   | Setting | Default | Description |
-   |---------|---------|-------------|
-   | `bUseVehicleInsertion` | `True` | Whether bots spawn in using vehicles |
-   | `MinimumEnemies` | `5` | Minimum number of enemy bots |
-   | `MaximumEnemies` | `40` | Maximum number of enemy bots |
-   | `bBots` | `True` | Enables AI bots in co-op mode |
-   | `FriendlyBotQuota` | `8` | Number of friendly bots in co-op modes |
-
-5. **Add the versus settings (optional)**\
-   For versus game modes, additionally add:
+4. **Enter the bot count**\
+   Add the `BotQuota` value to the `[/Script/Insurgency.INSMultiplayerMode]` section. If the section is missing, add it:
 
    ```ini
    [/Script/Insurgency.INSMultiplayerMode]
-   bBots=True
    BotQuota=5
    ```
 
-   | Setting | Default | Description |
-   |---------|---------|-------------|
-   | `bBots` | `True` | Enables bots for versus scenarios |
-   | `BotQuota` | `5` | Fills each team with bots up to this value |
+   `BotQuota` fills each team with bots up to this value. It only has an effect if the **Bots in versus** switch is turned on in the **Config Editor**.
 
-6. **Start the server**\
+5. **Start the server**\
    Save the file and start your server.
 
 > [!WARNING]

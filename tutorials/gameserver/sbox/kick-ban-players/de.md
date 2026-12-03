@@ -6,6 +6,7 @@ description: "Spieler auf einem s&box Server kicken und bannen"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["sbox"]
 author: "EmeraldHost Team"
@@ -18,12 +19,12 @@ sort: 6
 related: ["gameserver/sbox/change-gamemode", "gameserver/sbox/change-map", "gameserver/sbox/create-backup", "gameserver/sbox/join-server"]
 ---
 
-Spieler entfernst Du über die **Server-Konsole** in der Verwaltung Deines Servers. Spieler mit dem Claim `admin` können im offiziellen Sandbox-Modus zusätzlich direkt im Spiel kicken und bannen – siehe [Admin hinzufügen](/tutorials/gameserver/sbox/add-admin).
+Spieler entfernst Du über die **Konsole** in der Verwaltung Deines Servers. Spieler mit dem Claim `admin` können im offiziellen Sandbox-Modus zusätzlich direkt im Spiel kicken und bannen – siehe [Admin hinzufügen](/tutorials/gameserver/sbox/add-admin).
 
 ## Befehle über die Server-Konsole nutzen
 
-1. **Server-Konsole öffnen**\
-   Öffne die Verwaltung Deines Servers und wechsle zur **Server-Konsole**.
+1. **Konsole öffnen**\
+   Öffne die Verwaltung Deines Servers und wechsle zur **Konsole**.
 
 2. **Spieler anzeigen**\
    Lass Dir die verbundenen Spieler und ihre SteamID64 anzeigen:

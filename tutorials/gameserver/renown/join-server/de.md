@@ -6,6 +6,7 @@ description: "Einem Renown Server beitreten"
 tags: []
 date: "2026-05-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["renown"]
 author: "EmeraldHost Team"
@@ -37,4 +38,4 @@ related: ["gameserver/renown/enable-first-person-only", "gameserver/renown/enabl
    Wähle Deinen Server aus der Liste und klicke auf **Beitreten**. Falls Dein Server passwortgeschützt ist, gib das Passwort ein und bestätige.
 
 > [!TIP]
-> Damit Dein Server in der öffentlichen Serverliste angezeigt wird, muss [Öffentlicher Server](/tutorials/gameserver/renown/change-public-server) auf `True` und [Private Sitzung](/tutorials/gameserver/renown/change-private-session) auf `False` gesetzt sein.
+> Damit Dein Server in der öffentlichen Serverliste angezeigt wird, muss im **Config-Editor** [In der Serverliste](/tutorials/gameserver/renown/change-public-server) eingeschaltet und [Private Sitzung](/tutorials/gameserver/renown/change-private-session) ausgeschaltet sein.

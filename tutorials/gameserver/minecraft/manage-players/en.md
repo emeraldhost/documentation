@@ -37,7 +37,7 @@ At the top of the page you find four cards:
 - **Operators**: how many players are operators and how many of them are online right now
 - **Banned**: how many players are banned
 
-![The four cards of the players page: "Online now" (1), "Allowlist" with the "Allowlist active" switch (2), "Operators" and "Banned"](images/01-karten.webp)
+![The four cards of the players page: "Online now" (1), "Allowlist" with the "Allowlist on" switch (2), "Operators" and "Banned"](images/01-karten.en.webp)
 
 ## Turn the allowlist on and off
 
@@ -56,7 +56,7 @@ The allowlist (formerly "whitelist") defines who may join your server. While it 
 
 Below the cards you find the tabs **Online**, **Allowlist**, **Operators**, **Banned** and **All known players**, each with the number of players. Use the **Name or UUID** search field to find a specific player.
 
-![Player list with the tabs Online, Allowlist, Operators, Banned and All known players (1), the "Name or UUID" search field (2) and the right "Operator 4" of Jonas (3)](images/02-spielerliste.webp)
+![Player list with the tabs Online, Allowlist, Operators, Banned and All known players (1), the "Name or UUID" search field (2) and the right "Operator 4" of Jonas (3)](images/02-spielerliste.en.webp)
 
 The table shows for each player:
 
@@ -80,7 +80,7 @@ The **…** menu at the end of a row gives you these actions, depending on the p
 - **Add to Allowlist**
 - **Ban**
 
-![Player list with the menu of Jonas open, the entries "Details" (1) and "Change op level" (2) are highlighted](images/03-zeilenmenue.webp)
+![Player list with the menu of Jonas open, the entries "Details" (1) and "Change op level" (2) are highlighted](images/03-zeilenmenue.en.webp)
 
 <a name="add-players"></a>
 
@@ -99,14 +99,14 @@ With **Add player** you can add a player even if they have never been on your se
 
    | Option | Effect | Button |
    |--------|--------|--------|
-   | **Allowlist** | Counts as soon as you turn on the allowlist. | **Add to Allowlist** |
+   | **Allowlist** | Counts as soon as you turn on the allowlist. | **Add to the Allowlist** |
    | **Operator** | May use commands in the game, depending on the level. | **Make op** |
    | **Ban** | Can no longer join the server, not even through the allowlist. | **Ban** |
 
 4. **Confirm**\
    Click the matching button. While your server is running, a new operator gets the default level from the `server.properties` file. While your server is off, the dashboard adds them to the `ops.json` file with level 4. The dialog hint says level 4, which only applies while the server is stopped. When banning, you can first enter a reason of up to 120 characters in the **Reason** field (optional). The player sees it when trying to join.
 
-   !["Add player" dialog with the Minecraft name Emma (1), "Allowlist" chosen under "Where to?" (2) and the "Add to Allowlist" button (3)](images/04-spieler-hinzufuegen.webp)
+   !["Add player" dialog with the Minecraft name Emma (1), "Allowlist" chosen under "Where to?" (2) and the "Add to the Allowlist" button (3)](images/04-spieler-hinzufuegen.en.webp)
 
 ## Send a message to everyone
 
@@ -123,7 +123,7 @@ With **Add player** you can add a player even if they have never been on your se
 3. **Send**\
    Click **Send**.
 
-   !["Message to everyone" dialog with the message "Neustart in 5 Minuten, sucht Euch ein sicheres Plätzchen." (1) and the "Send" button (2)](images/05-nachricht-an-alle.webp)
+   !["Message everyone" dialog with the "Message" field holding "Restart in 5 minutes, find yourselves a safe spot." (1) and the "Send" button (2)](images/05-nachricht-an-alle.en.webp)
 
 > [!TIP]
 > You don't have to announce restarts by hand: with [scheduled tasks](/tutorials/gameserver/set-up-scheduled-tasks) you can have restarts run automatically.

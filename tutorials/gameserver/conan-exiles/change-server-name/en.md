@@ -6,6 +6,7 @@ description: "Change server name on a Conan Exiles server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["conan-exiles"]
 author: "EmeraldHost Team"
@@ -25,7 +26,10 @@ related: ["gameserver/conan-exiles/change-max-players", "gameserver/conan-exiles
    Navigate to the **Config Editor**.
 
 3. **Enter server name**\
-   Enter the desired name in the **Server Name** field.
+   Enter the desired name in the **Server name** field. It can be up to 64 characters long, quotation marks (`"`) are not allowed.
 
 4. **Restart the server**\
    Save the setting and restart your server.
+
+> [!NOTE]
+> The server name is passed to the server on every start and overwrites the `ServerName` entry in `Engine.ini`. So always change it in the **Config Editor** and not directly in the file.

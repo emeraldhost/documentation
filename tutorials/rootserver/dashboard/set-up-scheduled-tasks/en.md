@@ -56,7 +56,7 @@ How many tasks you can create depends on your package. Next to the **Schedules**
 2. **Create a schedule**\
    Click **Create schedule**. The **Create schedule** dialog opens with the **Action** step.
 
-   !["Schedules" page with the note "20 of 20 schedules left" and the "Create schedule" button highlighted](images/01-zeitplan-erstellen.webp)
+   !["Schedules" page with the note "20 of 20 schedules left" and the "Create schedule" button highlighted](images/01-zeitplan-erstellen.en.webp)
 
 3. **Choose the action**\
    Under **Action**, choose what should happen automatically. The **Name** is suggested from the action and the schedule, but you can change it. Depending on the action, further options appear, e.g. **Force stop after timeout** for **Stop**.

@@ -6,6 +6,7 @@ description: "Download a savegame from a Project Zomboid server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["project-zomboid"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/project-zomboid/change-server-name", "gameserver/project-z
 You can download your server's savegame to your PC at any time – for example as an additional backup, to archive it, or to move it to another server.
 
 > [!WARNING]
-> Stop your server before downloading the files. While the server is running it saves regularly – otherwise you would download an incomplete or corrupted savegame.
+> Stop your server before downloading the files. The server writes the savegame when it shuts down and, if a value is set under **Auto save every** in the **Config Editor**, additionally at that interval. If you download while the server is running, you get an outdated, incomplete or corrupted savegame.
 
 1. **Stop the server**\
    Stop your server via the dashboard.
@@ -33,7 +34,7 @@ You can download your server's savegame to your PC at any time – for example a
    Go to the following directory:
 
    ```text
-   /Zomboid/Saves/Multiplayer/
+   /.cache/Saves/Multiplayer/
    ```
 
 4. **Download the files**\
@@ -44,7 +45,10 @@ You can download your server's savegame to your PC at any time – for example a
 
 > [!TIP]
 > **Find the right folder**\
-> The `Multiplayer/` directory contains one folder per savegame. If there are several folders, you can identify the currently used savegame by the most recent modification date.
+> The `Multiplayer/` directory contains one folder per savegame. Your server uses the folder with the same name as its save, `ProjectZomboid` by default. You can see the name in the dashboard in the **Config Editor** in **Expert mode** in the **Save name** field.
+
+> [!TIP]
+> Without SFTP, go to **Worlds** in the dashboard: there you download the world to your PC via **Download**.
 
 > [!TIP]
 > **Restore the savegame**\

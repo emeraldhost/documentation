@@ -6,6 +6,7 @@ description: "Change world size on a Rust server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -21,10 +22,10 @@ related: ["gameserver/rust/change-server-description", "gameserver/rust/change-s
 The world size determines how large the generated world on your server is.
 
 > [!NOTE]
-> Typical values range from 1000 (small) to 6000 (large). Larger maps need more RAM and time to load.
+> Values from 1000 (small) to 6000 (large) are allowed, default: 3000. Larger maps need more RAM and time to load. If you have entered a **Custom map (URL)**, the world size is not used.
 
 > [!WARNING]
-> Only takes effect when a new map is generated.
+> The change only takes effect when a new map is generated. To do so, you can turn on the **Wipe on next start** switch in the **Wipe** section. The wipe deletes the map and player data.
 
 1. **Open dashboard**\
    Open the dashboard of your server.
@@ -33,7 +34,7 @@ The world size determines how large the generated world on your server is.
    Navigate to the **Config Editor**.
 
 3. **Change world size**\
-   Enter the desired value in the **World Size** field and save the setting.
+   In the **World and map** section, enter the desired value in the **World size** field and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

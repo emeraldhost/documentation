@@ -6,6 +6,7 @@ description: "Einem No One Survived Server beitreten"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["no-one-survived"]
 author: "EmeraldHost Team"
@@ -21,7 +22,7 @@ related: ["gameserver/no-one-survived/change-map", "gameserver/no-one-survived/c
 No One Survived sieht **keine Direktverbindung über die IP-Adresse** vor. Du findest Deinen Server über die Serverliste im Spiel im Bereich **Private Server** – gesucht wird dort nach **Servername** und **Region**.
 
 > [!IMPORTANT]
-> Servername und Region Deines Servers stehen in der **Verwaltung**. Beide Angaben musst Du im Spiel genau so eintragen, wie sie dort hinterlegt sind – sonst bleibt die Trefferliste leer. Das ist der häufigste Grund, warum ein Beitritt scheitert.
+> Servername und Region Deines Servers stehen in der Verwaltung im **Config-Editor** in den Feldern **Servername** und **Region**. Beide Angaben musst Du im Spiel genau so eintragen, wie sie dort hinterlegt sind – sonst bleibt die Trefferliste leer. Das ist der häufigste Grund, warum ein Beitritt scheitert.
 
 > [!TIP]
 > Da Du Deinen Server über den Namen suchst, lohnt sich ein eindeutiger Servername. Bei einem sehr allgemeinen Namen wie `Server` findest Du Deinen Server nur schwer zwischen den anderen Einträgen wieder.
@@ -29,7 +30,7 @@ No One Survived sieht **keine Direktverbindung über die IP-Adresse** vor. Du fi
 ## Server beitreten
 
 1. **Verbindungsdaten notieren**\
-   Öffne die **Verwaltung** Deines Servers und notiere Dir den **Servernamen** und die eingestellte **Region**.
+   Öffne in der Verwaltung Deines Servers den **Config-Editor** und notiere Dir im Bereich **Allgemein** den **Servernamen** und die eingestellte **Region**.
 
 2. **No One Survived starten**\
    Starte das Spiel und warte, bis das Hauptmenü geladen ist.
@@ -53,14 +54,14 @@ No One Survived sieht **keine Direktverbindung über die IP-Adresse** vor. Du fi
    Wähle Deinen Server aus der Trefferliste aus und bestätige den Beitritt über **Join In**.
 
    > [!NOTE]
-   > Ist für Deinen Server ein Passwort gesetzt, wirst Du beim Beitreten danach gefragt. Das ist das Server-Passwort – nicht das Admin-Passwort.
+   > Ein Server-Passwort kannst Du für No One Survived in der Verwaltung derzeit nicht festlegen. Das Admin-Passwort brauchst Du zum Beitreten nicht, es ist nur für das Admin-Panel im Spiel.
 
 ## Die Region ist nur ein Suchfilter
 
 > [!NOTE]
 > Die Region Deines Servers ist ausschließlich ein Filter für die Serversuche. Sie verschiebt Deinen Server nicht an einen anderen Standort und ändert nichts an Deinem Ping.
 >
-> Wichtig ist nur, dass Spieler bei der Suche dieselbe Region auswählen, die in Deiner Verwaltung eingestellt ist. Steht dort `All`, muss auch im Spiel `All` gewählt werden.
+> Wichtig ist nur, dass Spieler bei der Suche dieselbe Region auswählen, die in Deiner Verwaltung eingestellt ist. Steht im **Config-Editor** **Keine Region**, muss im Spiel `All` gewählt werden. Bei **Europa** wählst Du `EU`, bei **Nordamerika** `NA`, bei **Südamerika** `SA`, bei **Asien** `AS`, bei **Ozeanien** `OC` und bei **Afrika** `AF`.
 
 ## Welche Ports nutzt No One Survived?
 

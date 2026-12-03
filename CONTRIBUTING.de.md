@@ -167,6 +167,42 @@ Regeln:
   muss eine passende `categories/<...>.yaml` existieren, zum Beispiel
   `categories/gameserver.yaml` und `categories/gameserver/aloft.yaml`.
 
+### Kategorie-Dateien
+
+Eine Kategorie-Datei enthält Name, URL-Slug und Beschreibung einer Kategorie,
+jeweils pro Sprache. Alle drei sind Pflicht:
+
+```yaml
+sort: 2                 # optional, Position unter den Geschwistern
+parent: "general"       # Pfad der übergeordneten Kategorie, entfällt auf oberster Ebene
+
+name:
+  en: "Ordering and billing"
+  de: "Bestellen und Bezahlen"
+
+slug:
+  en: "billing"
+  de: "abrechnung"
+
+description:
+  en: "Guides for ordering, payment, balance, invoices, renewal, expiry and refunds of your servers."
+  de: "Anleitungen rund um Bestellung, Bezahlung, Guthaben, Rechnungen, Verlängerung, Ablauf und Rückerstattung Deiner Server."
+```
+
+- **Der Ordner bleibt der Anker.** Ordner, `parent`, `related` und Links
+  zwischen Anleitungen nutzen weiter den englischen Ordnerpfad, zum Beispiel
+  `/tutorials/general/billing/expiry-and-deletion`. Die Website macht daraus
+  die URL in der Sprache des Lesers.
+- **`slug` ist das URL-Segment pro Sprache.** Er braucht einen Eintrag für `en`
+  und `de`, in Kleinbuchstaben und kebab-case, nur mit ASCII-Buchstaben (`ae`,
+  `oe`, `ue`, `ss` statt Umlauten und `ß`). Der `en`-Slug entspricht in der
+  Regel dem Ordnernamen. Produkt- und Spielenamen behalten in jeder Sprache
+  denselben Slug.
+- **Jedes URL-Segment zeigt auf genau eine Seite.** Auf derselben Ebene dürfen
+  Ordnername und Slugs einer Kategorie keinen Ordnernamen oder Slug einer
+  Geschwister-Kategorie oder einer Anleitung wiederholen, die direkt in
+  derselben übergeordneten Kategorie liegt, egal in welcher Sprache.
+
 ---
 
 ## Frontmatter
@@ -677,7 +713,7 @@ Das führt vier Prüfungen aus:
 
 | Befehl                     | Was geprüft wird                                                          | Im Pull Request     |
 | -------------------------- | ------------------------------------------------------------------------- | ------------------- |
-| `npm run frontmatter`      | Pflichtfelder, Slug-Regeln und eine Kategorie-Datei für jedes Pfad-Segment | Blockiert den Merge |
+| `npm run frontmatter`      | Pflichtfelder, Slug-Regeln, eine Kategorie-Datei für jedes Pfad-Segment und eindeutige Kategorie-Slugs | Blockiert den Merge |
 | `npm run lint`             | Markdown-Formatierung                                                     | Blockiert den Merge |
 | `npm run check-links`      | Interne Links und Bildpfade                                               | Blockiert den Merge |
 | `npm run check-languages`  | Beide Sprachen vorhanden, mit passendem `available_languages`             | Blockiert den Merge |
@@ -702,7 +738,8 @@ Weg Deiner Kundennummer zu uns findest Du unter
 - [ ] Der Ordnerpfad ist `tutorials/<gruppe>/[<bereich>/][<unterkategorie>/]<thema>/`,
       alles kebab-case, mit `<thema>` als kanonischem englischem Slug.
 - [ ] Für jedes übergeordnete Segment des Pfads existiert eine passende
-      `categories/<...>.yaml`.
+      `categories/<...>.yaml`, und jede neue Kategorie-Datei hat `name`, `slug`
+      und `description` für `en` und `de`.
 - [ ] Der Dateiname ist `<sprache>.md`, also `en.md` oder `de.md`.
 - [ ] Das Frontmatter enthält `slug`, `language`, `title`, `description` und
       `date`.

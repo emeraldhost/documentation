@@ -6,7 +6,7 @@ description: "Enable or disable crossplay on a Valheim server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
-updated: "2026-09-24"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -19,7 +19,7 @@ sort: 10
 related: ["gameserver/valheim/change-server-name", "gameserver/valheim/create-backup", "gameserver/valheim/enable-server-list", "gameserver/valheim/join-server"]
 ---
 
-With crossplay, players from different platforms (PC, Mac, Xbox One, Xbox Series X|S, PlayStation 5, Nintendo Switch 2) can play together.
+With crossplay, players from different platforms (PC, Mac, Xbox One, Xbox Series X|S, PlayStation 5, Nintendo Switch 2) can play together. Crossplay is switched on by default on your server.
 
 1. **Open dashboard**\
    Open the dashboard of your server.
@@ -28,12 +28,15 @@ With crossplay, players from different platforms (PC, Mac, Xbox One, Xbox Series
    Navigate to the **Config Editor**.
 
 3. **Configure crossplay**\
-   Enter the desired value in the **Enable Crossplay** field:
+   In the **General** section, switch the **Crossplay** toggle on or off:
 
-   | Value | Description |
-   |-------|-------------|
-   | `1` | Crossplay enabled |
-   | `0` | Crossplay disabled |
+   | Toggle | Description |
+   |--------|-------------|
+   | on | Crossplay enabled, Xbox and Microsoft Store players can also join with a join code |
+   | off | Crossplay disabled |
 
 4. **Restart the server**\
    Save the setting and restart your server.
+
+> [!NOTE]
+> With crossplay switched on, the server list shows no player count for your server.

@@ -29,7 +29,7 @@ All payments, orders and credits of your account are listed on the **Transaction
 2. **Choose a year**\
    The list always shows a whole year, starting with the current one. With the year selection to the right above the table you switch to another year in which you have transactions.
 
-   !["Transactions" page with the year selector (1) and the search field (2) highlighted above the table with the columns ID, Date, Type, Amount and Status](images/02-transaktionen-jahr-und-suche.webp)
+   !["Transactions" page with the year selector (1) and the search field (2) highlighted above the table with the columns ID, Date, Type, Amount and Status](images/02-transaktionen-jahr-und-suche.en.webp)
 
 3. **Search for a transaction**\
    The search field finds a transaction by ID, date, type, amount or status. The search applies to the selected year.
@@ -44,7 +44,7 @@ For each transaction the table shows the columns **ID**, **Date**, **Type**, **A
 2. **Choose the document**\
    Choose **View invoice** or **View receipt** to open the PDF in a new tab. With **Download Invoice** or **Download Receipt** you save it directly.
 
-   ![Row of a paid 50.00 € payment with its menu (⋮) open and the "View invoice" entry highlighted](images/05-rechnung-ansehen-oder-herunterladen.webp)
+   ![Row of a paid €50.00 payment with its menu (⋮) open and the "View invoice" entry highlighted](images/05-rechnung-ansehen-oder-herunterladen.en.webp)
 
 The files are called `invoice-<ID>.pdf` for invoices and `receipt-<ID>.pdf` for receipts, each with the transaction's ID.
 

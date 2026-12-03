@@ -6,7 +6,7 @@ description: "Set up a custom loading screen on a Garry's Mod server"
 tags: []
 date: "2026-10-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -35,43 +35,28 @@ If you do not want to code your own web page, you can use a free generator. The 
 
 Either way, in the end you need the full address of your loading screen, for example `https://emerald.game/loading/`.
 
-## Enter the Loading Screen in autoexec.cfg
+## Enter the Loading Screen in the Config Editor
 
-The Garry's Mod wiki names the file `autoexec.cfg` as the place for `sv_loadingurl`. The `server.cfg` of your server already contains an empty `sv_loadingurl ""` line and is executed after `autoexec.cfg`. That is why you remove this line first, otherwise it would overwrite your address with an empty value.
+You enter the address of your loading screen in the **Config Editor**. It writes the address into your server's `server.cfg` as `sv_loadingurl`.
 
-1. **Stop the server**\
-   Stop your server via the dashboard.
+1. **Open the dashboard**\
+   Open the dashboard of your server.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-3. **Remove the empty line from server.cfg**\
-   Open the following file:
-
-   ```text
-   /garrysmod/cfg/server.cfg
-   ```
-
-   Delete the line `sv_loadingurl ""` there and save the file.
-
-4. **Enter the address in autoexec.cfg**\
-   Open the following file. Create it if it does not exist yet:
+3. **Enter the address**\
+   Enter the address of your loading screen in the **Loading screen (URL)** field, for example:
 
    ```text
-   /garrysmod/cfg/autoexec.cfg
-   ```
-
-   Enter the address of your loading screen there:
-
-   ```text
-   sv_loadingurl "https://emerald.game/loading/"
+   https://emerald.game/loading/
    ```
 
    > [!WARNING]
-   > The address must be in quotation marks. Do not add a second `sv_loadingurl` line, otherwise only the value read last applies.
+   > The address has to start with `http://` or `https://` and must not contain spaces. Do not add a second `sv_loadingurl` line in the `server.cfg` or in other files such as `autoexec.cfg`, otherwise only the value read last applies.
 
-5. **Start the server**\
-   Save the file and start your server.
+4. **Restart the server**\
+   Save the setting and restart your server.
 
 ## Pass Player Data to the Page
 
@@ -86,7 +71,7 @@ You can use two placeholders in the address, which Garry's Mod replaces automati
 > **Example**
 >
 > ```text
-> sv_loadingurl "https://emerald.game/loading/?steamid=%s&map=%m"
+> https://emerald.game/loading/?steamid=%s&map=%m
 > ```
 >
 > A player with the SteamID64 `76561198000000001` on the map `gm_flatgrass` then sees the page `https://emerald.game/loading/?steamid=76561198000000001&map=gm_flatgrass`.
@@ -125,7 +110,7 @@ window.SetStatusChanged = function(status) {
    Your own page should now be shown while you connect.
 
 3. **Reconnect after changes**\
-   If you changed something on the page or the address, disconnect and connect again to see the result. Changes to `autoexec.cfg` only take effect after a server restart.
+   If you changed something on the page or the address, disconnect and connect again to see the result. A changed address in the **Config Editor** only takes effect after a server restart.
 
 > [!TIP]
-> If the default loading screen still appears, first open the address in your normal browser. If the page does not load there, it cannot be reached in the game either. Also check that the line in `autoexec.cfg` is spelled correctly and in quotation marks.
+> If the default loading screen still appears, first open the address in your normal browser. If the page does not load there, it cannot be reached in the game either. Also check that the address in the **Loading screen (URL)** field is spelled correctly.

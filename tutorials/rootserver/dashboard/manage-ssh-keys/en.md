@@ -41,7 +41,7 @@ The public key is then stored in the file `id_ed25519.pub` in the `.ssh` folder 
 2. **Open the dialog**\
    Click **Add key**. The **Add SSH key** dialog opens.
 
-   !["SSH keys" page with one stored key "Laptop" and the "Add key" button highlighted](images/01-schluessel-hinzufuegen.webp)
+   !["SSH keys" page with one stored key "Laptop" and the "Add key" button highlighted](images/01-schluessel-hinzufuegen.en.webp)
 
 3. **Paste the public key**\
    Copy the complete contents of your `.pub` file into the **Public key** field. It consists of a single line, e.g. `ssh-ed25519 AAAA... your-comment`.
@@ -55,7 +55,7 @@ The public key is then stored in the file `id_ed25519.pub` in the `.ssh` folder 
 6. **Apply automatically**\
    Enable **Apply automatically** if the key should be selected automatically when you order a new root server.
 
-   !["Add SSH key" dialog with the pasted public key (1), the name "Laptop Büro", the "Visibility" choice with "Personal" and "Team" (2) and "Apply automatically" (3)](images/02-ssh-schluessel-einfuegen.en.webp)
+   !["Add SSH key" dialog with the pasted public key (1), the name "Office laptop", the "Visibility" choice with "Personal" and "Team" (2) and "Apply automatically" (3)](images/02-ssh-schluessel-einfuegen.en.webp)
 
 7. **Save**\
    Click **Add**. The key appears in the table with **Name**, **Fingerprint** and **Algorithm**. The fingerprint is a short checksum that identifies the key uniquely.

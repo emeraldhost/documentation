@@ -6,6 +6,7 @@ description: "Savegame von einem HumanitZ Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["humanitz"]
 author: "EmeraldHost Team"
@@ -24,8 +25,7 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 > Stoppe Deinen Server, bevor Du die Dateien herunterlädst. HumanitZ speichert im laufenden Betrieb automatisch – lädst Du währenddessen herunter, kann der Spielstand unvollständig sein.
 
 > [!NOTE]
-> **Projektordner**\
-> Alle Pfade in dieser Anleitung beginnen mit dem Projektordner `HumanitZServer`. Läuft Dein Server noch auf einer älteren Version vor HumanitZ 1.0, heißt dieser Ordner stattdessen `TSSGame`. Prüfe per SFTP, welcher der beiden Ordner bei Dir vorhanden ist, und passe die Pfade entsprechend an.
+> Stoppst Du den Server über die Verwaltung, speichert er die Welt vorher über RCON. Dafür muss im **Config-Editor** im **Expertenmodus** der Schalter **RCON** eingeschaltet sein (Standard). Ist RCON ausgeschaltet, stoppt der Server ohne zu speichern, und der Fortschritt seit dem letzten automatischen Speichern geht verloren.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.
@@ -58,7 +58,7 @@ Du kannst den Spielstand Deines Servers jederzeit auf Deinen PC herunterladen �
 
 > [!NOTE]
 > **Welcher Name ist der richtige?**\
-> Wie Deine Spielstandsdatei heißt, bestimmt der Wert `SaveName` im Abschnitt `[Host Settings]` der Datei `/HumanitZServer/GameServerSettings.ini`. Steht dort `SaveName="DedicatedSaveMP"`, ist `Save_DedicatedSaveMP.sav` Dein aktueller Spielstand.
+> Wie Deine Spielstandsdatei heißt, siehst Du in der Verwaltung im **Config-Editor** im Bereich **Server** im Feld **Spielstand** (Wert `SaveName` in der Datei `/HumanitZServer/GameServerSettings.ini`). Steht dort `DedicatedSaveMP`, ist `Save_DedicatedSaveMP.sav` Dein aktueller Spielstand.
 
 > [!TIP]
 > **Konfiguration mitsichern**\

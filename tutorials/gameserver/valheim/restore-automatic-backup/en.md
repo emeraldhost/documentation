@@ -6,6 +6,7 @@ description: "Restore an automatic backup on a Valheim server"
 tags: []
 date: "2026-09-24"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -19,6 +20,9 @@ related: ["gameserver/valheim/create-backup", "gameserver/valheim/change-backup-
 ---
 Valheim automatically creates regular backups of your world on your server. This lets you roll your world back to an earlier point in time, for example if it got corrupted or something was accidentally destroyed. These automatic backups are independent of the dashboard backups you create via [Create backup](/tutorials/gameserver/valheim/create-backup).
 
+> [!TIP]
+> Without renaming files, use the **Worlds** page of your dashboard: there you find the automatic backups of every world as restore points and take one of them over as the current state. To learn more, see [Manage worlds](/tutorials/gameserver/manage-worlds). Below you read how to restore a backup by hand.
+
 ## How to find the automatic backups
 
 The worlds and their automatic backups are located on your server at:
@@ -27,14 +31,14 @@ The worlds and their automatic backups are located on your server at:
 /.config/unity3d/IronGate/Valheim/worlds_local/
 ```
 
-Since Valheim 1.0, every world is a folder of its own. The folder of your world has the same name as the **World Name** field in the **Config Editor** of the dashboard (default: `Dedicated`).
+Since Valheim 1.0, every world is a folder of its own. The folder of your world has the same name as the **World name** field in the **Config Editor** of the dashboard (default: `Dedicated`).
 
 Each automatic backup is another folder in the same directory. Its name follows the pattern `<WorldName>_backup_auto-YYYYMMDD-HHMMSS`. Your server created the folder `MyWorld_backup_auto-20260115-183000`, for example, on January 15, 2026 at 18:30:00. It contains the last saved state of the world `MyWorld` before that time. The time is based on the server's system time and may therefore differ from your local time.
 
-With the default values, your server keeps 4 automatic backups: one from about 2 hours ago and three older ones 12 hours apart. You can change the number and the intervals with the **Backup Count**, **Backup Shorttime** and **Backup Longtime** fields (see [Change backup settings](/tutorials/gameserver/valheim/change-backup-settings)).
+With the default values, your server keeps 4 automatic backups: one from about 2 hours ago and three older ones 12 hours apart. You can change the number and the intervals with the **Kept world backups**, **First backup after** and **Further backups every** fields (see [Change backup settings](/tutorials/gameserver/valheim/change-backup-settings)).
 
 > [!NOTE]
-> If you can't find any backup folder, check the following: The server only creates automatic backups when it saves the world, that is, at the interval set in the **Backup Interval** field (default: every 30 minutes) and when it stops. It only does this once it has been running for at least 20 minutes since it started. If **Backup Count** is set to `0` or `1`, it creates no automatic backups at all.
+> If you can't find any backup folder, check the following: The server only creates automatic backups when it saves the world, that is, at the interval set in the **Save every** field (default: every 30 minutes) and when it stops. It only does this once it has been running for at least 20 minutes since it started. If **Kept world backups** is set to `0` or `1`, it creates no automatic backups at all.
 
 ## How to restore a backup
 
@@ -48,7 +52,7 @@ With the default values, your server keeps 4 automatic backups: one from about 2
    Create a [backup](/tutorials/gameserver/valheim/create-backup) via the dashboard so you can return to the current state if needed.
 
 3. **Open the directory**\
-   Open the file manager in the dashboard and navigate to the following directory:
+   Open the **File Manager** in the dashboard and navigate to the following directory:
 
    ```text
    /.config/unity3d/IronGate/Valheim/worlds_local/
@@ -63,7 +67,7 @@ With the default values, your server keeps 4 automatic backups: one from about 2
    Rename the folder of your current world, for example from `MyWorld` to `MyWorld_old`. This keeps the current state, but it will no longer be loaded.
 
 6. **Rename the backup folder**\
-   Rename the chosen backup folder to exactly the name in the **World Name** field, in this example `MyWorld`. Pay attention to upper and lower case. The backup folder then becomes your active world.
+   Rename the chosen backup folder to exactly the name in the **World name** field, in this example `MyWorld`. Pay attention to upper and lower case. The backup folder then becomes your active world.
 
    > [!IMPORTANT]
    > Only rename the folder itself. The files inside belong together as a set: don't rename them, don't move them and don't mix them with files from other backups.
@@ -72,7 +76,7 @@ With the default values, your server keeps 4 automatic backups: one from about 2
    Start your server and check in the game that the desired state was loaded.
 
 > [!TIP]
-> If the server loads a new, empty world instead of your backup, stop it and check the name of the restored folder. If it differs from the **World Name** field, the server has created a new folder with a new world under the name from **World Name**. Delete only this new folder and rename the restored folder correctly. If the name does match, the server couldn't load the backup, for example because it is corrupted. In that case, restore the dashboard [backup](/tutorials/gameserver/valheim/create-backup) from step 2 and try again with a different automatic backup.
+> If the server loads a new, empty world instead of your backup, stop it and check the name of the restored folder. If it differs from the **World name** field, the server has created a new folder with a new world under the name from **World name**. Delete only this new folder and rename the restored folder correctly. If the name does match, the server couldn't load the backup, for example because it is corrupted. In that case, restore the dashboard [backup](/tutorials/gameserver/valheim/create-backup) from step 2 and try again with a different automatic backup.
 >
 > The `MyWorld_old` folder remains as a separate world and is not loaded. If you no longer need the old state, you can delete it.
 
@@ -92,7 +96,7 @@ According to Iron Gate, you can use this backup to recover items on item stands 
    Create a [backup](/tutorials/gameserver/valheim/create-backup) via the dashboard.
 
 3. **Rename the current world**\
-   Open the directory `/.config/unity3d/IronGate/Valheim/worlds_local/` in the file manager or via [SFTP](/tutorials/gameserver/establish-sftp-connection) and rename the folder of your current world, for example from `MyWorld` to `MyWorld_old`.
+   Open the directory `/.config/unity3d/IronGate/Valheim/worlds_local/` in the **File Manager** or via [SFTP](/tutorials/gameserver/establish-sftp-connection) and rename the folder of your current world, for example from `MyWorld` to `MyWorld_old`.
 
    > [!NOTE]
    > This step is required: if a world folder and a pair of files with the same name sit next to each other, the server only loads the newer state and moves the older one back into a backup.

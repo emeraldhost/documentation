@@ -64,7 +64,7 @@ You can run the commands in-game (with [OP rights](/tutorials/gameserver/minecra
 > [!WARNING]
 > In the console, all commands must be entered without `/`!
 
-!["Live Console" card with the start lines of the server, the input with the command spark profiler start is highlighted](images/01-konsole-spark.webp)
+!["Live Console" card with the start lines of the server, the input with the command spark profiler start is highlighted](images/01-konsole-spark.en.webp)
 
 | Command | Description |
 | ------- | ----------- |
@@ -107,7 +107,7 @@ The two most effective settings live in the `server.properties` file. You find t
 - **View distance** (`view-distance`) determines how many chunks the server loads and sends around each player. Fewer chunks mean significantly less load. See [Change View Distance](/tutorials/gameserver/minecraft/change-view-distance) for sensible values.
 - **Simulation distance** (`simulation-distance`) determines the radius in which mobs, redstone and plants are actively ticked. A lower simulation distance often saves the most tick time. Do not set it higher than the view distance. Details are in [Change Simulation Distance](/tutorials/gameserver/minecraft/change-simulation-distance).
 
-![Config editor, search "weite", "World" card: the fields "View distance" with the value 8 (1) and "Simulation distance" with the value 6 (2) are highlighted](images/02-sichtweite-simulationsweite.webp)
+![Config editor, search "distance", "World" card: the fields "View distance" with the value 8 (1) and "Simulation distance" with the value 6 (2) are highlighted](images/02-sichtweite-simulationsweite.en.webp)
 
 If your server is running, the Config Editor stops it when you save, because Minecraft rewrites `server.properties` on shutdown. Keep **Restart** selected so it starts again right away.
 
@@ -125,7 +125,7 @@ If your server runs Paper or Purpur, the **Config Editor** shows further values 
 | **Entity broadcast range** | How far players see creatures and items. Less saves performance, creatures then show up later |
 | **Chunk send rate** | How many chunks a player gets per second. Higher loads faster and costs bandwidth |
 
-![Config editor in expert mode, "Network and performance" card: "Active animals up to" with 16 (1), "Active monsters up to" with 24 (2) and "Monster limit" with 50 (3) are highlighted](images/03-netzwerk-und-leistung.webp)
+![Config editor in expert mode, "Network and performance" card: "Active animals up to" with 16 (1), "Active monsters up to" with 24 (2) and "Monster limit" with 50 (3) are highlighted](images/03-netzwerk-und-leistung.en.webp)
 
 The **Anti-Xray** setting in the **Gameplay** group hides ores from X-ray mods and texture packs, but costs some performance.
 
@@ -133,7 +133,7 @@ The **Anti-Xray** setting in the **Gameplay** group hides ores from X-ray mods a
 
 If your server runs Paper or Purpur, you can apply further optimizations in the file `config/paper-world-defaults.yml`. In the **Config Editor**, you open it in **Expert mode** under **Files** as `paper-world-defaults.yml`. Alternatively, connect via [SFTP](/tutorials/gameserver/establish-sftp-connection). All settings are described in the [official Paper documentation](https://docs.papermc.io/paper/reference/world-configuration). These ones demonstrably help:
 
-![The file paper-world-defaults.yml in the expert mode of the config editor with max-entity-collisions: 4, optimize-explosions: true and redstone-implementation: ALTERNATE_CURRENT](images/04-paper-welten.webp)
+![The file paper-world-defaults.yml in the expert mode of the config editor with max-entity-collisions: 4, optimize-explosions: true and redstone-implementation: ALTERNATE_CURRENT](images/04-paper-welten.en.webp)
 
 | Setting | Default | Effect |
 | ------- | ------- | ------ |
@@ -155,7 +155,7 @@ If your server still runs Vanilla and you don't need mods, switching to Paper is
 
 You change the software via **Actions** → **Change Version**: select Paper in the **Server Platform** field. In the review, keep **Change version only** selected, so the version changes without deleting files and your worlds stay. **Change version + Delete files**, on the other hand, deletes all existing files and completely reinstalls the server. Your server restarts during the change. The individual steps can be found in [Change Version](/tutorials/gameserver/minecraft/change-version).
 
-!["Change version" dialog, step 1 of 5 "Server Platform": the platform Paper is selected and highlighted](images/05-server-plattform-paper.webp)
+!["Change version" dialog, step 1 of 5 "Server Platform": the platform Paper is selected and highlighted](images/05-server-plattform-paper.en.webp)
 
 ## Further measures against lag
 

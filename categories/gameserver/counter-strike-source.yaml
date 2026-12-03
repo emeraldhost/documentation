@@ -4,6 +4,10 @@ name:
   en: "Counter-Strike: Source"
   de: "Counter-Strike: Source"
 
+slug:
+  en: "counter-strike-source"
+  de: "counter-strike-source"
+
 description:
   en: "Tutorials for the Counter-Strike: Source game server."
   de: "Anleitungen für den Counter-Strike: Source Gameserver."

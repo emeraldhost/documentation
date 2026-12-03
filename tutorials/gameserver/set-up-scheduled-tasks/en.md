@@ -60,7 +60,7 @@ This applies to creating, editing, pausing, deleting and manually running a task
 
    For **Send command**, enter the command in the **Command** field just as you would in the console, without a `/` at the start.
 
-   !["Create schedule" wizard at the "Action" step with the action "Restart" selected (1) and the option "Only while the server is running" enabled (2)](images/01-zeitplan-aktion-waehlen.webp)
+   !["Create schedule" wizard at the "Action" step with the action "Restart" selected (1) and the option "Only while the server is running" enabled (2)](images/01-zeitplan-aktion-waehlen.en.webp)
 
 4. **Only while the server is running**\
    If **Only while the server is running** is enabled, this run is skipped while your server is off. This option is not shown for the **Start** action. Then click **Next**.
@@ -71,7 +71,7 @@ This applies to creating, editing, pausing, deleting and manually running a task
    > [!NOTE]
    > All times are in your time zone, e.g. Europe/Berlin.
 
-   !["Create schedule" wizard at the "Schedule" step with the choice of Minutes, Hours, Weekly and Monthly (1), the days with Daily, Weekdays and Weekend (2) and the "Only within a time window" switch (3)](images/02-zeitplan-festlegen.webp)
+   !["Create schedule" wizard at the "Schedule" step with the choice of Minutes, Hours, Weekly and Monthly (1), the days with Daily, Weekdays and Weekend (2) and the "Only within a time window" switch (3)](images/02-zeitplan-festlegen.en.webp)
 
 6. **Save the schedule**\
    In the **Overview**, check the action, the schedule and the next runs, and click **Save schedule**. The task is active immediately after saving.
@@ -89,7 +89,7 @@ A few things apply to backups in particular:
 - **Backup slots:** When creating the task, you see how many of your backup slots are already in use.
 - **Auto-cleanup old backups:** If this option is enabled and all slots are in use, the oldest unlocked backup is deleted. Locked backups are never deleted.
 
-!["Create schedule" wizard at the "Action" step with the action "Backup" selected; the "Backup slots" display with 4 of 5 used and the enabled switch "Auto-cleanup old backups" are highlighted (1)](images/04-backup-alte-loeschen.webp)
+!["Create schedule" wizard at the "Action" step with the action "Backup" selected; the "Backup slots" display with 4 of 5 used and the enabled switch "Auto-cleanup old backups" are highlighted (1)](images/04-backup-alte-loeschen.en.webp)
 
 > [!WARNING]
 > If **Auto-cleanup old backups** is off and all backup slots are in use, no new backup is created and the run fails. The same happens when all existing backups are locked.

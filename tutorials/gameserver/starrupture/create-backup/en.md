@@ -6,7 +6,7 @@ description: "Create a backup of a StarRupture server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["starrupture"]
 author: "EmeraldHost Team"
@@ -43,7 +43,7 @@ You can find the exact process for creating, managing and restoring a backup in 
 > Stop your server before creating or restoring a backup. StarRupture saves automatically while running – every 300 seconds by default – so a backup taken during operation can contain an incomplete save.
 
 > [!IMPORTANT]
-> If the value `StartNewGame` in your `DSSettings.txt` is set to `"true"`, the server creates a new world on every start and overwrites the existing save. Check this value before starting a restored backup – see [Add savegame](/tutorials/gameserver/starrupture/add-savegame).
+> If the **Create a new world on start** switch in the **Config Editor** is on (in the `DSSettings.txt`: `"StartNewGame": "true"`), the server creates a new world on every start and overwrites the existing save. Check this switch before starting a restored backup – see [Add savegame](/tutorials/gameserver/starrupture/add-savegame).
 
 > [!NOTE]
 > Since EmeraldHost 2.0, you can set up automatic backups and restarts yourself in the dashboard under **Schedules**, see [Set Up Scheduled Tasks](/tutorials/gameserver/set-up-scheduled-tasks).

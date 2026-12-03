@@ -6,6 +6,10 @@ name:
   en: "Services & Tools"
   de: "Dienste & Tools"
 
+slug:
+  en: "services-tools"
+  de: "dienste-tools"
+
 description:
   en: "Guides for installing and operating services and tools on your rootserver."
   de: "Anleitungen zur Installation und zum Betrieb von Diensten und Tools auf Deinem Rootserver."

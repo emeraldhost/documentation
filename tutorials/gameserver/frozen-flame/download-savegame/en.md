@@ -6,6 +6,7 @@ description: "Download a savegame from a Frozen Flame server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["frozen-flame"]
 author: "EmeraldHost Team"
@@ -64,7 +65,7 @@ You can download the save of your server to your PC at any time – for example 
 > /FrozenFlame/Saved/Config/LinuxServer/
 > ```
 >
-> It contains files such as the `Game.ini` and the `Engine.ini` of your server.
+> It contains the `Game.ini` and, if present, the `Engine.ini` of your server.
 
 > [!TIP]
 > **Restoring the savegame**\

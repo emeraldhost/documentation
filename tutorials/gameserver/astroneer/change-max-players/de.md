@@ -6,6 +6,7 @@ description: "Maximale Spieleranzahl auf einem Astroneer Server ändern"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["astroneer"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ related: ["gameserver/astroneer/change-server-name", "gameserver/astroneer/creat
    Navigiere zum **Config-Editor**.
 
 3. **Spieleranzahl anpassen**\
-   Trage die gewünschte Anzahl im Feld **Maximale Spieler** ein.
+   Trage die gewünschte Anzahl in der Gruppe **Allgemein** im Feld **Maximale Spieler** ein. Astroneer erlaubt höchstens 8 Spieler.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

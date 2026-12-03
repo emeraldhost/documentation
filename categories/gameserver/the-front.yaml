@@ -4,6 +4,10 @@ name:
   en: "The Front"
   de: "The Front"
 
+slug:
+  en: "the-front"
+  de: "the-front"
+
 description:
   en: "Tutorials for the The Front game server."
   de: "Anleitungen für den The Front Gameserver."

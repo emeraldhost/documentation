@@ -31,9 +31,9 @@ On the **Players** page of your server's dashboard you kick and ban players with
 2. **Kick or ban a player**\
    In the player list, open the **…** menu at the end of the row and choose **Kick** or **Ban**. You also find both buttons at the top of the player's detail page. Kicking only works while your server is running and the player is online. When kicking, you can enter an optional **Reason** the player sees when disconnected, then confirm with **Kick**. The player can rejoin right away.
 
-   ![Player list with the menu of Jonas open, the "Kick" and "Ban" entries are highlighted](images/01-spieler-menue.webp)
+   ![Player list with the menu of Jonas open, the "Kick" and "Ban" entries are highlighted](images/01-spieler-menue.en.webp)
 
-   !["Kick Jonas" dialog with the reason "Bitte neu verbinden" (1) and the "Kick" button (2)](images/02-kicken.webp)
+   !["Kick Jonas" dialog with the reason "Please reconnect" (1) and the "Kick" button (2)](images/02-kicken.en.webp)
 
 3. **Set up the ban**\
    In the ban dialog you can optionally enter a **Reason** of up to 120 characters. Letters, numbers, spaces and `. , ! ? _ -` are allowed. The player sees the reason when trying to join. If the player is online, the ban disconnects them right away, no extra kick needed.
@@ -43,16 +43,16 @@ On the **Players** page of your server's dashboard you kick and ban players with
 4. **Ban the IP address too (optional)**\
    With the **Ban the IP address too** switch you also block the player's IP address. Other accounts from this network then cannot join either. On a computer, in the player list, this works for a player who is online right now while your server is running, or with the last IP address the console showed for them. On a phone and on the detail page the switch only appears while the player is online. The IP ban is permanent, even next to a timed ban.
 
-   !["Ban Jonas" dialog with the reason "Griefing am Spawn" (1), the duration "7 days" (2) and the "Ban the IP address too" switch (3)](images/03-bannen.webp)
+   !["Ban Jonas" dialog with the reason "Griefing at spawn" (1), the duration "7 days" (2) and the "Ban the IP address too" switch (3)](images/03-bannen.en.webp)
 
 5. **Ban a player in advance (optional)**\
    You can also ban players who have never been on your server: click **Add player**, enter the **Minecraft name**, choose **Ban** under **Where to?** and, if needed, enter a reason of up to 120 characters in the **Reason** field. The player sees it when trying to join. Then click **Ban**. On a phone the field is **Name or UUID**, you choose **Banned** under **Which list** and tap **Add**. There is no reason field there.
 
-   !["Add player" dialog with the Minecraft name Finn (1), "Ban" chosen under "Where to?" (2) and the "Reason" field (3)](images/04-vorab-bannen.webp)
+   !["Add player" dialog with the Minecraft name Finn (1), "Ban" chosen under "Where to?" (2) and the "Reason" field (3)](images/04-vorab-bannen.en.webp)
 
 Banned players can no longer join the server, not even via the allowlist. The **Banned** tab lists all banned players. You lift a ban with **Unban**, on a computer in the **…** menu at the end of the row. In the dialog that follows, confirm with **Lift ban**. If the player is not on the allowlist, the dialog offers the **Put back on the Allowlist** switch. If your allowlist is on, enable it, otherwise the player still cannot join. This does not lift an IP ban, use the `pardon-ip` command for that (see below). You can find more about the page under [Manage players](/tutorials/gameserver/minecraft/manage-players).
 
-!["Lift the ban of Finn" dialog with the "Put back on the Allowlist" switch (1) and the "Lift ban" button (2)](images/05-bann-aufheben.webp)
+!["Lift the ban of Finn" dialog with the "Put back on the Allowlist" switch (1) and the "Lift ban" button (2)](images/05-bann-aufheben.en.webp)
 
 ## Kick and ban players by command
 

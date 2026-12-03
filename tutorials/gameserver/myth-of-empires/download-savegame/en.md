@@ -6,6 +6,7 @@ description: "Download a savegame from a Myth of Empires server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["myth-of-empires"]
 author: "EmeraldHost Team"
@@ -18,7 +19,7 @@ sort: 4
 related: ["gameserver/myth-of-empires/add-savegame", "gameserver/myth-of-empires/create-backup", "gameserver/myth-of-empires/join-server", "gameserver/myth-of-empires/kick-ban-players"]
 ---
 
-The save of a Myth of Empires server is not a single file but the complete folder `Saved`. It contains the world, all structures, the player data and your server settings.
+The save of a Myth of Empires server is not a single file but the complete folder `Saved`. It contains the world, all structures and the player data.
 
 > [!WARNING]
 > Stop your server before downloading the files. Myth of Empires writes to the save regularly while running – if you download during operation, the save can be incomplete or corrupted.
@@ -45,6 +46,10 @@ The save of a Myth of Empires server is not a single file but the complete folde
 6. **Start the server**\
    Start your server again.
 
+> [!TIP]
+> **Without SFTP**\
+> On the **Worlds** page of your dashboard you download the save directly as an archive via **Download**. The archive contains the `SaveGames` folder from `Saved` with the world and player data, the `Config` and `Logs` folders are not included.
+
 > [!WARNING]
 > A save is always the complete folder `Saved`. World and player data are stored there side by side across several files and belong together – individual files taken from it do not make a usable save.
 
@@ -53,17 +58,16 @@ The save of a Myth of Empires server is not a single file but the complete folde
 >
 > | Entry | Content |
 > |-------|---------|
-> | `Config/WindowsServer/` | Your server settings, among them the `GameUserSettings.ini` |
 > | `Logs/` | The log files of your server |
 >
 > The remaining files in the folder hold the world and the player data. Always back up the folder in full.
 
 > [!NOTE]
-> The configuration folder is called `WindowsServer` on your Linux server as well. That is intended – Myth of Empires only ships a Windows server binary, which runs on Linux servers through a compatibility layer.
+> The settings of your server such as server name, map, PvP or admins are not stored in the `Saved` folder. They are passed to the server from the **Config Editor** on every start.
 
 > [!CAUTION]
 > **The save is tied to the server ID**\
-> The save is stored under the **server ID** of your server. If you change that ID, the server no longer finds its previous save and creates a new, empty world. Write down the server ID of your server before restoring the save somewhere else.
+> The save belongs to the **Server ID in the cluster** (**Cluster** section) and the **Map** (**General** section) you set in the **Config Editor**. If you change either value, the server no longer finds its previous save and creates a new, empty world. Write down both values before restoring the save somewhere else.
 
 > [!TIP]
 > **Restore the save later**\

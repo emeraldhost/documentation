@@ -39,7 +39,7 @@ Names of our staff in support tickets are anonymized in the export.
 2. **Request the export**\
    In the **Export data** box, click **Export**.
 
-   !["Export data" box on the GDPR export page with the "Export" button highlighted](images/02-daten-exportieren.webp)
+   !["Export data" box on the GDPR export page with the "Export" button highlighted](images/02-daten-exportieren.en.webp)
 
 3. **Confirm your password**\
    The **Confirm Password** dialog opens, even if you have confirmed your password shortly before. Enter your password there. The message **Data export in progress** appears.
@@ -88,7 +88,7 @@ Before deleting, also take care of these points:
 2. **Request the deletion**\
    In the **Permanently delete account** box, click **Request deletion**. **Check your email** appears.
 
-   !["Permanently delete account" box with the "Request deletion" button highlighted](images/02-loeschung-anfordern.webp)
+   !["Permanently delete account" box with the "Request deletion" button highlighted](images/02-loeschung-anfordern.en.webp)
 
 3. **Open the link in the email**\
    We send a confirmation link to your email address. Open it in the browser in which you are signed in with this account. The link is valid for 1 hour.

@@ -6,7 +6,7 @@ description: "Eine bestehende Welt auf einen Space Engineers Server hochladen"
 tags: []
 date: "2026-07-08"
 visibility: "public"
-updated: "2026-09-27"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["space-engineers"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/space-engineers/enable-remote-api", "gameserver/space-engi
 Du kannst eine lokal erstellte oder bestehende Welt auf Deinen Server übertragen und dort weiterspielen. Eine Space-Engineers-Welt ist ein **Ordner**, der unter anderem die Dateien `Sandbox.sbc` und `Sandbox_config.sbc` enthält.
 
 > [!NOTE]
-> Der Weltname ist auf Deinem Server fest auf **World** eingestellt und kann nicht geändert werden (sichtbar im **Config-Editor**). Deine Welt wird daher immer aus dem Ordner `/config/Saves/World/` geladen – Du lädst den **Inhalt** Deiner Welt in genau diesen Ordner.
+> Der Weltname ist auf Deinem Server fest auf **World** eingestellt und kann nicht geändert werden (im **Config-Editor** im **Expertenmodus** als **Weltname** sichtbar). Deine Welt wird daher immer aus dem Ordner `/config/Saves/World/` geladen – Du lädst den **Inhalt** Deiner Welt in genau diesen Ordner.
 
 ## Welt-Ordner finden
 
@@ -59,6 +59,9 @@ Jede Welt ist ein eigener Ordner (benannt nach dem Weltnamen). Du benötigst den
 
 6. **Server starten**\
    Starte Deinen Server. In der Server-Konsole sollte „Loading world …“ und anschließend „Game ready“ erscheinen.
+
+   > [!NOTE]
+   > Liegt beim Start keine Datei `SANDBOX_0_0_0_.sbs` direkt in `/config/Saves/World/`, legt der Server dort wieder die vorinstallierte Welt an. Prüfe deshalb vor dem Start, ob Deine Weltdateien direkt in diesem Ordner liegen und nicht in einem Unterordner.
 
 > [!WARNING]
 > Speichere keine eigenen Backups innerhalb des Ordners `/config/Saves/World/` – der Server entfernt beim Speichern unbekannte Dateien.

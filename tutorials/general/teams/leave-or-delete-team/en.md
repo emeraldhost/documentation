@@ -29,12 +29,12 @@ The owner and every member with the **Remove Members** permission can remove mem
 2. **Select the member**\
    Click the member you want to remove.
 
-   ![Member list in the "Members" dialog with the member emma selected](images/02-mitglied-auswaehlen.webp)
+   ![Member list in the "Members" dialog with the member emma selected](images/02-mitglied-auswaehlen.en.webp)
 
 3. **Select remove**\
    Under **Remove from Team**, click **Remove**. The **Remove Member** dialog opens.
 
-   !["Remove from Team" box in the "Members" dialog with the "Remove" button highlighted](images/03-entfernen-waehlen.webp)
+   !["Remove from Team" box in the "Members" dialog with the "Remove" button highlighted](images/03-entfernen-waehlen.en.webp)
 
 4. **Reset SFTP passwords**\
    Leave **Reset SFTP passwords for all gameservers in this team** ticked. This way the member can no longer access the files with saved credentials.
@@ -57,7 +57,7 @@ Every member except the owner can leave a team. You find **Leave Team** on teams
 2. **Select Leave Team**\
    Under **Other Teams**, click the menu (**⋮**) of the team and select **Leave Team**.
 
-   ![Card of a team under "Other Teams" in which you are a moderator, with its menu (⋮) open and the "Leave Team" entry highlighted](images/02-team-verlassen-waehlen.webp)
+   ![Card of a team under "Other Teams" in which you are a moderator, with its menu (⋮) open and the "Leave Team" entry highlighted](images/02-team-verlassen-waehlen.en.webp)
 
 3. **Confirm**\
    Click **Leave Team** again in the **Leave Team** dialog.
@@ -93,7 +93,7 @@ Move active servers and domains to another team first, see [Move or transfer a s
 2. **Select Delete Team**\
    Open **My Teams**, click the menu (**⋮**) of the team under **Other Teams** and select **Delete Team**. As long as the team still shows servers or domains, the entry is greyed out.
 
-   ![Card of your own team without servers under "Other Teams" with its menu (⋮) open and the "Delete Team" entry highlighted](images/02-team-loeschen-waehlen.webp)
+   ![Card of your own team without servers under "Other Teams" with its menu (⋮) open and the "Delete Team" entry highlighted](images/02-team-loeschen-waehlen.en.webp)
 
 3. **Confirm**\
    Confirm with **Yes, delete team** in the **Delete Team** dialog.

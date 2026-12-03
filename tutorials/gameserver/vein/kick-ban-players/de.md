@@ -6,6 +6,7 @@ description: "Spieler auf einem VEIN Server kicken und bannen"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["vein"]
 author: "EmeraldHost Team"
@@ -36,18 +37,18 @@ Du kannst Spieler über die `Game.ini` dauerhaft vom Server ausschließen.
    ```
 
 4. **BannedPlayers hinzufügen**\
-   Füge für jeden gebannten Spieler eine neue Zeile hinzu:
+   Füge für den ersten gebannten Spieler folgende Zeile hinzu:
 
    ```text
    BannedPlayers=<SteamID64>
    ```
 
-   Beispiel:
+   Jeden weiteren Spieler schreibst Du in eine neue Zeile mit einem `+` am Anfang. Ohne das `+` zählt nur die letzte Zeile:
 
    ```text
    [/Script/Vein.VeinGameStateBase]
    BannedPlayers=76561198000000001
-   BannedPlayers=76561198000000002
+   +BannedPlayers=76561198000000002
    ```
 
 5. **Server starten**\
@@ -58,4 +59,4 @@ Du kannst Spieler über die `Game.ini` dauerhaft vom Server ausschließen.
 
 ## Spieler entbannen
 
-Entferne die entsprechende `BannedPlayers=<SteamID64>`-Zeile aus der `Game.ini` und starte den Server neu.
+Stoppe Deinen Server, entferne die entsprechende Zeile mit der SteamID64 aus der `Game.ini` und starte den Server wieder.

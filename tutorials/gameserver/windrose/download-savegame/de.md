@@ -6,6 +6,7 @@ description: "Savegame von einem Windrose Server herunterladen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["windrose"]
 author: "EmeraldHost Team"
@@ -33,7 +34,7 @@ Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – 
    Wechsle in folgendes Verzeichnis:
 
    ```text
-   /R5/Saved/SaveProfiles/Default/RocksDB/<GameVersion>/Worlds/
+   /R5/Saved/SaveProfiles/Default/RocksDB_v2/<GameVersion>/Worlds/
    ```
 
    Der Platzhalter `<GameVersion>` entspricht der Version, mit der die Welt erstellt wurde.
@@ -45,7 +46,7 @@ Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – 
    Starte Deinen Server wieder.
 
 > [!TIP]
-> Der `<WorldID>`-Ordner trägt eine alphanumerische Zeichenkette als Namen. Welcher Ordner der richtige ist, erkennst Du an der [Island ID](/tutorials/gameserver/windrose/set-island-id) Deines Servers – sie entspricht dem Ordnernamen. Notiere Dir die `<GameVersion>` und die Island ID gleich mit, damit Du den Spielstand später wieder korrekt einspielen kannst.
+> Der Name des `<WorldID>`-Ordners besteht aus 32 Zeichen, nämlich Ziffern und den Buchstaben A bis F. Welcher Ordner der richtige ist, erkennst Du an der [Island ID](/tutorials/gameserver/windrose/set-island-id) Deines Servers – sie entspricht dem Ordnernamen. Notiere Dir die `<GameVersion>` und die Island ID gleich mit, damit Du den Spielstand später wieder korrekt einspielen kannst.
 
 > [!TIP]
 > **Spielstand wieder einspielen**\

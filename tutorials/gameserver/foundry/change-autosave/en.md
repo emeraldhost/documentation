@@ -6,6 +6,7 @@ description: "Change the autosave interval on a FOUNDRY server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["foundry"]
 author: "EmeraldHost Team"
@@ -27,10 +28,10 @@ FOUNDRY saves the game state automatically at regular intervals. The interval ca
    Navigate to the **Config Editor**.
 
 3. **Set the interval**\
-   Enter the desired value in seconds in the **Autosave Interval** field (e.g. `300` for 5 minutes).
+   In the **Server** group, enter the desired value in seconds in the **Auto save every** field (e.g. `300` for 5 minutes). Values from `60` to `86400` are allowed, the default is `300`.
 
 4. **Restart the server**\
    Save the setting and restart your server.
 
 > [!TIP]
-> A very short interval (e.g. under 60 seconds) can cause brief lag spikes on larger factories. A very long interval increases the risk of losing progress. `300` (5 minutes) is a good compromise.
+> A short interval saves more often but can cause brief lag spikes on larger factories. A very long interval increases the risk of losing progress. `300` (5 minutes) is a good compromise.

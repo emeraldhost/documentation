@@ -6,6 +6,7 @@ description: "Add admins to an Insurgency: Sandstorm server"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -42,11 +43,14 @@ Admins are set via the `Admins.txt` file by adding each player's **SteamID64**. 
    76561198000000001
    ```
 
-6. **Start the server**\
-   Save the file and start your server. Changes only take effect after a restart (or map change).
+6. **Activate the admin list**\
+   Save the file. In the dashboard, open the **Config Editor**, switch to **Expert mode** and enter the parameter `-AdminList=Admins` in the **Additional start parameters** field in the **Server and mods** group. Without this parameter your server does not load `Admins.txt`, and the field is empty by default. If other parameters such as `-Mods` are already there, add it after them, separated by a space.
+
+7. **Start the server**\
+   Save the setting and start your server. Later changes to `Admins.txt` only take effect after a restart (or map change).
 
 > [!TIP]
-> You can create multiple admin lists with different names and choose which one loads via the launch parameter `-AdminList=FileName` (file name without `.txt`). This lets you switch quickly between different admin teams, for example.
+> You can create multiple admin lists with different names and choose which one loads via the parameter `-AdminList=FileName` in the **Additional start parameters** field (file name without `.txt`). This lets you switch quickly between different admin teams, for example.
 
 > [!NOTE]
 > Make sure the file is named exactly `Admins.txt` (not `Admins.txt.txt` – Windows hides known file extensions by default).

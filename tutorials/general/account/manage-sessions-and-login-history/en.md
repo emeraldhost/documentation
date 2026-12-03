@@ -28,7 +28,7 @@ A session is created every time you sign in in a browser. It lasts until you sig
 2. **Open the sessions**\
    In the **Active Sessions** box, click **Manage**. If you have not confirmed your password shortly before, the **Confirm Password** dialog opens first. Enter your password there. The badge next to **Manage** shows how many sessions are currently active.
 
-   !["Active Sessions" box with the "3 active" badge and the "Manage" button highlighted](images/02-aktive-sitzungen-verwalten.webp)
+   !["Active Sessions" box with the "3 active" badge and the "Manage" button highlighted](images/02-aktive-sitzungen-verwalten.en.webp)
 
 3. **Check the devices**\
    The **Active Sessions** dialog lists every signed-in device with browser, operating system, IP address and "Last active". The device you are using right now is marked **This device**.
@@ -36,7 +36,7 @@ A session is created every time you sign in in a browser. It lasts until you sig
 4. **Sign out a device**\
    Click **Sign out** next to the device. **Sign out all others** signs out every device except this one. The sign-out happens right away. "The session has been ended." or "All other sessions have been ended." appears.
 
-   !["Active Sessions" dialog with three devices, the current one labelled "This device", with the "Sign out" button (1) of another device and "Sign out all others" (2) highlighted](images/04-geraet-abmelden.webp)
+   !["Active Sessions" dialog with three devices, the current one labelled "This device", with the "Sign out" button (1) of another device and "Sign out all others" (2) highlighted](images/04-geraet-abmelden.en.webp)
 
 The signed-out device shows the message "You have been signed out on this device." We also send you an email that a session was ended. This email cannot be switched off.
 
@@ -58,7 +58,7 @@ The login history lists every sign-in to your account, including failed ones.
 3. **Check the entries**\
    Each row shows **Time**, **Device**, **Country**, **IP address** and **Status**.
 
-   !["Login History" table with time, device, country, IP address and status, a "2FA blocked" entry highlighted](images/03-anmeldeverlauf-eintraege.webp)
+   !["Login History" table with time, device, country, IP address and status, a "2FA blocked" entry highlighted](images/03-anmeldeverlauf-eintraege.en.webp)
 
 | Status | Meaning |
 | --- | --- |
@@ -100,7 +100,7 @@ The email log shows every email we have sent you. This helps if an email did not
 3. **View or resend**\
    Open the three-dot menu in the row. **View** opens the email exactly as we sent it. **Resend** sends it again to your current email address.
 
-   ![Email Log with the three-dot menu of an email open, the menu with "View" and "Resend" highlighted](images/03-email-log-ansehen-erneut-senden.webp)
+   ![Email Log with the three-dot menu of an email open, the menu with "View" and "Resend" highlighted](images/03-email-log-ansehen-erneut-senden.en.webp)
 
 > [!NOTE]
 > Emails with codes or links that grant access to your account (e.g. sign-in code, password reset, account deletion or team invitation) are listed as "Security-related email (content protected)". You can neither view nor resend them. The menu is also missing for any other email whose content is not stored. In this case, request a new email, e.g. with **Forgot password?** on the sign-in page.

@@ -6,7 +6,7 @@ description: "Spieler auf einem Enshrouded Server kicken und bannen"
 tags: []
 date: "2026-04-11"
 visibility: "public"
-updated: "2026-08-13"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["enshrouded"]
 author: "EmeraldHost Team"
@@ -22,7 +22,7 @@ related: ["gameserver/enshrouded/enable-voice-chat", "gameserver/enshrouded/join
 Enshrouded kennt zwei Wege, einen störenden Spieler von Deinem Server zu entfernen: den **Kick** und den **Bann**. Beides erledigst Du im Spiel, nicht in der Verwaltung. Seit Update 7 landet ein gebannter Spieler auf einer dauerhaften Sperrliste und wird bei jedem weiteren Beitrittsversuch automatisch abgewiesen.
 
 > [!NOTE]
-> Kicken und Bannen darf nur, wer in einer Gruppe mit dem Recht `canKickBan` spielt. Wie Du so eine Gruppe einrichtest und ihr beim Beitritt zugeordnet wirst, liest Du unter [Admin hinzufügen](/tutorials/gameserver/enshrouded/add-admin).
+> Kicken und Bannen darf nur, wer in einer Rolle mit dem Recht **Kicken und bannen** (`canKickBan`) spielt. Wie Du so eine Rolle einrichtest und ihr beim Beitritt zugeordnet wirst, liest Du unter [Admin hinzufügen](/tutorials/gameserver/enshrouded/add-admin).
 
 ## Kick oder Bann?
 
@@ -36,7 +36,7 @@ Der Bann funktioniert sowohl in Peer-to-Peer-Sitzungen als auch auf dedizierten 
 ## Spieler kicken oder bannen
 
 1. **Server beitreten**\
-   Verbinde Dich wie unter [Server beitreten](/tutorials/gameserver/enshrouded/join-server) beschrieben mit Deinem Server. Gib dabei das Passwort einer Gruppe ein, die das Recht `canKickBan` besitzt.
+   Verbinde Dich wie unter [Server beitreten](/tutorials/gameserver/enshrouded/join-server) beschrieben mit Deinem Server. Gib dabei das Passwort einer Rolle ein, die das Recht **Kicken und bannen** besitzt.
 
 2. **Spielerliste öffnen**\
    Öffne im Spielmenü den Reiter **Social**. Dort siehst Du alle Spieler, die gerade in Deiner Welt unterwegs sind, samt ihrer Rechte auf dem Server.
@@ -65,10 +65,10 @@ Dasselbe Fenster, über das Du einen Spieler auf die Sperrliste setzt, zeigt Dir
 
 ## Zugang über Passwörter steuern
 
-Der Bann trifft einzelne Spieler. Wer überhaupt auf Deinen Server kommt und mit welchen Rechten, steuerst Du über die Gruppen-Passwörter im Abschnitt `userGroups` der Datei `enshrouded_server.json`. Vergibst Du dort ein neues Passwort, kommen nur noch Spieler herein, die es kennen. Wie Du die Passwörter änderst, liest Du unter [Server Passwort ändern](/tutorials/gameserver/enshrouded/change-server-password).
+Der Bann trifft einzelne Spieler. Wer überhaupt auf Deinen Server kommt und mit welchen Rechten, steuerst Du über die Passwörter der Rollen. Du findest sie in der Verwaltung im **Config-Editor** in der Kategorie **Rollen und Passwörter**. Vergibst Du dort ein neues Passwort, kommen nur noch Spieler herein, die es kennen. Wie Du die Passwörter änderst, liest Du unter [Server Passwort ändern](/tutorials/gameserver/enshrouded/change-server-password).
 
 > [!IMPORTANT]
-> In der Verwaltung kannst Du kein Server-Passwort setzen. Passwörter vergibst Du bei Enshrouded ausschließlich über den Abschnitt `userGroups` in der `enshrouded_server.json`. Stoppe Deinen Server, bevor Du die Datei bearbeitest – sonst wird Deine Änderung überschrieben.
+> Ein einzelnes Server-Passwort gibt es bei Enshrouded nicht. Passwörter gehören immer zu einer Rolle und stehen im Abschnitt `userGroups` der `enshrouded_server.json`. Bearbeitest Du die Datei per SFTP statt im **Config-Editor**, stoppe Deinen Server vorher – sonst wird Deine Änderung überschrieben.
 
 > [!TIP]
 > Ein Passwortwechsel sperrt alle aus, die das alte Passwort kannten. Willst Du nur einen einzelnen Spieler loswerden, ist der Bann der schnellere Weg.

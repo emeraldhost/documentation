@@ -6,6 +6,7 @@ description: "Set a note on a Windrose server"
 tags: []
 date: "2026-04-14"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["windrose"]
 author: "EmeraldHost Team"
@@ -18,7 +19,10 @@ sort: 11
 related: ["gameserver/windrose/set-invite-code", "gameserver/windrose/set-island-id", "gameserver/windrose/set-server-password", "gameserver/windrose/system-requirements"]
 ---
 
-You can attach a note with additional information about your server. This helps in rare cases to distinguish your server from others when invite codes between two servers look similar.
+You cannot store a note of your own for your Windrose server. There is no field for it in the **Config Editor**, and the file `/R5/ServerDescription.json` has no entry for a note either.
+
+> [!TIP]
+> So that players can reliably tell your server apart from others, give it a unique server name, see [Change Server Name](/tutorials/gameserver/windrose/change-server-name), and an invite code of your own, see [Set Invite Code](/tutorials/gameserver/windrose/set-invite-code).
 
 1. **Open dashboard**\
    Open the dashboard of your server.
@@ -26,8 +30,8 @@ You can attach a note with additional information about your server. This helps 
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Set note**\
-   Enter the desired information in the **Note** field and save the setting.
+3. **Adjust the server name**\
+   In the **General** section, enter a unique name in the **Server name** field and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

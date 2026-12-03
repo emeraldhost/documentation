@@ -6,6 +6,7 @@ description: "Reset the world on a Valheim server"
 tags: []
 date: "2026-09-24"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -19,6 +20,9 @@ related: ["gameserver/valheim/restore-automatic-backup", "gameserver/valheim/add
 ---
 You can start over with a completely new world on your server at any time. The server automatically creates the new world with a random seed when it starts. Your players keep their characters and inventories, as Valheim does not store them on the server but on the players' side. Your lists of admins, banned players and the whitelist are kept as well, as the server stores them independently of the world.
 
+> [!TIP]
+> On the **Worlds** page of your dashboard you create a new world with **New world**, switch between your worlds or delete an old world without moving files by hand. To learn more, see [Manage worlds](/tutorials/gameserver/manage-worlds).
+
 > [!WARNING]
 > Back up your current world before resetting it: create a [backup](/tutorials/gameserver/valheim/create-backup) via the dashboard or download the world to your PC ([Download Savegame](/tutorials/gameserver/valheim/download-savegame)).
 
@@ -30,13 +34,13 @@ With this method, your previous world stays on the server unchanged and you can 
    Stop your server via the dashboard.
 
 2. **Enter a new world name**\
-   Navigate to the **Config Editor** in the dashboard. Note down the current entry in the **World Name** field (`Dedicated` by default) and enter a new name there that no world on your server uses yet (e.g. `MyWorld2`). The name can be at most 20 characters long. A name that only differs from an existing world in upper and lower case does not count as a new name.
+   Navigate to the **Config Editor** in the dashboard. Note down the current entry in the **World name** field (`Dedicated` by default) and enter a new name there that no world on your server uses yet (e.g. `MyWorld2`). The name can be at most 20 characters long. A name that only differs from an existing world in upper and lower case does not count as a new name.
 
 3. **Start the server**\
    Save the settings and start your server. If the server does not find a world with the entered name, it automatically creates a new world.
 
 > [!TIP]
-> To switch back to the old world, enter the previous name in the **World Name** field again and restart the server. You can also use this to switch between several worlds.
+> To switch back to the old world, enter the previous name in the **World name** field again and restart the server. You can also use this to switch between several worlds.
 
 ## Recreate the world under the same name
 
@@ -52,10 +56,10 @@ With this method, you rename or delete the previous world. On the next start, th
    /.config/unity3d/IronGate/Valheim/worlds_local/
    ```
 
-   Alternatively, you can also use the file manager of the dashboard.
+   Alternatively, you can also use the **File Manager** of the dashboard.
 
 3. **Rename or delete the world folder**\
-   Since Valheim 1.0, the server stores each world in its own folder, named after the entry in the **World Name** field (e.g. `MyWorld`). Rename this folder (e.g. to `MyWorld_old`) if you want to keep the old world on the server, or delete it. If you also want to keep the old world on your PC, download the folder via SFTP before deleting it.
+   Since Valheim 1.0, the server stores each world in its own folder, named after the entry in the **World name** field (e.g. `MyWorld`). Rename this folder (e.g. to `MyWorld_old`) if you want to keep the old world on the server, or delete it. If you also want to keep the old world on your PC, download the folder via SFTP before deleting it.
 
    If the directory contains the files `MyWorld.fwl` and `MyWorld.db` instead of the folder (a world from a version before Valheim 1.0), proceed the same way with these two files.
 
@@ -67,7 +71,7 @@ With this method, you rename or delete the previous world. On the next start, th
 
 > [!NOTE]
 > **World suddenly new?**\
-> If the entry in the **World Name** field does not match any existing world, for example because of a typo, the server creates a new world on startup without asking. Your previous world is not lost in that case, it remains unchanged in the `worlds_local` directory. Enter the correct name and restart the server.
+> If the entry in the **World name** field does not match any existing world, for example because of a typo, the server creates a new world on startup without asking. Your previous world is not lost in that case, it remains unchanged in the `worlds_local` directory. Enter the correct name and restart the server.
 
 > [!NOTE]
 > You cannot set a specific seed via the dashboard, the server always picks a random one for a new world. If you want to play a world with a specific seed, create it locally in the game and then upload it to your server via [Add Savegame](/tutorials/gameserver/valheim/add-savegame).

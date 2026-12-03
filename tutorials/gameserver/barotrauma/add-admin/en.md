@@ -6,6 +6,7 @@ description: "Add and remove admin on a Barotrauma server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["barotrauma"]
 author: "EmeraldHost Team"
@@ -35,7 +36,7 @@ You can manage admins via the `clientpermissions.xml` file.
    Open the file `clientpermissions.xml` at:
 
    ```text
-   /config/clientpermissions.xml
+   /Data/clientpermissions.xml
    ```
 
 4. **Add admin**\

@@ -6,7 +6,7 @@ description: "Backup eines Counter-Strike Global Offensive Servers erstellen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["counter-strike-global-offensive"]
 author: "EmeraldHost Team"
@@ -26,7 +26,7 @@ Ein regelmäßiges Backup Deines Counter-Strike Global Offensive Servers schütz
 
 ## Wann solltest Du ein Backup erstellen?
 
-- Vor dem Installieren oder Entfernen von Metamod:Source, SourceMod oder einzelnen Plugins
+- Vor dem Aktualisieren oder Entfernen von Metamod:Source, SourceMod oder einzelnen Plugins
 - Vor größeren Änderungen an der `server.cfg` oder an den Adminlisten
 - Nach dem Hinzufügen eigener Maps
 - Vor dem Bearbeiten der Bann-Listen

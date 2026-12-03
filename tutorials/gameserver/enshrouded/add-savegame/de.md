@@ -6,7 +6,7 @@ description: "Anleitung zum Hochladen Deiner Eigenen Welt auf einen Enshrouded-S
 tags: []
 date: "2024-03-05"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["enshrouded"]
 author: "EmeraldHost Team"
@@ -19,35 +19,55 @@ sort: 6
 related: ["gameserver/enshrouded/add-admin", "gameserver/enshrouded/adjust-difficulty", "gameserver/enshrouded/change-server-password", "gameserver/enshrouded/control-automatic-updates"]
 ---
 
-## Voraussetzungen
+Enshrouded hat genau eine Welt pro Server. Möchtest Du Deine eigene Welt aus dem Einzelspieler oder von einem anderen Server weiterspielen, ersetzt Du damit die Welt Deines Servers. Am einfachsten geht das in der Verwaltung auf der Seite **Welten**.
 
-- Zugang zum Server-Ordner (entweder über eine SFTP-Verbindung oder direkten Zugang zu den Server-Dateien)
-  - Die SFTP-Zugangsdaten findest Du in der Übersicht Deines Gameservers.
+> [!WARNING]
+> Die hochgeladene Welt ersetzt die bisherige Welt Deines Servers komplett. Erstelle vorher ein [Backup](/tutorials/gameserver/enshrouded/create-backup), wenn Du die bisherige Welt behalten möchtest.
 
-## Schritte
+## Deine Welt auf dem PC finden
 
-1. **Dateien erkennen**\
-   Links siehst Du Deine lokalen Dateien, rechts die Dateien Deines Servers.
+Deine Einzelspieler-Welten liegen auf Deinem PC in diesem Ordner:
 
-2. **Dateien vorbereiten**\
-   Lokalisiere Deine Enshrouded-Spielspeicherdateien auf Deinem Computer. Diese befinden sich typischerweise im Steam `userdata` Ordner unter: `C:\Program Files (x86)\Steam\userdata\[DeineSteamID]\1203620\remote`.
-   - Ersetze `[DeineSteamID]` mit Deiner SteamID64.
-   - Identifiziere die für Deine Welt repräsentativen Dateien, üblicherweise benannt wie `3bd85c7d` und `3bd85c7d_info`.
+```text
+%USERPROFILE%\Saved Games\keen games\Enshrouded\default
+```
 
-3. **Dateien umbenennen**\
-   Benenne die Dateien für die Kompatibilität mit Deinem Server um. `3bd85c7d` sollte in `3ad85aea` umbenannt werden und `3bd85c7d_info` in `3ad85aea_info`.
+Eine Welt ist dort eine Datei mit der Endung `.ksd`.
 
-4. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung, um zu verhindern, dass der Server Deinen Upload automatisch überschreibt.
+## Welt in der Verwaltung hochladen
 
-5. **Speicherordner navigieren**\
-   Navigiere zu Speicherordner `savegame`.
-   - Falls Du den Standardordner geändert hast, navigiere zum von Dir gewählten Ordner für die Speicherungen.
+1. **Welten öffnen**\
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Welten**.
 
-6. **Dateien hochladen**\
-   Übertrage die umbenannten Dateien (`3ad85aea` und `3ad85aea_info`) von Deinem Computer in das Speicherverzeichnis des Servers, wobei bei Bedarf vorhandene Dateien ersetzt werden.
+2. **Ersetzen wählen**\
+   Klicke in der Karte Deiner Welt auf **Ersetzen**. Es öffnet sich der Dialog **Welt ersetzen**.
 
-7. **Server neu starten**\
-   Starte Deinen Enshrouded Server neu. Dein Server sollte nun Deine Welt laden, sodass Du Dein Abenteuer dort fortsetzen kannst, wo Du aufgehört hast. Alle Fortschritte bleiben erhalten und sind nun mit Freunden oder der Gemeinschaft teilbar.
+3. **Datei auswählen**\
+   Wähle Deine `.ksd`-Datei aus oder ziehe sie in das Feld **Datei hierher ziehen**. Eine `.zip` mit der Datei geht auch.
 
-Jetzt kannst Du Dein Enshrouded-Abenteuer auf dem Server fortsetzen! Mit diesen Schritten solltest Du Deinen Enshrouded-Spielstand erfolgreich auf den Server übertragen können.
+4. **Ersetzen bestätigen**\
+   Entscheide, ob die Verwaltung vorher ein Backup erstellt und den Server danach wieder startet, und bestätige. Läuft Dein Server, stoppt die Verwaltung ihn dafür kurz.
+
+Den Dateinamen musst Du nicht anpassen: Enshrouded lädt auf dem Server nur die Datei `world0.ksd`, deshalb benennt die Verwaltung jede hochgeladene `.ksd`-Datei automatisch so um. Die bisherige Welt bekommst Du danach nur über ein Backup zurück.
+
+> [!NOTE]
+> **Welt aus Early Access**\
+> Eine ältere Welt im alten Format (Dateien wie `3ad85aea` und `3ad85aea_info`) kannst Du ebenfalls hochladen, am besten mit allen zugehörigen Dateien in einer `.zip`. Der Server wandelt sie beim nächsten Start in das neue Format um. Das dauert ein bis zwei Minuten.
+
+Mehr zur Seite **Welten** erfährst Du unter [Welten verwalten](/tutorials/gameserver/manage-worlds).
+
+## Welt per SFTP hochladen
+
+Ist Deine Welt größer als das Upload-Limit, lädst Du sie per SFTP hoch.
+
+1. **Server stoppen**\
+   Stoppe Deinen Server über die Verwaltung. Ein laufender Server würde Deinen Upload beim Speichern überschreiben.
+
+2. **Per SFTP verbinden**\
+   Verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+
+3. **Datei umbenennen und hochladen**\
+   Benenne Deine `.ksd`-Datei in `world0.ksd` um und lade sie in den Ordner `savegame` hoch. Ersetze dabei die vorhandene `world0.ksd`.
+
+4. **Server starten**\
+   Starte Deinen Server. Er lädt jetzt Deine Welt.

@@ -44,7 +44,7 @@ A Minecraft server only starts once the EULA has been accepted. The EULA (End Us
 2. **Accept**\
    Click **Accept**. The dashboard writes `eula=true` into the file `eula.txt` and restarts your server. You see the message "EULA accepted".
 
-   !["Accept Minecraft® EULA" dialog with the "Minecraft® EULA" link and the "Accept" button highlighted](images/01-eula-akzeptieren.webp)
+   !["Accept Minecraft® EULA" dialog with the "Minecraft® EULA" link and the "Accept" button highlighted](images/01-eula-akzeptieren.en.webp)
 
 You need the team permissions **File Browser** and **Start & Stop** for this. To accept the EULA by hand, see [Accept the Minecraft EULA](/tutorials/gameserver/minecraft/accept-minecraft-eula).
 
@@ -55,7 +55,7 @@ Servers that run on Java, such as Minecraft Java Edition, need a specific Java v
 1. **Choose a Java version**\
    In the **Unsupported Java version** dialog, choose a version under **Select Java version**. The dashboard already suggests a fitting version.
 
-   !["Unsupported Java version" dialog with the suggested version "Java 21" under "Select Java version" (1) and the "Update Docker Image" button (2)](images/02-java-version-waehlen.webp)
+   !["Unsupported Java version" dialog with the suggested version "Java 21" under "Select Java version" (1) and the "Update Docker Image" button (2)](images/02-java-version-waehlen.en.webp)
 
 2. **Apply it**\
    Click **Update Docker Image**. The Java version is switched and your server restarts.

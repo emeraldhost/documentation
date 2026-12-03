@@ -6,6 +6,7 @@ description: "Add an admin to a SCUM server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["scum"]
 author: "EmeraldHost Team"
@@ -40,6 +41,9 @@ Admins on a SCUM server are defined exclusively through configuration files. Wha
    ```text
    /SCUM/Saved/Config/WindowsServer/AdminUsers.ini
    ```
+
+   > [!TIP]
+   > Instead of using SFTP, you can also edit the file in the **Config Editor**: switch to **Expert mode** and open the **AdminUsers.ini** file. If your server is still running, the Config Editor stops it before saving.
 
 4. **Enter the SteamID64**\
    Enter exactly one SteamID64 per line:

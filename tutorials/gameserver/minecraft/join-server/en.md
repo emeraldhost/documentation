@@ -24,7 +24,7 @@ related: ["gameserver/minecraft/install-mods", "gameserver/minecraft/install-plu
 > [!NOTE]
 > You can find the IP address and port of your server in the **dashboard** of your server right below the server name and in the **Overview** in the **Server Information** box.
 
-![Header of the management page of the Minecraft server "Pixelschmiede Survival", the address 169.254.169.254:25565 is highlighted](images/01-server-adresse.webp)
+![Header of the management page of the Minecraft server "Pixelschmiede Survival", the address 169.254.169.254:25565 is highlighted](images/01-server-adresse.en.webp)
 
 ## Via Direct Connect
 

@@ -27,7 +27,7 @@ You can reach the **Give Feedback** dialog in several ways:
 - Below a guide, click the thumbs down (**No, it wasn't helpful**) at **Did this article help you?**. The **What can we improve?** button then appears and opens the dialog.
 - Below a news post, click the thumbs down (**No, I did not like it**) at **Did you like this post?**, then click **What can we improve?**.
 
-!["How do you like the new dashboard?" card on the start page with the "Give feedback" button highlighted](images/01-feedback-karte-dashboard.webp)
+!["How do you like the new dashboard?" card on the start page with the "Give feedback" button highlighted](images/01-feedback-karte-dashboard.en.webp)
 
 You can hide both dashboard cards with the **X** in their top right corner. Your browser remembers this, not your account. Once you have hidden both cards, these ways to open the dialog in the dashboard are gone.
 
@@ -50,7 +50,7 @@ When you open the dialog in the dashboard, it shows the title of the page you ar
 5. **Send**\
    Click **Send Feedback**. The message "Thank you!" confirms that your feedback has arrived.
 
-   !["Give Feedback" dialog with four stars under "How satisfied are you?" (1), a filled-in message under "What can we improve?" (2) and the "Send Feedback" button (3) highlighted](images/02-feedback-senden.webp)
+   !["Give Feedback" dialog with four stars under "How satisfied are you?" (1), a filled-in message under "What can we improve?" (2) and the "Send Feedback" button (3) highlighted](images/02-feedback-senden.en.webp)
 
 **Send Feedback** stays greyed out until the message is long enough and all required fields are filled in.
 

@@ -6,6 +6,7 @@ description: "Mods auf einem Ground Branch Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["ground-branch"]
 author: "EmeraldHost Team"
@@ -54,7 +55,7 @@ Mods für Ground Branch werden über den **Steam Workshop** bereitgestellt. Auf 
    ```
 
    > [!NOTE]
-   > Der Ordner `ServerConfig` entsteht erst beim ersten Serverstart. Starte Deinen Server einmal, falls Du ihn nicht findest.
+   > Der Ordner `ServerConfig` mit der `Server.ini` legt bereits die Installation an. Die Datei `mods.txt` gibt es darin erst, wenn Du sie selbst anlegst.
 
 4. **IDs eintragen**\
    Trage pro Zeile genau eine Workshop-ID ein:
@@ -65,7 +66,7 @@ Mods für Ground Branch werden über den **Steam Workshop** bereitgestellt. Auf 
    ```
 
 5. **Server starten**\
-   Speichere die Datei und starte Deinen Server. Beim Start lädt er die eingetragenen Mods herunter und legt sie im Ordner `GroundBranch/Mods` ab.
+   Speichere die Datei und starte Deinen Server. Beim Start lädt er die eingetragenen Mods herunter.
 
 > [!WARNING]
 > Der erste Start nach dem Hinzufügen neuer Mods dauert länger, weil die Inhalte erst heruntergeladen werden müssen. Warte den Vorgang ab, bevor Du beitrittst.

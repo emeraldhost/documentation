@@ -6,6 +6,7 @@ description: "Savegame auf einen Project Zomboid Server hochladen"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["project-zomboid"]
 author: "EmeraldHost Team"
@@ -43,11 +44,16 @@ Die Project Zomboid Multiplayer-Savegames findest Du auf Deinem PC unter:
    Lade Deinen Savegame-Ordner in folgendes Verzeichnis auf dem Server hoch:
 
    ```text
-   /Zomboid/Saves/Multiplayer/
+   /.cache/Saves/Multiplayer/
    ```
+
+   Der Ordner muss so heißen wie der Spielstand Deines Servers, standardmäßig `ProjectZomboid`. Den Namen siehst Du in der Verwaltung im **Config-Editor** im **Expertenmodus** im Bereich **Server und Netzwerk** im Feld **Name des Spielstands**. Benenne Deinen Ordner vor dem Hochladen entsprechend um.
 
 4. **Server starten**\
    Starte Deinen Server. Dein Savegame wird nun geladen.
+
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung unter **Welten**: Über **Hochladen** ersetzt Du die Welt Deines Servers durch ein ZIP- oder tar.gz-Archiv Deines Savegame-Ordners. Der Ordner wird dabei automatisch passend benannt.
 
 > [!TIP]
 > Erstelle vor dem Hochladen ein Backup des bestehenden Savegames auf dem Server, falls Du es später wiederherstellen möchtest.

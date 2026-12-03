@@ -6,6 +6,7 @@ description: "Fadenkreuz auf einem DayZ Server aktivieren oder deaktivieren"
 tags: []
 date: "2026-04-08"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dayz"]
 author: "EmeraldHost Team"
@@ -27,10 +28,10 @@ Du kannst das Fadenkreuz über die Verwaltung aktivieren oder deaktivieren.
    Navigiere zum **Config-Editor**.
 
 3. **Fadenkreuz umschalten**\
-   Aktiviere oder deaktiviere die Option **Fadenkreuz deaktivieren**:
+   Schalte im Bereich **Spieler und Sicht** den Schalter **Kein Fadenkreuz** ein oder aus:
 
-   - **Aktiviert**: Spieler haben kein Fadenkreuz und müssen die Iron-Sights oder Zielfernrohre nutzen
-   - **Deaktiviert**: Spieler haben ein Fadenkreuz auf dem Bildschirm
+   - **Eingeschaltet**: Spieler haben kein Fadenkreuz und müssen die Iron-Sights oder Zielfernrohre nutzen
+   - **Ausgeschaltet**: Spieler haben ein Fadenkreuz auf dem Bildschirm
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

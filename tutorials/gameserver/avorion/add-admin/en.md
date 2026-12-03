@@ -6,6 +6,7 @@ description: "Add an admin to an Avorion server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["avorion"]
 author: "EmeraldHost Team"
@@ -29,7 +30,7 @@ Administrators on an Avorion server are defined by their **SteamID64** – a 17-
    Open the **dashboard** of your server and switch to the **Config Editor**.
 
 2. **Enter the SteamID64**\
-   Enter the SteamID64 of the person you want in the **Admin ID** field. The field takes a single SteamID64 and has to be filled in for your server to start.
+   In the **General** group, enter the SteamID64 of the person you want in the **Admin (SteamID64)** field. The field takes a single SteamID64. If you leave it empty, your server starts without an admin from the dashboard, but then it does not create a new galaxy.
 
 3. **Restart the server**\
    Save the change and restart your server. The admin rights only take effect after a restart.

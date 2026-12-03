@@ -6,6 +6,7 @@ description: "Spieler auf einem BeamMP Server kicken und bannen"
 tags: []
 date: "2026-04-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["beammp"]
 author: "EmeraldHost Team"
@@ -18,30 +19,26 @@ sort: 16
 related: ["gameserver/beammp/enable-chat-logging", "gameserver/beammp/enable-private-mode", "gameserver/beammp/join-server", "gameserver/beammp/set-auth-key"]
 ---
 
-Du kannst Spieler über die Serverkonsole kicken und bannen.
+Spieler kickst Du über die Serverkonsole. Einen Befehl zum Bannen hat der BeamMP Server selbst nicht: Bans verwaltest Du über ein serverseitiges Lua-Plugin.
 
 ## Spieler über die Serverkonsole kicken oder bannen
 
 1. **Serverkonsole öffnen**\
    Öffne die Konsole Deines Servers über die Verwaltung.
 
-2. **Spieler kicken oder bannen**\
-   Verwende einen der folgenden Befehle:
+2. **Spieler kicken**\
+   Verwende folgenden Befehl, optional mit einem Grund:
 
    ```text
-   kick <Name>
-   ```
-
-   ```text
-   ban <Name>
+   kick <Name> <Grund>
    ```
 
 > [!NOTE]
-> Ein gekickter Spieler kann dem Server sofort wieder beitreten. Ein gebannter Spieler wird dauerhaft vom Server ausgeschlossen.
+> Ein gekickter Spieler kann dem Server sofort wieder beitreten. Um Spieler dauerhaft auszuschließen, installiere ein Lua-Plugin mit Ban-Funktion, siehe [Admin hinzufügen](/tutorials/gameserver/beammp/add-admin). Die Befehle dafür hängen vom jeweiligen Plugin ab.
 
 ## Befehle im Überblick
 
 | Befehl | Beschreibung |
 |--------|-------------|
 | `kick <Name>` | Spieler vom Server kicken |
-| `ban <Name>` | Spieler dauerhaft bannen |
+| `kick <Name> <Grund>` | Spieler mit Angabe eines Grundes kicken |

@@ -6,6 +6,7 @@ description: "Einen Star Wars RP Server (SWRP) auf Basis von DarkRP in Garry's M
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -141,10 +142,10 @@ Mehr dazu findest Du unter [Mods hinzufügen](/tutorials/gameserver/garrys-mod/a
    Navigiere zum **Config-Editor**.
 
 3. **Gamemode eintragen**\
-   Trage im Feld **Gamemode** `starwarsrp` ein. Hast Du keinen eigenen Gamemode-Namen angelegt, trage `darkrp` ein.
+   Trage im Feld **Spielmodus** `starwarsrp` ein. Hast Du keinen eigenen Gamemode-Namen angelegt, trage `darkrp` ein.
 
 4. **Map eintragen**\
-   Trage im Feld **Map** den Dateinamen Deiner Star-Wars-Map ohne die Endung `.bsp` ein. Der Dateiname ist nicht der Titel im Workshop. Für die Venator-Map aus der Tabelle oben nennt die Workshop-Beschreibung z.B. die Map `rp_venator_extensive`. Prüfe den genauen Dateinamen nach dem Download, da er eine Versionsendung enthalten kann. Wie Du ihn herausfindest, erfährst Du unter [Map ändern](/tutorials/gameserver/garrys-mod/change-map).
+   Trage im Feld **Startkarte** den Dateinamen Deiner Star-Wars-Map ohne die Endung `.bsp` ein. Der Dateiname ist nicht der Titel im Workshop. Für die Venator-Map aus der Tabelle oben nennt die Workshop-Beschreibung z.B. die Map `rp_venator_extensive`. Prüfe den genauen Dateinamen nach dem Download, da er eine Versionsendung enthalten kann. Wie Du ihn herausfindest, erfährst Du unter [Map ändern](/tutorials/gameserver/garrys-mod/change-map).
 
 5. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu. Beim Start lädt der Server alle Inhalte Deiner Collection herunter. Durch die Größe der Star-Wars-Inhalte kann der erste Start deutlich länger dauern.

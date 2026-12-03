@@ -37,7 +37,7 @@ You can create your own MySQL databases for your game server, for example for pl
 4. **Enter the database name**\
    Enter a name for your database in the required **Database Name** field, e.g. `plugins`. The name can be at most 48 characters long.
 
-   !["Create Database" dialog with the name "plugins" in the "Database Name" field (1) and the "Create Database" button highlighted (2)](images/01-datenbank-erstellen.webp)
+   !["Create Database" dialog with the name "plugins" in the "Database Name" field (1) and the "Create Database" button highlighted (2)](images/01-datenbank-erstellen.en.webp)
 
 5. **Create**\
    Click **Create Database**. After the message "Database created", the new database appears in the table.
@@ -61,7 +61,7 @@ The table on the **Databases** page shows these columns for each database:
 
 Click the **Username** or **Database Host** value to copy it to the clipboard.
 
-![Table of the "Databases" page with the database s7_plugins: the username (1) and the eye icon in the "Password" column (2) are highlighted](images/02-zugangsdaten-tabelle.webp)
+![Table of the "Databases" page with the database s7_plugins: the username (1) and the eye icon in the "Password" column (2) are highlighted](images/02-zugangsdaten-tabelle.en.webp)
 
 Enter the credentials in the configuration of your plugin or mod. Use the database name exactly as it appears in the table. The **Database Host** contains host and port, separated by a colon. If your configuration expects them in separate fields, enter e.g. `db1.cgn1.emeraldhost.de` as the host and `3306` as the port.
 
@@ -85,7 +85,7 @@ The menu (**…**) at the end of a table row offers these actions:
 1. **Open the menu**\
    In the row of your database, click the menu (**…**) and select **Rotate Password**.
 
-   ![Open menu (…) of the database s7_plugins with the "Rotate Password" entry highlighted](images/03-menue-passwort-aendern.webp)
+   ![Open menu (…) of the database s7_plugins with the "Rotate Password" entry highlighted](images/03-menue-passwort-aendern.en.webp)
 
 2. **Confirm**\
    The **Rotate Password** dialog shows the hint "This will generate a new password. The old password will no longer work." Click **Rotate Password** to generate the new password, or **Cancel** to leave everything unchanged.
@@ -117,7 +117,7 @@ The menu (**…**) at the end of a table row offers these actions:
 2. **Choose the number**\
    In the **Configuration** step, use the **Databases** slider to set the number you want. The available steps are 3, 4, 5, 10, 15 and 20. 3 are included, further steps cost extra. At the bottom of the dialog you see the price change and the new **Monthly Price**.
 
-   !["Change resources" dialog at the "Configuration" step with the "Databases" slider set to 5 databases (1) and the new monthly price under "Monthly Price" (2)](images/04-datenbank-plaetze-regler.webp)
+   !["Change resources" dialog at the "Configuration" step with the "Databases" slider set to 5 databases (1) and the new monthly price under "Monthly Price" (2)](images/04-datenbank-plaetze-regler.en.webp)
 
 3. **Pay**\
    If you choose a paid step, click **Next** and decide in the **Payment** step whether you pay the difference now (**Pay the difference now**) or pay with runtime (**Pay with runtime**, your server then runs a little shorter). Each option shows until when your server runs afterwards.

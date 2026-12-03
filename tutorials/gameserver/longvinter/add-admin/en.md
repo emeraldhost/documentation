@@ -6,6 +6,7 @@ description: "Add an admin to a Longvinter server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["longvinter"]
 author: "EmeraldHost Team"
@@ -18,10 +19,10 @@ sort: 1
 related: ["gameserver/longvinter/add-savegame", "gameserver/longvinter/create-backup", "gameserver/longvinter/download-savegame", "gameserver/longvinter/join-server"]
 ---
 
-Admins on a Longvinter server are defined through the configuration file `Game.ini`. What you enter is the player's **EOS Account ID** – a 32-character string of digits and letters.
+You set the admins of your Longvinter server in the **Config Editor** of the dashboard. What you enter is the player's **EOS Account ID** – a 32-character string of digits and lowercase letters.
 
 > [!IMPORTANT]
-> Even though the key is called `AdminSteamID`, it expects the **EOS Account ID** and **not** the SteamID64. If you enter a 17-digit SteamID64 there, the player will not get admin rights.
+> In the `Game.ini` the key is called `AdminSteamID`, but it still expects the **EOS Account ID** and **not** the SteamID64. That is why the field in the **Config Editor** does not accept a 17-digit SteamID64.
 
 ## Find the EOS Account ID
 
@@ -39,47 +40,35 @@ Admins on a Longvinter server are defined through the configuration file `Game.i
 
 ## Add the admin
 
-1. **Stop the server**\
-   Stop your server via the **dashboard**.
+1. **Open the dashboard**\
+   Open the dashboard of your server.
 
-   > [!WARNING]
-   > Never edit `Game.ini` while the server is running. The server saves roughly every ten minutes and overwrites your changes in the process.
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-2. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
-
-3. **Open Game.ini**\
-   Open the following file. If it does not exist yet, create it:
+3. **Enter the EOS Account ID**\
+   In the **General** section, enter the ID in the **Admins (EOS IDs)** field:
 
    ```text
-   /Longvinter/Saved/Config/LinuxServer/Game.ini
+   000000000000000000000000aaaaaaaa
    ```
 
-4. **Enter the EOS Account ID**\
-   Add the ID to the key `AdminSteamID` in the section `[/Game/Blueprints/Server/GM_Longvinter.GM_Longvinter_C]`:
+4. **Restart the server**\
+   Save the setting and restart your server. Admin rights are only read on server start.
 
-   ```ini
-   [/Game/Blueprints/Server/GM_Longvinter.GM_Longvinter_C]
-   AdminSteamID=000000000000000000000000aaaaaaaa
-   ```
-
-5. **Start the server**\
-   Save the file and start your server. Admin rights are only read on server start.
+> [!WARNING]
+> Do not add admins directly in the `Game.ini`. The dashboard rewrites the key `AdminSteamID` on every server start with the value from the **Admins (EOS IDs)** field, so a change in the file gets lost.
 
 ## Add multiple admins
 
-Multiple admins go into the same line, separated by **exactly one space**:
+Multiple admins go into the same field, separated by **exactly one space**:
 
-```ini
-[/Game/Blueprints/Server/GM_Longvinter.GM_Longvinter_C]
-AdminSteamID=000000000000000000000000aaaaaaaa 000000000000000000000000bbbbbbbb
+```text
+000000000000000000000000aaaaaaaa 000000000000000000000000bbbbbbbb
 ```
 
 > [!WARNING]
-> Do **not** separate the IDs with commas and do not spread them over several lines. Both will result in none of the listed players getting admin rights.
-
-> [!NOTE]
-> The key belongs into the section `[/Game/Blueprints/Server/GM_Longvinter.GM_Longvinter_C]`. It has no effect in the second section of the file, `[/Game/Blueprints/Server/GI_AdvancedSessions.GI_AdvancedSessions_C]`.
+> Do **not** separate the IDs with commas or line breaks. The field only accepts IDs separated by a space.
 
 ## Open the admin panel in the game
 
@@ -93,7 +82,7 @@ AdminSteamID=000000000000000000000000aaaaaaaa 000000000000000000000000bbbbbbbb
    Click on **Admin panel** in the top left. The entry only appears if your EOS Account ID is stored correctly.
 
 > [!NOTE]
-> If the **Admin panel** is not shown, check the ID for typos, verify the section in `Game.ini` and restart the server.
+> If the **Admin panel** is not shown, check the ID in the **Admins (EOS IDs)** field for typos and restart the server.
 
 > [!TIP]
 > To learn how to remove players from your server as an admin, see [Kick & Ban Players](/tutorials/gameserver/longvinter/kick-ban-players).

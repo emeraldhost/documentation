@@ -6,7 +6,7 @@ description: "Backup eines The Forest Servers erstellen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-forest"]
 author: "EmeraldHost Team"
@@ -26,7 +26,7 @@ Ein regelmäßiges Backup Deines The Forest Servers schützt Dich vor Datenverlu
 - Vor Updates der Server-Version
 - Vor größeren Änderungen an der Konfiguration
 - Vor dem Hochladen eines anderen Spielstands
-- Vor dem Wechsel des Save-Slots oder des Init Type
+- Vor dem Wechsel des Save-Slots oder der Einstellung **Beim Start**
 - In regelmäßigen Abständen, damit Du jederzeit einen sicheren Stand hast
 
 ## Backup erstellen

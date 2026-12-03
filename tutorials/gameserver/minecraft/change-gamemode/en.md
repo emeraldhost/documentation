@@ -34,7 +34,7 @@ In the dashboard this only works while your server is running and the player is 
 3. **Choose a game mode**\
    Under **Game mode**, choose **Survival**, **Creative**, **Adventure** or **Spectator**. We send the command to the console right away, then "Game mode … sent" appears.
 
-   ![Detail page of the player Luca, profile card: the "Game mode" selection with Survival, Creative, Adventure and Spectator is highlighted, Survival is selected](images/01-spielmodus-spieler.webp)
+   ![Profile card on the detail page of the player: the "Game mode" selection with Survival, Creative, Adventure and Spectator is highlighted, Survival is selected](images/01-spielmodus-spieler.en.webp)
 
 > [!NOTE]
 > The highlighted mode is the state of the last save of the player file. If the player has switched modes in the game since then, you only see it after the next save.
@@ -91,7 +91,7 @@ You can use the `gamemode` command in your server's console or in the in-game ch
    gamemode creative <player-name>
    ```
 
-   !["Live Console" card with the start lines of the server, the input with the command gamemode creative Luca is highlighted](images/03-konsole-gamemode.webp)
+   !["Live Console" card with the start lines of the server, the input with the command gamemode creative Luca is highlighted](images/03-konsole-gamemode.en.webp)
 
 ### In the in-game chat
 

@@ -6,6 +6,7 @@ description: "Admin auf einem Soldat 2 Server hinzufügen"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soldat-2"]
 author: "EmeraldHost Team"
@@ -56,13 +57,13 @@ Soldat 2 identifiziert Spieler über ihre **PlayFab-ID**, eine 16-stellige hexad
    Stoppe Deinen Server über die **Verwaltung**.
 
 2. **ID hinterlegen**\
-   Trage die PlayFab-ID in der **Verwaltung** im Feld für den Admin ein.
+   Trage die PlayFab-ID in der **Verwaltung** im **Config-Editor** im Bereich **Allgemein** im Feld **Admin (PlayFab-ID)** ein. Erlaubt sind nur Buchstaben und Zahlen.
 
 3. **Server starten**\
    Starte Deinen Server. Der Wert wird beim Start in die `autoconfig.ini` geschrieben:
 
    ```text
-   AdminPlayfabId=9FD985AB3FE67850
+   AdminPlayfabId = 9FD985AB3FE67850
    ```
 
 4. **Beitreten und prüfen**\
@@ -72,11 +73,7 @@ Soldat 2 identifiziert Spieler über ihre **PlayFab-ID**, eine 16-stellige hexad
 > Die `autoconfig.ini` wird beim **Stoppen** des Servers komplett neu geschrieben. Änderungen, die Du bei laufendem Server in die Datei schreibst, gehen dabei verloren. Bearbeite die Datei deshalb ausschließlich, wenn der Server gestoppt ist.
 
 > [!WARNING]
-> Die Werte `Name`, `Port`, `WebSocketsPort`, `WebSocketsRconPort`, `RconPassword`, `MaxPlayers`, `GreetMessage`, `AdminPlayfabId` und `ServerPassword` werden bei **jedem Serverstart** aus der **Verwaltung** in die `autoconfig.ini` geschrieben. Diese Werte gehören deshalb in die Verwaltung und nicht in die Datei.
-
-> [!NOTE]
-> **Schreibweise**\
-> Für diesen Schlüssel findest Du im Netz zwei Schreibweisen: `AdminPlayfabId` und `AdminPlayfabID`. Maßgeblich ist immer die Schreibweise, die bereits in Deiner `autoconfig.ini` steht – übernimm sie genau so.
+> Die Werte `Port`, `WebSocketsPort`, `WebSocketsRconPort`, `RconPassword`, `MaxPlayers`, `AdminPlayfabId` und `ServerPassword` im Abschnitt `[GameServerConfig]` werden bei **jedem Serverstart** aus der **Verwaltung** in die `autoconfig.ini` geschrieben. Den Servernamen übergibt die Verwaltung beim Start zusätzlich direkt an den Server. Diese Werte änderst Du deshalb im **Config-Editor** und nicht in der Datei.
 
 ## Weitere Admins über das RCON-Passwort
 
@@ -86,7 +83,7 @@ Für alle weiteren Admins nutzt Du das RCON-Passwort. Damit kann sich jeder Spie
    Stoppe Deinen Server über die **Verwaltung**.
 
 2. **Passwort setzen**\
-   Trage in der **Verwaltung** im Feld für das RCON-Passwort ein eigenes, langes Passwort ein.
+   Trage in der **Verwaltung** im **Config-Editor** ein eigenes, langes Passwort im Feld **RCON-Passwort** im Bereich **Server und RCON** ein. Das Feld siehst Du erst, wenn Du in den **Expertenmodus** wechselst. Leerzeichen und die Zeichen `"`, `` ` ``, `#`, `;` und `\` sind nicht erlaubt.
 
 3. **Server starten**\
    Starte Deinen Server.

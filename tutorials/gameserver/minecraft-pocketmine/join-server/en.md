@@ -6,7 +6,7 @@ description: "Join a Minecraft PocketMine Edition server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-pocketmine"]
 author: "EmeraldHost Team"
@@ -66,7 +66,7 @@ PocketMine-MP is a server software for Minecraft Bedrock Edition. That means you
 ## Sign in with a Microsoft account
 
 > [!NOTE]
-> By default PocketMine-MP verifies the Xbox authentication of your players. Every player therefore has to be signed in with a Microsoft or Xbox account in their Minecraft client. This is controlled by the `xbox-auth` entry in the `server.properties` file in the main folder of your server.
+> By default PocketMine-MP verifies the Xbox authentication of your players. Every player therefore has to be signed in with a Microsoft or Xbox account in their Minecraft client. This is controlled in the dashboard in the **Config Editor** with the **Xbox authentication** switch in the **General** section (default: on). It writes the `xbox-auth` entry to the `server.properties` file.
 
 ## Joining from consoles
 

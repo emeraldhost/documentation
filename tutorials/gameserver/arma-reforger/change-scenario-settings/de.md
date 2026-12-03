@@ -158,22 +158,23 @@ Diese Einträge funktionieren nur in Conflict-Szenarien. Bei den Zahlenwerten be
 
 ## Speichern und automatische Spielstände
 
-Wie oft der Server den Spielstand automatisch speichert, legst Du mit dem Eintrag `"persistence"` fest. Er steht ebenfalls innerhalb von `"gameProperties"`, aber außerhalb des `missionHeader`. Gehe dabei wie unter [So trägst Du den missionHeader ein](#so-tragst-du-den-missionheader-ein) beschrieben vor: Server stoppen, `config.json` per SFTP bearbeiten, Server starten.
+Wie oft der Server den Spielstand automatisch speichert, stellst Du in der Verwaltung im **Config-Editor** im Bereich **Gameplay und Sicht** im Feld **Automatisch speichern alle** ein. Das Feld schreibt den Eintrag `autoSaveInterval` im Bereich `"persistence"`, der innerhalb von `"gameProperties"`, aber außerhalb des `missionHeader` steht. Nach der Installation steht dort `5`.
+
+Wie viele Speicherstände der Server behält, legst Du mit dem Eintrag `saveRetention` fest. Dafür gibt es kein Feld im **Config-Editor**. Ergänze ihn im bestehenden Bereich `"persistence"` und gehe dabei wie unter [So trägst Du den missionHeader ein](#so-tragst-du-den-missionheader-ein) beschrieben vor: Server stoppen, `config.json` per SFTP bearbeiten, Server starten.
 
 ```json
-"gameProperties": {
-  "persistence": {
-    "autoSaveInterval": 15,
-    "saveRetention": 5
-  }
+"persistence": {
+  "autoSaveInterval": 5,
+  "saveRetention": 5,
+  ...
 }
 ```
 
-Die übrigen Einträge in `"gameProperties"` lässt Du unverändert.
+`...` steht für die übrigen Einträge im Bereich `"persistence"` (`databases` und `storages`). Lass sie und die übrigen Einträge in `"gameProperties"` unverändert.
 
 | Eintrag | Beschreibung |
 |---------|--------------|
-| `autoSaveInterval` | Abstand der automatischen Speicherungen in Minuten (`0` bis `60`, Standard `10`, `0` = deaktiviert) |
+| `autoSaveInterval` | Abstand der automatischen Speicherungen in Minuten (`0` bis `60`, `0` = deaktiviert). Stellst Du im **Config-Editor** über **Automatisch speichern alle** ein. |
 | `saveRetention` | Wie viele Speicherstände für das aktuelle Szenario behalten werden (`1` bis `128`, Standard `10`) |
 
 Möchtest Du das Speichern komplett deaktivieren, setze im `missionHeader` den Eintrag `m_eSaveTypes` auf `0`:

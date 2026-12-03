@@ -6,6 +6,7 @@ description: "Add a savegame to a Nightingale server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["nightingale"]
 author: "EmeraldHost Team"
@@ -82,6 +83,9 @@ Use this route for a save that already comes from a Nightingale server – for e
 > [!WARNING]
 > Always upload realms and characters together. If the `Profiles` folder of the matching player is missing, the character belonging to those worlds is missing too.
 
+> [!TIP]
+> Without SFTP, open **Worlds** in the dashboard: pack the `Offline` folder into a `.zip` or `.tar.gz` archive and upload it there with **Replace** (or with **Upload** if there is no save on the server yet).
+
 ## Reset the save
 
 If you want to start over on your server, delete the stored state completely:
@@ -112,4 +116,4 @@ If you want to start over on your server, delete the stored state completely:
 ## Difficulty of the first world
 
 > [!NOTE]
-> You set the starting difficulty in the **dashboard** using the **Difficulty** variable (`easy`, `medium`, `hard` or `extreme`). It only affects the **very first world** the server creates itself – so only if no character with its own realms is imported. Existing realms remain unchanged.
+> You set the starting difficulty in the **dashboard** in the **Config Editor** in the **Starting map difficulty** field (**Easy**, **Medium**, **Hard** or **Extreme**, the default is **Easy**). It only affects the **very first world** the server creates itself – so only if no character with its own realms is imported. Existing realms remain unchanged.

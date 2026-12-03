@@ -6,7 +6,7 @@ description: "Step-by-step instructions on how to change the tick distance on yo
 tags: []
 date: "2025-06-10"
 visibility: "public"
-updated: "2026-05-30"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-bedrock"]
 author: "EmeraldHost Team"
@@ -41,30 +41,19 @@ Chunks outside the tick distance are still loaded (as long as they are inside th
 
 ## Change the tick distance
 
-1. **Open dashboard**\
-   Go to your Minecraft Bedrock Edition server in the dashboard.
+1. **Open the dashboard**\
+   Open the dashboard of your Minecraft Bedrock Edition server.
 
-2. **Open file browser**\
-   Open the file browser.
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-3. **Open config**\
-   Open the file `server.properties`.
+3. **Change the value**\
+   In the **Network and performance** group, enter the desired value in the **Tick distance** field (e.g. `8` or `6`). Values from `4` to `12` chunks are allowed.
 
-4. **Find entry**\
-   Search for the following entry:
+4. **Save and restart**\
+   Click **Review and save** and choose **Restart** so that the change becomes active.
 
-   ```text
-   tick-distance=4
-   ```
-
-5. **Change value**\
-   Change the value as required (e.g. `8` or `6`).
-
-6. **Save changes**\
-   Save the changes by clicking on "Save".
-
-7. **Restart server**\
-   Restart the server so that the changes become active.
+The Config Editor writes the value as `tick-distance` to the `server.properties` file.
 
 > [!TIP]
 > **Recommendation**

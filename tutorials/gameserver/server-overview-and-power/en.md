@@ -41,7 +41,7 @@ At the top left of the header, a colored indicator shows which state your server
 | **Expired** | Your server's runtime has ended. |
 | **Suspended** | Your server has been suspended. Our support team can help you. |
 
-![Header of a running gameserver with the status "Running" (1), the server ID (2) and the server address 169.254.169.254:25565 below the name (3) highlighted](images/01-kopfzeile-status-adresse.webp)
+![Header of a running gameserver with the status "Running" (1), the server ID (2) and the server address 169.254.169.254:25565 below the name (3) highlighted](images/01-kopfzeile-status-adresse.en.webp)
 
 Next to it is the **Server ID**, prefixed with `#`. Click it to copy it. The server ID helps our support team find your server quickly.
 
@@ -80,7 +80,7 @@ To stop your server:
 2. **Confirm**\
    Click **Stop** in the dialog. The status changes to **Stopping** and then to **Offline**.
 
-   !["Confirm stop" dialog with the "Stop" button highlighted](images/02-stoppen-bestaetigen.webp)
+   !["Confirm stop" dialog with the "Stop" button highlighted](images/02-stoppen-bestaetigen.en.webp)
 
 **Restart** and **Force Stop** work the same way, each with its own confirmation dialog. You also find restart as an icon in the top bar.
 
@@ -91,7 +91,7 @@ To stop your server:
 
 If your server hangs while shutting down, the **Force Stop** button replaces **Stop** while the status is **Stopping**. You also find it at any time in the **Actions** dropdown.
 
-![Header of a gameserver in the "Stopping" state (1) with the "Force stop" button highlighted (2)](images/05-stoppen-erzwingen.webp)
+![Header of a gameserver in the "Stopping" state (1) with the "Force stop" button highlighted (2)](images/05-stoppen-erzwingen.en.webp)
 
 > [!CAUTION]
 > **Force Stop** ends your server immediately. Unsaved progress and worlds can be lost. Always try **Stop** first and wait a moment.
@@ -120,7 +120,7 @@ The **Server Information** box in the **Overview** holds the most important deta
 | **Location** | Your server's location with its country. |
 | **Expires** | When your runtime ends. A click opens the renewal. |
 
-!["Server Information" card of a running gameserver with the status "Running" (1) and the IP address with port (2) highlighted; below it the "Auto-renewal" box with the status "Inactive"](images/03-server-informationen.webp)
+!["Server Information" card of a running gameserver with the status "Running" (1) and the IP address with port (2) highlighted; below it the "Auto-renewal" box with the status "Inactive"](images/03-server-informationen.en.webp)
 
 Below it is the **Auto-renewal** switch. To learn how it works, see [Renew your server](/tutorials/gameserver/renew-server).
 
@@ -141,7 +141,7 @@ Above the **Live Console**, the overview suggests a **Restart every 6 hours** as
 - **Customize** opens the **Schedules** page with these values so you can change them first, see [Set up scheduled tasks](/tutorials/gameserver/set-up-scheduled-tasks).
 - The cross hides the hint.
 
-![Recommendation "Restart every 6 hours" in the overview with the "Create" and "Customize" buttons highlighted](images/06-empfehlung-neustart.webp)
+![Recommendation "Restart every 6 hours" in the overview with the "Create" and "Customize" buttons highlighted](images/06-empfehlung-neustart.en.webp)
 
 When your server reaches its limits, the dashboard also shows recommendations, e.g. for more memory, more storage or a faster class. **Hide** hides a recommendation. Only the owner of the team can book a change. As a member you see **Only the owner can change this** and can pass the change on with **Suggest to the owner**.
 
@@ -152,7 +152,7 @@ The display name is the name your server has in the dashboard. Nothing changes i
 1. **Open the dialog**\
    Open the **Actions** dropdown and select **Change Display Name**. Alternatively, click your server's name in the header.
 
-   ![Open "Actions" dropdown in the header with the "Change display name" entry highlighted](images/04-aktionen-anzeigename-aendern.webp)
+   ![Open "Actions" dropdown in the header with the "Change display name" entry highlighted](images/04-aktionen-anzeigename-aendern.en.webp)
 
 2. **Enter the name**\
    Enter the new name in the **Display Name** field. It must be between 3 and 100 characters long.

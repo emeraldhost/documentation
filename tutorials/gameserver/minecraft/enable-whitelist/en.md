@@ -34,12 +34,12 @@ The easiest way to enable the whitelist is the **Players** page of your server's
 2. **Add players**\
    Click **Add player**, enter the **Minecraft name**, choose **Allowlist** under **Where to?** and confirm with the button below it. It is best to add yourself first. Players who have been on your server before can also be added via **Add to Allowlist** in the **…** menu of the player list.
 
-   !["Add player" dialog with the Minecraft name Luca (1), "Allowlist" chosen under "Where to?" (2) and the "Add to Allowlist" button (3)](images/01-spieler-hinzufuegen.webp)
+   !["Add player" dialog with the Minecraft name Luca (1), "Allowlist" chosen under "Where to?" (2) and the "Add to the Allowlist" button (3)](images/01-spieler-hinzufuegen.en.webp)
 
 3. **Turn on the allowlist**\
    On the **Allowlist** card, turn on the **Allowlist on** switch. From now on, only players on the list can join.
 
-   !["Allowlist" card of the players page with 2 players entered, the "Allowlist on" switch is highlighted](images/02-allowlist-aktiv.webp)
+   !["Allowlist" card of the players page with 2 players entered, the "Allowlist on" switch is highlighted](images/02-allowlist-aktiv.en.webp)
 
 To learn how to remove players again and what else the page can do, see [Manage players](/tutorials/gameserver/minecraft/manage-players).
 
@@ -57,7 +57,7 @@ Alternatively, you can enable the whitelist by command. For this you need access
    /whitelist on
    ```
 
-   !["Live Console" card with the start lines of the server, the input with the command whitelist on is highlighted](images/03-konsole-whitelist.webp)
+   !["Live Console" card with the start lines of the server, the input with the command whitelist on is highlighted](images/03-konsole-whitelist.en.webp)
 
 3. **Add player**\
    In the server console or in-game chat, enter the command to add someone to the whitelist. The command is:

@@ -6,6 +6,7 @@ description: "Game ID auf einem Core Keeper Server ändern"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -27,10 +28,10 @@ Die Game ID ist die eindeutige Kennung Deines Servers. Spieler benötigen diese,
    Navigiere zum **Config-Editor**.
 
 3. **Game ID eintragen**\
-   Trage die gewünschte ID im Feld **Game ID** ein.
+   Trage die gewünschte ID im Feld **Game-ID** im Bereich **Allgemein** ein.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
 
 > [!NOTE]
-> Die Game ID muss mindestens **28 Zeichen** lang und alphanumerisch sein. Folgende Zeichen sind **nicht** erlaubt: `Y`, `y`, `x`, `0`, `O`. Wenn das Feld leer oder ungültig ist, wird beim Start automatisch eine neue ID generiert.
+> Die Game ID muss **15 bis 28 Zeichen** lang sein und darf nur aus Buchstaben und Zahlen bestehen. Folgende Zeichen sind **nicht** erlaubt: `I`, `l`, `Y`, `y`, `x`, `0`, `O`, `o`. Eine ungültige ID lässt sich nicht speichern. Bleibt das Feld leer, erzeugt der Server beim Start eine neue ID.

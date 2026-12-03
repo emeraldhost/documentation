@@ -6,6 +6,7 @@ description: "Savegame auf einem The Lord of the Rings Return to Moria Server hi
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["the-lord-of-the-rings-return-to-moria"]
 author: "EmeraldHost Team"
@@ -63,7 +64,7 @@ Eine Welt in Return to Moria ist eine einzelne Datei mit dem Präfix `MW_` und d
    Lade Deine `MW_*.sav`-Datei in dieses Verzeichnis hoch. Behalte den Dateinamen unverändert bei – liegt dort bereits eine Datei mit demselben Namen, benenne eine der beiden vorher um.
 
 5. **Welt in der Konfiguration eintragen**\
-   Öffne im Hauptverzeichnis Deines Servers die Datei `MoriaServerConfig.ini` und trage im Abschnitt `[World]` ein, welche Welt geladen werden soll:
+   Öffne in der Verwaltung den **Config-Editor**, wechsle in den **Expertenmodus** und trage im Bereich **Allgemein** im Feld **Dateiname der Welt** den Dateinamen Deiner Welt inklusive `.sav` ein, z.B. `MW_BAD1ED294904FE2C24A8ED8BC98145AB.sav`. Der **Config-Editor** schreibt den Wert als `OptionalWorldFilename` in den Abschnitt `[World]` der Datei `MoriaServerConfig.ini` im Hauptverzeichnis Deines Servers. Alternativ trägst Du ihn bei gestopptem Server direkt in der Datei ein:
 
    ```text
    [World]
@@ -83,7 +84,7 @@ Eine Welt in Return to Moria ist eine einzelne Datei mit dem Präfix `MW_` und d
 Im Abschnitt `[World]` steht zusätzlich der Eintrag `Name`. Darüber lässt sich eine Welt zwar ebenfalls auswählen, für Deinen Server ist das aber nicht der richtige Weg.
 
 > [!WARNING]
-> Der Eintrag `Name` wird bei jedem Start automatisch aus dem **Config-Editor** Deines Servers übernommen. Eine Änderung direkt in der `MoriaServerConfig.ini` bleibt deshalb nicht bestehen. Nutze zum Laden eines hochgeladenen Spielstands immer `OptionalWorldFilename`.
+> Der Eintrag `Name` wird bei jedem Start automatisch aus dem Feld **Name der Welt** im **Config-Editor** Deines Servers übernommen. Eine Änderung direkt in der `MoriaServerConfig.ini` bleibt deshalb nicht bestehen. Nutze zum Laden eines hochgeladenen Spielstands immer `OptionalWorldFilename`.
 
 > [!IMPORTANT]
 > Findet der Server unter dem eingetragenen Weltnamen keine Welt, legt er automatisch eine **neue** Welt mit den Werten aus dem Abschnitt `[World.Create]` an – also mit dem dort eingetragenen Spielmodus, Seed und Schwierigkeitsgrad. Dein hochgeladener Spielstand bleibt dann zwar auf der Platte liegen, wird aber nicht geladen.

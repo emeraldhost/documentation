@@ -6,6 +6,7 @@ description: "Set an admin password on an Icarus server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["icarus"]
 author: "EmeraldHost Team"
@@ -27,10 +28,13 @@ The admin password is required to log in as an administrator in-game.
    Navigate to the **Config Editor**.
 
 3. **Set admin password**\
-   Enter the desired admin password in the **Admin Password** field and save the setting.
+   Enter the desired admin password in the **Admin password** field and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.
 
 > [!TIP]
 > Only share the admin password with trusted players. Anyone with the password can grant themselves administrator privileges.
+
+> [!IMPORTANT]
+> In game you log in as admin with the chat command `/AdminLogin` and your admin password. If the **Admin password** field is empty, every player becomes admin without a password. The field is empty after the installation, so enter a password right away. Spaces and the characters `"` and `\` are not allowed.

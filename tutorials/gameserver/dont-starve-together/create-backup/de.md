@@ -6,7 +6,7 @@ description: "Backup eines Don’t Starve Together Servers erstellen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["dont-starve-together"]
 author: "EmeraldHost Team"
@@ -26,7 +26,7 @@ Ein regelmäßiges Backup Deines Don’t Starve Together Servers schützt Dich v
 - Vor Updates der Server-Version
 - Vor dem Installieren oder Entfernen von Mods
 - Vor größeren Änderungen an der Welt oder Konfiguration
-- Vor dem Aktivieren der Höhlen oder dem Neugenerieren der Welt
+- Vor dem Neugenerieren der Welt
 - In regelmäßigen Abständen, damit Du jederzeit einen sicheren Stand hast
 
 ## Backup erstellen

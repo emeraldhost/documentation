@@ -6,6 +6,7 @@ description: "Change server description on a Project Zomboid server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["project-zomboid"]
 author: "EmeraldHost Team"
@@ -25,7 +26,7 @@ related: ["gameserver/project-zomboid/add-savegame", "gameserver/project-zomboid
    Navigate to the **Config Editor**.
 
 3. **Enter description**\
-   Enter the desired description in the **Server Description** field.
+   In the **General** section, enter the desired description in the **Server description** field (up to 256 characters).
 
 4. **Restart the server**\
    Save the setting and restart your server.

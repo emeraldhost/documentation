@@ -4,6 +4,10 @@ name:
   en: "Avorion"
   de: "Avorion"
 
+slug:
+  en: "avorion"
+  de: "avorion"
+
 description:
   en: "Tutorials for the Avorion game server."
   de: "Anleitungen für den Avorion Gameserver."

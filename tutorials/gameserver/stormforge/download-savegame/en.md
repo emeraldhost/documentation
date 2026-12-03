@@ -6,6 +6,7 @@ description: "Download the world of your Stormforge server to your PC via SFTP, 
 tags: []
 date: "2026-11-11"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["stormforge"]
 author: "EmeraldHost Team"
@@ -59,6 +60,10 @@ Stormforge stores each world in its own folder under `/saves/Worlds/`. The folde
 > [!NOTE]
 > **Several folders present?**\
 > Several world folders can lie side by side in `/saves/Worlds/`. Only the world whose ID is set in `worldPrefabID` is loaded.
+
+> [!TIP]
+> **Without SFTP**\
+> In the dashboard under **Worlds**, you download a world to your PC via **Download**. Stop your server for this as well.
 
 > [!TIP]
 > **Saving the world settings too**\

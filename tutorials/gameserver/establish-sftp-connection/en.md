@@ -37,7 +37,7 @@ With an **SFTP connection** you access all files of your game server through a p
 4. **Show the password**\
    The password is hidden. Click the eye icon in the **FTP Password** card to show it.
 
-   ![The four cards "FTP Server" (sftp://game.emerald.game:2022), "FTP Port" (2022), "FTP Username" and "FTP Password"; the hidden password with the eye icon next to it in the "FTP Password" card is highlighted](images/01-sftp-zugangsdaten.webp)
+   ![The four cards "FTP Server" (sftp://game.emerald.game:2022), "FTP Port" (2022), "FTP Username" and "FTP Password"; the hidden password with the eye icon next to it in the "FTP Password" card is highlighted](images/01-sftp-zugangsdaten.en.webp)
 
 5. **Open SFTP program**\
    Open an SFTP program of your choice, for example [FileZilla](https://filezilla-project.org/) or [WinSCP](https://winscp.net/index.php).
@@ -71,7 +71,7 @@ If you need a new password, e.g. because someone should no longer know the old c
 2. **Confirm**\
    Click **Generate new password**. After a moment, the message "Password regenerated successfully" appears.
 
-   !["Generate new FTP password" dialog with the note that the previous password stops working for all gameservers in the team and the "Generate new password" button highlighted](images/02-ftp-passwort-neu-generieren.webp)
+   !["Generate new FTP password" dialog with the note that the previous password stops working for all gameservers in the team and the "Generate new password" button highlighted](images/02-ftp-passwort-neu-generieren.en.webp)
 
 3. **Update your program**\
    Enter the new password in your SFTP program.

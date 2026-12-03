@@ -6,6 +6,7 @@ description: "Savegame auf einem Eco Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["eco"]
 author: "EmeraldHost Team"
@@ -72,7 +73,7 @@ Dort liegen ebenfalls eine `.db`- und eine `.eco`-Datei. Beide benötigst Du fü
 
    > [!NOTE]
    > **Warum genau diese Namen?**\
-   > Der Server lädt beim Start den Spielstand, der in `/Configs/Storage.eco` unter `SaveName` eingetragen ist. Standardmäßig steht dort `Game` – deshalb müssen die Dateien `Game.db` und `Game.eco` heißen. Alternativ trägst Du dort den Namen Deiner Dateien ein.
+   > Der Server lädt beim Start den Spielstand, der in `/Configs/Storage.eco` unter `SaveName` eingetragen ist. Standardmäßig steht dort `Game` – deshalb müssen die Dateien `Game.db` und `Game.eco` heißen. Alternativ trägst Du den Namen Deiner Dateien in der Verwaltung im **Config-Editor** im Bereich **Server** im Feld **Spielstand** ein. Die Verwaltung schreibt ihn als `SaveName` in die `Storage.eco`.
 
 7. **Server starten**\
    Starte Deinen Server. Der hochgeladene Spielstand wird nun geladen.
@@ -92,6 +93,8 @@ Möchtest Du mit einer frisch generierten Welt starten, entfernst Du den bestehe
 
    > [!NOTE]
    > Findet der Server beim Start keine Dateien mit den erwarteten Namen, erzeugt er automatisch eine neue Welt. Lösche oder benenne zusätzlich den Ordner `/Storage/Backup/` um – dort liegen die automatischen Sicherungen des Servers, aus denen der alte Stand zurückkehren kann. Lade Dir die Sicherungen vorher herunter, falls Du sie noch brauchst.
+   >
+   > Ohne Dateien zu löschen geht es auch über den **Config-Editor**: Trägst Du im Feld **Spielstand** einen neuen Namen ein, erzeugt der Server beim nächsten Start eine neue Welt. Die alte bleibt erhalten und lässt sich später wieder laden, indem Du ihren Namen erneut einträgst.
 
 4. **Server starten**\
    Starte Deinen Server. Die Weltgenerierung kann beim ersten Start einige Minuten dauern.
@@ -106,10 +109,13 @@ Die Datei `/Configs/Storage.eco` steuert, wie und wo der Spielstand abgelegt wir
 
 | Einstellung | Bedeutung |
 |-------------|-----------|
-| `SaveName` | Name des Spielstands, der beim Start geladen wird |
-| `StorageDirectory` | Ordner, in dem die Spielstände abgelegt werden |
+| `SaveName` | Name des Spielstands, der beim Start geladen wird. Im **Config-Editor** ist das das Feld **Spielstand** (Buchstaben, Ziffern, `_` und `-`, höchstens 32 Zeichen) |
+| `StorageDirectory` | Ordner, in dem die Spielstände abgelegt werden. Ändere diesen Wert nicht: Mit einem eigenen Ordner stürzt der Server ab. |
 | `SaveFrequency` | Wie oft der Server auf die Festplatte schreibt, in Sekunden |
 | `NewGameTemplate` | Datei, aus der eine neue Welt erzeugt wird. Ist nichts eingetragen, wird die Welt generiert |
 
 > [!WARNING]
 > Änderungen an den Konfigurationsdateien werden erst mit einem **Neustart des Servers** übernommen.
+
+> [!TIP]
+> Ohne SFTP geht es in der Verwaltung auf der Seite **Welten**: Dort lädst Du einen Spielstand als `.zip`- oder `.tar.gz`-Datei mit der `.db`- und der `.eco`-Datei hoch, legst neue Welten an und wählst, welcher Spielstand geladen wird. Mehr dazu unter [Welten verwalten](/tutorials/gameserver/manage-worlds).

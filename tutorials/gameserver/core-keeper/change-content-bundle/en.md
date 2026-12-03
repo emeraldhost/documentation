@@ -6,6 +6,7 @@ description: "Change content bundle on a Core Keeper server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -24,20 +25,20 @@ With content bundles you can enable additional content on your server.
    Open the dashboard of your server.
 
 2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
+   Navigate to the **Config Editor** and switch to **Expert mode**. Only there do you see the **Content bundles** field.
 
-3. **Enter content bundle**\
-   Enter the desired bundle name in the **Content Bundle** field. To enable multiple bundles, separate the names with commas without spaces.
+3. **Enter content bundles**\
+   Enter the desired bundle name in the **Content bundles** field in the **World** section. To enable multiple bundles, separate the names with spaces. Only letters, numbers and spaces are allowed.
 
    > [!TIP]
    > **Example**
    >
    > ```text
-   > GiantCicadaBossDungeon,NatureBiomeCicadas,GuaranteedOases
+   > GiantCicadaBossDungeon NatureBiomeCicadas GuaranteedOases
    > ```
 
 4. **Restart the server**\
    Save the setting and restart your server.
 
 > [!NOTE]
-> If the field is left empty, the server loads the default bundle.
+> Content bundles only apply to new worlds. An existing world does not get the content afterwards. To use the bundles, start a new world with a new [world index](/tutorials/gameserver/core-keeper/change-world-index). If the field stays empty, the server does not activate any extra content.

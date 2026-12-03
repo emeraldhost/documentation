@@ -6,6 +6,7 @@ description: "Server Passwort auf einem Core Keeper Server setzen"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["core-keeper"]
 author: "EmeraldHost Team"
@@ -25,10 +26,10 @@ related: ["gameserver/core-keeper/create-backup", "gameserver/core-keeper/downlo
    Navigiere zum **Config-Editor**.
 
 3. **Server Passwort setzen**\
-   Trage das gewünschte Passwort im Feld **Server Passwort** ein.
+   Trage das gewünschte Passwort im Feld **Server-Passwort** im Bereich **Allgemein** ein. Das Passwort darf höchstens 28 Zeichen lang sein und keine Leerzeichen enthalten.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
 
-> [!TIP]
-> Um das Passwort zu entfernen, lösche den Wert im Feld und speichere.
+> [!NOTE]
+> Lässt Du das Feld leer, erzeugt der Server selbst ein zufälliges Passwort.

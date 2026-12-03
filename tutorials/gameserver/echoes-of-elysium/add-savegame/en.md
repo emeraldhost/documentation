@@ -6,6 +6,7 @@ description: "Add a savegame to an Echoes of Elysium server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["echoes-of-elysium"]
 author: "EmeraldHost Team"
@@ -62,8 +63,11 @@ The complete save of an Echoes of Elysium server lives in a single directory cal
 
 > [!CAUTION]
 > **Do not rename the directory**\
-> Keep the name `world`. On every start the values from the fields in the **dashboard** are written into the server configuration `config.json` – including the world directory. If you enter a different folder there by hand, that change is lost again with the next start.
+> Keep the name `world`. On every start the dashboard writes the values from the **Config Editor** and some fixed entries into the server configuration `config.json` – including the world directory `./world`. If you enter a different folder there by hand, that change is lost again with the next start.
 
 > [!TIP]
 > **Keeping several worlds**\
 > If you want to switch between multiple worlds, download the other world to your PC beforehand. Additional folders next to `world` on the server are not loaded by the game.
+
+> [!TIP]
+> Without SFTP, use the **Worlds** page in the dashboard: there you upload the complete `world` folder as a `.zip` or `.tar.gz` file. The folder with the random name inside it has to keep its name. Learn more under [Manage worlds](/tutorials/gameserver/manage-worlds).

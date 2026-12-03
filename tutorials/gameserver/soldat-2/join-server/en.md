@@ -6,7 +6,7 @@ description: "Join a Soldat 2 server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soldat-2"]
 author: "EmeraldHost Team"
@@ -41,7 +41,7 @@ Soldat 2 uses **a single port** for the connection – the **Game Port**. There 
    Select your server and join it.
 
 > [!NOTE]
-> For your server to appear in the public list at all, `VisibleInGamesList` in the `autoconfig.ini` has to be set to `True`. If it is set to `False`, your server is still reachable – but only through a direct connection.
+> For your server to appear in the public list at all, the **Listed in the server list** switch in the **General** section of the **Config Editor** has to be on (the `autoconfig.ini` then contains `VisibleInGamesList = True`). If it is off, your server is still reachable – but only through a direct connection.
 
 ## Connect directly via IP
 
@@ -76,7 +76,7 @@ If a game password is set for your server, you are asked for it when joining. Th
 > If your server does not appear in the list, check the following in order:
 >
 > - Is the server running in the **dashboard** and has it finished starting?
-> - Is `VisibleInGamesList` in the `autoconfig.ini` set to `True`?
+> - Is the **Listed in the server list** switch in the **Config Editor** on?
 > - Are you really using the IP address and Game Port from the **dashboard**?
 >
 > Freshly started servers need a moment before they show up in the server list. Through a direct connection you reach your server immediately.
@@ -94,4 +94,4 @@ If a game password is set for your server, you are asked for it when joining. Th
 > Soldat 2 has no dedicated Query Port – server queries run through the same port as the game itself. You can see which ports apply to your server in the **dashboard**.
 
 > [!WARNING]
-> Ports, server name and game password are written from the **dashboard** into the `autoconfig.ini` on every server start. If you enter these values into the file by hand, they are overwritten on the next start – always change them in the dashboard instead.
+> Ports and game password are written from the **dashboard** into the `autoconfig.ini` on every server start, and the dashboard passes the server name directly to the server on start. If you enter these values into the file by hand, they do not apply. You therefore change the server name and game password in the **Config Editor** in the **Server name** and **Server password** fields. EmeraldHost assigns the ports automatically, they cannot be changed.

@@ -6,7 +6,7 @@ description: "Backup eines Soldat Servers erstellen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soldat"]
 author: "EmeraldHost Team"
@@ -43,8 +43,6 @@ Den genauen Ablauf zum Erstellen, Verwalten und Wiederherstellen eines Backups f
 
 Möchtest Du nur die wichtigsten Dateien sichern, lade sie Dir per [SFTP](/tutorials/gameserver/establish-sftp-connection) herunter.
 
-Klassischer Soldat-Server:
-
 | Datei oder Ordner | Inhalt |
 |-------------------|--------|
 | `soldat.ini` | Hauptkonfiguration des Servers |
@@ -52,23 +50,9 @@ Klassischer Soldat-Server:
 | `mapslist.txt` | Kartenrotation |
 | `banned.txt` | Gebannte IP-Adressen |
 | `remote.txt` | Dauerhafte Adminliste |
-| Maps-Ordner | Deine eigenen `.pms`-Karten |
+| `maps/` | Deine eigenen `.pms`-Karten |
 | `scripts/` | Deine Server-Scripts |
 | `logs/` | Protokolle, unter anderem `gamestat.txt` |
-
-OpenSoldat:
-
-| Datei oder Ordner | Inhalt |
-|-------------------|--------|
-| `configs/` | Serverkonfiguration inklusive `server.cfg` |
-| `maps/` | Deine eigenen `.pms`-Karten |
-| `mods/` | Deine `.smod`-Mod-Pakete |
-| `scripts/` | Deine Server-Scripts |
-| `logs/` | Protokolle |
-| `demos/` | Aufgezeichnete Runden, falls Du die Aufzeichnung nutzt |
-
-> [!NOTE]
-> Welche der beiden Varianten bei Dir läuft, erkennst Du daran, ob im Hauptverzeichnis eine `soldat.ini` oder ein Ordner `configs` mit einer `server.cfg` liegt.
 
 > [!WARNING]
 > Stoppe Deinen Server, bevor Du ein Backup erstellst oder wiederherstellst. So ist sichergestellt, dass keine Datei gerade beschrieben wird – der Server schreibt unter anderem `banned.txt` und die Logdateien im laufenden Betrieb.

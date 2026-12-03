@@ -6,7 +6,7 @@ description: "Schritt-für-Schritt-Anleitung, wie Du den World-Seed auf Deinem M
 tags: []
 date: "2025-06-27"
 visibility: "public"
-updated: "2026-07-20"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-bedrock"]
 author: "EmeraldHost Team"
@@ -19,34 +19,28 @@ sort: 17
 related: ["gameserver/minecraft-bedrock/change-view-distance", "gameserver/minecraft-bedrock/change-world-border", "gameserver/minecraft-bedrock/create-backup", "gameserver/minecraft-bedrock/delete-world"]
 ---
 
-Der World-Seed legt fest, wie die Welt generiert wird. Er wirkt sich **nur auf neu generierte Welten** aus – Du musst Deine bestehende Welt daher vorher löschen.
+Der World-Seed legt fest, wie die Welt generiert wird. Er wirkt sich **nur auf neu generierte Welten** aus – Deine bestehende Welt behält ihren Seed. Damit der neue Seed greift, braucht der Server deshalb eine neue Welt.
 
-> [!CAUTION]
-> Deine aktuelle Welt geht dabei unwiderruflich verloren. Erstelle vorher ein [Backup](/tutorials/gameserver/minecraft-bedrock/create-backup), falls Du sie später noch benötigst.
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Minecraft Bedrock Edition Servers.
 
-1. **Server stoppen**\
-   Stoppe Deinen Server über die Verwaltung.
-
-2. **Datei-Browser öffnen**\
-   Öffne den Datei-Browser oder verbinde Dich per [SFTP](/tutorials/gameserver/establish-sftp-connection) mit Deinem Server.
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
 3. **Seed eintragen**\
-   Öffne die Datei `server.properties`, suche den Eintrag `level-seed=` und trage den gewünschten Seed ein:
+   Trage in der Gruppe **Welt** im Feld **Seed** den gewünschten Seed ein, zum Beispiel `1111132940`. Der Config-Editor schreibt ihn als `level-seed` in die Datei `server.properties`.
 
-   ```text
-   level-seed=1111132940
-   ```
-
-   Speichere die Datei anschließend.
-
-4. **Alte Welt löschen**\
-   Wechsle in den Ordner `worlds` und lösche dort den Ordner `Bedrock level`. Ohne diesen Schritt lädt der Server einfach Deine alte Welt weiter und der neue Seed bleibt wirkungslos.
+4. **Neue Welt festlegen**\
+   Trage im Feld **Weltname** in derselben Gruppe einen neuen Namen ein. Der Server erzeugt beim nächsten Start unter diesem Namen eine neue Welt mit Deinem Seed, Deine alte Welt bleibt im Ordner `worlds` erhalten.
 
    > [!NOTE]
-   > Hast Du in der `server.properties` unter `level-name` einen eigenen Weltnamen eingetragen, heißt der Ordner entsprechend anders.
+   > Möchtest Du den bisherigen Weltnamen behalten, lösche stattdessen Deine alte Welt, wie unter [Welt löschen](/tutorials/gameserver/minecraft-bedrock/delete-world) beschrieben. Ohne einen dieser beiden Schritte lädt der Server einfach Deine alte Welt weiter und der neue Seed bleibt wirkungslos.
 
-5. **Server starten**\
-   Starte Deinen Server. Die Welt wird nun mit Deinem neuen Seed erzeugt.
+5. **Speichern und neu starten**\
+   Klicke auf **Prüfen und speichern** und wähle **Neu starten**. Die Welt wird nun mit Deinem neuen Seed erzeugt.
+
+> [!CAUTION]
+> Löschst Du Deine alte Welt, geht sie unwiderruflich verloren. Erstelle vorher ein [Backup](/tutorials/gameserver/minecraft-bedrock/create-backup), falls Du sie später noch benötigst.
 
 > [!TIP]
-> Den Seed einer bestehenden Welt findest Du heraus, indem Du im Spiel den Befehl `/seed` eingibst. Lässt Du `level-seed=` leer, generiert der Server einen zufälligen Seed.
+> Den Seed einer bestehenden Welt findest Du heraus, indem Du im Spiel den Befehl `/seed` eingibst. Lässt Du das Feld **Seed** leer, generiert der Server einen zufälligen Seed.

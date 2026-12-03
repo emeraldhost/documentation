@@ -6,7 +6,7 @@ description: "Step-by-step instructions on how to activate private islands on yo
 tags: []
 date: "2025-10-13"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["aloft"]
 author: "EmeraldHost Team"
@@ -19,17 +19,16 @@ sort: 1
 related: ["gameserver/aloft/add-admin", "gameserver/aloft/add-savegame", "gameserver/aloft/change-number-of-islands", "gameserver/aloft/change-server-name"]
 ---
 
-1. **Open dashboard**\
-   Open your dashboard and select your Aloft server.
+With protected home islands, nobody else can change anything on the home island a player spawns on. The setting is off out of the box.
 
-2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
+1. **Open the Config Editor**\
+   Open the dashboard of your Aloft server and click **Config Editor** in the left sidebar.
 
-3. **Find private islands**\
-   Scroll down to "Private Islands".
+2. **Find the setting**\
+   On the left under **Settings**, click the **General** category. There you find the **Protected home islands** setting.
 
-4. **Enable setting**\
-   Set the value to `true`.
+3. **Turn the setting on**\
+   Turn on **Protected home islands**.
 
-5. **Restart server**\
-   Restart your server so that the changes are applied.
+4. **Review and save**\
+   Click **Review and save**. If your server is running, choose **Restart** under **When saving** in the **Save changes** dialog and confirm with **Stop, save and start**. The setting is passed on at startup and only takes effect after a restart.

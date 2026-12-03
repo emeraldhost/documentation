@@ -6,6 +6,7 @@ description: "Set server logo on a Rust server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -18,19 +19,19 @@ sort: 13
 related: ["gameserver/rust/join-server", "gameserver/rust/set-custom-map-url", "gameserver/rust/set-server-image", "gameserver/rust/set-server-url"]
 ---
 
-The server logo is a circular image shown in the Rust+ app.
+The server logo is an image that shows next to your server in the server list. The Rust+ app shows it as a circular logo.
 
 > [!NOTE]
-> The circular server logo for the Rust+ app. Expects an image URL.
+> Expects a link to an image that starts with `http://` or `https://`.
 
 1. **Open dashboard**\
    Open the dashboard of your server.
 
 2. **Open the Config Editor**\
-   Navigate to the **Config Editor**.
+   Navigate to the **Config Editor** and switch to **Expert mode**. Only there you see the **Logo (URL)** field.
 
 3. **Set server logo**\
-   Enter the desired image URL in the **Server Logo** field and save the setting.
+   In the **General** section, enter the desired image URL in the **Logo (URL)** field and save the setting.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.

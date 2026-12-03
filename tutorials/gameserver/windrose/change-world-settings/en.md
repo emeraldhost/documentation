@@ -6,7 +6,7 @@ description: "Change world settings on a Windrose server"
 tags: []
 date: "2026-04-14"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["windrose"]
 author: "EmeraldHost Team"
@@ -53,7 +53,7 @@ The easiest way: create a world in Windrose with your desired settings and copy 
    ```
 
 6. **Adjust the island ID**\
-   Set the [island ID](/tutorials/gameserver/windrose/set-island-id) in the dashboard to the value of the copied world so your server loads it.
+   In the dashboard, enter the ID of the world in the **Island ID** field in **Expert mode** of the **Config Editor** so your server loads it, see [Set Island ID](/tutorials/gameserver/windrose/set-island-id).
 
 7. **Start the server**\
    Start your server.

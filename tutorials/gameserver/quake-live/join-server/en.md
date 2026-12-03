@@ -6,7 +6,7 @@ description: "Join a Quake Live server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["quake-live"]
 author: "EmeraldHost Team"
@@ -67,7 +67,7 @@ The console is the most reliable way onto your server.
 
 ## Connect to a password-protected server
 
-If you set a **Server Password** in the dashboard, you have to set it in the game before connecting.
+If your server has a password (server variable `g_password`), you have to set it in the game before connecting.
 
 1. **Set the password**\
    Enter the following command in the console:
@@ -93,10 +93,10 @@ If you set a **Server Password** in the dashboard, you have to set it in the gam
    Open the server list from the main menu.
 
 2. **Search for the server**\
-   Search for the name you set as **Server Name** in the dashboard.
+   Search for the name of your server (server variable `sv_hostname`).
 
 > [!WARNING]
-> For your server to be listed publicly, **Server Type** in the dashboard has to be set to `2` (Internet). `0` means offline and `1` limits the server to the local network. In addition `sv_master "1"` has to be set – only then does the server register with the master server and answer queries. Connecting directly through the console works regardless of this.
+> For your server to be listed publicly, `sv_serverType` has to be set to `2` (Internet). The dashboard starts your server with this value. `0` means offline and `1` limits the server to the local network. In addition `sv_master "1"` has to be set – only then does the server register with the master server and answer queries. Connecting directly through the console works regardless of this.
 
 > [!TIP]
 > Server tags make it easier to find your server in the browser again. Add them to `/baseq3/server.cfg`, for example:

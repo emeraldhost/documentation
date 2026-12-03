@@ -37,7 +37,7 @@ With the **Console** in the dashboard you see the screen of your root server dir
 2. **Start the console**\
    Click the screen icon **Console** in the header. The console opens in its own browser window.
 
-   ![Status bar of a rootserver with the monitor icon "Console" highlighted](images/01-konsole-oeffnen.webp)
+   ![Status bar of a rootserver with the monitor icon "Console" highlighted](images/01-konsole-oeffnen.en.webp)
 
 3. **Log in**\
    Click into the console window and log in. On Linux the user is `root`, on Windows `Administrator`. You find the password in the **Overview** under **Root Password**, see [Show or reset the root password](/tutorials/rootserver/dashboard/show-or-reset-root-password).

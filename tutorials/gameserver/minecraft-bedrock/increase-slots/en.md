@@ -6,7 +6,7 @@ description: "Step-by-step instructions on how to increase the slots on your Min
 tags: []
 date: "2025-06-19"
 visibility: "public"
-updated: "2026-03-19"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["minecraft-bedrock"]
 author: "EmeraldHost Team"
@@ -19,24 +19,19 @@ sort: 14
 related: ["gameserver/minecraft-bedrock/enable-allowlist", "gameserver/minecraft-bedrock/grant-op-rights", "gameserver/minecraft-bedrock/join-server", "gameserver/minecraft-bedrock/kick-ban-players"]
 ---
 
-1. **Open dashboard**\
-   Open your dashboard and select your Minecraft Bedrock Edition server.
+1. **Open the dashboard**\
+   Open the dashboard of your Minecraft Bedrock Edition server.
 
-2. **Open file browser**\
-   Go to the file browser.
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-3. **Open config**\
-   Open the file `server.properties`.
+3. **Adjust the number of players**\
+   In the **General** group, enter the desired number in the **Maximum players** field. Values from `1` to `100` are allowed, after the installation it is set to `10`.
 
-4. **Find entry**\
-   Look for the following entry:
+4. **Save and restart**\
+   Click **Review and save** and choose **Restart**.
 
-    ```text
-    max-players=10
-    ```
-
-5. **Change value**\
-   Change the value to the desired number of players.
+The Config Editor writes the value as `max-players` to the `server.properties` file.
 
 > [!WARNING]
 > Important: Make sure that your server has enough resources (such as RAM and CPU) to support the increased number of players.

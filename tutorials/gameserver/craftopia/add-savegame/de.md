@@ -6,6 +6,7 @@ description: "Savegame auf einem Craftopia Server hinzufügen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["craftopia"]
 author: "EmeraldHost Team"
@@ -21,17 +22,17 @@ related: ["gameserver/craftopia/create-backup", "gameserver/craftopia/download-s
 Die Welten Deines Craftopia Servers liegen im Ordner `DedicatedServerSave` im Hauptverzeichnis Deines Servers – also dort, wo auch die `ServerSetting.ini` liegt. Die eigentlichen Weltdateien liegen darin im Unterordner `Worlds`.
 
 > [!IMPORTANT]
-> Zusätzlich zum Hochladen musst Du den **Weltnamen** in der `ServerSetting.ini` eintragen. Stimmt der Name nicht mit der hochgeladenen Welt überein, legt der Server beim Start einfach eine neue, leere Welt an.
+> Zusätzlich zum Hochladen musst Du den Namen der Welt in der Verwaltung im **Config-Editor** im Feld **Weltname** eintragen. Stimmt der Name nicht mit der hochgeladenen Welt überein, legt der Server beim Start einfach eine neue, leere Welt an.
 
 ## Wo liegen die Daten?
 
 | Pfad auf dem Server | Inhalt |
 |---------------------|--------|
 | `/DedicatedServerSave/Worlds/` | Die Weltdateien Deines Servers |
-| `/ServerSetting.ini` | Servereinstellungen, unter anderem der Weltname |
+| `/ServerSetting.ini` | Servereinstellungen, unter anderem der Weltname, den die Verwaltung bei jedem Start aus dem Config-Editor einträgt |
 
 > [!NOTE]
-> Wo der Spielstand abgelegt wird, steuert der Wert `savePath` im Abschnitt `[Save]` der `ServerSetting.ini`. Standardmäßig steht dort `DedicatedServerSave/`. Hast Du den Wert geändert, gilt der von Dir eingetragene Ordner.
+> Wo der Spielstand abgelegt wird, steuert der Wert `savePath` im Abschnitt `[Save]` der `ServerSetting.ini`. Nach der Installation steht dort `/home/container/DedicatedServerSave/`, also der Ordner `DedicatedServerSave` im Hauptverzeichnis Deines Servers. Hast Du den Wert geändert, gilt der von Dir eingetragene Ordner.
 
 ## Lokalen Spielstand finden
 
@@ -49,7 +50,7 @@ Die Welten Deines Craftopia Servers liegen im Ordner `DedicatedServerSave` im Ha
    > `PPSave` ist das Speicherformat seit dem Seamless-Update. Der daneben liegende Ordner `Save` enthält alte Spielstände aus der Zeit davor – diese lassen sich nicht auf einen aktuellen Server übertragen.
 
 3. **Weltnamen notieren**\
-   Merke Dir den Namen der Welt, die Du übertragen möchtest – genau so, wie er im Spiel angezeigt wird. Du brauchst ihn gleich für die `ServerSetting.ini`.
+   Merke Dir den Namen der Welt, die Du übertragen möchtest – genau so, wie er im Spiel angezeigt wird. Du brauchst ihn gleich für das Feld **Weltname** im Config-Editor.
 
 ## Savegame hochladen
 
@@ -76,26 +77,24 @@ Die Welten Deines Craftopia Servers liegen im Ordner `DedicatedServerSave` im Ha
    Lade die Datei Deiner Welt aus dem lokalen Ordner `PPSave\Worlds` in `/DedicatedServerSave/Worlds/` hoch.
 
    > [!NOTE]
-   > Im Ordner `Worlds` können mehrere Welten nebeneinander liegen. Geladen wird die Welt, deren Name in der `ServerSetting.ini` eingetragen ist.
+   > Im Ordner `Worlds` können mehrere Welten nebeneinander liegen. Geladen wird die Welt, deren Name im Feld **Weltname** eingetragen ist.
 
 6. **Weltnamen eintragen**\
-   Öffne die Datei `/ServerSetting.ini` und trage im Abschnitt `[GameWorld]` beim Wert `name` den Namen Deiner Welt ein:
+   Öffne in der Verwaltung den **Config-Editor** und trage im Feld **Weltname** den Namen Deiner Welt ein. Der Name darf höchstens 28 Zeichen lang sein. Speichere die Einstellung.
 
-   ```ini
-   [GameWorld]
-   name=MeineWelt
-   ```
+   > [!NOTE]
+   > Die Verwaltung schreibt den Weltnamen bei jedem Start als `name` in den Abschnitt `[GameWorld]` der `ServerSetting.ini`. Ein Name, den Du direkt in der Datei einträgst, wird dabei überschrieben.
 
 7. **Server starten**\
-   Speichere alle Änderungen und starte Deinen Server. Beim Start wird jetzt Deine hochgeladene Welt geladen.
+   Starte Deinen Server. Beim Start wird jetzt Deine hochgeladene Welt geladen.
 
 > [!CAUTION]
 > **Weltname muss exakt passen**\
 > Groß- und Kleinschreibung sowie Leerzeichen müssen exakt übereinstimmen. Findet der Server unter dem eingetragenen Namen keine Welt, erzeugt er stillschweigend eine neue – Deine hochgeladene Welt bleibt dann zwar auf der Platte, wird aber nicht geladen.
 
 > [!WARNING]
-> **Änderungen immer in der ServerSetting.ini**\
-> Trage Deine Änderungen ausschließlich in der `ServerSetting.ini` ein. Eine daneben liegende `DefaultServerSetting.ini` ist nur die mitgelieferte Vorlage und wird vom Server nicht als Deine Konfiguration verwendet.
+> **Einstellungen im Config-Editor oder in der ServerSetting.ini**\
+> Ändere den Weltnamen immer im **Config-Editor**. Weitere Einstellungen wie Schwierigkeit, Spielmodus oder maximale Spieler findest Du ebenfalls dort, sie landen in der `ServerSetting.ini`. Eine daneben liegende `DefaultServerSetting.ini` ist nur die mitgelieferte Vorlage und wird vom Server nicht als Deine Konfiguration verwendet.
 
 > [!WARNING]
 > **Übertragung aus dem Einzelspieler**\

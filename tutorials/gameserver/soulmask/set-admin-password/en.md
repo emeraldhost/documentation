@@ -6,6 +6,7 @@ description: "Set admin password on a Soulmask server"
 tags: []
 date: "2026-04-10"
 visibility: "public"
+updated: "2026-12-03"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -27,10 +28,10 @@ You can set an admin password so that players can grant themselves admin rights 
    Navigate to the **Config Editor**.
 
 3. **Set admin password**\
-   Enter the desired admin password and save the setting.
+   In the **General** section, enter the desired password in the **Admin password** field and save the setting. Spaces and the characters `"`, comma and `)` are not allowed.
 
 4. **Restart the server**\
    Restart your server for the change to take effect.
 
 > [!TIP]
-> Choose a strong password and only share it with trusted players.
+> Only share the admin password with trusted players. Anyone with the password can grant themselves admin rights.
