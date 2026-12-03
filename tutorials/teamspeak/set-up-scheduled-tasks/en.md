@@ -65,7 +65,7 @@ This applies to creating, editing, pausing, deleting and manually running a task
 4. **Choose the action**\
    Under **Action**, choose what should happen automatically. The **Name** is suggested from the action and the schedule, but you can change it.
 
-   !["Create schedule" wizard at the "Action" step with the choice under "Action" (1) and the option "Only while the server is running" (2) highlighted](images/04-aktion-waehlen.webp)
+   !["Create schedule" wizard at the "Action" step with the choice under "Action" (1) and the option "Only while the server is running" (2) highlighted](images/04-aktion-waehlen.en.webp)
 
 5. **Only while the server is running**\
    If **Only while the server is running** is enabled, the run is skipped while your server is off. This option is not shown for the **Start** action. Then click **Next**.
@@ -76,12 +76,12 @@ This applies to creating, editing, pausing, deleting and manually running a task
    > [!NOTE]
    > All times are in your time zone. The wizard shows you which one that is.
 
-   !["Create schedule" wizard at the "Schedule" step with the choice between minutes, hours, weekly and monthly (1) and the "Next" button (2) highlighted](images/06-zeitplan-festlegen.webp)
+   !["Create schedule" wizard at the "Schedule" step with the choice between minutes, hours, weekly and monthly (1) and the "Next" button (2) highlighted](images/06-zeitplan-festlegen.en.webp)
 
 7. **Save the schedule**\
    In the **Overview**, check the action, the schedule and **The next runs**. **Change** takes you back to the matching step. Click **Save schedule**. The task is active right after saving.
 
-   !["Create schedule" wizard at the "Overview" step with action, schedule and the next runs and the "Save schedule" button highlighted (1)](images/07-zeitplan-speichern.webp)
+   !["Create schedule" wizard at the "Overview" step with action, schedule and the next runs and the "Save schedule" button highlighted (1)](images/07-zeitplan-speichern.en.webp)
 
 If there are **Presets** for your server, you find them below the list. Clicking a preset opens the wizard directly on the **Overview**, with every value already filled in.
 
@@ -91,7 +91,7 @@ If there are **Presets** for your server, you find them below the list. Clicking
 
 When you choose the **Backup** action, **Backup slots** shows how many slots are already in use. The **Auto-cleanup old backups** option is already switched on for a new backup schedule: once all slots are in use, the oldest backup is deleted.
 
-!["Create schedule" wizard with the action "Backup", the "Backup slots" display (1) and the enabled option "Auto-cleanup old backups" (2) highlighted](images/09-automatische-backups.webp)
+!["Create schedule" wizard with the action "Backup", the "Backup slots" display (1) and the enabled option "Auto-cleanup old backups" (2) highlighted](images/09-automatische-backups.en.webp)
 
 > [!WARNING]
 > Backups of your TeamSpeak server cannot be locked. With **Auto-cleanup old backups**, the oldest backup is always replaced. If you switch the option off and all slots are in use, no new backup is created and the run fails.

@@ -47,7 +47,7 @@ The **Server Information** box shows the most important data of your server:
 | **Location** | The data center your server is located in. |
 | **Expires** | When your booked runtime ends. One click opens the renewal dialog. |
 
-!["Server Information" card of a running TeamSpeak server with the status "Running" (1) and the IP address with port (2) highlighted](images/01-server-informationen.webp)
+!["Server Information" card of a running TeamSpeak server with the status "Running" (1) and the IP address with port (2) highlighted](images/01-server-informationen.en.webp)
 
 Below, you see whether automatic renewal is active. Learn how renewing works in [Renew services](/tutorials/general/billing/renew-services).
 
@@ -62,7 +62,7 @@ The **Resource Usage** box shows how many **Slots** are in use right now and how
 
 The server tree shows, in a box of its own below the name of your server, the channels and the users currently in them, as in the TeamSpeak client. The view refreshes by itself every 30 seconds.
 
-![Server tree with the server name, the channels Lobby, Minecraft and AFK and the users currently connected](images/02-server-baum.webp)
+![Server tree with the server name, the channels Lobby, Minecraft and AFK and the users currently connected](images/02-server-baum.en.webp)
 
 If "Failed to load TeamSpeak viewer" appears, your server cannot be reached right now, e.g. because it is stopped.
 
@@ -73,17 +73,17 @@ You find the buttons for this on the right in the header of your server.
 1. **Start the server**\
    If your server is **Offline**, click **Start**. The server starts right away, the status changes to **Starting** and then to **Running**.
 
-   ![Buttons of a stopped TeamSpeak server with the "Start" button highlighted (1) and "More" next to it](images/03-server-starten.webp)
+   ![Buttons of a stopped TeamSpeak server with the "Start" button highlighted (1) and "More" next to it](images/03-server-starten.en.webp)
 
 2. **Stop the server**\
    If your server is running, click **Stop**. The **Confirm Stop** dialog opens and points out that every currently connected user will be disconnected. Click **Stop** to turn the server off.
 
-   !["Confirm Stop" dialog with the notice that all connected users are disconnected and the "Stop" button highlighted (1)](images/04-stoppen-bestaetigen.webp)
+   !["Confirm Stop" dialog with the notice that all connected users are disconnected and the "Stop" button highlighted (1)](images/04-stoppen-bestaetigen.en.webp)
 
 3. **Restart the server**\
    Open the **More** dropdown and choose **Restart**, or click the restart icon in the status bar at the top. Confirm in the **Confirm Restart** dialog with **Restart**. The running server is interrupted briefly.
 
-   ![Header of a running TeamSpeak server with the "More" dropdown open and the "Restart" entry highlighted (1)](images/05-server-neu-starten.webp)
+   ![Header of a running TeamSpeak server with the "More" dropdown open and the "Restart" entry highlighted (1)](images/05-server-neu-starten.en.webp)
 
 > [!TIP]
 > If you hold Shift while clicking, the action runs without confirmation.
@@ -103,7 +103,7 @@ Under **Settings**, you change how your server appears in the TeamSpeak client. 
 3. **Save**\
    Click **Save**. You receive the message "Your settings have been saved."
 
-   !["Server Settings" card with server name, welcome message and security level 25 and the "Save" button highlighted (1)](images/06-einstellungen-speichern.webp)
+   !["Server Settings" card with server name, welcome message and security level 25 and the "Save" button highlighted (1)](images/06-einstellungen-speichern.en.webp)
 
 | Field | Meaning |
 | --- | --- |
@@ -129,7 +129,7 @@ Under **Metrics**, you see the history of your server as charts:
 
 At the top, you choose the period (**Hour**, **Day**, **Week**, **Month**, **Year**) and whether you want to see the average (**Ø**), the highest value (**Max**) or the lowest value (**Min**).
 
-![Header of the "Metrics" page with the periods Hour to Year with "Day" selected (1) and Ø, Max and Min with "Ø" selected (2)](images/07-metriken-zeitraum.webp)
+![Header of the "Metrics" page with the periods Hour to Year with "Day" selected (1) and Ø, Max and Min with "Ø" selected (2)](images/07-metriken-zeitraum.en.webp)
 
 ## More actions
 

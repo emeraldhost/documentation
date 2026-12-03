@@ -36,7 +36,7 @@ A **ban** locks a user out of your TeamSpeak server, e.g. by their IP address or
 2. **Open bans**\
    In the left sidebar, click **Bans**.
 
-   ![Sidebar of the TeamSpeak server with the "Management" group and the "Bans" entry highlighted (1)](images/02-bans-oeffnen.webp)
+   ![Sidebar of the TeamSpeak server with the "Management" group and the "Bans" entry highlighted (1)](images/02-bans-oeffnen.en.webp)
 
 3. **Check the list**\
    The table shows all active bans. If there are many entries, the **Search bans...** field helps you.
@@ -66,7 +66,7 @@ The times under **Created** and **Expires** are shown in UTC.
 2. **Check the ban**\
    The **Delete Ban** dialog opens. It shows you **Target**, **Reason** and **Banned by** once more, so you lift the right ban.
 
-   !["Delete Ban" dialog with the target, reason and creator of the ban highlighted (1)](images/05-ban-pruefen.webp)
+   !["Delete Ban" dialog with the target, reason and creator of the ban highlighted (1)](images/05-ban-pruefen.en.webp)
 
 3. **Confirm**\
    Click **Delete Ban**. You receive the message "The ban has been lifted." The user can join your server again right away.
