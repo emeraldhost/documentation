@@ -44,7 +44,7 @@ Domains are transferred in a separate way, see [Transfer a domain to another tea
 2. **Select Transfer Server**\
    Select **Transfer Server**. The dialog offers the tabs **Change Team** and **Transfer to User**.
 
-   ![Open "Actions" dropdown in the server management (1) with the "Transfer Server" entry highlighted (2)](images/02-server-uebertragen-waehlen.webp)
+   ![Open "Actions" dropdown in the server management (1) with the "Transfer Server" entry highlighted (2)](images/02-server-uebertragen-waehlen.en.webp)
 
 If the entry is greyed out, you lack the **Transfer Server** permission, the server has expired or is suspended, or it is a trial server.
 
@@ -59,7 +59,7 @@ If the entry is greyed out, you lack the **Transfer Server** permission, the ser
 3. **Move the server**\
    Click **Move now**. The move takes effect immediately, and you land on the dashboard start page.
 
-   !["Transfer Server" dialog with the "Change Team" tab (1), the selected target team max.mustermann's Team (2) and the "Move now" button (3)](images/03-in-eigenes-team-verschieben.webp)
+   !["Transfer Server" dialog with the "Change Team" tab (1), the selected target team max.mustermann's Team (2) and the "Move now" button (3)](images/03-in-eigenes-team-verschieben.en.webp)
 
 > [!NOTE]
 > If you don't own any other teams, you see the notice "You don't own any other teams to move this server to." You learn how to create a team in [Create and switch teams and invite members](/tutorials/general/teams/create-and-switch-teams).
@@ -75,7 +75,7 @@ If the entry is greyed out, you lack the **Transfer Server** permission, the ser
 3. **Send the request**\
    Click **Send request**. The recipient has 7 days to accept the request.
 
-   !["Transfer Server" dialog with the "Transfer to User" tab (1), the "Recipient" field with the username luca (2) and the "Send request" button (3)](images/03-an-anderen-nutzer-uebertragen.webp)
+   !["Transfer Server" dialog with the "Transfer to User" tab (1), the "Recipient" field with the username luca (2) and the "Send request" button (3)](images/03-an-anderen-nutzer-uebertragen.en.webp)
 
 > [!IMPORTANT]
 > Check the recipient carefully. Once they accept the request, the server belongs to them and you no longer have access to it.
@@ -97,7 +97,7 @@ If someone offers you a server, you receive a notification, and **Incoming serve
 1. **Open the request**\
    On the dashboard start page, click **Accept** on the transfer. The **Accept Server Transfer** dialog opens.
 
-   !["Incoming server transfer" notice on the dashboard start page with the "Accept" button highlighted](images/01-uebertragung-annehmen.webp)
+   !["Incoming server transfer" notice on the dashboard start page with the "Accept" button highlighted](images/01-uebertragung-annehmen.en.webp)
 
 2. **Review the server**\
    The first step shows the **Server Details**: who sends you the server, its configuration and booked **Addons**.
@@ -105,12 +105,12 @@ If someone offers you a server, you receive a notification, and **Incoming serve
 3. **Select the target team**\
    Under **Target Team**, select the team that should receive the server. You must own this team; your personal team is always available.
 
-   !["Accept Server Transfer" dialog, "Select Team" step: the "Target team" picker set to max.mustermann's Team (1)](images/03-ziel-team-waehlen.webp)
+   !["Accept Server Transfer" dialog, "Select Team" step: the "Target team" picker set to max.mustermann's Team (1)](images/03-ziel-team-waehlen.en.webp)
 
 4. **Confirm the transfer**\
    Review the summary with price, expiry date and connection address and click **Accept Transfer**. Afterwards you work directly in the selected team.
 
-   !["Accept Server Transfer" dialog, "Confirm" step: monthly price, expiry date and connection address of the server Baumeister Lobby (1), below it the transfer summary from luca to max.mustermann's Team, and the "Accept Transfer" button (2)](images/04-transfer-annehmen.webp)
+   !["Accept Server Transfer" dialog, "Confirm" step: monthly price, expiry date and connection address of the server Baumeister Lobby (1), below it the transfer summary from luca to max.mustermann's Team, and the "Accept Transfer" button (2)](images/04-transfer-annehmen.en.webp)
 
 If you do not want to take over the server, click **Decline** and confirm with **Decline** in the **Decline transfer?** dialog. The server then stays with its current owner, who can offer it to you again later.
 

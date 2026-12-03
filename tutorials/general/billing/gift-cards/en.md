@@ -71,7 +71,7 @@ To redeem a code, you need an EmeraldHost account with a confirmed email address
 1. **Open the menu**\
    In the dashboard, click your profile picture at the top right and choose **Redeem Gift Card**. The **Redeem gift code** dialog opens.
 
-   ![Open menu under the profile picture with the "Redeem Gift Card" entry highlighted](images/07-gutschein-einloesen-menue.webp)
+   ![Open menu under the profile picture with the "Redeem Gift Card" entry highlighted](images/07-gutschein-einloesen-menue.en.webp)
 
 2. **Enter the code**\
    Enter your code in the **Gift code** field and click **Redeem now**.

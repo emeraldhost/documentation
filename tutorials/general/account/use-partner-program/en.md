@@ -53,12 +53,12 @@ When you open the affiliate program for the first time, we automatically create 
 2. **Create a link**\
    Click **Create link**. The **Create Affiliate Link** dialog opens.
 
-   !["Affiliate Links" page with "1 of 10 links used", the default link and the "Create link" button highlighted](images/02-affiliate-link-erstellen.webp)
+   !["Affiliate Links" page with "1 of 10 links used", the default link and the "Create link" button highlighted](images/02-affiliate-link-erstellen.en.webp)
 
 3. **Enter a name**\
    Enter a label under **Link Name**, e.g. "YouTube Video" or "Instagram Bio", and click **Create Link**.
 
-   !["Create Affiliate Link" dialog with "YouTube Video" in the "Link Name" field (1) and the "Create Link" button (2) highlighted](images/03-link-namen-vergeben.webp)
+   !["Create Affiliate Link" dialog with "YouTube Video" in the "Link Name" field (1) and the "Create Link" button (2) highlighted](images/03-link-namen-vergeben.en.webp)
 
 Once you have reached your link limit, you can only create a new link after deleting an existing one.
 
@@ -66,7 +66,7 @@ Once you have reached your link limit, you can only create a new link after dele
 
 Each link has a menu with these actions:
 
-!["Standard-Link" row with the menu open showing Copy link, QR code and Edit, "Copy link" highlighted](images/04-link-teilen-menue.webp)
+!["Standard-Link" row with the menu open showing Copy link, QR code and Edit, "Copy link" highlighted](images/04-link-teilen-menue.en.webp)
 
 | Action | Description |
 | ------ | ----------- |

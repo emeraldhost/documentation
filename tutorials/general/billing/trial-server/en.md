@@ -39,7 +39,7 @@ With a **trial server** you try out a game server for free for a limited trial t
 4. **Start the trial**\
    The **Order Summary** shows the length of the trial time. Click **Try for free**. If you are not signed in, it says **Log in** instead.
 
-   ![Order summary of a trial server with a 24 hour trial, total price 0.00 € and the "Try for free" button highlighted](images/04-test-starten.webp)
+   ![Order summary of a trial server with a 24 hour trial, total price 0.00 € and the "Try for free" button highlighted](images/04-test-starten.en.webp)
 
 5. **Open the server**\
    You see "Your trial server is being set up. You will find it in your overview shortly." Then open the **Dashboard** in the left sidebar, where your trial server appears.
@@ -100,7 +100,7 @@ You open the **Convert trial server** dialog in several ways:
 4. **Check the overview**\
    The **Overview** shows your selection, the future expiry date under **Then runs until** and the **Total**. Tick the confirmation below the overview, otherwise the button stays locked. The linked [withdrawal](https://emeraldhost.de/en/legal/withdrawal) page explains what it means.
 
-   !["Convert trial server" dialog at the "Overview" step, scrolled down: "Then runs until" and the saved credit card, the "Your server moves in the process" notice, the total of €6.00 (1), the ticked confirmation about the right of withdrawal (2) and the enabled "Convert now" button (3)](images/09-uebersicht-pruefen.webp)
+   !["Convert trial server" dialog at the "Overview" step, scrolled down: "Then runs until" and the saved credit card, the "Your server moves in the process" notice, the total of €6.00 (1), the ticked confirmation about the right of withdrawal (2) and the enabled "Convert now" button (3)](images/09-uebersicht-pruefen.en.webp)
 
 5. **Convert**\
    Click **Convert now**. If you do not pay entirely with balance, we forward you to our payment provider.

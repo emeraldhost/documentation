@@ -42,17 +42,17 @@ You find all teams you are a member of in the left sidebar under **My Teams**. Y
 2. **Open the dialog**\
    Click **Create Team**. The **Create New Team** dialog opens.
 
-   ![Header of the "My Teams" page with the "Create Team" button highlighted](images/02-team-erstellen-button.webp)
+   ![Header of the "My Teams" page with the "Create Team" button highlighted](images/02-team-erstellen-button.en.webp)
 
 3. **Set the team details**\
    Enter a name with 2 to 50 characters under **Team Name**. Under **Team Avatar**, upload an image with **Upload** (.png, .jpg, .jpeg, .webp or .gif, up to 10 MB) or pick a symbol under **or choose an icon** together with a **Color**. Click **Next**.
 
-   !["Create New Team" dialog, "Team Details" step: "Team Name" Minecraft-Freunde (1), the "Upload" button for your own image (2) or the "or choose an icon" picker with a color (3)](images/03-team-details-festlegen.webp)
+   !["Create New Team" dialog, "Team Details" step: "Team Name" Minecraft-Freunde (1), the "Upload" button for your own image (2) or the "or choose an icon" picker with a color (3)](images/03-team-details-festlegen.en.webp)
 
 4. **Invite members (optional)**\
    Enter an **Email Address** and choose a **Role**: **Admin**, **Moderator** or **User**. With **Add another** you invite up to 10 people at once. You can also leave this step empty and invite members later.
 
-   !["Create New Team" dialog, "Invite Members" step: one invitation with email address and role (1), below it the "Add another" button](images/04-mitglieder-einladen-optional.webp)
+   !["Create New Team" dialog, "Invite Members" step: one invitation with email address and role (1), below it the "Add another" button](images/04-mitglieder-einladen-optional.en.webp)
 
 5. **Create the team**\
    Click **Create Team**. If you entered people, the button reads e.g. **Create team & invite 2**.
@@ -70,7 +70,7 @@ There are several ways to switch to another team:
 - Click your avatar in the top right and pick a team under **My Teams**.
 - Open **My Teams**, click the menu (**⋮**) of a team under **Other Teams** and select **Switch to Team**.
 
-  ![Team card under "Other Teams" with its menu (⋮) open and the "Switch to Team" entry highlighted](images/01-zum-team-wechseln.webp)
+  ![Team card under "Other Teams" with its menu (⋮) open and the "Switch to Team" entry highlighted](images/01-zum-team-wechseln.en.webp)
 
 After the switch, the message **Team switched** appears. If you were on the page of a server or domain of the old team, you land on the overview. On a ticket a team member shared, you land on the ticket list.
 
@@ -100,12 +100,12 @@ The owner and every member with the **Invite Members** permission can invite peo
 2. **Start the invitation**\
    Click **Invite Member** on the current team. For another team, you find **Invite Member** in the menu (**⋮**) of its card. The **Members** dialog opens with the **New invitation** form.
 
-   ![Card of the current team on "My Teams" with the "Invite Member" button highlighted](images/02-einladung-starten.webp)
+   ![Card of the current team on "My Teams" with the "Invite Member" button highlighted](images/02-einladung-starten.en.webp)
 
 3. **Choose address and role**\
    Enter the person's **Email Address** and choose their **Role**.
 
-   !["Members" dialog with the "New invitation" form: "Email Address" field with mia@emerald.game (1) and the "Role" picker set to User (2)](images/03-adresse-und-rolle-waehlen.webp)
+   !["Members" dialog with the "New invitation" form: "Email Address" field with mia@emerald.game (1) and the "Role" picker set to User (2)](images/03-adresse-und-rolle-waehlen.en.webp)
 
 4. **Send the invitation**\
    Click **Send invitation**. The person receives an email with an invitation link. The invitation is valid for 7 days.
@@ -125,7 +125,7 @@ If you received an invitation, you have two options:
 - **In the dashboard**\
   Open **My Teams**. Under **Pending Invitations** you see who invited you, your role and when the invitation expires. Click **Accept** or **Decline**.
 
-  !["Pending Invitations" section on "My Teams": invitation to the team Redstone Werkstatt from luca with role and expiry date, the "Decline" and "Accept" buttons highlighted](images/01-offene-einladungen.webp)
+  !["Pending Invitations" section on "My Teams": invitation to the team Redstone Werkstatt from luca with role and expiry date, the "Decline" and "Accept" buttons highlighted](images/01-offene-einladungen.en.webp)
 
 - **Via the link in the email**\
   If you are signed in with the invited address, click **Accept invitation** or **Decline**.
@@ -151,12 +151,12 @@ The invitation page can also show these states:
 2. **Select the invitation**\
    Open invitations are marked **Pending**. Select the invitation.
 
-   ![Member list in the "Members" dialog with the selected invitation to mia@emerald.game marked "Pending"](images/02-einladung-auswaehlen.webp)
+   ![Member list in the "Members" dialog with the selected invitation to mia@emerald.game marked "Pending"](images/02-einladung-auswaehlen.en.webp)
 
 3. **Revoke**\
    Under **Revoke invitation**, click **Revoke** and confirm with **Revoke** in the dialog of the same name. The link in the email stops working immediately.
 
-   !["Revoke invitation" box in the "Members" dialog with the "Revoke" button highlighted](images/03-einladung-zurueckziehen.webp)
+   !["Revoke invitation" box in the "Members" dialog with the "Revoke" button highlighted](images/03-einladung-zurueckziehen.en.webp)
 
 ## See who is active right now
 

@@ -60,12 +60,12 @@ The hint only shows this button after **Continue payment** was no longer possibl
 1. **Pay with balance**\
    Click **Pay with balance**. The **Pay with your balance?** dialog opens with the amount we take and your balance afterwards.
 
-   !["Payment for your order not completed yet" notice with "This payment can no longer be continued." and the "Pay with balance" button (1), next to it "Choose another payment method" and "Cancel order"](images/02-mit-guthaben-bezahlen.webp)
+   !["Payment for your order not completed yet" notice with "This payment can no longer be continued." and the "Pay with balance" button (1), next to it "Choose another payment method" and "Cancel order"](images/02-mit-guthaben-bezahlen.en.webp)
 
 2. **Confirm**\
    Confirm with **Pay with balance**. The order is carried out right away and the open payment is cancelled. If it still arrives, it is added to your account as balance.
 
-   !["Pay with your balance?" dialog with the amount of €12.00 that is charged and the remaining balance of €35.56, below it the "Pay with balance" button (1)](images/03-guthaben-bestaetigen.webp)
+   !["Pay with your balance?" dialog with the amount of €12.00 that is charged and the remaining balance of €35.56, below it the "Pay with balance" button (1)](images/03-guthaben-bestaetigen.en.webp)
 
 If your balance is not enough, you see "Your balance does not cover this order." How to top up is explained in [Top Up Balance](/tutorials/general/billing/top-up-balance).
 
@@ -76,7 +76,7 @@ This button also only appears after **Continue payment** was no longer possible,
 1. **Choose another payment method**\
    Click **Choose another payment method**. We close the old payment and forward you to a new payment page for the same order.
 
-   !["Payment for your order not completed yet" notice with "This payment can no longer be continued. Choose another payment method …" and the "Choose another payment method" button (1), next to it "Cancel order"](images/04-andere-zahlart-waehlen.webp)
+   !["Payment for your order not completed yet" notice with "This payment can no longer be continued. Choose another payment method …" and the "Choose another payment method" button (1), next to it "Cancel order"](images/04-andere-zahlart-waehlen.en.webp)
 
 2. **Pay again**\
    Pay there with another payment method. The price of your order stays the same.
@@ -91,7 +91,7 @@ If the first payment is still being processed by the payment provider, it cannot
 2. **Confirm**\
    Confirm with **Cancel order** or **Cancel switch**. With **Back** you keep the order. If you cancel a class switch, your server stays in its current class.
 
-   !["Cancel the order?" dialog with the note that the order will not be carried out, the buttons "Back" and "Cancel order" (1)](images/05-bestellung-abbrechen.webp)
+   !["Cancel the order?" dialog with the note that the order will not be carried out, the buttons "Back" and "Cancel order" (1)](images/05-bestellung-abbrechen.en.webp)
 
 > [!WARNING]
 > A cancelled order cannot be restored. If you want the server after all, you order again. If you did complete the payment shortly before, the amount is added to your account as balance, but the order is still not carried out.

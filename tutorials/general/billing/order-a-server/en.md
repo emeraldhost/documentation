@@ -54,12 +54,12 @@ For some game servers, the **Server Advisor** helps you find a suitable configur
 3. **Choose your play style**\
    In the **Configuration** step, choose your play style. If the product offers the **Performance Booster**, you can also turn on **Turbo Performance** here when your server needs extra CPU power. Click **Next**.
 
-   !["Server Advisor" dialog at the "Configuration" step with the play styles "Vanilla" (selected), "Plugins (Paper/Spigot)" and "Modpack (Forge/Fabric)" (1), the "Turbo Performance" switch under "Performance Booster" (2) and the "Next" button (3)](images/04-server-berater-spielstil.webp)
+   !["Server Advisor" dialog at the "Configuration" step with the play styles "Vanilla" (selected), "Plugins (Paper/Spigot)" and "Modpack (Forge/Fabric)" (1), the "Turbo Performance" switch under "Performance Booster" (2) and the "Next" button (3)](images/04-server-berater-spielstil.en.webp)
 
 4. **Check the recommendation**\
    In the **Your Recommendation** step, **Your Setup** shows the recommended equipment, and the bottom of the dialog shows the price per month. Under **Optional Upgrades** you add further improvements with **Add**, for example more resources or a longer runtime, and take them out again with **Remove**. If no location has room for the recommendation right now, it shows "No location is currently available for this configuration."
 
-   !["Server Advisor" dialog at the "Your Recommendation" step with the recommended setup under "Your Setup" for €6.00 per month (1), the "Optional Upgrades" with the "Add" button (2) and the "Apply configuration" button (3)](images/05-server-berater-empfehlung.webp)
+   !["Server Advisor" dialog at the "Your Recommendation" step with the recommended setup under "Your Setup" for €6.00 per month (1), the "Optional Upgrades" with the "Add" button (2) and the "Apply configuration" button (3)](images/05-server-berater-empfehlung.en.webp)
 
 5. **Apply the recommendation**\
    Click **Apply configuration**. The order form opens with the recommended values. You can still adjust everything there before you order.
@@ -72,7 +72,7 @@ If a game server is offered in several performance classes, you choose the class
 - The bottom of the tile shows the class's **Surcharge**, or **None** if it costs nothing extra.
 - A tile showing **No capacity right now** cannot be selected at the moment.
 
-!["Performance Booster" step with the selected tile "Standard" (surcharge "None") (1) and below it the tile "Performance" with the "Recommended" badge and the surcharge "+ €6.00"](images/06-performance-klasse-waehlen.webp)
+!["Performance Booster" step with the selected tile "Standard" (surcharge "None") (1) and below it the tile "Performance" with the "Recommended" badge and the surcharge "+ €6.00"](images/06-performance-klasse-waehlen.en.webp)
 
 You can switch the class later in your server's dashboard. To learn how, see [Change the performance class](/tutorials/gameserver/change-performance-class).
 
@@ -83,7 +83,7 @@ The order form consists of numbered steps. Which steps you see depends on the pr
 1. **Set the resources**\
    In the first steps you set the equipment, for example memory or storage. The names and available values depend on the product. If there are several performance classes, you also choose the class in these first steps (see above). For root servers you also choose the operating system here and give the server a name.
 
-   !["Memory" step with the slider set to 4 GB (1)](images/07-ressourcen-festlegen.webp)
+   !["Memory" step with the slider set to 4 GB (1)](images/07-ressourcen-festlegen.en.webp)
 
 2. **Choose SSH keys (root servers only)**\
    For root servers, choose in the **SSH Keys** step which keys you will use to log in later. With **Create new SSH key** you add one right away.
@@ -93,7 +93,7 @@ The order form consists of numbered steps. Which steps you see depends on the pr
 3. **Choose a location**\
    In the **Location** step you decide in which data center your server runs. The closer it is to you, the lower your ping, which is the delay of the connection. **Check ping** measures your ping to each location. **Recommended for your region** shows the location closest to you. This hint only appears when there are several locations to choose from.
 
-   !["Location" step with the location Cologne in Germany selected (1)](images/09-standort-waehlen.webp)
+   !["Location" step with the location Cologne in Germany selected (1)](images/09-standort-waehlen.en.webp)
 
 4. **Choose a runtime**\
    In the **Runtime** step you choose how long you pay for in advance. Longer runtimes are often cheaper, each tile shows its discount.
@@ -124,7 +124,7 @@ The order form consists of numbered steps. Which steps you see depends on the pr
 3. **Choose a team**\
    In the **Team** step you decide which team the server belongs to. Members of this team get access according to their role, see [Manage roles and permissions](/tutorials/general/teams/manage-roles-and-permissions). A greyed-out team shows the hint "You do not have permission to place orders for this team."
 
-   !["Team" step with your own teams, the team "Pixelschmiede Community" selected (1)](images/13-team-waehlen.webp)
+   !["Team" step with your own teams, the team "Pixelschmiede Community" selected (1)](images/13-team-waehlen.en.webp)
 
 If you want to change something in the configuration, click **Change configuration** in the **Order Summary**.
 

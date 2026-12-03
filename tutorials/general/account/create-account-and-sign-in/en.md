@@ -127,12 +127,12 @@ You can sign out at any time by clicking your profile picture or username in the
 2. **Open the dialog**\
    In the **Password** card, click **Change**. The **Change Password** dialog opens.
 
-   !["Password" card under Security with the "Change" button highlighted](images/02-passwort-aendern.webp)
+   !["Password" card under Security with the "Change" button highlighted](images/02-passwort-aendern.en.webp)
 
 3. **Enter the passwords**\
    Enter your current **Password**, then your **New Password**, and repeat it in **Confirm New Password**.
 
-   !["Change Password" dialog with the fields "Password", "New Password" and "Confirm New Password" highlighted](images/03-passwort-aendern-dialog.webp)
+   !["Change Password" dialog with the fields "Password", "New Password" and "Confirm New Password" highlighted](images/03-passwort-aendern-dialog.en.webp)
 
 4. **Save**\
    Click **Save**.

@@ -54,7 +54,7 @@ Every day you can open exactly one door, the one of the current day.
 2. **View your gift**\
    The door opens and the **Door … is open** window shows your gift. Afterwards you also find it under **My gifts**.
 
-   !["Door 15 is open" window with the gift of the day, an Enshrouded key, below it the "Your game key" field with the key and one new ticket each for pot 3 and the main prize](images/02-geschenk-ansehen.webp)
+   !["Door 15 is open" window with the gift of the day, an Enshrouded key, below it the "Your game key" field with the key and one new ticket each for pot 3 and the main prize](images/02-geschenk-ansehen.en.webp)
 
 3. **Use your gift**\
    Depending on the gift, you copy your code right away or use the button below it, e.g. **Add credit now** for a credit code.

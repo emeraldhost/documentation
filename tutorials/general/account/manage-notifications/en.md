@@ -47,7 +47,7 @@ At the top, the **Your setup** box shows how many messages are switched on by em
 
 For most people a **Preset** is enough. Click one of the three cards:
 
-!["Preset" section with the three cards "Recommended" (active), "Important only" and "Everything" highlighted](images/01-voreinstellung-waehlen.webp)
+!["Preset" section with the three cards "Recommended" (active), "Important only" and "Everything" highlighted](images/01-voreinstellung-waehlen.en.webp)
 
 | Preset | What you get |
 | --- | --- |
@@ -64,7 +64,7 @@ Under **Areas** all messages are sorted into five groups: **Servers**, **Domains
 1. **Switch a whole area**\
    Each area row has one switch for **Email** and one for **Dashboard**. They switch all messages of that area on or off at once for that channel.
 
-   ![Collapsed "Servers" area under Areas with the Email and Dashboard columns: highlighted are the switch for Email (1) and for Dashboard (2), both for step 1, and the expand arrow (3) for step 2](images/01-bereich-schalten.webp)
+   ![Collapsed "Servers" area under Areas with the Email and Dashboard columns: highlighted are the switch for Email (1) and for Dashboard (2), both for step 1, and the expand arrow (3) for step 2](images/01-bereich-schalten.en.webp)
 
 2. **Expand an area**\
    Click the area's name or the arrow next to it. The single messages appear, sorted into subgroups such as **Runtime & setup** or **Backups**. When the page opens, the first area, **Servers**, is already expanded. Only one area is expanded at a time.
@@ -99,7 +99,7 @@ You later find emails about monitoring alerts in the **Email Log** under the **M
 
 New notifications briefly pop up as a notice in the dashboard and end up under the bell at the top right. A click on the bell opens two tabs:
 
-![Open bell at the top right with the tabs "Notifications" and "News" highlighted (1), below them unread entries such as an expiring server, on the right the "Mark all as read" icon and at the bottom the "View All" button](images/02-glocke-tabs.webp)
+![Open bell at the top right with the tabs "Notifications" and "News" highlighted (1), below them unread entries such as an expiring server, on the right the "Mark all as read" icon and at the bottom the "View All" button](images/02-glocke-tabs.en.webp)
 
 - **Notifications**: messages about your servers, domains, payments, tickets and your account.
 - **News**: announcements from us, e.g. about maintenance and incidents.

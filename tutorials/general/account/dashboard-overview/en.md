@@ -25,7 +25,7 @@ The **Dashboard** is your customer area at EmeraldHost. Here you see all game se
 
 Click **Dashboard** in the left sidebar. At the top it says "Welcome to the dashboard! Here you find an overview of all your active products."
 
-![Expanded dashboard sidebar with the "Dashboard" entry highlighted](images/01-seitenleiste-dashboard.webp)
+![Expanded dashboard sidebar with the "Dashboard" entry highlighted](images/01-seitenleiste-dashboard.en.webp)
 
 Below that you find, among others:
 
@@ -59,7 +59,7 @@ Above the list on the right, the two icons switch between the card view and the 
 
 With the **Filters** icon next to it you decide how the list looks:
 
-![Open "Filters" menu (icon highlighted) above the product list on the right, with the fields Default tab, Status, Sort by and Date](images/04-ansicht-und-filter.webp)
+![Open "Filters" menu (icon highlighted) above the product list on the right, with the fields Default tab, Status, Sort by and Date](images/04-ansicht-und-filter.en.webp)
 
 | Setting | Options |
 | --- | --- |
@@ -77,7 +77,7 @@ If one of these settings differs from the default, **Reset** returns them to the
 
 For the most common tasks you don't need to open a server's dashboard. Every card and every row has a three-dot menu (**Actions**) on the right.
 
-![Gameserver tile with the "Actions" menu (three dots, highlighted) open on a running server, showing View, Stop, Restart, Change display name and Renew](images/02-schnellaktionen-menue.webp)
+![Gameserver tile with the "Actions" menu (three dots, highlighted) open on a running server, showing View, Stop, Restart, Change display name and Renew](images/02-schnellaktionen-menue.en.webp)
 
 | Action | What happens |
 | --- | --- |
@@ -137,7 +137,7 @@ On a computer you see the name of your current team at the top of the left sideb
 1. **Open the team selection**\
    Click the name of your current team at the top of the sidebar. On a phone, open the menu behind your avatar instead.
 
-   ![Sidebar with the team selection open, the name of the current team at the top of the sidebar highlighted](images/01-team-auswahl-oeffnen.webp)
+   ![Sidebar with the team selection open, the name of the current team at the top of the sidebar highlighted](images/01-team-auswahl-oeffnen.en.webp)
 
 2. **Choose a team**\
    Click the team you want. If you have many teams, the **Search team** field helps.
@@ -152,7 +152,7 @@ On a computer you see the name of your current team at the top of the left sideb
 
 Below your products, the **Getting started with EmeraldHost** checklist helps with your first steps, e.g. **Set your birthdate**, **Enable 2FA or a passkey** or **Complete your billing address**. A click on a step's button takes you straight to the matching page. **Hide step** hides a step you don't want to do.
 
-!["Getting started with EmeraldHost" checklist with the "Add" button of the "Set your birthdate" step highlighted; the X next to it hides a step](images/03-checkliste-dein-start.webp)
+!["Getting started with EmeraldHost" checklist with the "Add" button of the "Set your birthdate" step highlighted; the X next to it hides a step](images/03-checkliste-dein-start.en.webp)
 
 The **Discover** section shows current promotions, the affiliate program, credit to give as a gift, your donation page and our Community Discord.
 

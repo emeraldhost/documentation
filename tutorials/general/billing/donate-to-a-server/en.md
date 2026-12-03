@@ -38,12 +38,12 @@ If the owner has linked a server, you see it in the **Supported server** box. If
 2. **Enter a display name (optional)**\
    Under **Your display name (optional)** you enter the name shown publicly on the leaderboard and in recent donations. If you leave the field empty, you donate anonymously. If you are signed in, your username is already filled in. Delete it if you want to donate anonymously.
 
-   ![Field "Your display name (optional)" with the prefilled username noah and the hint that an empty field donates anonymously (1)](images/02-anzeigename-angeben.webp)
+   ![Field "Your display name (optional)" with the prefilled username noah and the hint that an empty field donates anonymously (1)](images/02-anzeigename-angeben.en.webp)
 
 3. **Write a message (optional)**\
    Under **Message (optional)** you write the recipient a message of up to 200 characters. If the donation page shows the **Recent donations** box, your message appears there publicly together with your display name.
 
-   ![Field "Message (optional)" with an example message and the hint that it holds at most 200 characters and is shown to the recipient (1)](images/03-nachricht-schreiben.webp)
+   ![Field "Message (optional)" with an example message and the hint that it holds at most 200 characters and is shown to the recipient (1)](images/03-nachricht-schreiben.en.webp)
 
 4. **Continue**\
    Click **Continue to billing details**.

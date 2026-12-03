@@ -30,12 +30,12 @@ With your **donation page**, your community can support you directly, e.g. to ke
 2. **Turn the page on**\
    At the top right of the **Donations** page header, turn on the **Donation page** switch. You see the message "Donation page enabled".
 
-   ![Header of the "Donations" page with the "Donation page" switch highlighted](images/02-spendenseite-aktivieren.webp)
+   ![Header of the "Donations" page with the "Donation page" switch highlighted](images/02-spendenseite-aktivieren.en.webp)
 
 3. **Share the link**\
    The **Your donation page** box shows the address of your donation page. Copy it with the copy icon in the field and share it with your community, e.g. on Discord. Click **Open** to view the page yourself.
 
-   !["Your donation page" box with the link of the donation page highlighted and the "Open" button next to it](images/03-spendenseite-link-teilen.webp)
+   !["Your donation page" box with the link of the donation page highlighted and the "Open" button next to it](images/03-spendenseite-link-teilen.en.webp)
 
 The address of your donation page contains your username, e.g. `https://emeraldhost.de/donate/<username>`. If the name is already taken, we add a few random characters. You cannot change the link yourself. If you need a different link, open a [support ticket](/tutorials/general/create-support-ticket).
 

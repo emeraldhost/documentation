@@ -26,7 +26,7 @@ Under **My Profile** you adjust your avatar, username, email address, language a
 2. **Choose Account**\
    Select **Account**. The **My Profile** page opens.
 
-   ![Open menu behind the avatar top right with the "Account" entry highlighted](images/02-avatar-menue-konto.webp)
+   ![Open menu behind the avatar top right with the "Account" entry highlighted](images/02-avatar-menue-konto.en.webp)
 
 On the left you now see your account sidebar with the groups **Profile**, **Payments**, **Resources**, **Activity** and **Data & Account**.
 
@@ -37,7 +37,7 @@ Your avatar is your profile picture in the dashboard, e.g. at the top right of t
 1. **Upload a picture**\
    In the **Avatar** box, click **Upload** and choose a picture. Allowed are .png, .jpg, .jpeg, .webp or .gif up to 10 MB.
 
-   !["Avatar" box with the allowed formats up to 10 MB and the "Upload" button highlighted](images/01-avatar-hochladen.webp)
+   !["Avatar" box with the allowed formats up to 10 MB and the "Upload" button highlighted](images/01-avatar-hochladen.en.webp)
 
 2. **Check the result**\
    The new picture appears in the preview right away.
@@ -66,7 +66,7 @@ This is how you save your changes:
 2. **Save**\
    Click **Save**. The button only becomes active once you have changed something.
 
-   ![Profile details with customer number, a changed username, email address, birth date, language and time zone, and the "Save" button highlighted, now active](images/02-profilangaben-speichern.webp)
+   ![Profile details with customer number, a changed username, email address, birth date, language and time zone, and the "Save" button highlighted, now active](images/02-profilangaben-speichern.en.webp)
 
 3. **Confirm your identity**\
    If you change your username or email address, the **Confirm Password** dialog opens. Enter your current password and click **Confirm & save**. If you have a second factor active, you then also confirm the change in the **Confirm with your second factor** dialog.
@@ -143,7 +143,7 @@ Your billing data is the name and address we put on your invoices. If it is miss
 4. **Save**\
    Click **Submit payment data**.
 
-   !["Billing details" form with name, address and further details, and the "Save payment details" button highlighted](images/04-zahlungsdaten-speichern.webp)
+   !["Billing details" form with name, address and further details, and the "Save payment details" button highlighted](images/04-zahlungsdaten-speichern.en.webp)
 
 You need your name and full address at the latest when the amount charged to your payment method (without the part paid from your balance) is above €250 or when you use a payment method that requires an address. If the details are missing then, the dashboard asks for them during the payment. If they are missing for an automatic renewal, we send you an email.
 

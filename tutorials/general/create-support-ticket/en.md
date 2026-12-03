@@ -99,7 +99,7 @@ With the **Visible to my team** switch you share a ticket with your current team
 
 You find the switch in the form when creating the ticket and later in the ticket's details: click the icon with the sliders in the top right there, and the **Settings** open with the switch. Only the person who created the ticket can turn it on or off. Closing and reopening also stays with you.
 
-![Ticket details with the sliders icon (1), below it the open "Settings" with the "Visible to my team" switch (2)](images/01-fuer-mein-team-sichtbar.webp)
+![Ticket details with the sliders icon (1), below it the open "Settings" with the "Visible to my team" switch (2)](images/01-fuer-mein-team-sichtbar.en.webp)
 
 > [!IMPORTANT]
 > Payments and donations are personal to you. If you share a ticket with payments attached, your team members see the amount, kind and date of these records.
@@ -112,7 +112,7 @@ You find the switch in the form when creating the ticket and later in the ticket
 2. **Find the ticket**\
    Filter the list with **Open**, **Closed** and **All**. More filters appear with the icon with the sliders next to the search field (**Show and hide filters**): with **Waiting for your reply** you only see tickets where we are waiting for you. You can also filter by category (**All departments**) and by service (**All servers and domains**).
 
-   ![Ticket list with the "Open", "Closed" and "All" filters (1), the expanded filter area with "All departments" and "All servers and domains" and the "Waiting for your reply" filter (2)](images/02-ticket-finden.webp)
+   ![Ticket list with the "Open", "Closed" and "All" filters (1), the expanded filter area with "All departments" and "All servers and domains" and the "Waiting for your reply" filter (2)](images/02-ticket-finden.en.webp)
 
 3. **Write a reply**\
    Open the ticket, write your message in the reply box below the conversation and attach more files with the round plus button (**+**) if needed.
@@ -120,7 +120,7 @@ You find the switch in the form when creating the ticket and later in the ticket
 4. **Send the reply**\
    Click **Submit reply**.
 
-   ![Reply box below a ticket with a written reply, the round plus button for attaching files (1) and the "Submit reply" button (2)](images/03-antwort-schreiben.webp)
+   ![Reply box below a ticket with a written reply, the round plus button for attaching files (1) and the "Submit reply" button (2)](images/03-antwort-schreiben.en.webp)
 
 When we have replied, a notice with **Go to ticket** also appears on the dashboard start page. If a shared ticket shows the notice "You can read this ticket but cannot reply to it.", you lack the **Reply & Close** permission.
 
@@ -138,7 +138,7 @@ When we have replied, a notice with **Go to ticket** also appears on the dashboa
 
 Once your request is solved, close the ticket in its details with **Close ticket**. If you need help after all, reopen it there with **Reopen ticket**. In a closed ticket you can only reply again after reopening it.
 
-![Ticket details with the "Close ticket" button highlighted](images/01-ticket-schliessen.webp)
+![Ticket details with the "Close ticket" button highlighted](images/01-ticket-schliessen.en.webp)
 
 Only the person who created the ticket and holds the **Reply & Close** permission can close and reopen it.
 

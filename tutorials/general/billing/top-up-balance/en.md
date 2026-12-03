@@ -27,7 +27,7 @@ Balance is an amount you load onto your EmeraldHost account in advance. You late
 1. **Open the dialog**\
    In the dashboard, click **Recharge Balance** in the left sidebar. Alternatively, open the menu under your profile picture and choose **Recharge Balance**. The **Recharge Balance** dialog opens.
 
-   ![Open menu under the profile picture with the "Recharge Balance" entry highlighted](images/01-guthaben-aufladen-oeffnen.webp)
+   ![Open menu under the profile picture with the "Recharge Balance" entry highlighted](images/01-guthaben-aufladen-oeffnen.en.webp)
 
 2. **Choose a payment method**\
    Pick a payment method. If you have already saved a payment method, you can select it under **Saved payment methods**.

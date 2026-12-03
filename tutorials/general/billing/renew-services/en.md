@@ -44,7 +44,7 @@ You can reach the **Renew Server** dialog in two ways:
 1. **Open the dialog**\
    Open the **Renew Server** dialog in one of the two ways. You start in the **Runtime** step.
 
-   ![Header bar of the gameserver management with the "Renew" button highlighted](images/02-verlaengern-oeffnen.webp)
+   ![Header bar of the gameserver management with the "Renew" button highlighted](images/02-verlaengern-oeffnen.en.webp)
 
 2. **Choose a runtime**\
    Choose how many days you want to renew for. Your product's default runtime is preselected. Which runtimes exist depends on the product. If a longer runtime comes with a discount, it is shown as a percentage right next to it. If a renewal promotion is running, you see a notice with the details above the runtimes. Click **Next**.
@@ -99,7 +99,7 @@ With auto-renewal we renew your server ourselves shortly before it expires. This
 1. **Open the dialog**\
    Open your server's **Overview**. As long as auto-renewal is off, the **Auto-renewal** box shows the status **Inactive** and "Your server will not renew automatically". Click the box. The **Auto-renewal** dialog opens.
 
-   !["Auto-renewal" box on the overview with the status "Inactive"](images/07-automatische-verlaengerung-oeffnen.webp)
+   !["Auto-renewal" box on the overview with the status "Inactive"](images/07-automatische-verlaengerung-oeffnen.en.webp)
 
 2. **Choose a payment method**\
    In the **Payment method** step, select a saved payment method. If you do not have a suitable one yet, click **Add new payment method** (without a saved payment method you see the selection right away), pick a method under **Pick a payment method** and click **Continue to setup**. The setup at the payment provider opens in a separate window. Allow pop-ups if your browser blocks it. Once it is confirmed, the dialog continues. The chosen payment method becomes your default payment method. We use it to renew all your servers and domains that have auto-renewal turned on.

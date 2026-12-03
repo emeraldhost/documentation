@@ -55,7 +55,7 @@ What happens next depends on whether an account already exists:
 2. **Start the connection**\
    For the provider you want, click **Connect with Discord**, **Connect with Google** or **Connect with Twitch**.
 
-   !["Connections" page with Discord, Google and Twitch and the "Connect with Discord" button highlighted](images/02-verbindung-starten.webp)
+   !["Connections" page with Discord, Google and Twitch and the "Connect with Discord" button highlighted](images/02-verbindung-starten.en.webp)
 
 3. **Confirm your identity**\
    In the **Confirm Password** dialog, enter your current password and click **Confirm**. If your account has no password, you confirm with an already connected provider, a passkey or a code by email instead. If you confirmed recently, this step is skipped.

@@ -54,7 +54,7 @@ The dialog lists all roles in their order on the left and the settings of the se
 1. **Add a role**\
    In the **Manage Roles** dialog, click **Create Role**. A new role named "New Role" appears.
 
-   !["Manage Roles" dialog with the role list on the left and the "Create Role" button highlighted](images/01-rolle-erstellen.webp)
+   !["Manage Roles" dialog with the role list on the left and the "Create Role" button highlighted](images/01-rolle-erstellen.en.webp)
 
 2. **Name it**\
    Enter a name with 2 to 50 characters under **Name**, e.g. "Builder".
@@ -81,7 +81,7 @@ You cannot turn on permissions you do not have yourself. The dialog marks them w
 3. **Save**\
    Click **Save**. All changed roles are saved at once.
 
-   !["Manage Roles" dialog with the Moderator role selected: "Name" field (1), under "Permissions" in the Gameserver area the just switched on "Start & Stop" permission (2) and the "Save" button (3)](images/02-name-und-rechte-anpassen.webp)
+   !["Manage Roles" dialog with the Moderator role selected: "Name" field (1), under "Permissions" in the Gameserver area the just switched on "Start & Stop" permission (2) and the "Save" button (3)](images/02-name-und-rechte-anpassen.en.webp)
 
 If you close the dialog with unsaved changes, the dashboard asks "Discard changes?". With **Discard** the changes are lost.
 
@@ -110,7 +110,7 @@ Members with this role are reassigned to the default role. The **Owner** role an
 3. **Choose the role**\
    Pick the new role under **Role**. The new permissions apply immediately.
 
-   !["Members" dialog with the member emma selected (1) and the "Role" picker (2)](images/03-rolle-waehlen.webp)
+   !["Members" dialog with the member emma selected (1) and the "Role" picker (2)](images/03-rolle-waehlen.en.webp)
 
 If you only see the role with a lock notice instead of the selection, the member is ranked at or above your level or you lack the **Manage & Assign Roles** permission.
 

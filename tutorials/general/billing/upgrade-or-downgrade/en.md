@@ -32,7 +32,7 @@ With **Change Resources** you adjust the equipment of a running server. More res
 
 For all three products you reach the **Change resources** dialog from your server's dashboard:
 
-!["Resource usage" box on the overview of a gameserver with the "Change resources" link highlighted](images/01-ressourcen-aendern-oeffnen.webp)
+!["Resource usage" box on the overview of a gameserver with the "Change resources" link highlighted](images/01-ressourcen-aendern-oeffnen.en.webp)
 
 - Click the **Change Resources** icon in the header.
 - Open the **Actions** dropdown (game server) or the **More** dropdown (root server and TeamSpeak server) in the header and choose **Change Resources**.
