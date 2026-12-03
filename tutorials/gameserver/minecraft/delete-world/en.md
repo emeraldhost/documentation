@@ -97,7 +97,7 @@ If you want to keep the old world, create a new world instead. The old world is 
 6. **Delete the world**\
    Click **Stop, delete and start**. If you turned **Start the server again afterwards** off, the button is called **Stop and delete**. If your server is stopped, it is called **Delete world**.
 
-   !["Delete world" dialog for Testwelt with the "Create a backup first" switch turned on, the field "Type Testwelt to confirm" with the typed name Testwelt (1) and the "Stop, delete and start" button (2)](images/04-welt-loeschen.en.webp)
+   !["Delete world" dialog for Sandbox with the "Create a backup first" switch turned on, the field "Type Sandbox to confirm" with the typed name Sandbox (1) and the "Stop, delete and start" button (2)](images/04-welt-loeschen.en.webp)
 
 > [!IMPORTANT]
 > You cannot delete your standard world, the world the server currently loads. **Delete** is disabled for it, and the menu then shows the hint "This is your standard world. Set another world as standard first." So set another world as standard first: in the menu (…) of another world with **Switch now** (on a stopped server also **Set as standard**), or with **Set as standard afterwards** when creating a new world. To start over with the standard world, use **Reset** instead.

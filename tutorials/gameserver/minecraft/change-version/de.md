@@ -57,7 +57,7 @@ Auf der Seite **Plugins & Mods** bietet Dir das Dashboard je nach Situation eine
    > Plugins laufen auf Plugin-Plattformen wie Paper oder Spigot, Mods auf Mod-Loadern wie Fabric, Forge oder NeoForge. Wechselst Du die Plattform, funktionieren Deine bisherigen Plugins oder Mods unter Umständen nicht mehr.
 
 2. **Release-Kanal wählen**\
-   Wähle im Schritt **Release-Kanal** zwischen **Stable (Recommended)** und **Snapshot (Experimental)**. Für einen normalen Server ist **Stable (Recommended)** die richtige Wahl.
+   Wähle im Schritt **Release-Kanal** zwischen **Stabil (empfohlen)** und **Snapshot (experimentell)**. Für einen normalen Server ist **Stabil (empfohlen)** die richtige Wahl.
 
 3. **Minecraft Version wählen**\
    Wähle im Schritt **Minecraft Version** die gewünschte Version. Die Liste lässt sich durchsuchen, z.B. nach `1.21`.
@@ -65,7 +65,7 @@ Auf der Seite **Plugins & Mods** bietet Dir das Dashboard je nach Situation eine
    ![Dialog „Version ändern“, Schritt „Minecraft Version“: die Liste ist nach 1.21 durchsucht, der erste Eintrag 1.21.11 ist markiert](images/03-minecraft-version.webp)
 
 4. **Build wählen**\
-   Wähle im Schritt **Build** den Build der Server-Software. Neben **Latest (Recommended)** findest Du ältere Builds als **Build #** mit Nummer. Mit **Latest (Recommended)** bekommst Du den neuesten Build der gewählten Version.
+   Wähle im Schritt **Build** den Build der Server-Software. Neben **Neueste (empfohlen)**, das auch die Build-Nummer zeigt (z.B. **Neueste (empfohlen): Build #132**), findest Du ältere Builds als **Build #** mit Nummer. Mit **Neueste (empfohlen)** bekommst Du den neuesten Build der gewählten Version.
 
 5. **Auswahl überprüfen**\
    Im Schritt **Überprüfung** siehst Du unter **Zusammenfassung der Änderungen** Deine Auswahl für **Server Plattform**, **Release-Kanal**, **Minecraft Version** und **Build**. Stimmt etwas nicht, gehst Du mit **Zurück** zum betreffenden Schritt.
@@ -76,7 +76,7 @@ Auf der Seite **Plugins & Mods** bietet Dir das Dashboard je nach Situation eine
    - **Nur Version ändern** (vorausgewählt): Deine Dateien bleiben erhalten, die gewählte Version wird darüber installiert.
    - **Version ändern + Datenlöschung**: Alle Dateien auf dem Server werden gelöscht, danach wird die gewählte Version frisch installiert.
 
-   ![Dialog „Version ändern“, Schritt „Überprüfung“: die Zusammenfassung mit Paper, Stable (Recommended), 1.21.11 und Latest (Recommended) (1) und die vorausgewählte Option „Nur Version ändern“ (2)](images/04-ueberpruefung.webp)
+   ![Dialog „Version ändern“, Schritt „Überprüfung“: die Zusammenfassung mit Paper, Stabil (empfohlen), 1.21.11 und Neueste (empfohlen): Build #132 (1) und die vorausgewählte Option „Nur Version ändern“ (2)](images/04-ueberpruefung.webp)
 
    > [!CAUTION]
    > Mit **Version ändern + Datenlöschung** verlierst Du alle Dateien auf dem Server, auch Deine Welten, Plugins, Mods und Konfigurationen. Das lässt sich nur mit einem vorher erstellten Backup rückgängig machen.

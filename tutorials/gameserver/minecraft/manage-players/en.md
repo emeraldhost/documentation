@@ -37,7 +37,7 @@ At the top of the page you find four cards:
 - **Operators**: how many players are operators and how many of them are online right now
 - **Banned**: how many players are banned
 
-![The four cards of the players page: "Online now" (1), "Allowlist" with the "Allowlist active" switch (2), "Operators" and "Banned"](images/01-karten.en.webp)
+![The four cards of the players page: "Online now" (1), "Allowlist" with the "Allowlist on" switch (2), "Operators" and "Banned"](images/01-karten.en.webp)
 
 ## Turn the allowlist on and off
 

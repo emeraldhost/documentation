@@ -75,10 +75,10 @@ You can also change the MOTD directly in the file `server.properties`, for examp
    Find the line that starts with `motd=` and change the text after it:
 
    ```properties
-   motd=Welcome to our server!
+   motd=Welcome to our Minecraft server!
    ```
 
-   !["Edit File" dialog with the file server.properties, the line motd=Welcome to our server! (1) and the "Save" button (2) are highlighted](images/03-server-properties-motd.en.webp)
+   !["Edit File" dialog with the file server.properties, the line motd=Welcome to our Minecraft server! (1) and the "Save" button (2) are highlighted](images/03-server-properties-motd.en.webp)
 
 4. **Save and start**\
    Save the file and click **Start** in the header.
