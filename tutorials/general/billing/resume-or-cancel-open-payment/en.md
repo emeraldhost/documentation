@@ -46,7 +46,7 @@ A payment can also still be on its way, for example a direct debit. The hint the
 1. **Continue**\
    Click **Continue payment** in the hint. If the payment is still open at the payment provider, we send you back there.
 
-   ![Tile of a new Minecraft order on the dashboard with the "Payment open" tag, below it the buttons "Continue payment" and "Cancel order" (1)](images/01-zahlung-fortsetzen.webp)
+   ![Tile of a new Minecraft order on the dashboard with the "Payment open" tag, below it the buttons "Continue payment" and "Cancel order" (1)](images/01-zahlung-fortsetzen.en.webp)
 
 2. **Complete the payment**\
    Complete the payment at the payment provider. Your order is then carried out.

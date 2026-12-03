@@ -85,7 +85,7 @@ Under **Time zone** you have two options:
 - **Automatic (currently: …)** follows your browser's time zone. If you are on holiday, for example, the times adjust by themselves.
 - A fixed time zone you pick from the list. The **Search city or region...** field helps you find it faster. We then always show times in emails and in the dashboard in that zone.
 
-!["Time zone" field with its selection open, showing the "Search city or region..." search field and the "Automatic (currently: Berlin)" option highlighted](images/05-zeitzone-waehlen.webp)
+!["Time zone" field with its selection open, showing the "Search city or region..." search field and the "Automatic (currently: Berlin)" option highlighted](images/05-zeitzone-waehlen.en.webp)
 
 ## Change your email address
 
@@ -132,7 +132,7 @@ Your billing data is the name and address we put on your invoices. If it is miss
 1. **Open billing data**\
    In your account sidebar, click **Billing data** under **Payments**.
 
-   ![Account sidebar with the groups Profile, Payments, Resources, Activity and Data & Account, with the "Billing details" entry highlighted](images/01-rechnungsdaten-oeffnen.webp)
+   ![Account sidebar with the groups Profile, Payments, Resources, Activity and Data & Account, with the "Billing data" entry highlighted](images/01-rechnungsdaten-oeffnen.en.webp)
 
 2. **Enter name and address**\
    Fill in **First Name**, **Last Name**, **Country**, **Street**, **Number**, **ZIP Code** and **City**.
@@ -143,7 +143,7 @@ Your billing data is the name and address we put on your invoices. If it is miss
 4. **Save**\
    Click **Submit payment data**.
 
-   !["Billing details" form with name, address and further details, and the "Save payment details" button highlighted](images/04-zahlungsdaten-speichern.en.webp)
+   !["Billing data" form with name, address and further details, and the "Submit payment data" button highlighted](images/04-zahlungsdaten-speichern.en.webp)
 
 You need your name and full address at the latest when the amount charged to your payment method (without the part paid from your balance) is above €250 or when you use a payment method that requires an address. If the details are missing then, the dashboard asks for them during the payment. If they are missing for an automatic renewal, we send you an email.
 

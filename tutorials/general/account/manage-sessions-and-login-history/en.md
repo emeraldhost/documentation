@@ -100,7 +100,7 @@ The email log shows every email we have sent you. This helps if an email did not
 3. **View or resend**\
    Open the three-dot menu in the row. **View** opens the email exactly as we sent it. **Resend** sends it again to your current email address.
 
-   ![Email Log with the three-dot menu of an email open, the menu with "View" and "Resend" highlighted](images/03-email-log-ansehen-erneut-senden.webp)
+   ![Email Log with the three-dot menu of an email open, the menu with "View" and "Resend" highlighted](images/03-email-log-ansehen-erneut-senden.en.webp)
 
 > [!NOTE]
 > Emails with codes or links that grant access to your account (e.g. sign-in code, password reset, account deletion or team invitation) are listed as "Security-related email (content protected)". You can neither view nor resend them. The menu is also missing for any other email whose content is not stored. In this case, request a new email, e.g. with **Forgot password?** on the sign-in page.

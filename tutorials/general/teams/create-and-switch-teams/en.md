@@ -47,7 +47,7 @@ You find all teams you are a member of in the left sidebar under **My Teams**. Y
 3. **Set the team details**\
    Enter a name with 2 to 50 characters under **Team Name**. Under **Team Avatar**, upload an image with **Upload** (.png, .jpg, .jpeg, .webp or .gif, up to 10 MB) or pick a symbol under **or choose an icon** together with a **Color**. Click **Next**.
 
-   !["Create New Team" dialog, "Team Details" step: "Team Name" Minecraft-Freunde (1), the "Upload" button for your own image (2) or the "or choose an icon" picker with a color (3)](images/03-team-details-festlegen.en.webp)
+   !["Create New Team" dialog, "Team Details" step: "Team Name" Minecraft Friends (1), the "Upload" button for your own image (2) or the "or choose an icon" picker with a color (3)](images/03-team-details-festlegen.en.webp)
 
 4. **Invite members (optional)**\
    Enter an **Email Address** and choose a **Role**: **Admin**, **Moderator** or **User**. With **Add another** you invite up to 10 people at once. You can also leave this step empty and invite members later.
@@ -125,7 +125,7 @@ If you received an invitation, you have two options:
 - **In the dashboard**\
   Open **My Teams**. Under **Pending Invitations** you see who invited you, your role and when the invitation expires. Click **Accept** or **Decline**.
 
-  !["Pending Invitations" section on "My Teams": invitation to the team Redstone Werkstatt from luca with role and expiry date, the "Decline" and "Accept" buttons highlighted](images/01-offene-einladungen.en.webp)
+  !["Pending Invitations" section on "My Teams": invitation to the team Redstone Werkstatt from luca with the role User and the expiry date, the "Decline" and "Accept" buttons highlighted](images/01-offene-einladungen.en.webp)
 
 - **Via the link in the email**\
   If you are signed in with the invited address, click **Accept invitation** or **Decline**.

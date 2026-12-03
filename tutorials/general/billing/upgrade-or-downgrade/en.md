@@ -58,7 +58,7 @@ The dialog shows you which levels exist for your server and what they cost. You 
 2. **Raise the resources**\
    Set the values you want. At the bottom of the dialog, **To Pay** shows the amount for the remaining runtime and **Monthly Price** the new monthly price. Click **Next**.
 
-   !["Configuration" step in the "Change resources" dialog with the memory raised from 4 to 8 GB (1), below it "To pay" €12.00 and "Monthly price" €12.00 (2) and the "Next" button (3)](images/02-ressourcen-erhoehen.webp)
+   !["Configuration" step in the "Change resources" dialog with the memory raised from 4 to 8 GB (1), below it "To Pay" €12.00 and "Monthly Price" €12.00 (2) and the "Next" button (3)](images/02-ressourcen-erhoehen.en.webp)
 
 3. **Choose how to pay**\
    In the **Payment** step you choose between two options:
@@ -70,12 +70,12 @@ The dialog shows you which levels exist for your server and what they cost. You 
 
    With **Pay the difference now** you choose below whether to pay with balance or a payment method. If you have a voucher code for upgrades, click **Do you have a voucher code?**, enter it and click **Apply**. If the step says that we need your full name and address for the invoice, click **Complete payment data** and save your details. Only then can you continue. Click **Next**.
 
-   !["Payment" step with the options "Pay the difference now" for €12.00 and "Pay with runtime" with the new expiry date and 30 days less runtime (1), the "Do you have a voucher code?" link and the balance and payment methods below (2)](images/03-bezahlart-waehlen.webp)
+   !["Payment" step with the options "Pay the difference now" for €12.00 and "Pay with runtime" with the new expiry date and 30 days less runtime (1), the "Do you have a voucher code?" link and the balance and payment methods below (2)](images/03-bezahlart-waehlen.en.webp)
 
 4. **Check the review**\
    In the **Review** step you compare **Current monthly price** and **New monthly price** and see the **Payment method** and the amount under **To Pay Today**.
 
-   !["Review" step with "Current monthly price" €6.00 and "New monthly price" €12.00 (1), the payment method balance, the amount under "To Pay Today" (2) and the "Change resources" button (3)](images/04-uebersicht-pruefen.webp)
+   !["Review" step with "Current monthly price" €6.00 and "New monthly price" €12.00 (1), the payment method balance, the amount under "To Pay Today" (2) and the "Change resources" button (3)](images/04-uebersicht-pruefen.en.webp)
 
 5. **Confirm the change**\
    Click **Change resources**. If you do not pay entirely with balance, we forward you to our payment provider. Afterwards you see "Your resource change has started. We are now updating your server."

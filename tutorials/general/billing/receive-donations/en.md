@@ -50,7 +50,7 @@ The address of your donation page contains your username, e.g. `https://emeraldh
 3. **Link a server**\
    Under **Linked server**, choose one of your servers. It appears on your donation page as **Supported server**. You can link servers from every team you own.
 
-   ![Donation page settings with the display name (1), the linked server "Pixelschmiede Survival" (2), the three switches for connection address, leaderboard and recent donations and the "Save" button (3)](images/05-spendenseite-gestalten.webp)
+   ![Donation page settings with the display name (1), the linked server "Pixelschmiede Survival" (2), the three switches for connection address, leaderboard and recent donations and the "Save" button (3)](images/05-spendenseite-gestalten.en.webp)
 
 4. **Choose the content**\
    Use the switches to decide what visitors see:

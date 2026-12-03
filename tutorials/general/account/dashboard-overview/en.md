@@ -40,7 +40,7 @@ Your products are spread over four tabs: **Game server**, **VPS**, **TeamSpeak**
 1. **Choose a tab**\
    Click the tab of the product you are looking for.
 
-   ![Tabs of the product list on the dashboard with the "Gameserver" tab highlighted (1), below it the "Search..." search field highlighted (2) and on the right the view and filter icons](images/01-produkte-tab-und-suche.webp)
+   ![Tabs of the product list on the dashboard with the "Game server" tab highlighted (1), below it the "Search..." search field highlighted (2) and on the right the view and filter icons](images/01-produkte-tab-und-suche.en.webp)
 
 2. **Search**\
    Type part of the name into the **Search...** field. The search only looks at the display name of your servers, for domains at the domain name.

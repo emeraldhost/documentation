@@ -39,12 +39,12 @@ If you have neither **View Tickets** nor **Create Tickets**, you do not see the 
 2. **Select a category**\
    Under **Select a category**, pick the topic that fits best. The form shows a short description for each category.
 
-   ![Ticket form with the "Select a category" picker, the "Technical issue" category highlighted and its description below](images/02-kategorie-waehlen.webp)
+   ![Ticket form with the "Select a category" picker, the "Technical issue" category highlighted and its description below](images/02-kategorie-waehlen.en.webp)
 
 3. **Link a product (if offered)**\
    Under **Choose a product**, select the server or domain your request is about. This way we see right away which service you mean. Which products you can choose depends on the category, see the table below. Suspended services are marked **Suspended**.
 
-   ![Ticket form with the "Choose a product" picker open, the search "Web" and the rootserver Webserver highlighted in the list](images/03-produkt-verknuepfen.webp)
+   ![Ticket form with the "Choose a product" picker open, the search "Web" and the VPS Webserver highlighted in the list](images/03-produkt-verknuepfen.en.webp)
 
 4. **Link a payment (billing only)**\
    In the category for invoices and payments, you can also select a payment or donation under **Choose a transaction**. You can attach at most 10 records to a ticket in total.
@@ -61,7 +61,7 @@ If you have neither **View Tickets** nor **Create Tickets**, you do not see the 
 8. **Submit the ticket**\
    Click **Submit Ticket**.
 
-   ![Bottom of the ticket form with the round plus button for attaching files (1) and the "Submit Ticket" button (2)](images/07-dateien-anhaengen-und-absenden.webp)
+   ![Bottom of the ticket form with the round plus button for attaching files (1) and the "Submit Ticket" button (2)](images/07-dateien-anhaengen-und-absenden.en.webp)
 
 These categories are available:
 

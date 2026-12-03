@@ -57,7 +57,7 @@ You cannot change the name of a passkey later. So choose it in a way that you ca
 2. **Choose passkey**\
    Click **Sign in with passkey**. You do not need your email address or password for this.
 
-   ![Sign-in page with the "Sign in with passkey" button highlighted](images/02-mit-passkey-anmelden.webp)
+   ![Sign-in page with the "Sign in with passkey" button highlighted](images/02-mit-passkey-anmelden.en.webp)
 
 3. **Confirm on your device**\
    Choose your passkey and confirm on your device, e.g. by fingerprint or face recognition.

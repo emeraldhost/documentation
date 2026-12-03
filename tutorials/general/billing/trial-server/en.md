@@ -39,7 +39,7 @@ With a **trial server** you try out a game server for free for a limited trial t
 4. **Start the trial**\
    The **Order Summary** shows the length of the trial time. Click **Try for free**. If you are not signed in, it says **Log in** instead.
 
-   ![Order summary of a trial server with a 24 hour trial, total price 0.00 € and the "Try for free" button highlighted](images/04-test-starten.en.webp)
+   ![Order summary of a trial server with a 24 hour trial, total price €0.00 instead of €6.00 and the "Try for free" button highlighted](images/04-test-starten.en.webp)
 
 5. **Open the server**\
    You see "Your trial server is being set up. You will find it in your overview shortly." Then open the **Dashboard** in the left sidebar, where your trial server appears.
@@ -85,17 +85,17 @@ You open the **Convert trial server** dialog in several ways:
 1. **Choose the setup**\
    In the **Setup** step, choose how your server should be equipped, and the **Location** below. You cannot pick less storage than your files currently take up. Click **Next**.
 
-   !["Convert trial server" dialog at the "Setup" step with the selected tile "Standard" (surcharge "None") under "Performance Booster" (1), next to it "Performance" with a surcharge of + €6.00](images/06-ausstattung-waehlen.webp)
+   !["Convert trial server" dialog at the "Setup" step with the selected tile "Standard" (surcharge "None") under "Performance Booster" (1), next to it "Performance" with a surcharge of + €6.00](images/06-ausstattung-waehlen.en.webp)
 
 2. **Choose the term**\
    In the **Term** step, choose how long your server should run. The paid term starts as soon as your server is converted. Click **Next**.
 
-   !["Convert trial server" dialog at the "Term" step with the terms from 10 to 730 days and the selected term "30 days" (1), at the bottom the "Next" button (2)](images/07-laufzeit-waehlen.webp)
+   !["Convert trial server" dialog at the "Term" step with the terms from 10 to 730 days and the selected term "30 days" (1), at the bottom the "Next" button (2)](images/07-laufzeit-waehlen.en.webp)
 
 3. **Pay**\
    If you have a voucher code, click **Do you have a voucher?** in the **Payment method** step, enter it and click **Apply**. Then choose whether to pay with balance or a payment method. If the step says that we need your full name and address for the invoice, click **Complete payment data** and save your details. Only then can you continue. Click **Next**.
 
-   !["Convert trial server" dialog at the "Payment method" step with the "Do you have a voucher?" link, balance, credit card and PayPal and the selected saved credit card (1), at the bottom the "Next" button (2)](images/08-zahlungsmethode-waehlen.webp)
+   !["Convert trial server" dialog at the "Payment method" step with the "Do you have a voucher?" link, balance, credit card and PayPal and the selected saved credit card (1), at the bottom the "Next" button (2)](images/08-zahlungsmethode-waehlen.en.webp)
 
 4. **Check the overview**\
    The **Overview** shows your selection, the future expiry date under **Then runs until** and the **Total**. Tick the confirmation below the overview, otherwise the button stays locked. The linked [withdrawal](https://emeraldhost.de/en/legal/withdrawal) page explains what it means.

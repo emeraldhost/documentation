@@ -66,7 +66,7 @@ Once you have reached your link limit, you can only create a new link after dele
 
 Each link has a menu with these actions:
 
-!["Standard-Link" row with the menu open showing Copy link, QR code and Edit, "Copy link" highlighted](images/04-link-teilen-menue.en.webp)
+!["Default link" row with the menu open showing Copy link, QR code and Edit, "Copy link" highlighted](images/04-link-teilen-menue.en.webp)
 
 | Action | Description |
 | ------ | ----------- |

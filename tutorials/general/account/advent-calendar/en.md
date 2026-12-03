@@ -49,7 +49,7 @@ Every day you can open exactly one door, the one of the current day.
 1. **Choose the door**\
    Click **Open the door** at the top or click today's door in the calendar directly.
 
-   ![Advent calendar with its doors, the "Today" sticker on today's door 15 highlighted](images/01-heutiges-tuerchen.webp)
+   ![Advent calendar with its doors, the "Today" sticker on today's door 15 highlighted](images/01-heutiges-tuerchen.en.webp)
 
 2. **View your gift**\
    The door opens and the **Door … is open** window shows your gift. Afterwards you also find it under **My gifts**.
@@ -140,7 +140,7 @@ If you are drawn in a prize draw, you get an email. On the start page of your da
 1. **Open the form**\
    Click the link in the notice. You land under **My gifts** at the **Your main prize** or **Your prize** card. You find the same card in the calendar too. The status shows **Details missing**.
 
-   !["You won!" notice on the dashboard start page with the "Enter address" link at the end highlighted](images/01-gewinn-adresse-angeben.webp)
+   !["You won!" notice on the dashboard start page with the "Enter address" link at the end highlighted](images/01-gewinn-adresse-angeben.en.webp)
 
 2. **Enter the shipping address**\
    If the prize needs to be shipped, fill in **First name**, **Last name**, **Street**, **No.**, **Postcode**, **City** and **Country**, and **Phone (optional)** if you like. If you have billing data, **Use my billing address** is already ticked and the fields are filled in. Check them and adjust them if needed.
