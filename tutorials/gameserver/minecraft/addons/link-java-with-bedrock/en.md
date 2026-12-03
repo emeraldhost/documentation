@@ -96,7 +96,7 @@ With the **GeyserMC** and **Floodgate** plugins, Minecraft Bedrock Edition playe
 2. **Turn off secure chat profiles**\
    In the **Players and access** group, turn off the **Secure chat profiles** setting (`enforce-secure-profile`). Otherwise Bedrock players cannot chat.
 
-   ![Config editor in expert mode, search "Signierter Chat", "Players and access" card: the "Secure chat profiles" switch, turned off, is highlighted](images/04-signierter-chat.webp)
+   ![Config editor in expert mode, search "Secure chat profiles", "Players and access" card: the "Secure chat profiles" switch, turned off, is highlighted](images/04-signierter-chat.en.webp)
 
 3. **Save and restart**\
    Click **Review and save**. If your server is running, the **Save changes** dialog opens: leave **Restart** selected and confirm with **Stop, save and start**. If your server is stopped, the change is saved directly; start it afterwards. All changes take effect on start, including those from step 3.

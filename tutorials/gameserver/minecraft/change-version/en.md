@@ -62,7 +62,7 @@ Depending on the situation, the **Plugins & Mods** page offers you a **Switch to
 3. **Choose the Minecraft version**\
    In the **Minecraft Version** step, choose the version you want. You can search the list, e.g. for `1.21`.
 
-   !["Change Version" dialog, "Minecraft Version" step: the list is searched for 1.21 (1), the entry 1.21.10 is highlighted (2)](images/03-minecraft-version.webp)
+   !["Change Version" dialog, "Minecraft Version" step: the list is searched for 1.21, the first entry 1.21.11 is highlighted](images/03-minecraft-version.webp)
 
 4. **Choose the build**\
    In the **Build** step, choose the build of the server software. Next to **Latest (Recommended)**, you find older builds as **Build #** with a number. **Latest (Recommended)** gives you the newest build of the chosen version.
@@ -76,7 +76,7 @@ Depending on the situation, the **Plugins & Mods** page offers you a **Switch to
    - **Change version only** (preselected): Your files are kept, the chosen version is installed over them.
    - **Change version + Delete files**: All files on the server are deleted, then the chosen version is installed from scratch.
 
-   !["Change Version" dialog, "Review" step: the summary with Paper, Release, 1.21.10 and Latest (1) and the preselected "Change version only" option (2)](images/04-ueberpruefung.webp)
+   !["Change Version" dialog, "Review" step: the summary with Paper, Stable (Recommended), 1.21.11 and Latest (Recommended) (1) and the preselected "Change version only" option (2)](images/04-ueberpruefung.webp)
 
    > [!CAUTION]
    > With **Change version + Delete files**, you lose all files on the server, including your worlds, plugins, mods and configurations. This can only be undone with a backup you created beforehand.

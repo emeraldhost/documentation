@@ -85,7 +85,7 @@ This applies to creating, editing, pausing, deleting and manually running a task
 
 If there are **Presets** for your server, you find them below the list. Clicking a preset opens the wizard directly on the **Overview**, with every value already filled in.
 
-!["Presets" section below the list of scheduled tasks with a filter and four presets, e.g. "Tägliches Backup um 3 Uhr"](images/08-vorlagen.webp)
+!["Presets" section below the list of scheduled tasks with the filters All, Backup and Restart and four presets, e.g. "Daily Backup at 3 AM"](images/08-vorlagen.en.webp)
 
 ## Automatic backups
 

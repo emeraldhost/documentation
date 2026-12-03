@@ -60,7 +60,7 @@ The detail page only offers **Spectator** from Minecraft 1.8 on.
 3. **Force the game mode (optional)**\
    Turn on **Force game mode** if every player should be put into this game mode when joining, including players who have been on your server before.
 
-   ![Config editor, search "Spielmodus", "Gameplay" card: the fields "Game mode" set to Survival (1) and "Force game mode" (2) are highlighted](images/02-standard-spielmodus.webp)
+   ![Config editor, search "Game mode", "Gameplay" card: the fields "Game mode" set to Survival (1) and "Force game mode" (2) are highlighted](images/02-standard-spielmodus.en.webp)
 
 4. **Save**\
    Click **Review and save**. If your server is stopped, we save right away. If it is running, choose in the **Save changes** dialog whether we **Restart** it afterwards or **Keep stopped**.

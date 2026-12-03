@@ -31,10 +31,10 @@ RCON only starts when an RCON password is set.
    Navigate to the **Config Editor**.
 
 3. **Enter RCON password**\
-   Enter a password in the **RCON password** field.
+   Switch to **Expert mode** and enter a password in the **RCON password** field in the **Security and RCON** section.
 
    > [!WARNING]
-   > The RCON password must be at least 3 characters long and must not contain spaces. Without a valid password, RCON does not start.
+   > The RCON password must be at least 3 characters long, must not contain spaces and must not consist of numbers, + and - only. Without a valid password, RCON does not start.
 
 4. **Restart the server**\
    Save the setting and restart your server.
@@ -53,7 +53,7 @@ You need three pieces of information to connect:
   You can find the RCON port in the dashboard on the **Network** page in the **Game ports** section. The port is assigned by us and cannot be changed.
 
 - <b>Password</b><br>
-  The password from the **RCON password** field in the **Config Editor**.
+  The password from the **RCON password** field in the **Config Editor** (in **Expert mode**).
 
 > [!NOTE]
 > The RCON address, port and password are written from the dashboard into `config.json` on every server start. If you change `address`, `port` or `password` in the `"rcon"` section directly in the file, these values are overwritten on the next start. Therefore, always change the password in the dashboard.

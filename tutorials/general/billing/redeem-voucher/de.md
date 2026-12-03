@@ -46,7 +46,7 @@ Bei einer Verlängerung gibt es kein Gutscheinfeld. Ob ein Code für eine bestim
 3. **Code eingeben**\
    Trag Deinen Code in das Eingabefeld ein, in dem vorher grau **Gutscheincode** steht, und klicke daneben auf **Einlösen**.
 
-   ![Bestellübersicht mit geöffnetem Gutscheinfeld: markiert sind das Eingabefeld mit dem eingetragenen Code SOMMER25 und der Button „Einlösen“ daneben (1)](images/03-gutscheincode-eingeben.webp)
+   ![Bestellübersicht mit geöffnetem Gutscheinfeld: markiert sind das Eingabefeld mit dem eingetragenen Code MUSTERCODE und der Button „Einlösen“ daneben (1)](images/03-gutscheincode-eingeben.webp)
 
 4. **Rabatt prüfen**\
    Ist der Code gültig, zeigt die Bestellübersicht die **Zwischensumme**, den **Rabatt** und den neuen **Gesamtpreis**. Fahre mit der Bestellung wie gewohnt fort.

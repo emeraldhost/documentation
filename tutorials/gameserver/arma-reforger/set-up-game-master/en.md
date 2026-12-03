@@ -28,7 +28,7 @@ Game Master is a game mode where nothing is planned in advance. One player takes
    Navigate to the **Config Editor**.
 
 3. **Enter scenario ID**\
-   Enter one of the following scenario IDs in the **Scenario ID** field:
+   Enter one of the following scenario IDs in the **Scenario** field:
 
    | Scenario | Scenario ID |
    |----------|-------------|
@@ -40,7 +40,7 @@ Game Master is a game mode where nothing is planned in advance. One player takes
    Save the setting and restart your server.
 
 > [!NOTE]
-> The **Scenario ID** field overwrites the `scenarioId` entry in `config.json` on every server start. So always change the scenario in the dashboard. You can find more scenarios in the guide [Change Scenario](/tutorials/gameserver/arma-reforger/change-scenario).
+> The **Scenario** field overwrites the `scenarioId` entry in `config.json` on every server start. So always change the scenario in the dashboard. You can find more scenarios in the guide [Change Scenario](/tutorials/gameserver/arma-reforger/change-scenario).
 
 ## Who becomes Game Master
 
@@ -85,7 +85,7 @@ The following rules apply on a Game Master server:
 
 ### Log in as admin in-game
 
-You can also log in as server admin in-game. To do this, set an **Admin Password** in the dashboard in the **Config Editor**. In the game, open the chat – with `C` in the lobby, with `Enter` in-game – and enter the following command:
+You can also log in as server admin in-game. To do this, set an **Admin password** in the dashboard in the **Config Editor**. In the game, open the chat – with `C` in the lobby, with `Enter` in-game – and enter the following command:
 
 ```text
 #login YourAdminPassword

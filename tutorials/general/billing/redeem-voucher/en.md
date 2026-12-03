@@ -46,7 +46,7 @@ A renewal has no voucher field. Whether a code applies to a certain order is set
 3. **Enter the code**\
    Enter your code in the input field that shows **Voucher code** in grey while it is empty, and click **Apply** next to it.
 
-   ![Order summary with the voucher field open: the input with the code SOMMER25 entered and the "Apply" button next to it are highlighted (1)](images/03-gutscheincode-eingeben.webp)
+   ![Order summary with the voucher field open: the input with the code MUSTERCODE entered and the "Apply" button next to it are highlighted (1)](images/03-gutscheincode-eingeben.webp)
 
 4. **Check the discount**\
    If the code is valid, the order summary shows the **Subtotal**, the **Discount** and the new **Total price**. Continue with your order as usual.

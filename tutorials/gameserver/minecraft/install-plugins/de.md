@@ -94,7 +94,7 @@ Manche Autoren erlauben den Download nur direkt bei der Quelle, z.B. bei CurseFo
 2. **Datei hochladen**\
    Lade die Datei im [Datei-Browser](/tutorials/gameserver/use-file-browser) in den Ordner `plugins` hoch.
 
-   ![Datei-Browser im Ordner plugins, der Button zum Hochladen ist markiert](images/05-plugins-hochladen.webp)
+   ![Datei-Browser im Ordner plugins mit der Datei CoreProtect-CE-24.1.jar, der Button „Dateien hochladen“ ist markiert](images/05-plugins-hochladen.webp)
 
 3. **Server neu starten**\
    Starte Deinen Server neu.

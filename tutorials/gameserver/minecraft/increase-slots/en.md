@@ -32,7 +32,7 @@ The slots of your Minecraft server determine how many players may be online at t
 3. **Change the value**\
    Enter the number of players you want. The default is `20` ("Default: 20"), the range shown is 1 to 500. You can enter up to `1000`. A value above 500 is valid, the Config Editor then points this out with "Outside 1 to 500. The value stays valid." The **Unsaved changes** bar appears at the bottom.
 
-   ![Config editor, search "Maximale Spieler", "General" card: the "Maximum players" field with the value 40 is highlighted](images/01-maximale-spieler.webp)
+   ![Config editor, search "Maximum players", "General" card: the "Maximum players" field with the value 40 is highlighted](images/01-maximale-spieler.en.webp)
 
 4. **Review and save**\
    Click **Review and save**. If your server is running, the **Save changes** dialog opens.

@@ -17,20 +17,30 @@ short_title: "Use Crossplay"
 sort: 14
 related: ["gameserver/arma-reforger/join-server", "gameserver/arma-reforger/configure-server", "gameserver/arma-reforger/add-mods", "gameserver/arma-reforger/troubleshoot-server"]
 ---
-With crossplay, players on PC, Xbox and PlayStation 5 can play together on your server. Crossplay is always active on your server – you do not need to set anything up.
+With crossplay, players on PC, Xbox and PlayStation 5 can play together on your server. After the installation, crossplay is switched on on your server. You turn it on or off in the **Config Editor** with the **Crossplay** switch.
 
-## Crossplay is always active
+## Turn crossplay on or off
 
-When your server starts, `"crossPlatform": true` is set automatically in `config.json`. This makes your server accept players from all platforms:
+1. **Open dashboard**\
+   Open the dashboard of your server.
 
-| Platform | Can join |
-|----------|----------|
-| PC | Yes |
-| Xbox | Yes |
-| PlayStation 5 | Yes |
+2. **Open the Config Editor**\
+   Navigate to the **Config Editor**.
 
-> [!WARNING]
-> Crossplay cannot be disabled. If you change `crossPlatform` to `false` in `config.json`, the value is set back to `true` on the next server start. You can find out which entries the dashboard overwrites on every start in [Configure Server](/tutorials/gameserver/arma-reforger/configure-server).
+3. **Set crossplay**\
+   Turn on the **Crossplay** switch so that players on Xbox and PlayStation 5 can join as well. When it is off, only PC players can join.
+
+4. **Restart the server**\
+   Save the setting and restart your server.
+
+| Platform | Crossplay on | Crossplay off |
+|----------|--------------|---------------|
+| PC | Yes | Yes |
+| Xbox | Yes | No |
+| PlayStation 5 | Yes | No |
+
+> [!NOTE]
+> The **Crossplay** switch writes the `crossPlatform` entry in the `game` section of `config.json`. The dashboard does not overwrite this entry on server start, so your setting is kept. You can find out which entries the dashboard overwrites on every start in [Configure Server](/tutorials/gameserver/arma-reforger/configure-server).
 
 ## What to watch out for with console players
 
@@ -52,8 +62,8 @@ For console players, keep BattlEye switched on. Without BattlEye, your server do
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Check Battle-Eye**\
-   Make sure the **Battle-Eye** field is set to `true`.
+3. **Check BattlEye**\
+   Make sure the **BattlEye** switch is turned on.
 
 4. **Restart the server**\
    Save the setting and restart your server.
@@ -69,7 +79,7 @@ Console players find your server using the search in the server browser. For thi
    Navigate to the **Config Editor**.
 
 3. **Check visibility**\
-   Make sure the **Visible in Server Browser** field is set to `true`.
+   Make sure the **Listed in the server list** switch is turned on.
 
 4. **Restart the server**\
    Save the setting and restart your server.

@@ -85,7 +85,7 @@ You open the **Convert trial server** dialog in several ways:
 1. **Choose the setup**\
    In the **Setup** step, choose how your server should be equipped, and the **Location** below. You cannot pick less storage than your files currently take up. Click **Next**.
 
-   !["Convert trial server" dialog at the "Setup" step with the selected tile "Standard" (surcharge "None") under "Performance Booster" (1), next to it "Performance", below it the memory, at the bottom the total of €6.00 and the "Next" button (2)](images/06-ausstattung-waehlen.webp)
+   !["Convert trial server" dialog at the "Setup" step with the selected tile "Standard" (surcharge "None") under "Performance Booster" (1), next to it "Performance" with a surcharge of + €6.00](images/06-ausstattung-waehlen.webp)
 
 2. **Choose the term**\
    In the **Term** step, choose how long your server should run. The paid term starts as soon as your server is converted. Click **Next**.
@@ -100,7 +100,7 @@ You open the **Convert trial server** dialog in several ways:
 4. **Check the overview**\
    The **Overview** shows your selection, the future expiry date under **Then runs until** and the **Total**. Tick the confirmation below the overview, otherwise the button stays locked. The linked [withdrawal](https://emeraldhost.de/en/legal/withdrawal) page explains what it means.
 
-   !["Convert trial server" dialog at the "Overview" step with Performance Booster Standard, 4 GB memory, 20 GB disk space, location Cologne, "Then runs until" and the saved credit card (1), at the bottom the "Convert now" button (2)](images/09-uebersicht-pruefen.webp)
+   !["Convert trial server" dialog at the "Overview" step, scrolled down: "Then runs until" and the saved credit card, the "Your server moves in the process" notice, the total of €6.00 (1), the ticked confirmation about the right of withdrawal (2) and the enabled "Convert now" button (3)](images/09-uebersicht-pruefen.webp)
 
 5. **Convert**\
    Click **Convert now**. If you do not pay entirely with balance, we forward you to our payment provider.

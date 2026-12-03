@@ -48,7 +48,7 @@ Ein Modpack ist eine fertig zusammengestellte Sammlung von Mods und Einstellunge
 
    Mit **Filter zurücksetzen** stellst Du alle Filter zurück. Weitere Ergebnisse lädt die Liste beim Scrollen automatisch nach.
 
-   ![Seite „Modpacks“ mit dem Suchbegriff „Create“ im Feld „Suche“ (1), der Quelle CurseForge (2) und dem Button „Details anzeigen“ beim Modpack „Create Abenteuer“ (3)](images/01-modpack-suchen.webp)
+   ![Seite „Modpacks“ mit dem Suchbegriff „Create“ im Feld „Suche“ (1), der Quelle CurseForge (2) und dem Button „Details anzeigen“ beim Modpack „All of Create“ (3)](images/01-modpack-suchen.webp)
 
 3. **Details öffnen**\
    Klicke beim gewünschten Modpack auf **Details anzeigen**. Es öffnet sich das Fenster **Modpack installieren**. Links siehst Du die Downloads, das letzte Update und die Anzahl der Versionen.
@@ -59,7 +59,7 @@ Ein Modpack ist eine fertig zusammengestellte Sammlung von Mods und Einstellunge
 5. **Installieren klicken**\
    Klicke unten rechts auf **Installieren**.
 
-   ![Fenster „Modpack installieren“ von „Create Abenteuer“ mit dem Reiter NeoForge (1), der ausgewählten Version 2.4 mit der Markierung „Passt zu Deinem Server“ (2) und dem Button „Installieren“ (3)](images/02-modpack-installieren.webp)
+   ![Fenster „Modpack installieren“ von „All of Create“ mit dem Reiter NeoForge (1), der ausgewählten Version v2.9 mit der Markierung „Passt zu Deinem Server“ (2) und dem Button „Installieren“ (3)](images/02-modpack-installieren.webp)
 
 6. **Installation bestätigen**\
    Es öffnet sich der Dialog **Installation bestätigen** mit dem Hinweis „Die Installation eines Modpacks löst eine NEUINSTALLATION Deines Servers aus!“. Darunter steht:
@@ -104,7 +104,7 @@ Ein Versionswechsel läuft genauso ab wie eine Installation und löscht ebenfall
 1. **Deinstallieren klicken**\
    Klicke oben auf der Seite **Modpacks** in der Box **Aktuell installiertes Modpack** auf **Deinstallieren**.
 
-   ![Box „Aktuell installiertes Modpack“ mit „Create Abenteuer - Create Abenteuer 2.4“, NEOFORGE und 1.21.1, der Button „Deinstallieren“ ist markiert](images/04-installiertes-modpack.webp)
+   ![Box „Aktuell installiertes Modpack“ mit „All of Create - All of Create 1.21.1 - v2.9“, NEOFORGE und 1.21.1, der Button „Deinstallieren“ ist markiert](images/04-installiertes-modpack.webp)
 
 2. **Hinweise lesen**\
    Es öffnet sich der Dialog **Modpack deinstallieren** mit dem Hinweis „Die Deinstallation des Modpacks löst eine NEUINSTALLATION Deines Servers aus!“. Darunter steht:

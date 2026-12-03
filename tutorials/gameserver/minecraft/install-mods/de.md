@@ -85,7 +85,7 @@ Erlaubt der Autor den Download nur direkt bei der Quelle, z.B. bei CurseForge, i
 1. **Quelle öffnen**\
    Klicke auf der Karte auf den Button mit dem externen Link, bei einer Abhängigkeit im Hinweis auf **Auf CurseForge öffnen**, und lade die Datei dort herunter.
 
-   ![Karte der Mod PixelschmiedeTweaks von CurseForge und dem ausgegrauten Button „Installieren“, der Button zur Seite der Mod auf CurseForge ist markiert](images/03-nur-ueber-curseforge.webp)
+   ![Karte der Mod ServerCore mit dem ausgegrauten Button „Installieren“, der Button zur Seite der Mod auf CurseForge ist markiert](images/03-nur-ueber-curseforge.webp)
 
 2. **Datei hochladen**\
    Lade die Datei im [Datei-Browser](/tutorials/gameserver/use-file-browser) in den Ordner `mods` hoch.

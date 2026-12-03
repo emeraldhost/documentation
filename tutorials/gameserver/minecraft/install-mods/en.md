@@ -85,7 +85,7 @@ If the author only allows downloads directly at the source, e.g. on CurseForge, 
 1. **Open the source**\
    On the card, click the button with the external link, for a dependency click **Open on CurseForge** in the hint, and download the file there.
 
-   ![Card of the mod PixelschmiedeTweaks from CurseForge and the greyed out "Install" button, the button to the mod page on CurseForge is highlighted](images/03-nur-ueber-curseforge.webp)
+   ![Card of the mod ServerCore with the greyed out "Install" button, the button to the mod page on CurseForge is highlighted](images/03-nur-ueber-curseforge.webp)
 
 2. **Upload the file**\
    Upload the file to the `mods` folder in the [File Manager](/tutorials/gameserver/use-file-browser).

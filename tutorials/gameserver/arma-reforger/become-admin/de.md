@@ -30,7 +30,7 @@ Es gibt zwei Möglichkeiten, Admin-Rechte auf Deinem Arma Reforger Server zu erh
    Navigiere zum **Config-Editor**.
 
 3. **Passwort setzen**\
-   Trage im Feld **Admin Passwort** Dein gewünschtes Passwort ein.
+   Trage im Feld **Admin-Passwort** Dein gewünschtes Passwort ein.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

@@ -32,18 +32,18 @@ Die Server-FPS legen fest, wie oft Dein Server die Spielwelt pro Sekunde berechn
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Maximale FPS eintragen**\
-   Trage im Feld **Maximale FPS** einen Wert zwischen `60` und `120` ein. Standardmäßig ist `120` eingestellt.
+3. **Maximale Server-FPS eintragen**\
+   Wechsle in den **Expertenmodus** und trage im Bereich **Betrieb und Leistung** im Feld **Maximale Server-FPS** einen Wert zwischen `60` und `120` ein. Standardmäßig ist `120` eingestellt.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
 
 > [!WARNING]
-> Lass das Feld **Maximale FPS** nicht leer. Ein leeres Feld bedeutet keine Begrenzung – der Server kann dann versuchen, alle verfügbaren Ressourcen zu nutzen.
+> Lass das Feld **Maximale Server-FPS** nicht leer. Ein leeres Feld bedeutet keine Begrenzung – der Server kann dann versuchen, alle verfügbaren Ressourcen zu nutzen.
 
 ## Performance messen
 
-Mit dem Feld **[Advanced] Log FPS Interval** schreibt Dein Server in regelmäßigen Abständen eine Zeile mit Leistungswerten in die Konsole und in das Server-Log. So kannst Du prüfen, ob Deine Änderungen etwas bewirken.
+Mit dem Feld **FPS ins Log schreiben alle** schreibt Dein Server in regelmäßigen Abständen eine Zeile mit Leistungswerten in die Konsole und in das Server-Log. So kannst Du prüfen, ob Deine Änderungen etwas bewirken.
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.
@@ -52,7 +52,7 @@ Mit dem Feld **[Advanced] Log FPS Interval** schreibt Dein Server in regelmäßi
    Navigiere zum **Config-Editor**.
 
 3. **Intervall eintragen**\
-   Trage im Feld **[Advanced] Log FPS Interval** ein, nach wie vielen Sekunden jeweils eine neue Zeile ausgegeben werden soll, z.B. `60` für einmal pro Minute. Mit `0` ist die Ausgabe deaktiviert.
+   Wechsle in den **Expertenmodus** und trage im Bereich **Betrieb und Leistung** im Feld **FPS ins Log schreiben alle** ein, nach wie vielen Sekunden jeweils eine neue Zeile ausgegeben werden soll, z.B. `60` für einmal pro Minute. Mit `0` ist die Ausgabe deaktiviert.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

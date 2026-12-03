@@ -85,7 +85,7 @@ Den Dialog **Test-Server umwandeln** öffnest Du auf mehreren Wegen:
 1. **Ausstattung wählen**\
    Wähle im Schritt **Ausstattung**, wie Dein Server ausgestattet sein soll, und darunter den **Standort**. Den Speicherplatz kannst Du nicht kleiner wählen, als Deine Dateien gerade belegen. Klicke auf **Weiter**.
 
-   ![Dialog „Test-Server umwandeln“ im Schritt „Ausstattung“ mit der gewählten Kachel „Standard“ (Aufpreis „Keiner“) unter „Performance Booster“ (1), daneben „Performance“, darunter der Arbeitsspeicher, unten der Gesamtbetrag 6,00 € und der Button „Weiter“ (2)](images/06-ausstattung-waehlen.webp)
+   ![Dialog „Test-Server umwandeln“ im Schritt „Ausstattung“ mit der gewählten Kachel „Standard“ (Aufpreis „Keiner“) unter „Performance Booster“ (1), daneben „Performance“ mit dem Aufpreis + 6,00 €](images/06-ausstattung-waehlen.webp)
 
 2. **Laufzeit wählen**\
    Wähle im Schritt **Laufzeit**, wie lange Dein Server laufen soll. Die bezahlte Laufzeit beginnt, sobald Dein Server umgewandelt ist. Klicke auf **Weiter**.
@@ -100,7 +100,7 @@ Den Dialog **Test-Server umwandeln** öffnest Du auf mehreren Wegen:
 4. **Übersicht prüfen**\
    In der **Übersicht** siehst Du Deine Auswahl, unter **Läuft dann bis** das künftige Ablaufdatum und den **Gesamtbetrag**. Setze den Haken bei der Bestätigung unter der Übersicht, sonst bleibt der Button gesperrt. Was er bedeutet, erklärt die verlinkte Seite [Widerruf](https://emeraldhost.de/de/rechtliches/widerruf).
 
-   ![Dialog „Test-Server umwandeln“ im Schritt „Übersicht“ mit Performance Booster Standard, 4 GB Arbeitsspeicher, 20 GB Speicherplatz, Standort Köln, „Läuft dann bis“ und der gespeicherten Kreditkarte (1), unten der Button „Jetzt umwandeln“ (2)](images/09-uebersicht-pruefen.webp)
+   ![Dialog „Test-Server umwandeln“ im Schritt „Übersicht“, nach unten gescrollt: „Läuft dann bis“ und die gespeicherte Kreditkarte, der Hinweis „Dein Server zieht dabei um“, der Gesamtbetrag 6,00 € (1), die angehakte Bestätigung zum Widerrufsrecht (2) und der freigegebene Button „Jetzt umwandeln“ (3)](images/09-uebersicht-pruefen.webp)
 
 5. **Umwandeln**\
    Klicke auf **Jetzt umwandeln**. Bezahlst Du nicht komplett mit Guthaben, leiten wir Dich zu unserem Zahlungsdienstleister weiter.

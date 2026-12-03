@@ -79,7 +79,7 @@ This applies to creating, editing, pausing, deleting and manually running a task
 > [!TIP]
 > Under **Presets** you find ready-made schedules, e.g. **Daily Restart at 4 AM**, **Daily Backup at 3 AM** or **Backup every 6 hours**. This lets you create common tasks with just a few clicks.
 
-!["Presets" section of the "Schedules" page with the filters All, Backup, Restart and Commands and the ready-made tasks; the template "Täglicher Neustart um 4 Uhr" is highlighted](images/03-vorlagen.webp)
+!["Presets" section of the "Schedules" page with the filters All, Backup, Restart and Commands and the ready-made tasks; the preset "Daily Restart at 4 AM" is highlighted](images/03-vorlagen.en.webp)
 
 ## Automatic backups
 
@@ -121,7 +121,7 @@ On the **Schedules** page you see all schedules you have created with **Frequenc
 | **Deactivate** / **Activate** | Pauses the task or turns it back on. A paused task shows **Paused** under **Next Execution**. |
 | **Delete** | Removes the task for good. This cannot be undone. |
 
-![Table of the scheduled tasks with the open menu (…) of the task "Täglicher Neustart um 4 Uhr": "Execute Now", "View History" (highlighted), "Edit", "Deactivate" and "Delete"](images/05-aufgaben-menue.webp)
+![Table of the scheduled tasks with the open menu (…) of the task "Daily Restart at 4 AM": "Execute Now", "View History" (highlighted), "Edit", "Deactivate" and "Delete"](images/05-aufgaben-menue.en.webp)
 
 In the history, a run can show up as **Skipped**, e.g. when **Only while the server is running** was enabled and your server was off, or with the hint "Another schedule is already running for this server".
 

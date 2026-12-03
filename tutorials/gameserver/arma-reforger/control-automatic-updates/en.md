@@ -17,16 +17,16 @@ short_title: "Control Automatic Updates"
 sort: 16
 related: ["gameserver/arma-reforger/add-mods", "gameserver/arma-reforger/troubleshoot-server", "gameserver/arma-reforger/create-backup", "gameserver/arma-reforger/configure-server"]
 ---
-Your Arma Reforger server can update itself to the latest version on every start. The **Auto Update** field in the dashboard decides whether that happens.
+Your Arma Reforger server can update itself to the latest version on every start. The **Automatic updates** switch in the dashboard decides whether that happens.
 
 | Field | Values | Meaning |
 |-------|--------|---------|
-| **Auto Update** | `1` / `0` | `1` = the server checks for a new server version on every start and installs it, `0` = the installed version stays unchanged |
+| **Automatic updates** | on / off | When on, the server checks for a new server version on every start and installs it, when off, the installed version stays unchanged |
 
 > [!NOTE]
 > Create a backup before you restart your server after a game update: [Create Backup](/tutorials/gameserver/arma-reforger/create-backup). That way you can restore your save and your configuration if something goes wrong.
 
-## Turn Auto Update on or off
+## Turn automatic updates on or off
 
 1. **Open dashboard**\
    Open the dashboard of your server.
@@ -34,33 +34,33 @@ Your Arma Reforger server can update itself to the latest version on every start
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Enter the value**\
-   Enter the desired value in the **Auto Update** field: `1` for automatic updates, `0` to turn them off.
+3. **Set the switch**\
+   Turn **Automatic updates** on to use automatic updates, or off to turn them off.
 
 4. **Restart the server**\
    Save the setting and restart your server.
 
 ## Bring the server to the latest version
 
-When a new update for Arma Reforger has been released, leave **Auto Update** on `1` and restart your server. During the start, the new server version is downloaded and installed, after which the server starts as usual.
+When a new update for Arma Reforger has been released, leave **Automatic updates** switched on and restart your server. During the start, the new server version is downloaded and installed, after which the server starts as usual.
 
 > [!TIP]
 > Restart your server as soon as possible after a game update. Once your players have updated their game, they can only join again when your server runs the new version as well – the sooner your server catches up, the shorter this time.
 
-## When you should turn off Auto Update
+## When you should turn off automatic updates
 
 - <b>No version jump in the middle of a session</b><br>
-  Otherwise every restart pulls in a new version that has already been released. As long as **Auto Update** is set to `0`, your server stays on the version that is currently installed.
+  Otherwise every restart pulls in a new version that has already been released. As long as **Automatic updates** is switched off, your server stays on the version that is currently installed.
 
 - <b>An update causes problems</b><br>
-  If your server runs on a version where everything works, `0` keeps it there, e.g. until your mods have been adapted to the new update. However, `0` only prevents upcoming updates: an update that is already installed cannot be undone this way.
+  If your server runs on a version where everything works, switching off automatic updates keeps it there, e.g. until your mods have been adapted to the new update. However, switching them off only prevents upcoming updates: an update that is already installed cannot be undone this way.
 
 > [!WARNING]
-> Only leave **Auto Update** on `0` temporarily. Players whose game has already been updated then have a different version than your server and cannot join. You can only play together again once the server and the game are on the same version. So set the value back to `1` in time.
+> Only leave **Automatic updates** switched off temporarily. Players whose game has already been updated then have a different version than your server and cannot join. You can only play together again once the server and the game are on the same version. So switch the setting back on in time.
 
 ## Mod versions and updates
 
-Your mods are updated on start as well – depending on how they are entered in `config.json`. The **Auto Update** field has no effect on this – you control mods only through the `version` entry. You can find out how to add mods in [Add Mods](/tutorials/gameserver/arma-reforger/add-mods).
+Your mods are updated on start as well – depending on how they are entered in `config.json`. The **Automatic updates** setting has no effect on this – you control mods only through the `version` entry. You can find out how to add mods in [Add Mods](/tutorials/gameserver/arma-reforger/add-mods).
 
 - <b>Without `version`</b><br>
   If a mod entry has no `version`, your server always loads the latest version of this mod on start.

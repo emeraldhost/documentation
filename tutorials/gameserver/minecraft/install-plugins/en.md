@@ -94,7 +94,7 @@ Some authors only allow downloads directly at the source, e.g. on CurseForge. **
 2. **Upload the file**\
    Upload the file to the `plugins` folder in the [File Manager](/tutorials/gameserver/use-file-browser).
 
-   ![File browser in the plugins folder, the upload button is highlighted](images/05-plugins-hochladen.webp)
+   ![File browser in the plugins folder with the file CoreProtect-CE-24.1.jar, the "Upload Files" button is highlighted](images/05-plugins-hochladen.webp)
 
 3. **Restart the server**\
    Restart your server.
