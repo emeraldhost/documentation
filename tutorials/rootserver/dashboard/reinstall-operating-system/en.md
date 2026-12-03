@@ -39,7 +39,7 @@ With **Reinstall** you reset your root server to a fresh operating system. This 
 2. **Choose an operating system**\
    Choose one of the offered operating systems. Your current operating system is already selected. If you keep it, the same system is installed fresh. If you choose a different one, you switch your operating system.
 
-   !["Reinstall Server" dialog with the data loss warning, the current operating system Debian 13 preselected (1) and the "Yes, reinstall" button (2)](images/02-betriebssystem-waehlen.webp)
+   !["Reinstall Server" dialog with the data loss warning, the current operating system Debian 13 preselected (1) and the "Yes, reinstall" button (2)](images/02-betriebssystem-waehlen.en.webp)
 
 3. **Read the warning**\
    The dialog points out that all data on the server will be deleted and that the action cannot be undone.

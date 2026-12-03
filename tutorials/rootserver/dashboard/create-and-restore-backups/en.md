@@ -39,7 +39,7 @@ A **backup** saves your complete root server: operating system, programs, settin
 4. **Name the backup**\
    Under **Backup Name**, enter a name you will recognize later, e.g. "Before Update". Without a name, the backup cannot be started.
 
-   !["Create Backup" dialog with the backup name "Vor Update" in the highlighted "Backup Name" field](images/02-backup-benennen.en.webp)
+   !["Create Backup" dialog with the backup name "Before update" in the highlighted "Backup Name" field](images/02-backup-benennen.en.webp)
 
 5. **Start the backup**\
    Click **Create**. You get the message "Backup is being created". The backup appears in the list with the state **In Progress** and changes to **Done** once it has finished. Only then do you also see its size.
@@ -86,7 +86,7 @@ The **Search backups...** field finds a backup by its name.
 1. **Open the menu**\
    In the row of the backup, open the menu and choose **Restore**. The **Restore Backup** dialog opens with the name of the backup.
 
-   ![Backup list with the menu of the backup "Nach Einrichtung Webserver" open and the "Restore" entry highlighted](images/04-backup-wiederherstellen.en.webp)
+   ![Backup list with the menu of the backup "After web server setup" open and the "Restore" entry highlighted](images/04-backup-wiederherstellen.en.webp)
 
 2. **Read the warning**\
    The dialog warns: "The current server state will be completely overwritten and cannot be recovered. The server will be stopped during the restore."
