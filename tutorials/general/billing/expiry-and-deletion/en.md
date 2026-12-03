@@ -36,7 +36,7 @@ You choose which reminders you get in [Manage notifications](/tutorials/general/
 
 - In your **Dashboard**, the server is covered by the notice "Final deletion: … left" with the sentence "Renew now to keep your data." and the **Renew** button. In the table view the server shows "Deletion: … left".
 - The status shows **Expired**: "The server has expired and is no longer available."
-- When you open the server's dashboard, the **Renew Server** dialog opens by itself. At the top it says "Your server has expired" and how much time you have left to reactivate it. As long as the server is expired, this dialog cannot be closed.
+- When you open the server's dashboard, the **Renew Server** dialog opens by itself. At the top it says "Your server has expired", when it expired and how much time you have left to reactivate it. As long as the server is expired, this dialog cannot be closed.
 
 ![Tile of an expired gameserver on the dashboard with the notice "Final deletion: … left" and its "Renew" button highlighted](images/01-abgelaufener-server-im-dashboard.webp)
 

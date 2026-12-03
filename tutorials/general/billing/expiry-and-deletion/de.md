@@ -36,7 +36,7 @@ Welche Erinnerungen Du bekommst, stellst Du unter [Benachrichtigungen verwalten]
 
 - In Deinem **Dashboard** liegt über dem Server der Hinweis „Endgültige Löschung: noch …“ mit dem Satz „Verlängere jetzt, um Deine Daten zu behalten.“ und dem Button **Verlängern**. In der Tabellenansicht steht beim Server „Löschung: noch …“.
 - Der Status zeigt **Abgelaufen**: „Der Server ist abgelaufen und nicht mehr verfügbar.“
-- Öffnest Du die Verwaltung des Servers, öffnet sich der Dialog **Server verlängern** von selbst. Oben steht „Dein Server ist abgelaufen“ und wie viel Zeit Du noch hast, um ihn zu reaktivieren. Solange der Server abgelaufen ist, lässt sich dieser Dialog nicht schließen.
+- Öffnest Du die Verwaltung des Servers, öffnet sich der Dialog **Server verlängern** von selbst. Oben steht „Dein Server ist abgelaufen“, seit wann er abgelaufen ist und wie viel Zeit Du noch hast, um ihn zu reaktivieren. Solange der Server abgelaufen ist, lässt sich dieser Dialog nicht schließen.
 
 ![Kachel eines abgelaufenen Gameservers im Dashboard, markiert der Hinweis „Endgültige Löschung: noch …“ mit dem Button „Verlängern“](images/01-abgelaufener-server-im-dashboard.webp)
 
