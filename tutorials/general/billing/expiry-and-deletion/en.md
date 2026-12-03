@@ -38,7 +38,7 @@ You choose which reminders you get in [Manage notifications](/tutorials/general/
 - The status shows **Expired**: "The server has expired and is no longer available."
 - When you open the server's dashboard, the **Renew Server** dialog opens by itself. At the top it says "Your server has expired" and how much time you have left to reactivate it. As long as the server is expired, this dialog cannot be closed.
 
-![Tile of an expired gameserver on the dashboard with the notice "Final deletion: … left" and its "Renew" button highlighted](images/01-abgelaufener-server-im-dashboard.en.webp)
+![Tile of an expired gameserver on the dashboard highlighted with the notice "Final deletion: … left" and the "Renew" button](images/01-abgelaufener-server-im-dashboard.en.webp)
 
 > [!NOTE]
 > If you are not the team owner, the dialog shows "Only the team owner can do this". Ask the owner of the team to renew the server in that case.

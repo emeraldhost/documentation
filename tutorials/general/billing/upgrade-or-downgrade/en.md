@@ -35,7 +35,7 @@ For all three products you reach the **Change resources** dialog from your serve
 !["Resource usage" box on the overview of a gameserver with the "Change resources" link highlighted](images/01-ressourcen-aendern-oeffnen.en.webp)
 
 - Click the **Change Resources** icon in the header.
-- Open the **Actions** dropdown (game server) or the **More** dropdown (root server and TeamSpeak server) in the header and choose **Change Resources**.
+- Open the **Actions** dropdown in the header and choose **Change Resources**.
 - In the **Overview**, click **Change resources** in the resource usage box.
 
 On a game server, the **Add backup slots**, **Add database slots** and **Add instance slots** buttons on the respective pages open the dialog as well.

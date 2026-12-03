@@ -39,7 +39,7 @@ Domains are transferred in a separate way, see [Transfer a domain to another tea
 ## Open Transfer Server
 
 1. **Open the menu**\
-   Open your server's dashboard and click the dropdown at the top. For a game server it is called **Actions**, for a VPS or TeamSpeak server **More**.
+   Open your server's dashboard and click the dropdown at the top. It is called **Actions**.
 
 2. **Select Transfer Server**\
    Select **Transfer Server**. The dialog offers the tabs **Change Team** and **Transfer to User**.

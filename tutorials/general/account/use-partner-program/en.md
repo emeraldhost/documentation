@@ -45,7 +45,7 @@ The subpages **Links**, **Statistics** and **Payouts** take you to the other fea
 
 ## Create an affiliate link
 
-When you open the affiliate program for the first time, we automatically create a first link named "Standard-Link" for you. You can create a separate link for every channel you want to track on its own.
+When you open the affiliate program for the first time, we automatically create a first link named "Default link" for you. You can create a separate link for every channel you want to track on its own.
 
 1. **Open links**\
    In the affiliate program, click **Links**. At the top you see how many links you already use and how many are available to you.

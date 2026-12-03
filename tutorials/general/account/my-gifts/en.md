@@ -36,7 +36,7 @@ In the page header, **To the calendar** takes you back to the running calendar. 
 
 At the top of the page you see key figures about your gifts:
 
-![Key figures on "My gifts": "Open gifts" with 2 and "The next one expires in 30 hr" highlighted (1), below it the "Streak" card with 0 of 7 days and "7 more days until your 3 bonus tickets"](images/01-uebersicht-kennzahlen.en.webp)
+![Key figures on "My gifts": "Open gifts" with 2 and "The next one expires in 30 hr" highlighted (1), next to it the tickets for Sunday, 6 Dec, the tickets for the main prize and a streak of 2 of 7 days](images/01-uebersicht-kennzahlen.en.webp)
 
 | Figure | Meaning |
 | --- | --- |
