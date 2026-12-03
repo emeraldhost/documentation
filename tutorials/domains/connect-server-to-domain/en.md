@@ -34,12 +34,12 @@ With **Connect Server** you make your game server, root server or TeamSpeak serv
 2. **Open the dialog**\
    Click **Connect Server** at the top right. The **Connect Server** dialog opens.
 
-   ![DNS records of a domain with the "Connect Server" button highlighted](images/01-server-verbinden-button.webp)
+   ![DNS records of a domain with the "Connect Server" button highlighted](images/01-server-verbinden-button.en.webp)
 
 3. **Select the server**\
    Under **Server**, select the server you want to connect. The list is grouped into game servers, root servers and TeamSpeak servers and shows the location and address of each server. Use **Search server...** to find it faster. Suspended servers are marked **Suspended**.
 
-   ![Open server list in the "Connect Server" dialog with the search term "Pixelschmiede" in the highlighted "Search server..." field (1) and the matches Pixelschmiede Survival in the Gameserver group and Pixelschmiede Voice in the TeamSpeak group, each with location and address](images/02-serverliste.webp)
+   ![Open server list in the "Connect Server" dialog with the search term "Pixelschmiede" in the highlighted "Search server..." field (1) and the matches Pixelschmiede Survival in the Gameserver group and Pixelschmiede Voice in the TeamSpeak group, each with location and address](images/02-serverliste.en.webp)
 
 4. **Set the subdomain**\
    Under **Subdomain**, enter the front part of the address, e.g. `play` for `play.emerald.game`. If you want to connect the domain itself, i.e. `emerald.game`, enter `@`. If you leave the field empty, we use the suggestion shown in grey in the field. It is built from the name of your server.
@@ -61,7 +61,7 @@ The subdomain is either `@` or a single name made of letters, digits and hyphens
 
 ## Which records are created
 
-![DNS table after connecting: the SRV record "_minecraft._tcp.play" and the A record "play" with TTL 300s, both showing the gameserver "Pixelschmiede Survival" in the highlighted "Connected with" column (1)](images/04-verbunden-mit.webp)
+![DNS table after connecting: the SRV record "_minecraft._tcp.play" and the A record "play" with TTL 300s, both showing the gameserver "Pixelschmiede Survival" in the highlighted "Connected with" column (1)](images/04-verbunden-mit.en.webp)
 
 | Server | Records created |
 | --- | --- |

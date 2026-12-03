@@ -30,7 +30,7 @@ On the **DNS Records** page you decide where your domain points: to which server
 
 ## Open DNS records
 
-![Sidebar of the domain management with the "DNS Records" entry highlighted](images/01-dns-eintraege-oeffnen.webp)
+![Sidebar of the domain management with the "DNS Records" entry highlighted](images/01-dns-eintraege-oeffnen.en.webp)
 
 You can reach the page in two ways:
 
@@ -55,7 +55,7 @@ Use the field **Search DNS records...** to filter the list by name, type or valu
 1. **Open the dialog**\
    Click **Create DNS record** at the top right. If your domain has no records yet, you find the button in the middle of the empty list. The **Create DNS Record** dialog opens.
 
-   ![DNS records of a domain with the "Create DNS record" button highlighted](images/02-dns-eintrag-erstellen.webp)
+   ![DNS records of a domain with the "Create DNS record" button highlighted](images/02-dns-eintrag-erstellen.en.webp)
 
 2. **Choose the record type**\
    Under **Record Type**, choose the type, e.g. **A Record (IPv4)**. The fields below adapt to the type.
@@ -143,7 +143,7 @@ The TTL (time to live) tells other servers how many seconds they may remember a 
 1. **Open the record**\
    Click the row of the record in the table, or open the menu (**…**) on the right and choose **Edit**. The **Edit DNS Record** dialog opens.
 
-   ![DNS table with the menu of the A record "mc" open and the "Edit" entry highlighted; "Delete" is below it](images/05-eintrag-bearbeiten-menue.webp)
+   ![DNS table with the menu of the A record "mc" open and the "Edit" entry highlighted; "Delete" is below it](images/05-eintrag-bearbeiten-menue.en.webp)
 
 2. **Change the values**\
    Change name, value or TTL.
@@ -162,7 +162,7 @@ The TTL (time to live) tells other servers how many seconds they may remember a 
 2. **Confirm the deletion**\
    The **Delete DNS Record** dialog shows the name of the record once more. Click **Delete** to remove it, or **Cancel**.
 
-   !["Delete DNS Record" dialog with the A record "mc" and the "Delete" button highlighted](images/06-eintrag-loeschen-bestaetigen.webp)
+   !["Delete DNS Record" dialog with the A record "mc" and the "Delete" button highlighted](images/06-eintrag-loeschen-bestaetigen.en.webp)
 
 > [!WARNING]
 > This action cannot be undone. If you delete a record that your website, your emails or your server need, the service is no longer reachable at that address. Note the value beforehand so you can create the record again if needed.

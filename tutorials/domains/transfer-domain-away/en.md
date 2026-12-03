@@ -25,7 +25,7 @@ If you want to keep your domain with another domain provider, you need the **Aut
 
 ## Check before the move
 
-!["Transfer" box with the transfer lock "Inactive" (1) and the "Retrieve Auth-Code" button (2)](images/01-transfer-box.webp)
+!["Transfer" box with the transfer lock "Inactive" (1) and the "Retrieve Auth-Code" button (2)](images/01-transfer-box.en.webp)
 
 In the dashboard, open the **Domain** tab, click your domain and look at the **Transfer** box in the **Overview**. Check these points before the move:
 
@@ -49,7 +49,7 @@ To learn how to switch DNSSEC off, see [Change nameservers and set up DNSSEC](/t
 3. **Show or copy the code**\
    The eye icon reveals the code, the copy icon next to it copies it.
 
-   !["Transfer" box with the retrieved auth code shown and the icons to hide or show and to copy it highlighted (1)](images/02-auth-code-anzeigen.webp)
+   !["Transfer" box with the retrieved auth code shown and the icons to hide or show and to copy it highlighted (1)](images/02-auth-code-anzeigen.en.webp)
 
 > [!WARNING]
 > Every retrieval creates a new Auth-Code at the registry. Any code retrieved before becomes invalid. Each time, you get the notification "New transfer code created". So only retrieve the code when you want to start the move, and always use the most recent one. You can retrieve the code at most three times per hour.

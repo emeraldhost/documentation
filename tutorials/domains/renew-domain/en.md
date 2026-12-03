@@ -27,7 +27,7 @@ A domain always runs for a fixed **term** of one or more years. To keep it, rene
 
 ## Check the expiry date
 
-!["Domain information" box of a domain that expires soon with the notice "Your domain is expiring soon!" (1) and the expiry date under "Expires" (2)](images/01-ablaufdatum-pruefen.webp)
+!["Domain information" box of a domain that expires soon with the notice "Your domain is expiring soon!" (1) and the expiry date under "Expires" (2)](images/01-ablaufdatum-pruefen.en.webp)
 
 In the dashboard, open the **Domain** tab and click your domain. In the **Overview**, **Expires** in the **Domain information** box shows when your domain expires. If the domain expires soon, the note "Your domain is expiring soon!" appears there as well.
 
@@ -60,17 +60,17 @@ With auto-renewal, we renew your domain on our own before it expires. For this y
 1. **Open the dialog**\
    In the **Domain information** box, click the **Auto-renewal** row. If it shows **Inactive**, your domain will not be renewed automatically. The **Auto-renewal** dialog opens.
 
-   !["Domain information" box with the "Auto-renewal" row highlighted in the "Inactive" state](images/03-automatische-verlaengerung.webp)
+   !["Domain information" box with the "Auto-renewal" row highlighted in the "Inactive" state](images/03-automatische-verlaengerung.en.webp)
 
 2. **Choose a payment method**\
    In the **Payment method** step, pick a saved payment method. If you do not have one yet, click **Add new payment method** and follow the setup via **Continue to setup**.
 
-   !["Auto-renewal" dialog for emerald.game at the "Payment method" step with the saved credit card highlighted (1) and the "Next" button (2)](images/04-auto-zahlungsmethode.webp)
+   !["Auto-renewal" dialog for emerald.game at the "Payment method" step with the saved credit card highlighted (1) and the "Next" button (2)](images/04-auto-zahlungsmethode.en.webp)
 
 3. **Check the review**\
    The **Review** step shows by how many years the domain is renewed each time, in which period the charge happens and the **Amount per renewal**.
 
-   !["Auto-renewal" dialog at the "Review" step with the renewal by 1 year, the charge period, the highlighted "Amount per renewal" (1) and the "Activate" button (2)](images/05-auto-uebersicht.webp)
+   !["Auto-renewal" dialog at the "Review" step with the renewal by 1 year, the charge period, the highlighted "Amount per renewal" (1) and the "Activate" button (2)](images/05-auto-uebersicht.en.webp)
 
 4. **Activate**\
    Click **Activate**. The row then shows **Active**.

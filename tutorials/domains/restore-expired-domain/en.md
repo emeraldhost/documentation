@@ -27,7 +27,7 @@ If a domain is not renewed, it enters the **redemption phase** after expiry. Dur
 
 ## Check whether your domain can be restored
 
-!["Domain information" box of an expired domain with the notice "Your domain has expired." and the remaining time highlighted (1), below it the status "Redemption possible"](images/01-wiederherstellung-moeglich.webp)
+!["Domain information" box of an expired domain with the notice "Your domain has expired." and the remaining time highlighted (1), below it the status "Redemption possible"](images/01-wiederherstellung-moeglich.en.webp)
 
 In the dashboard, open the **Domain** tab. In the domain list, a restorable domain shows "Restorable for …" with the remaining time. When you click the domain, you see:
 
@@ -45,7 +45,7 @@ During this phase the domain is read-only: DNS records, redirects, nameservers a
 1. **Open the restore**\
    Click **Restore** at the top of the dashboard. Alternatively, choose the entry in the **Actions** dropdown or in the row menu of the domain list. The **Restore domain** dialog opens and shows the time you have left.
 
-   ![Header bar of an expired domain with the status "EXPIRED" and the "Restore" button highlighted](images/02-wiederherstellen-button.webp)
+   ![Header bar of an expired domain with the status "EXPIRED" and the "Restore" button highlighted](images/02-wiederherstellen-button.en.webp)
 
 2. **Wait for the price**\
    When the dialog opens, the dashboard asks the registry for the current price. Meanwhile it shows "Determining price …".

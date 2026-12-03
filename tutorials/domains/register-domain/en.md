@@ -67,7 +67,7 @@ After clicking **Register**, the order page opens: your domain is shown at the t
 1. **Choose the runtime**\
    Under **Runtime** you choose for how many years you register the domain. The price for each runtime is shown directly in the selection. Which runtimes are possible is set by the registry of the extension. If there is only one, this step is skipped.
 
-   !["Runtime" step of the order page for mysmp.eu with the list of runtimes from 1 to 10 years with their prices open and the selected runtime "for 1 year" (1)](images/02-laufzeit-waehlen.webp)
+   !["Runtime" step of the order page for mysmp.eu with the list of runtimes from 1 to 10 years with their prices open and the selected runtime "for 1 year" (1)](images/02-laufzeit-waehlen.en.webp)
 
 2. **Provide contact information**\
    Click **Provide contact information**. In the step **Contact Information** you decide who is entered as the owner of the domain. Under **Existing domain contact** you pick a contact you have already created, or **Create a new domain contact**. Sex, first name, last name, country, street, house number, postal code, city and a phone number are required. Fields you have already stored in your account are prefilled.
