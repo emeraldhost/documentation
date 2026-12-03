@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Spielzeit pausieren"
-sort: 19
+sort: 17
 related: ["gameserver/hytale/join-server", "gameserver/hytale/kick-ban-players", "gameserver/hytale/set-password", "gameserver/hytale/set-spawn-point"]
 ---
 

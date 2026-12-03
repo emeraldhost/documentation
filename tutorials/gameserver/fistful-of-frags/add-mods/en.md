@@ -6,6 +6,7 @@ description: "Add mods and plugins to a Fistful of Frags server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["fistful-of-frags"]
 author: "EmeraldHost Team"
@@ -144,7 +145,7 @@ Players who do not own a custom map cannot join the server. With a download serv
 
 ```text
 sv_allowdownload 1
-sv_downloadurl "https://your-domain.com/fastdl/"
+sv_downloadurl "https://emerald.game/fastdl/"
 ```
 
 > [!NOTE]

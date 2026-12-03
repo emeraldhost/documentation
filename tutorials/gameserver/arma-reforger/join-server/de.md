@@ -6,7 +6,7 @@ description: "Einem Arma Reforger Server beitreten"
 tags: []
 date: "2026-04-09"
 visibility: "public"
-updated: "2026-04-15"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["arma-reforger"]
 author: "EmeraldHost Team"
@@ -53,7 +53,7 @@ related: ["gameserver/arma-reforger/download-savegame", "gameserver/arma-reforge
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:2001
+   > 169.254.169.254:2001
    > ```
 
 4. **Verbinden**\

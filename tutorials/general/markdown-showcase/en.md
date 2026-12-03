@@ -7,6 +7,7 @@ description: "Preview of every supported markdown feature and custom component i
 tags: ["test", "markdown", "showcase"]
 date: "2026-06-02"
 visibility: "internal"
+updated: "2026-12-01"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -71,8 +72,8 @@ services:
   "enabled": true,
   "owner": null,
   "endpoints": {
-    "primary": "https://api.example.com",
-    "fallback": "https://api.fallback.example.com"
+    "primary": "https://api.emerald.game",
+    "fallback": "https://api.fallback.emerald.game"
   }
 }
 ```

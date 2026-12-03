@@ -6,6 +6,7 @@ description: "Join an s&box server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["sbox"]
 author: "EmeraldHost Team"
@@ -67,7 +68,7 @@ There are three ways onto your server: through the in-game server browser, throu
    > **Example**
    >
    > ```text
-   > connect 123.45.67.89:27031
+   > connect 169.254.169.254:27031
    > ```
 
 > [!WARNING]

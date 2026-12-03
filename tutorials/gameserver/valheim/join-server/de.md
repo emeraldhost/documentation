@@ -6,6 +6,7 @@ description: "Einem Valheim Server beitreten"
 tags: []
 date: "2026-04-09"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -52,7 +53,7 @@ related: ["gameserver/valheim/enable-crossplay", "gameserver/valheim/enable-serv
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:2456
+   > 169.254.169.254:2456
    > ```
 
 4. **Verbinden**\

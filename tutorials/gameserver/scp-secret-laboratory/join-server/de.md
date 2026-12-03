@@ -6,7 +6,7 @@ description: "Einem SCP: Secret Laboratory Server beitreten"
 tags: []
 date: "2026-04-15"
 visibility: "public"
-updated: "2026-05-01"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -39,7 +39,7 @@ related: ["gameserver/scp-secret-laboratory/install-exiled-plugins", "gameserver
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:7777
+   > 169.254.169.254:7777
    > ```
 
 4. **Verbinden**\

@@ -14,7 +14,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Lizenz Key hinterlegen"
-sort: 5
+sort: 1
 related: ["gameserver/fivem/join-server", "gameserver/fivem/kick-ban-players", "gameserver/fivem/set-port", "gameserver/fivem/set-steam-web-api-key"]
 ---
 
@@ -43,7 +43,7 @@ Um Deinen FiveM Server korrekt starten zu können, musst Du einen **Lizenz Key**
    Navigiere zum **Config-Editor**.
 
 3. **Lizenz Key eintragen**\
-   Trage den generierten Key im Feld **Lizenz Key** ein.
+   Trage den generierten Key im Feld **Lizenzschlüssel** ein.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

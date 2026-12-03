@@ -6,6 +6,7 @@ description: "Einem Craftopia Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["craftopia"]
 author: "EmeraldHost Team"
@@ -50,7 +51,7 @@ Craftopia hat **keinen Serverbrowser und keine Serverliste**. Du verbindest Dich
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:<Game Port aus der Verwaltung>
+   > 169.254.169.254:<Game Port aus der Verwaltung>
    > ```
 
 6. **Verbinden**\

@@ -6,6 +6,7 @@ description: "Join a Counter-Strike Source server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["counter-strike-source"]
 author: "EmeraldHost Team"
@@ -46,7 +47,7 @@ There are three ways onto your Counter-Strike Source server: through the **in-ga
    > **Example**
    >
    > ```text
-   > 123.45.67.89:27015
+   > 169.254.169.254:27015
    > ```
    >
    > Use the IP address and the Game Port from your dashboard here.
@@ -103,7 +104,7 @@ The console is disabled by default in Counter-Strike Source. You need it for the
    > **Example**
    >
    > ```text
-   > connect 123.45.67.89:27015
+   > connect 169.254.169.254:27015
    > ```
    >
    > Use the IP address and the Game Port from your dashboard here.

@@ -1,0 +1,11 @@
+sort: 1
+
+parent: "general"
+
+name:
+  en: "Account and security"
+  de: "Konto und Sicherheit"
+
+description:
+  en: "Guides for your account: register, sign in, secure it, manage your profile, notifications and webhooks, the partner program, data export and account deletion."
+  de: "Anleitungen rund um Dein Konto: registrieren, anmelden, absichern, Profil, Benachrichtigungen und Webhooks verwalten, Partnerprogramm, Datenexport und Kontolöschung."

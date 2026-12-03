@@ -6,6 +6,7 @@ description: "Serverbeschreibung und Server-Links auf einem The Bus Server ände
 tags: []
 date: "2026-10-05"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["the-bus"]
 author: "EmeraldHost Team"
@@ -43,7 +44,7 @@ Auf Deinem The Bus Server kannst Du eine **Serverbeschreibung** und **Server-Lin
    "serverDescription": {
        "description": "Entspannte Linienfahrten in Berlin – jeden Abend ab 19 Uhr",
        "externalLinks": [
-           { "type": "Website", "link": "https://example.com" },
+           { "type": "Website", "link": "https://emerald.game" },
            { "type": "Discord", "link": "https://discord.gg/beispiel" },
            { "type": "YouTube", "link": "https://youtube.com/@beispiel" }
        ]

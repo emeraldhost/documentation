@@ -6,7 +6,7 @@ description: "Plasmo Voice auf einem Minecraft Java Edition Server einrichten"
 tags: []
 date: "2026-04-17"
 visibility: "public"
-updated: "2026-08-20"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -19,17 +19,17 @@ sort: 5
 related: ["gameserver/minecraft/addons/setup-bluemap", "gameserver/minecraft/addons/setup-dynmap", "gameserver/minecraft/addons/setup-pl3xmap", "gameserver/minecraft/addons/setup-simple-voice-chat"]
 ---
 
-Plasmo Voice bringt Proximity Voice Chat auf Deinen Minecraft Server – ähnlich zu Simple Voice Chat, aber mit zusätzlichen Features wie Gruppen und Radios.
+Plasmo Voice bringt Proximity Voice Chat auf Deinen Minecraft Server. Es ähnelt Simple Voice Chat, bietet aber zusätzliche Features wie Gruppen und Radios.
 
-> [!WARNING]
-> Plasmo Voice benötigt einen **eigenen Port**. Verwende **nicht** den Standard-Port Deines Servers!
+> [!NOTE]
+> Plasmo Voice nutzt für den Voice Chat einen UDP-Port. Wir empfehlen dafür einen Port aus **Frei nutzbare Ports** statt des **Spiel-Ports**.
 
 > [!NOTE]
 > Alle Spieler, die Voice Chat nutzen möchten, müssen den [Plasmo Voice Mod](https://modrinth.com/mod/plasmo-voice) ebenfalls installiert haben.
 
-## Schritt 1: Mod/Plugin installieren
+## Schritt 1: Mod oder Plugin installieren
 
-1. **Mod herunterladen**\
+1. **Plasmo Voice herunterladen**\
    Lade [Plasmo Voice](https://modrinth.com/plugin/plasmo-voice) für Deine Server-Version herunter.
    - Für **Fabric/Forge/NeoForge**: Lade die Mod-Version herunter und lege sie in den `mods`-Ordner.
    - Für **Paper/Folia**: Lade die Plugin-Version herunter und lege sie in den `plugins`-Ordner.
@@ -37,21 +37,29 @@ Plasmo Voice bringt Proximity Voice Chat auf Deinen Minecraft Server – ähnlic
 2. **Server neu starten**\
    Starte Deinen Server neu, damit die Config-Dateien erstellt werden.
 
-## Schritt 2: Port freischalten
+> [!TIP]
+> Statt die Datei selbst hochzuladen, kannst Du Plasmo Voice auch in der Verwaltung über die Seite **Plugins & Mods** suchen und installieren. Wie das geht, erfährst Du in [Plugins installieren](/tutorials/gameserver/minecraft/install-plugins) und [Mods installieren](/tutorials/gameserver/minecraft/install-mods).
+
+## Schritt 2: Freien Port nachsehen
 
 1. **Netzwerk öffnen**\
-   Öffne den Abschnitt **Netzwerk** in Deiner Verwaltung. Dort findest Du eine Übersicht aller verfügbaren Ports.
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Netzwerk**.
 
-2. **Port auswählen**\
-   Wähle einen freien Port aus und notiere ihn Dir.
+2. **Freien Port auswählen**\
+   Im Abschnitt **Frei nutzbare Ports** stehen die Zusatzports, die Dein Server für eigene Dienste wie Plasmo Voice hat, egal ob TCP oder UDP. Eine Firewall-Freischaltung ist nicht erforderlich. Wähle einen dieser Ports aus und notiere ihn Dir.
+
+   ![Seite „Netzwerk“ mit den Abschnitten „Spiel-Ports“ und „Frei nutzbare Ports“, die Kachel mit 169.254.169.254:25570 ist markiert](images/01-freier-port.webp)
 
 > [!WARNING]
-> Verwende **nicht** den Standard-Port Deines Servers! Plasmo Voice benötigt einen separaten Port.
+> Verwende **nicht** den **Spiel-Port** oder einen Port aus **Spiel-Ports**. Diese Ports verwendet Dein Spiel automatisch.
+
+> [!NOTE]
+> Für die Seite **Netzwerk** brauchst Du im Team das Recht **Netzwerk ansehen**. Fehlt der Abschnitt **Frei nutzbare Ports**, hat Dein Server keinen freien Zusatzport. Lass in diesem Fall in Schritt 3 `port = 0` stehen, dann nutzt Plasmo Voice den **Spiel-Port** mit.
 
 ## Schritt 3: Config-Datei anpassen
 
 1. **Config-Datei öffnen**\
-   Navigiere im Datei-Browser zur Config-Datei von Plasmo Voice.
+   Öffne die Verwaltung Deines Servers, klicke in der linken Seitenleiste auf **Datei-Browser** und navigiere zur Config-Datei von Plasmo Voice.
    - **Fabric/Forge/NeoForge**: `config/plasmovoice/config.toml`
    - **Paper/Folia**: `plugins/PlasmoVoice/config.toml`
 
@@ -72,8 +80,10 @@ Plasmo Voice bringt Proximity Voice Chat auf Deinen Minecraft Server – ähnlic
 4. **Änderungen speichern**\
    Speichere die Datei.
 
+   ![Dialog „Datei bearbeiten“ mit der config.toml von Plasmo Voice und der Zeile port = 25570, der Button „Speichern“ ist markiert](images/02-plasmovoice-config.webp)
+
 > [!TIP]
-> Der Standardwert `0` bedeutet, dass Plasmo Voice denselben Port wie Dein Minecraft-Server verwendet. Um Konflikte zu vermeiden, empfehlen wir einen dedizierten Port.
+> Der Standardwert `0` bedeutet, dass Plasmo Voice den **Spiel-Port** Deines Servers verwendet. Um Konflikte zu vermeiden, empfehlen wir einen dedizierten Port.
 
 ## Schritt 4: Server neu starten
 

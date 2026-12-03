@@ -6,6 +6,7 @@ description: "Server-Info über Pastebin auf einem SCP: Secret Laboratory Server
 tags: []
 date: "2026-08-24"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -86,7 +87,7 @@ Die Server-Info unterstützt Rich-Text-Tags, mit denen Du Deinen Text formatiere
 | `<u>` | Unterstrichen | `<u>Text</u>` |
 | `<mark>` | Hervorgehoben | `<mark>Text</mark>` |
 | `<align=...>` | Ausrichtung – `left`, `center` oder `right` | `<align=center>Text</align>` |
-| `<link=...>` | Anklickbarer Link | `<link="https://example.com">Text</link>` |
+| `<link=...>` | Anklickbarer Link | `<link="https://emerald.game">Text</link>` |
 
 Ein Beispiel, das mehrere Tags kombiniert:
 
@@ -97,7 +98,7 @@ Ein Beispiel, das mehrere Tags kombiniert:
 1. Sei respektvoll gegenüber anderen Spielern.
 2. Kein Cheating.
 
-Fragen? <link="https://example.com">Kontaktiere unser Team</link>
+Fragen? <link="https://emerald.game">Kontaktiere unser Team</link>
 ```
 
 > [!WARNING]

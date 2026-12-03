@@ -14,7 +14,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Port einstellen"
-sort: 6
+sort: 3
 related: ["gameserver/fivem/kick-ban-players", "gameserver/fivem/set-license-key", "gameserver/fivem/set-steam-web-api-key", "gameserver/fivem/set-up-database"]
 ---
 

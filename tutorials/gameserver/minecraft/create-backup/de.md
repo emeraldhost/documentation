@@ -15,11 +15,11 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Backup erstellen"
-sort: 1
+sort: 7
 related: ["gameserver/minecraft/change-world-border", "gameserver/minecraft/change-world-seed", "gameserver/minecraft/delete-world", "gameserver/minecraft/disable-end"]
 ---
 
-Ein regelmäßiges Backup Deines Minecraft Java Edition Servers schützt Dich vor Datenverlust – egal ob durch ein fehlgeschlagenes Update, eine fehlerhafte Konfiguration oder einen versehentlich gelöschten Spielstand.
+Ein regelmäßiges Backup Deines Minecraft Java Edition Servers schützt Dich vor Datenverlust, egal ob durch ein fehlgeschlagenes Update, eine fehlerhafte Konfiguration oder einen versehentlich gelöschten Spielstand.
 
 ## Wann solltest Du ein Backup erstellen?
 
@@ -31,6 +31,8 @@ Ein regelmäßiges Backup Deines Minecraft Java Edition Servers schützt Dich vo
 ## Backup erstellen
 
 Den genauen Ablauf zum Erstellen, Verwalten und Wiederherstellen eines Backups findest Du im allgemeinen Guide: [Backup erstellen](/tutorials/gameserver/create-backup).
+
+![Seite „Backups“ mit zwei Backups, davon eines gesperrt, der Button „Backup erstellen“ ist markiert](images/01-backups.webp)
 
 > [!TIP]
 > Sperre wichtige Backups (z.B. vor großen Änderungen), damit sie nicht durch automatische Backups überschrieben werden. Lade besonders wichtige Backups zusätzlich auf Deinen PC herunter, falls Dein Backup-Limit erreicht wird.

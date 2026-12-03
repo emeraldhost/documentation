@@ -6,7 +6,7 @@ description: "Join a Hytale server"
 tags: []
 date: "2026-01-15"
 visibility: "public"
-updated: "2026-09-27"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["hytale"]
 author: "EmeraldHost Team"
@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Join Server"
-sort: 19
+sort: 1
 related: ["gameserver/hytale/add-mods", "gameserver/hytale/item-loss-on-death", "gameserver/hytale/kick-ban-players", "gameserver/hytale/pause-game-time"]
 ---
 
@@ -61,7 +61,7 @@ To save the server for future connections:
    Click **Add Server**. The server now appears in your server list.
 
 > [!NOTE]
-> Hytale currently does not support SRV records. If you connect via your own domain, always include the port, e.g. `play.example.com:<Game Port>`.
+> Hytale currently does not support SRV records. If you connect via your own domain, always include the port, e.g. `play.emerald.game:<Game Port>`.
 
 > [!NOTE]
 > Your server does not appear automatically in **Server Discovery**, the official in-game server list. Servers for this list are submitted under **Server Profiles** in the Hytale account and reviewed manually by Hytale. You do not need this to join via Direct Connect or your server list.
@@ -72,8 +72,8 @@ To save the server for future connections:
 > If you cannot connect, check the following in order:
 >
 > - Is your server running? It is ready as soon as `Hytale Server Booted!` appears in the console of the **dashboard**. Right after a start or an update this can take a moment.
-> - Do the versions match? Your Hytale client and your server must use exactly the same protocol version. After a Hytale update you can only join again once your server has been updated as well. If the **Auto Update** field in the **dashboard** in the **Config Editor** is enabled and the **Hytale Version** field is set to `latest` (both default), your server checks for a new version on every start. A restart is then enough.
-> - Does the patchline match? If you play the pre-release version in the launcher, your client usually does not match a server on the `release` patchline. You set your server's patchline in the **dashboard** in the **Config Editor** in the **Hytale Patchline** field (`release` or `pre-release`).
+> - Do the versions match? Your Hytale client and your server must use exactly the same protocol version. After a Hytale update you can only join again once your server has been updated as well. If the **Automatic updates** setting in the **dashboard** in the **Config Editor** is switched on and the **Version** field (in **Expert mode**) is set to `latest` (both default), your server checks for a new version on every start. A restart is then enough.
+> - Does the patchline match? If you play the pre-release version in the launcher, your client usually does not match a server on the `release` patchline. You set your server's patchline in the **dashboard** in the **Config Editor** in **Expert mode** in the **Channel** field (**Release** for `release` or **Pre-release** for `pre-release`).
 > - Is the [whitelist](/tutorials/gameserver/hytale/enable-whitelist) active? Then only approved players can join.
 
 > [!IMPORTANT]

@@ -14,7 +14,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Datenbank importieren"
-sort: 4
+sort: 9
 related: ["gameserver/fivem/create-backup", "gameserver/fivem/enable-txadmin", "gameserver/fivem/join-server", "gameserver/fivem/kick-ban-players"]
 ---
 

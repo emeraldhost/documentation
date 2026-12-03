@@ -6,6 +6,7 @@ description: "Join a Soldat 2 server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["soldat-2"]
 author: "EmeraldHost Team"
@@ -56,7 +57,7 @@ A direct connection is the most reliable way onto your server and also works whe
    Enter the IP address of your server from the **dashboard** into the address field:
 
    ```text
-   123.45.67.89
+   169.254.169.254
    ```
 
 4. **Enter the port**\

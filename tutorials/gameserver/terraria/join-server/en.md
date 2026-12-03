@@ -6,6 +6,7 @@ description: "Join a Terraria server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["terraria"]
 author: "EmeraldHost Team"
@@ -46,7 +47,7 @@ Terraria does not have an in-game server browser for dedicated servers. Instead,
    > **Example**
    >
    > ```text
-   > 123.45.67.89
+   > 169.254.169.254
    > ```
 
 6. **Enter the port**\

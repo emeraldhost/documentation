@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Locator Bar deaktivieren"
-sort: 3
+sort: 30
 related: ["gameserver/minecraft/disable-end", "gameserver/minecraft/disable-nether", "gameserver/minecraft/download-world", "gameserver/minecraft/enable-whitelist"]
 ---
 
@@ -38,6 +38,8 @@ Den Befehl kannst Du entweder direkt im Spiel-Chat oder über die Server-Konsole
 
 > [!NOTE]
 > In der Server-Konsole werden alle Befehle **ohne** `/` eingegeben.
+
+![Karte „Live Konsole“ mit den Startzeilen des Servers, das Eingabefeld mit dem Befehl gamerule locatorBar false ist markiert](images/01-konsole-gamerule.webp)
 
 > [!WARNING]
 > Achte auf die Groß- und Kleinschreibung: Die Spielregel heißt `locatorBar` (camelCase), **nicht** `locatorbar` oder `locator_bar`. Bei falscher Schreibweise schlägt der Befehl ohne Fehlermeldung fehl.

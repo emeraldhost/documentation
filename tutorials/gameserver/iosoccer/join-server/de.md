@@ -6,6 +6,7 @@ description: "Einem IOSoccer Server beitreten"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["iosoccer"]
 author: "EmeraldHost Team"
@@ -60,7 +61,7 @@ Für die Direktverbindung brauchst Du die Entwicklerkonsole. Reagiert sie bei Di
    > **Beispiel**
    >
    > ```text
-   > connect 123.45.67.89:27015
+   > connect 169.254.169.254:27015
    > ```
    >
    > Setze hier die IP-Adresse und den Game Port aus Deiner Verwaltung ein.
@@ -72,7 +73,7 @@ Für die Direktverbindung brauchst Du die Entwicklerkonsole. Reagiert sie bei Di
 > Alternativ kannst Du Deinen Server auch direkt über Steam ansteuern. Gib dazu im Browser oder im Windows-Ausführen-Dialog folgende Adresse ein – Steam startet das Spiel und verbindet Dich automatisch:
 >
 > ```text
-> steam://connect/123.45.67.89:27015
+> steam://connect/169.254.169.254:27015
 > ```
 
 ## Über den Serverbrowser im Spiel

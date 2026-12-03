@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Welt hochladen"
-sort: 22
+sort: 23
 related: ["gameserver/hytale/pause-game-time", "gameserver/hytale/set-password", "gameserver/hytale/set-spawn-point", "gameserver/hytale/change-world-seed"]
 ---
 
@@ -47,12 +47,12 @@ Die Hytale-Spielstände findest Du hier:
 Jeder Spielstand hat dort einen eigenen Ordner. Navigiere innerhalb Deines Spielstands zu `universe/worlds/`, um die Welt-Ordner zu finden.
 
 > [!NOTE]
-> Spielst Du auf der Pre-Release-Version von Hytale, liegen Deine Spielstände nicht unter `UserData`, sondern im Ordner `data/pre-release/` innerhalb des Hytale-Ordners. Eine solche Welt lässt sich auf einem Server mit der Patchline `release` unter Umständen nicht öffnen. Die Patchline Deines Servers stellst Du in der **Verwaltung** im **Config-Editor** im Feld **Hytale Patchline** ein.
+> Spielst Du auf der Pre-Release-Version von Hytale, liegen Deine Spielstände nicht unter `UserData`, sondern im Ordner `data/pre-release/` innerhalb des Hytale-Ordners. Eine solche Welt lässt sich auf einem Server mit der Patchline `release` unter Umständen nicht öffnen. Die Patchline Deines Servers stellst Du in der **Verwaltung** im **Config-Editor** im **Expertenmodus** im Feld **Kanal** ein (**Stabil** für `release`, **Vorabversion** für `pre-release`).
 
 ## So lädst Du die Welt hoch
 
 > [!NOTE]
-> Stoppe Deinen Server bevor Du Dateien hochlädst, da diese sonst vom Server überschrieben werden.
+> Stoppe Deinen Server, bevor Du Dateien hochlädst, da diese sonst vom Server überschrieben werden.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.

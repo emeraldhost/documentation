@@ -13,7 +13,7 @@ author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
-short_title: "Setup spark"
+short_title: "Set Up spark"
 sort: 7
 related: ["gameserver/minecraft/improve-performance", "gameserver/minecraft/fix-server-crashes", "gameserver/minecraft/install-mods", "gameserver/minecraft/install-plugins"]
 ---
@@ -62,6 +62,8 @@ CPU usage from last 10s, 1m, 15m:
  74%, 68%, 55%  (system)
  6%, 6%, 5%  (process)
 ```
+
+!["Live Console" card with the output of spark tps (TPS, tick durations and CPU usage), the input with the command spark tps is highlighted](images/01-konsole-spark-tps.webp)
 
 - **TPS**: Ideally, the server calculates the world 20 times per second. Values below 18 mean noticeable lag.
 - **Tick durations**: How long a tick takes (shortest, median, 95th percentile, longest). For 20 TPS, a tick may take **at most 50 ms**. This is the most important number.

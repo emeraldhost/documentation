@@ -6,7 +6,7 @@ description: "Einem Hytale Server beitreten"
 tags: []
 date: "2026-01-15"
 visibility: "public"
-updated: "2026-09-27"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["hytale"]
 author: "EmeraldHost Team"
@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Server beitreten"
-sort: 15
+sort: 1
 related: ["gameserver/hytale/add-mods", "gameserver/hytale/item-loss-on-death", "gameserver/hytale/kick-ban-players", "gameserver/hytale/pause-game-time"]
 ---
 
@@ -61,7 +61,7 @@ Um den Server für zukünftige Verbindungen zu speichern:
    Klicke auf **Add Server**. Der Server erscheint nun in Deiner Server-Liste.
 
 > [!NOTE]
-> Hytale unterstützt derzeit keine SRV-Einträge. Verbindest Du Dich über eine eigene Domain, gib den Port daher immer mit an, z.B. `play.example.com:<Game Port>`.
+> Hytale unterstützt derzeit keine SRV-Einträge. Verbindest Du Dich über eine eigene Domain, gib den Port daher immer mit an, z.B. `play.emerald.game:<Game Port>`.
 
 > [!NOTE]
 > Dein Server erscheint nicht automatisch in der **Server Discovery**, der offiziellen Serverliste im Spiel. Server für diese Liste werden im Hytale-Account unter **Server Profiles** eingereicht und von Hytale manuell geprüft. Für den Beitritt über Direct Connect oder Deine Server-Liste ist das nicht nötig.
@@ -72,8 +72,8 @@ Um den Server für zukünftige Verbindungen zu speichern:
 > Kommt keine Verbindung zustande, prüfe der Reihe nach:
 >
 > - Läuft Dein Server? Er ist bereit, sobald in der Konsole der **Verwaltung** `Hytale Server Booted!` erscheint. Direkt nach einem Start oder einem Update kann das einen Moment dauern.
-> - Stimmen die Versionen überein? Dein Hytale-Client und Dein Server müssen exakt dieselbe Protokollversion nutzen. Nach einem Hytale-Update kannst Du erst wieder beitreten, wenn auch Dein Server aktualisiert ist. Ist in der **Verwaltung** im **Config-Editor** das Feld **Auto Update** aktiv und steht das Feld **Hytale Version** auf `latest` (beides Standard), prüft Dein Server bei jedem Start, ob eine neue Version verfügbar ist. Ein Neustart reicht dann aus.
-> - Passt die Patchline? Spielst Du im Launcher die Pre-Release-Version, passt Dein Client in der Regel nicht zu einem Server auf der Patchline `release`. Die Patchline Deines Servers stellst Du in der **Verwaltung** im **Config-Editor** im Feld **Hytale Patchline** ein (`release` oder `pre-release`).
+> - Stimmen die Versionen überein? Dein Hytale-Client und Dein Server müssen exakt dieselbe Protokollversion nutzen. Nach einem Hytale-Update kannst Du erst wieder beitreten, wenn auch Dein Server aktualisiert ist. Ist in der **Verwaltung** im **Config-Editor** die Einstellung **Automatische Updates** eingeschaltet und steht das Feld **Version** (im **Expertenmodus**) auf `latest` (beides Standard), prüft Dein Server bei jedem Start, ob eine neue Version verfügbar ist. Ein Neustart reicht dann aus.
+> - Passt die Patchline? Spielst Du im Launcher die Pre-Release-Version, passt Dein Client in der Regel nicht zu einem Server auf der Patchline `release`. Die Patchline Deines Servers stellst Du in der **Verwaltung** im **Config-Editor** im **Expertenmodus** im Feld **Kanal** ein (**Stabil** für `release` oder **Vorabversion** für `pre-release`).
 > - Ist die [Whitelist](/tutorials/gameserver/hytale/enable-whitelist) aktiv? Dann können nur freigeschaltete Spieler beitreten.
 
 > [!IMPORTANT]

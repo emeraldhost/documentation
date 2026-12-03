@@ -140,8 +140,8 @@ so browse `tutorials/` for real examples.
 
 Allowed top-level groups: `gameserver`, `rootserver`, `teamspeak`, `domains`,
 `general`. The middle segment is optional and holds a sub-section: under
-`gameserver/` it is the game, under `rootserver/` and `domains/` it groups a
-topic, for example `linux`, `services-tools` or `dns-records`. A section may
+`gameserver/` it is the game, under `rootserver/`, `domains/` and `general/` it groups a
+topic, for example `linux`, `services-tools`, `dns-records` or `account`. A section may
 hold one further optional subcategory before the guide folder.
 
 Rules:

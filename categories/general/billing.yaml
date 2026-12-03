@@ -1,0 +1,11 @@
+sort: 2
+
+parent: "general"
+
+name:
+  en: "Ordering and billing"
+  de: "Bestellen und Bezahlen"
+
+description:
+  en: "Guides for ordering, payment, balance, invoices, renewal, expiry and refunds of your servers."
+  de: "Anleitungen rund um Bestellung, Bezahlung, Guthaben, Rechnungen, Verlängerung, Ablauf und Rückerstattung Deiner Server."

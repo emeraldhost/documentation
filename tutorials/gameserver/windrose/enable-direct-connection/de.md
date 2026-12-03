@@ -6,7 +6,7 @@ description: "Direktverbindung (UseDirectConnection) auf einem Windrose Server a
 tags: []
 date: "2026-05-01"
 visibility: "public"
-updated: "2026-07-30"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["windrose"]
 author: "EmeraldHost Team"
@@ -70,7 +70,7 @@ Sobald `UseDirectConnection` aktiviert ist, können Spieler Deinen Server direkt
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:7777
+   > 169.254.169.254:7777
    > ```
 
 > [!NOTE]

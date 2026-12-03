@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Create New World"
-sort: 10
+sort: 21
 related: ["gameserver/hytale/change-weather", "gameserver/hytale/create-backup", "gameserver/hytale/disable-npcs", "gameserver/hytale/download-world"]
 ---
 

@@ -6,6 +6,7 @@ description: "Add an admin to a Soldat server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["soldat"]
 author: "EmeraldHost Team"
@@ -133,7 +134,7 @@ Permanent admins are managed in the file `remote.txt` in the main directory of y
 
    ```text
    127.0.0.1 [!] Host
-   198.51.100.5 [!] Another entry
+   169.254.169.254 [!] Another entry
    ```
 
 4. **Start the server**\

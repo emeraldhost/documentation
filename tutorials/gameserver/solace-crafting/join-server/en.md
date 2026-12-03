@@ -6,7 +6,7 @@ description: "Join a Solace Crafting server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["solace-crafting"]
 author: "EmeraldHost Team"
@@ -88,7 +88,7 @@ The direct connection works regardless of whether your server shows up in the se
    Enter the IP address and the **Game Port** of your server, for example:
 
    ```text
-   123.45.67.89:27015
+   169.254.169.254:27015
    ```
 
    > [!IMPORTANT]

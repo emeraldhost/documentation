@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Max View Radius ändern"
-sort: 7
+sort: 19
 related: ["gameserver/hytale/change-gamemode", "gameserver/hytale/change-max-players", "gameserver/hytale/change-motd", "gameserver/hytale/change-server-name"]
 ---
 
@@ -47,7 +47,7 @@ Der Max View Radius bestimmt, wie viele Chunks um einen Spieler herum maximal ge
 ## So änderst Du den Max View Radius per Konfiguration
 
 > [!NOTE]
-> Stoppe Deinen Server bevor Du Änderungen an Konfigurationsdateien vornimmst, da diese sonst vom Server überschrieben werden.
+> Stoppe Deinen Server, bevor Du Änderungen an Konfigurationsdateien vornimmst, da diese sonst vom Server überschrieben werden.
 
 1. **Server stoppen**\
    Stoppe Deinen Server über die Verwaltung.

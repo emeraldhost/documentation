@@ -6,6 +6,7 @@ description: "Add mods and plugins to a Counter-Strike Source server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["counter-strike-source"]
 author: "EmeraldHost Team"
@@ -129,7 +130,7 @@ With FastDL your players automatically download custom maps and additional files
    ```
 
    ```text
-   sv_downloadurl "https://your-domain.com/fastdl/"
+   sv_downloadurl "https://emerald.game/fastdl/"
    ```
 
 4. **Start the server**\

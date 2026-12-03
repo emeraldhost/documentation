@@ -6,7 +6,7 @@ description: "Einem GTA San Andreas Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
-updated: "2026-08-29"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["gta-samp"]
 author: "EmeraldHost Team"
@@ -44,7 +44,7 @@ Der Multiplayer von GTA San Andreas läuft über **SA-MP** beziehungsweise desse
    Füge Deinen Server der Serverliste des Launchers manuell hinzu. Trage dafür IP-Adresse und Port zusammen ein, getrennt durch einen Doppelpunkt:
 
    ```text
-   123.45.67.89:7777
+   169.254.169.254:7777
    ```
 
    > [!TIP]

@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Whitelist aktivieren"
-sort: 25
+sort: 8
 related: ["gameserver/hytale/enable-fall-damage", "gameserver/hytale/enable-pvp", "gameserver/hytale/improve-performance", "gameserver/hytale/add-mods"]
 ---
 

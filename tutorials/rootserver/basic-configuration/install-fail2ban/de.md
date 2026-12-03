@@ -14,7 +14,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Fail2Ban installieren"
-sort: 1
+sort: 4
 related: ["rootserver/basic-configuration/change-root-password", "rootserver/basic-configuration/secure-ssh-access", "rootserver/basic-configuration/install-ufw"]
 ---
 
@@ -75,7 +75,7 @@ Fail2Ban schützt Deinen Server vor Brute-Force-Angriffen, indem es IP-Adressen 
    |-------------|-------------|
    | `enabled` | Aktiviert den SSH-Schutz |
    | `port` | Der SSH-Port (ändere diesen, falls Du den SSH-Port angepasst hast) |
-   | `maxretry` | Maximale Fehlversuche bevor eine IP gesperrt wird |
+   | `maxretry` | Maximale Fehlversuche, bevor eine IP gesperrt wird |
    | `bantime` | Sperrdauer in Sekunden (3600 = 1 Stunde) |
    | `findtime` | Zeitfenster in Sekunden, in dem die Fehlversuche gezählt werden |
 

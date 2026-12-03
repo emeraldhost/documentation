@@ -6,6 +6,7 @@ description: "Einem FiveM Server beitreten"
 tags: []
 date: "2026-04-09"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["fivem"]
 author: "EmeraldHost Team"
@@ -14,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Server beitreten"
-sort: 8
+sort: 4
 related: ["gameserver/fivem/enable-txadmin", "gameserver/fivem/import-database", "gameserver/fivem/kick-ban-players", "gameserver/fivem/set-license-key"]
 ---
 
@@ -56,5 +57,5 @@ related: ["gameserver/fivem/enable-txadmin", "gameserver/fivem/import-database",
    > **Beispiel**
    >
    > ```text
-   > connect 123.45.67.89:30120
+   > connect 169.254.169.254:30120
    > ```

@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Create Backup"
-sort: 9
+sort: 25
 related: ["gameserver/hytale/change-time", "gameserver/hytale/change-weather", "gameserver/hytale/create-new-world", "gameserver/hytale/disable-npcs"]
 ---
 
@@ -49,18 +49,20 @@ In addition to the backups in the dashboard, the Hytale server itself can create
    Navigate to the **Config Editor**.
 
 3. **Configure automatic backups**\
-   Adjust the following fields:
+   Adjust the following fields in the **Backups** section:
 
    | Field | Description | Default |
    |-------|-------------|---------|
-   | **Enable Auto Server Backup** | `1` turns automatic backups on, `0` turns them off | `0` |
-   | **Backup Folder** | Folder in the root directory where the server stores the backups | `backups` |
-   | **Backup Interval** | Time between two backups in minutes | `30` |
+   | **Automatic world backups** | Switch that turns automatic backups on or off | Off |
+   | **Backup every** | Time between two backups in minutes, from `1` to `1440` | `30` |
+   | **Backup folder** | Folder in the root directory where the server stores the backups | `backups` |
+
+   The **Backup every** and **Backup folder** fields only appear once **Automatic world backups** is switched on. You only see the **Backup folder** field in **Expert mode**.
 
 4. **Restart the server**\
-   Save the settings and restart your server. The server creates the first automatic backup once it has been running for the time set in the **Backup Interval** field.
+   Save the settings and restart your server. The server creates the first automatic backup once it has been running for the time set in the **Backup every** field.
 
-You can find the backups via [SFTP](/tutorials/gameserver/establish-sftp-connection) in the `/backups/` folder, or in the folder you entered in the **Backup Folder** field. Each backup is a ZIP file named after the time it was created: the server created `2026-09-27_18-30-00.zip` on 27.09.2026 at 18:30:00. The time is based on the server's system time and may therefore differ from your local time.
+You can find the backups via [SFTP](/tutorials/gameserver/establish-sftp-connection) in the `/backups/` folder, or in the folder you entered in the **Backup folder** field. Each backup is a ZIP file named after the time it was created: the server created `2026-09-27_18-30-00.zip` on 27.09.2026 at 18:30:00. The time is based on the server's system time and may therefore differ from your local time.
 
 > [!WARNING]
 > The automatic backups only contain the `universe` folder with your worlds and the player data. The `config.json`, the `permissions.json`, the `bans.json` and your mods are not included. Back these up with the [backup feature](/tutorials/gameserver/create-backup) of the dashboard.

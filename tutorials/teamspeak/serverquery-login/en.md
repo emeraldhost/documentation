@@ -6,7 +6,7 @@ description: "Create a ServerQuery access on your TeamSpeak server and connect t
 tags: []
 date: "2023-10-15"
 visibility: "public"
-updated: "2026-09-05"
+updated: "2026-12-01"
 cta: "teamspeak"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -14,8 +14,8 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "ServerQuery Login"
-sort: 2
-related: ["teamspeak/teamspeak-6-server-availability"]
+sort: 3
+related: ["teamspeak/teamspeak-6-server-availability", "teamspeak/overview-and-settings"]
 ---
 
 To manage your server via query, we recommend the program [YaTQA](https://yat.qa/download/).\
@@ -42,7 +42,9 @@ In addition, server admin rights on the TeamSpeak server are required to create 
    Go to our dashboard and select the TeamSpeak server on which you created the ServerQuery login.
 
 6. **Note down the address and ports**\
-   Note the IP address (e.g. 203.0.113.10), the port behind your IP address (e.g. 9001) and the query port below it (e.g. 9152).
+   Note the IP address (e.g. 169.254.169.254), the port behind your IP address (e.g. 9987) and the query port below it (e.g. 10011).
+
+   !["Server Information" card with the IP address and port and the Query Port right below it highlighted (1)](images/06-adresse-und-ports.webp)
 
 7. **Install YaTQA**\
    Install [YaTQA](https://yat.qa/download/) and open the program.
@@ -62,3 +64,5 @@ In addition, server admin rights on the TeamSpeak server are required to create 
 
 10. **Select the server**\
     To manage the server, go to the "Server" tab and choose the option "Search server using port...". Enter the port you noted down after your IP address.
+
+You also find your server's **Query Port** in the overview of your TeamSpeak server, see [Overview and settings](/tutorials/teamspeak/overview-and-settings).

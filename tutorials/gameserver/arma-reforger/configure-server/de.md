@@ -40,28 +40,30 @@ Die Einstellungen Deines Arma Reforger Servers findest Du an zwei Stellen:
 
 | Feld | Beschreibung |
 |------|-------------|
-| **Server Name** | Name Deines Servers im Server-Browser |
-| **Server Passwort** | Passwort, das Spieler zum Beitreten eingeben müssen. Leer lassen für einen öffentlichen Server. |
-| **Admin Passwort** | Passwort, mit dem Du Dich im Spiel als Admin anmeldest – siehe [Admin werden](/tutorials/gameserver/arma-reforger/become-admin). Leerzeichen sind nicht erlaubt. |
+| **Servername** | Name Deines Servers im Server-Browser |
+| **Server-Passwort** | Passwort, das Spieler zum Beitreten eingeben müssen. Leer lassen für einen öffentlichen Server. |
+| **Admin-Passwort** | Passwort, mit dem Du Dich im Spiel als Admin anmeldest – siehe [Admin werden](/tutorials/gameserver/arma-reforger/become-admin). Leerzeichen sind nicht erlaubt. |
 | **Maximale Spieler** | Maximale Anzahl an Spielern auf Deinem Server |
-| **Szenario ID** | Das Szenario, das Dein Server lädt – siehe [Szenario ändern](/tutorials/gameserver/arma-reforger/change-scenario) |
-| **Sichtbar im Server-Browser** | `true` = Dein Server wird im Server-Browser angezeigt, `false` = Dein Server ist dort ausgeblendet |
-| **Battle-Eye** | `true` = BattlEye-Anti-Cheat ist aktiv, `false` = BattlEye ist deaktiviert. Ohne BattlEye wird Dein Server PlayStation-5-Spielern im Server-Browser nicht angezeigt – siehe [Crossplay](/tutorials/gameserver/arma-reforger/enable-crossplay). |
-| **Third Person deaktivieren** | `true` = alle Spieler sind auf die Ego-Perspektive (First Person) beschränkt, `false` = die Third-Person-Ansicht ist erlaubt |
-| **Maximale FPS** | Obergrenze für die Server-FPS (Standard: `120`). Leer lassen für keine Begrenzung. |
-| **[Advanced] Log FPS Interval** | Abstand in Sekunden, in dem der Server Leistungswerte wie FPS, Speicherverbrauch, Spieler- und KI-Anzahl ins Log schreibt. `0` schaltet die Ausgabe ab. Siehe [Performance verbessern](/tutorials/gameserver/arma-reforger/improve-performance#performance-messen) und [Server-Log auslesen](/tutorials/gameserver/arma-reforger/read-server-log). |
-| **Auto Update** | `1` = automatische Server-Updates sind aktiv, `0` = deaktiviert – siehe [Automatische Updates steuern](/tutorials/gameserver/arma-reforger/control-automatic-updates) |
-| **RCON Passwort** | Passwort für den Fernzugriff per RCON. Das Passwort muss mindestens 3 Zeichen lang sein und darf keine Leerzeichen enthalten – siehe [RCON verwenden](/tutorials/gameserver/arma-reforger/use-rcon). |
+| **Szenario** | Das Szenario, das Dein Server lädt – siehe [Szenario ändern](/tutorials/gameserver/arma-reforger/change-scenario) |
+| **In der Serverliste** | Schalter: eingeschaltet wird Dein Server im Server-Browser angezeigt, ausgeschaltet ist er dort ausgeblendet |
+| **BattlEye** | Schalter: eingeschaltet ist der BattlEye-Anti-Cheat aktiv, ausgeschaltet ist BattlEye deaktiviert. Ohne BattlEye wird Dein Server PlayStation-5-Spielern im Server-Browser nicht angezeigt – siehe [Crossplay](/tutorials/gameserver/arma-reforger/enable-crossplay). |
+| **Nur Ego-Perspektive** | Schalter: eingeschaltet sind alle Spieler auf die Ego-Perspektive (First Person) beschränkt, ausgeschaltet ist die Third-Person-Ansicht erlaubt |
+| **Maximale Server-FPS** (Expertenmodus) | Obergrenze für die Server-FPS (Standard: `120`). Leer lassen für keine Begrenzung. |
+| **FPS ins Log schreiben alle** (Expertenmodus) | Abstand in Sekunden, in dem der Server Leistungswerte wie FPS, Speicherverbrauch, Spieler- und KI-Anzahl ins Log schreibt. `0` schaltet die Ausgabe ab. Siehe [Performance verbessern](/tutorials/gameserver/arma-reforger/improve-performance#performance-messen) und [Server-Log auslesen](/tutorials/gameserver/arma-reforger/read-server-log). |
+| **Automatische Updates** | Schalter: eingeschaltet sind automatische Server-Updates aktiv, ausgeschaltet nicht – siehe [Automatische Updates steuern](/tutorials/gameserver/arma-reforger/control-automatic-updates) |
+| **RCON-Passwort** (Expertenmodus) | Passwort für den Fernzugriff per RCON. Das Passwort muss mindestens 3 Zeichen lang sein, darf keine Leerzeichen enthalten und nicht nur aus Zahlen, + und - bestehen – siehe [RCON verwenden](/tutorials/gameserver/arma-reforger/use-rcon). |
+
+Felder mit dem Zusatz (Expertenmodus) siehst Du erst, wenn Du im **Config-Editor** in den **Expertenmodus** wechselst.
 
 > [!NOTE]
 > Den RCON-Port und den A2S-Port (Server-Abfrage) legt EmeraldHost für Deinen Server fest. Diese Werte kannst Du nicht ändern.
 
 > [!TIP]
-> Wenn Du eine niedrigere **Maximale FPS** einträgst, sparst Du Leistung. Mehr dazu findest Du unter [Performance verbessern](/tutorials/gameserver/arma-reforger/improve-performance).
+> Wenn Du bei **Maximale Server-FPS** einen niedrigeren Wert einträgst, sparst Du Leistung. Mehr dazu findest Du unter [Performance verbessern](/tutorials/gameserver/arma-reforger/improve-performance).
 
 ## Was die Verwaltung in der config.json überschreibt
 
-Bei **jedem** Serverstart schreibt die Verwaltung die Werte aus dem **Config-Editor** in die `config.json`.
+Bei **jedem** Serverstart schreibt die Verwaltung Adressen, Ports und einige Werte aus dem **Config-Editor** in die `config.json`.
 
 > [!WARNING]
 > Folgende Einträge der `config.json` werden bei jedem Start überschrieben. Änderst Du sie direkt in der Datei, hat das keine Wirkung:
@@ -69,15 +71,24 @@ Bei **jedem** Serverstart schreibt die Verwaltung die Werte aus dem **Config-Edi
 > - `bindAddress`, `bindPort`, `publicAddress`, `publicPort`
 > - `a2s` (`address` und `port`)
 > - `rcon` → `address`, `port`, `password`
-> - `game` → `name`, `password`, `passwordAdmin`, `scenarioId`, `maxPlayers`, `visible`
-> - `game` → `gameProperties` → `disableThirdPerson`, `battlEye`
+> - `game` → `name`, `password`, `passwordAdmin`, `scenarioId`, `maxPlayers`
 >
-> Außerdem wird `game` → `crossPlatform` immer auf `true` und `game` → `gameProperties` → `fastValidation` immer auf `true` gesetzt. Crossplay lässt sich über `crossPlatform` deshalb nicht abschalten – mehr dazu unter [Crossplay](/tutorials/gameserver/arma-reforger/enable-crossplay).
->
-> Servername, Server-Passwort, Admin-Passwort, Szenario ID, maximale Spieleranzahl, Sichtbarkeit, Third Person, BattlEye und RCON-Passwort änderst Du in der Verwaltung im **Config-Editor**. Adressen und Ports legt EmeraldHost fest, sie lassen sich nicht ändern.
+> Servername, Server-Passwort, Admin-Passwort, Szenario, maximale Spieleranzahl und RCON-Passwort änderst Du deshalb in der Verwaltung im **Config-Editor**. Adressen und Ports legt EmeraldHost fest, sie lassen sich nicht ändern.
+
+Alle anderen Einträge überschreibt die Verwaltung beim Start nicht. Dazu gehören auch diese Schalter im **Config-Editor**: Sie schreiben ihren Wert beim Speichern direkt in die `config.json`, und dieser Wert bleibt bei jedem Start erhalten.
+
+| Schalter im Config-Editor | Eintrag in der config.json |
+|---------------------------|----------------------------|
+| **In der Serverliste** | `game` → `visible` |
+| **Crossplay** | `game` → `crossPlatform` |
+| **Nur Ego-Perspektive** | `game` → `gameProperties` → `disableThirdPerson` |
+| **BattlEye** | `game` → `gameProperties` → `battlEye` |
+| **Schnelle Validierung** (Expertenmodus) | `game` → `gameProperties` → `fastValidation` |
+
+Den Schalter **Schnelle Validierung** siehst Du erst, wenn Du im **Config-Editor** in den **Expertenmodus** wechselst.
 
 > [!NOTE]
-> Bohemia Interactive empfiehlt für öffentliche Server, `fastValidation` immer auf `true` zu lassen und die Server-FPS zu begrenzen. `fastValidation` ist auf Deinem Server fest aktiviert, und über **Maximale FPS** ist standardmäßig eine Begrenzung von 120 FPS gesetzt – lass das Feld deshalb nicht leer.
+> Bohemia Interactive empfiehlt für öffentliche Server, `fastValidation` immer auf `true` zu lassen und die Server-FPS zu begrenzen. Nach der Installation ist der Schalter **Schnelle Validierung** eingeschaltet, lass ihn für öffentliche Server so. Über **Maximale Server-FPS** ist standardmäßig eine Begrenzung von 120 FPS gesetzt, lass das Feld deshalb nicht leer.
 
 ## Aufbau der config.json
 
@@ -102,22 +113,31 @@ Nach der Installation sieht die `config.json` gekürzt so aus. Die Werte in den 
     "name": "...",
     "password": "",
     "passwordAdmin": "...",
-    "admins": [],
     "scenarioId": "...",
     "maxPlayers": 32,
     "visible": true,
     "crossPlatform": true,
     "gameProperties": {
-      "serverMaxViewDistance": 2500,
+      "serverMaxViewDistance": 500,
       "serverMinGrassDistance": 50,
       "networkViewDistance": 1000,
       "disableThirdPerson": false,
       "fastValidation": true,
       "battlEye": true,
       "VONDisableUI": false,
-      "VONDisableDirectSpeechUI": false
+      "VONDisableDirectSpeechUI": false,
+      "VONCanTransmitCrossFaction": false
     },
     "mods": []
+  },
+  "operating": {
+    "disableAI": false,
+    "aiLimit": -1,
+    "lobbyPlayerSynchronise": true,
+    "joinQueue": { "maxSize": 12 },
+    "disableNavmeshStreaming": [],
+    "playerSaveTime": 120,
+    "disableServerShutdown": true
   }
 }
 ```
@@ -143,11 +163,11 @@ Alle Einträge, die nicht in der Liste oben stehen, bleiben beim Serverstart erh
 
 ### Einträge im Bereich operating
 
-Der Bereich `operating` ist in der `config.json` nach der Installation nicht enthalten. Du kannst ihn bei Bedarf selbst als eigenen Bereich auf oberster Ebene hinzufügen, also neben `game` und nicht innerhalb davon.
+Der Bereich `operating` steht nach der Installation als eigener Bereich auf oberster Ebene in der `config.json`, also neben `game` und nicht innerhalb davon. Fehlt er in Deiner Datei, kannst Du ihn genau dort selbst hinzufügen.
 
 | Eintrag | Beschreibung |
 |---------|-------------|
-| `joinQueue` → `maxSize` | Größe der Warteschlange beim Beitreten, wenn der Server voll ist (`0` bis `50`, Standard `0` = deaktiviert) |
+| `joinQueue` → `maxSize` | Größe der Warteschlange beim Beitreten, wenn der Server voll ist (`0` bis `50`, `0` = deaktiviert). Nach der Installation steht hier `12`. |
 | `playerSaveTime` | Abstand in Sekunden, in dem der Server die Daten der Spieler speichert (Standard `120`) |
 | `slotReservationTimeout` | Wie lange in Sekunden ein Platz für einen gekickten Spieler reserviert bleibt (`5` bis `300`, Standard `60`). Die Reservierung gilt nur für sogenannte Replication Kicks. |
 | `disableAI`, `aiLimit` | KI komplett deaktivieren oder begrenzen – siehe [KI deaktivieren oder begrenzen](/tutorials/gameserver/arma-reforger/disable-ai) |
@@ -223,4 +243,4 @@ Den Voice-Chat (VON) passt Du im Bereich `gameProperties` innerhalb von `game` i
 > Ergänze die Einträge in Deinem bestehenden `gameProperties`-Bereich und lass die übrigen Einträge dort unverändert.
 
 > [!NOTE]
-> `VONCanTransmitCrossFaction` ist in der `config.json` nach der Installation nicht enthalten. Füge den Eintrag bei Bedarf selbst hinzu. Fehlt er, gilt der Standardwert `false`.
+> Nach der Installation stehen alle drei Einträge mit `false` in der `config.json`. Fehlt einer davon in Deiner Datei, füge ihn bei Bedarf selbst hinzu. Fehlt er, gilt der Standardwert `false`.

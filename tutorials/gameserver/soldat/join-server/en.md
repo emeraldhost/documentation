@@ -6,6 +6,7 @@ description: "Join a Soldat server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["soldat"]
 author: "EmeraldHost Team"
@@ -39,7 +40,7 @@ A direct connection is the most reliable way onto your server because it works i
    Fill in the **IP**, **Port** and **Password** fields with the details of your server:
 
    ```text
-   IP:       123.45.67.89
+   IP:       169.254.169.254
    Port:     <Game Port from the dashboard>
    Password: <game password, if set>
    ```

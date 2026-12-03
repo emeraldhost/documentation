@@ -6,7 +6,7 @@ description: "Shifting Sands DLC auf einem Soulmask Server einrichten"
 tags: []
 date: "2026-04-10"
 visibility: "public"
-updated: "2026-07-30"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["soulmask"]
 author: "EmeraldHost Team"
@@ -92,7 +92,7 @@ Mit dem **Shifting Sands** DLC kannst Du einen Server-Cluster einrichten, der es
    > Wenn der Game Port des Haupt-Servers `8778` ist:
    >
    > ```text
-   > -clientserverconnect=123.45.67.89:8782
+   > -clientserverconnect=169.254.169.254:8782
    > ```
 
 5. **Map ändern**\
@@ -101,8 +101,7 @@ Mit dem **Shifting Sands** DLC kannst Du einen Server-Cluster einrichten, der es
 6. **Cross-Server aktivieren**\
    Bearbeite auch auf diesem Server die `GameXishu.json` per [SFTP](/tutorials/gameserver/establish-sftp-connection) und setze `KaiQiKuaFu` auf `1`.
 
-7. **Server starten**
-
+7. **Server starten**\
    Speichere die Einstellungen und starte den Client-Server.
 
 ## Zwischen Maps reisen

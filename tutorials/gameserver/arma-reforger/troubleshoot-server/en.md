@@ -58,11 +58,11 @@ If the server starts but a setting has no effect, the spelling is often the caus
    Save the file and start your server. Check in the console whether it now starts without errors.
 
 > [!NOTE]
-> Some values in `config.json` – e.g. server name, passwords, scenario ID, maximum number of players, visibility, third person and Battle-Eye – are overwritten by the dashboard with the values from the **Config Editor** on every server start. Always change these values in the dashboard, not in the file.
+> The server name, passwords, scenario, maximum number of players and RCON password in `config.json` are overwritten by the dashboard with the values from the **Config Editor** on every server start. So always change these values in the dashboard, not in the file. Other entries such as `visible`, `crossPlatform`, `disableThirdPerson` or `battlEye` are kept on start.
 
 ## Server is not shown in the server browser
 
-**Cause:** In the Config Editor, **Visible in Server Browser** is set to `false`. Also check in the console whether the start has finished before you look for the server in the list.
+**Cause:** In the Config Editor, **Listed in the server list** is switched off. Also check in the console whether the start has finished before you look for the server in the list.
 
 **Solution:**
 
@@ -73,7 +73,7 @@ If the server starts but a setting has no effect, the spelling is often the caus
    Navigate to the **Config Editor**.
 
 3. **Enable visibility**\
-   Set the **Visible in Server Browser** field to `true`.
+   Turn **Listed in the server list** on.
 
 4. **Restart the server**\
    Save the setting and restart your server. Wait until the server has fully started in the console, then refresh the server list in the game.
@@ -83,7 +83,7 @@ If the server starts but a setting has no effect, the spelling is often the caus
 
 ## Version mismatch when joining
 
-**Cause:** Players get a message about a mismatching version when joining, or the server stays on an old version although the game has already been updated. Usually **Auto Update** is set to `0` in the Config Editor – then the server is not updated on start.
+**Cause:** Players get a message about a mismatching version when joining, or the server stays on an old version although the game has already been updated. Usually **Automatic updates** is switched off in the Config Editor – then the server is not updated on start.
 
 **Solution:**
 
@@ -93,8 +93,8 @@ If the server starts but a setting has no effect, the spelling is often the caus
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Enable Auto Update**\
-   Set the **Auto Update** field to `1`.
+3. **Enable automatic updates**\
+   Turn **Automatic updates** on.
 
 4. **Restart the server**\
    Save the setting and restart your server. The server is brought to the current version in the process.
@@ -177,19 +177,21 @@ How to add mods is shown in [Add Mods](/tutorials/gameserver/arma-reforger/add-m
 
 ## Console players cannot join
 
-**Cause:** The dashboard enables crossplay automatically on every server start. If players on Xbox or PlayStation 5 still cannot join, the mods of your server can be the cause: not every mod is available on every platform.
+**Cause:** The **Crossplay** switch is turned off in the Config Editor, so only PC players can join. If crossplay is on and players on Xbox or PlayStation 5 still cannot join, the mods of your server can be the cause: not every mod is available on every platform.
 
 **Solution:**
 
+- Turn on the **Crossplay** switch in the Config Editor and restart your server.
+
 - Check in the [Arma Reforger Workshop](https://reforger.armaplatform.com/workshop) whether all mods of your server are available on your players' platform, and remove mods that are not.
 - If in doubt, briefly test without mods whether console players can join then. This shows you whether the mods are the cause.
-- Keep **Battle-Eye** enabled (`true`) in the Config Editor. Without BattlEye, your server does not appear in the server browser on PlayStation 5.
+- Keep **BattlEye** switched on in the Config Editor. Without BattlEye, your server does not appear in the server browser on PlayStation 5.
 
 You can find more about this in [Enable Crossplay](/tutorials/gameserver/arma-reforger/enable-crossplay).
 
 ## RCON does not work
 
-**Cause:** RCON only starts if a valid password is set. The password must be at least 3 characters long and must not contain spaces – otherwise RCON does not start.
+**Cause:** RCON only starts if a valid password is set. The password must be at least 3 characters long, must not contain spaces and must not consist of numbers, + and - only – otherwise RCON does not start.
 
 **Solution:**
 
@@ -200,7 +202,7 @@ You can find more about this in [Enable Crossplay](/tutorials/gameserver/arma-re
    Navigate to the **Config Editor**.
 
 3. **Adjust RCON password**\
-   Enter a password with at least 3 characters and without spaces in the **RCON Password** field, e.g. `MyRconPassword123`.
+   Switch to **Expert mode** and enter a password with at least 3 characters and without spaces in the **RCON password** field in the **Security and RCON** section, e.g. `MyRconPassword123`.
 
 4. **Restart the server**\
    Save the setting and restart your server.
@@ -209,7 +211,7 @@ How to connect with RCON afterwards is shown in [Use RCON](/tutorials/gameserver
 
 ## Admin login with #login fails
 
-**Cause:** The admin password does not support spaces. If the **Admin Password** field contains a space, logging in with `#login` does not work.
+**Cause:** The admin password does not support spaces. If the **Admin password** field contains a space, logging in with `#login` does not work.
 
 **Solution:**
 
@@ -220,7 +222,7 @@ How to connect with RCON afterwards is shown in [Use RCON](/tutorials/gameserver
    Navigate to the **Config Editor**.
 
 3. **Adjust admin password**\
-   Enter a password without spaces in the **Admin Password** field, e.g. `MyAdminPassword123`.
+   Enter a password without spaces in the **Admin password** field, e.g. `MyAdminPassword123`.
 
 4. **Restart the server**\
    Save the setting and restart your server.
@@ -296,4 +298,4 @@ How to log in as admin afterwards is shown in [Become Admin](/tutorials/gameserv
 
 **Cause:** Many players, AI units, large view distances or extensive mods can put a heavy load on your server. The result is stuttering, delays or a low server FPS value.
 
-**Solution:** How to reduce the load – e.g. via **Max FPS**, view distances or an AI limit – is shown in [Improve Performance](/tutorials/gameserver/arma-reforger/improve-performance).
+**Solution:** How to reduce the load – e.g. via **Maximum server FPS**, view distances or an AI limit – is shown in [Improve Performance](/tutorials/gameserver/arma-reforger/improve-performance).

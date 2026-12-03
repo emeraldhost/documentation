@@ -6,7 +6,7 @@ description: "Join an Empyrion: Galactic Survival server"
 tags: []
 date: "2026-04-15"
 visibility: "public"
-updated: "2026-05-01"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["empyrion-galactic-survival"]
 author: "EmeraldHost Team"
@@ -39,7 +39,7 @@ related: ["gameserver/empyrion-galactic-survival/change-server-name", "gameserve
    > **Example**
    >
    > ```text
-   > 123.45.67.89:30000
+   > 169.254.169.254:30000
    > ```
 
 4. **Connect**\

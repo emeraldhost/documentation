@@ -2,10 +2,11 @@
 slug: "set-up-server-info"
 language: "en"
 title: "How to Set Up the Server Info on Your SCP: Secret Laboratory Server"
-description: "Set up the server info via Pastebin on a SCP: Secret Laboratory server"
+description: "Set up the server info via Pastebin on an SCP: Secret Laboratory server"
 tags: []
 date: "2026-08-24"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -86,7 +87,7 @@ The server info supports rich text tags that let you format your text. According
 | `<u>` | Underline | `<u>Text</u>` |
 | `<mark>` | Highlighted | `<mark>Text</mark>` |
 | `<align=...>` | Alignment – `left`, `center` or `right` | `<align=center>Text</align>` |
-| `<link=...>` | Clickable link | `<link="https://example.com">Text</link>` |
+| `<link=...>` | Clickable link | `<link="https://emerald.game">Text</link>` |
 
 An example combining several tags:
 
@@ -97,7 +98,7 @@ An example combining several tags:
 1. Be respectful towards other players.
 2. No cheating.
 
-Questions? <link="https://example.com">Contact our team</link>
+Questions? <link="https://emerald.game">Contact our team</link>
 ```
 
 > [!WARNING]

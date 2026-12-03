@@ -6,6 +6,7 @@ description: "Einem Counter-Strike Source Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["counter-strike-source"]
 author: "EmeraldHost Team"
@@ -46,7 +47,7 @@ Auf Deinen Counter-Strike Source Server kommst Du auf drei Wegen: über den **Se
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:27015
+   > 169.254.169.254:27015
    > ```
    >
    > Setze hier die IP-Adresse und den Game Port aus Deiner Verwaltung ein.
@@ -103,7 +104,7 @@ Die Konsole ist in Counter-Strike Source standardmäßig deaktiviert. Du brauchs
    > **Beispiel**
    >
    > ```text
-   > connect 123.45.67.89:27015
+   > connect 169.254.169.254:27015
    > ```
    >
    > Setze hier die IP-Adresse und den Game Port aus Deiner Verwaltung ein.

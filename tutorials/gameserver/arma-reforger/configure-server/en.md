@@ -40,28 +40,30 @@ You can find the settings of your Arma Reforger server in two places:
 
 | Field | Description |
 |-------|-------------|
-| **Server Name** | Name of your server in the server browser |
-| **Server Password** | Password players have to enter to join. Leave empty for a public server. |
-| **Admin Password** | Password you use to log in as an admin in-game – see [Become Admin](/tutorials/gameserver/arma-reforger/become-admin). Spaces are not allowed. |
-| **Max Players** | Maximum number of players on your server |
-| **Scenario ID** | The scenario your server loads – see [Change Scenario](/tutorials/gameserver/arma-reforger/change-scenario) |
-| **Visible in Server Browser** | `true` = your server is shown in the server browser, `false` = your server is hidden there |
-| **Battle-Eye** | `true` = BattlEye anti-cheat is active, `false` = BattlEye is disabled. Without BattlEye, your server does not appear in the server browser on PlayStation 5 – see [Crossplay](/tutorials/gameserver/arma-reforger/enable-crossplay). |
-| **Disable Third Person** | `true` = all players are restricted to the first-person view, `false` = the third-person view is allowed |
-| **Max FPS** | Upper limit for the server FPS (default: `120`). Leave empty for no limit. |
-| **[Advanced] Log FPS Interval** | Interval in seconds at which the server writes performance values such as FPS, memory usage, player and AI count to the log. `0` turns the output off. See [Improve Performance](/tutorials/gameserver/arma-reforger/improve-performance#measure-performance) and [Read Server Log](/tutorials/gameserver/arma-reforger/read-server-log). |
-| **Auto Update** | `1` = automatic server updates are active, `0` = disabled – see [Control Automatic Updates](/tutorials/gameserver/arma-reforger/control-automatic-updates) |
-| **RCON Password** | Password for remote access via RCON. The password must be at least 3 characters long and must not contain spaces – see [Use RCON](/tutorials/gameserver/arma-reforger/use-rcon). |
+| **Server name** | Name of your server in the server browser |
+| **Server password** | Password players have to enter to join. Leave empty for a public server. |
+| **Admin password** | Password you use to log in as an admin in-game – see [Become Admin](/tutorials/gameserver/arma-reforger/become-admin). Spaces are not allowed. |
+| **Maximum players** | Maximum number of players on your server |
+| **Scenario** | The scenario your server loads – see [Change Scenario](/tutorials/gameserver/arma-reforger/change-scenario) |
+| **Listed in the server list** | Switch: when on, your server is shown in the server browser, when off, it is hidden there |
+| **BattlEye** | Switch: when on, the BattlEye anti-cheat is active, when off, BattlEye is disabled. Without BattlEye, your server does not appear in the server browser on PlayStation 5 – see [Crossplay](/tutorials/gameserver/arma-reforger/enable-crossplay). |
+| **First person only** | Switch: when on, all players are restricted to the first-person view, when off, the third-person view is allowed |
+| **Maximum server FPS** (Expert mode) | Upper limit for the server FPS (default: `120`). Leave empty for no limit. |
+| **Log FPS every** (Expert mode) | Interval in seconds at which the server writes performance values such as FPS, memory usage, player and AI count to the log. `0` turns the output off. See [Improve Performance](/tutorials/gameserver/arma-reforger/improve-performance#measure-performance) and [Read Server Log](/tutorials/gameserver/arma-reforger/read-server-log). |
+| **Automatic updates** | Switch: when on, automatic server updates are active, when off, they are not – see [Control Automatic Updates](/tutorials/gameserver/arma-reforger/control-automatic-updates) |
+| **RCON password** (Expert mode) | Password for remote access via RCON. The password must be at least 3 characters long, must not contain spaces and must not consist of numbers, + and - only – see [Use RCON](/tutorials/gameserver/arma-reforger/use-rcon). |
+
+You only see fields marked (Expert mode) once you switch to **Expert mode** in the **Config Editor**.
 
 > [!NOTE]
 > The RCON port and the A2S port (server query) are set by EmeraldHost for your server. You cannot change these values.
 
 > [!TIP]
-> If you enter a lower **Max FPS** value, your server uses fewer resources. You can find more about this under [Improve Performance](/tutorials/gameserver/arma-reforger/improve-performance).
+> If you enter a lower value for **Maximum server FPS**, your server uses fewer resources. You can find more about this under [Improve Performance](/tutorials/gameserver/arma-reforger/improve-performance).
 
 ## What the dashboard overwrites in the config.json
 
-On **every** server start, the dashboard writes the values from the **Config Editor** into the `config.json`.
+On **every** server start, the dashboard writes addresses, ports and some values from the **Config Editor** into the `config.json`.
 
 > [!WARNING]
 > The following entries of the `config.json` are overwritten on every start. Changing them directly in the file has no effect:
@@ -69,15 +71,24 @@ On **every** server start, the dashboard writes the values from the **Config Edi
 > - `bindAddress`, `bindPort`, `publicAddress`, `publicPort`
 > - `a2s` (`address` and `port`)
 > - `rcon` → `address`, `port`, `password`
-> - `game` → `name`, `password`, `passwordAdmin`, `scenarioId`, `maxPlayers`, `visible`
-> - `game` → `gameProperties` → `disableThirdPerson`, `battlEye`
+> - `game` → `name`, `password`, `passwordAdmin`, `scenarioId`, `maxPlayers`
 >
-> In addition, `game` → `crossPlatform` is always set to `true` and `game` → `gameProperties` → `fastValidation` is always set to `true`. Crossplay therefore cannot be turned off via `crossPlatform` – find out more under [Crossplay](/tutorials/gameserver/arma-reforger/enable-crossplay).
->
-> You change the server name, server password, admin password, scenario ID, max players, visibility, third person, BattlEye and RCON password in the dashboard in the **Config Editor**. Addresses and ports are set by EmeraldHost and cannot be changed.
+> So you change the server name, server password, admin password, scenario, maximum players and RCON password in the dashboard in the **Config Editor**. Addresses and ports are set by EmeraldHost and cannot be changed.
+
+The dashboard does not overwrite any other entry on start. This includes these switches in the **Config Editor**: they write their value straight into the `config.json` when you save, and that value is kept on every start.
+
+| Switch in the Config Editor | Entry in the config.json |
+|-----------------------------|--------------------------|
+| **Listed in the server list** | `game` → `visible` |
+| **Crossplay** | `game` → `crossPlatform` |
+| **First person only** | `game` → `gameProperties` → `disableThirdPerson` |
+| **BattlEye** | `game` → `gameProperties` → `battlEye` |
+| **Fast validation** (Expert mode) | `game` → `gameProperties` → `fastValidation` |
+
+You only see the **Fast validation** switch once you switch to **Expert mode** in the **Config Editor**.
 
 > [!NOTE]
-> Bohemia Interactive recommends always keeping `fastValidation` set to `true` on public servers and limiting the server FPS. `fastValidation` is permanently enabled on your server, and **Max FPS** sets a limit of 120 FPS by default – so do not leave the field empty.
+> Bohemia Interactive recommends always keeping `fastValidation` set to `true` on public servers and limiting the server FPS. After the installation, the **Fast validation** switch is on, keep it that way for public servers. **Maximum server FPS** sets a limit of 120 FPS by default, so do not leave the field empty.
 
 ## Structure of the config.json
 
@@ -102,22 +113,31 @@ After the installation, the `config.json` looks like this (shortened). The value
     "name": "...",
     "password": "",
     "passwordAdmin": "...",
-    "admins": [],
     "scenarioId": "...",
     "maxPlayers": 32,
     "visible": true,
     "crossPlatform": true,
     "gameProperties": {
-      "serverMaxViewDistance": 2500,
+      "serverMaxViewDistance": 500,
       "serverMinGrassDistance": 50,
       "networkViewDistance": 1000,
       "disableThirdPerson": false,
       "fastValidation": true,
       "battlEye": true,
       "VONDisableUI": false,
-      "VONDisableDirectSpeechUI": false
+      "VONDisableDirectSpeechUI": false,
+      "VONCanTransmitCrossFaction": false
     },
     "mods": []
+  },
+  "operating": {
+    "disableAI": false,
+    "aiLimit": -1,
+    "lobbyPlayerSynchronise": true,
+    "joinQueue": { "maxSize": 12 },
+    "disableNavmeshStreaming": [],
+    "playerSaveTime": 120,
+    "disableServerShutdown": true
   }
 }
 ```
@@ -143,11 +163,11 @@ All entries that are not in the list above are kept on server start. You can adj
 
 ### Entries in the operating section
 
-The `operating` section is not included in the `config.json` after the installation. You can add it yourself as a separate top-level section if needed, i.e. next to `game` and not inside it.
+After the installation, the `operating` section is a separate top-level section in the `config.json`, i.e. next to `game` and not inside it. If it is missing in your file, you can add it yourself in exactly that place.
 
 | Entry | Description |
 |-------|-------------|
-| `joinQueue` → `maxSize` | Size of the join queue when the server is full (`0` to `50`, default `0` = disabled) |
+| `joinQueue` → `maxSize` | Size of the join queue when the server is full (`0` to `50`, `0` = disabled). After the installation, it is set to `12`. |
 | `playerSaveTime` | Interval in seconds at which the server saves the player data (default `120`) |
 | `slotReservationTimeout` | How long in seconds a slot stays reserved for a kicked player (`5` to `300`, default `60`). The reservation only applies to so-called replication kicks. |
 | `disableAI`, `aiLimit` | Disable the AI completely or limit it – see [Disable or Limit AI](/tutorials/gameserver/arma-reforger/disable-ai) |
@@ -223,4 +243,4 @@ You adjust voice chat (VON) in the `gameProperties` section inside `game` in the
 > Add the entries to your existing `gameProperties` section and leave the other entries there unchanged.
 
 > [!NOTE]
-> `VONCanTransmitCrossFaction` is not included in the `config.json` after the installation. Add the entry yourself if needed. If it is missing, the default value `false` applies.
+> After the installation, all three entries are in the `config.json` with `false`. If one of them is missing in your file, add it yourself if needed. If it is missing, the default value `false` applies.

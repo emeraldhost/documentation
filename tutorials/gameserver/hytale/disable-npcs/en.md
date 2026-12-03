@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Disable NPCs"
-sort: 11
+sort: 14
 related: ["gameserver/hytale/create-backup", "gameserver/hytale/create-new-world", "gameserver/hytale/download-world", "gameserver/hytale/enable-fall-damage"]
 ---
 

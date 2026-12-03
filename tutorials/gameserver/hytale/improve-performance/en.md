@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Improve Performance"
-sort: 16
+sort: 26
 related: ["gameserver/hytale/enable-pvp", "gameserver/hytale/enable-whitelist", "gameserver/hytale/add-mods", "gameserver/hytale/item-loss-on-death"]
 ---
 
@@ -66,7 +66,7 @@ Via the dashboard, you can add additional startup parameters in the Config Edito
    Navigate to the **Config Editor**.
 
 3. **Adjust Startup Parameters**\
-   Add your desired parameters in the **Additional Startup Parameters** field.
+   Switch to **Expert mode** and add your desired parameters in the **Additional Java parameters** field in the **Network and performance** section.
 
    ```text
    -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200

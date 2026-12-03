@@ -32,18 +32,18 @@ The server FPS value determines how many times per second your server simulates 
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Enter max FPS**\
-   Enter a value between `60` and `120` in the **Max FPS** field. The default is `120`.
+3. **Enter maximum server FPS**\
+   Switch to **Expert mode** and enter a value between `60` and `120` in the **Maximum server FPS** field in the **Operation and performance** section. The default is `120`.
 
 4. **Restart the server**\
    Save the setting and restart your server.
 
 > [!WARNING]
-> Do not leave the **Max FPS** field empty. An empty field means no limit – the server can then try to use all available resources.
+> Do not leave the **Maximum server FPS** field empty. An empty field means no limit – the server can then try to use all available resources.
 
 ## Measure performance
 
-With the **[Advanced] Log FPS Interval** field, your server regularly writes a line with performance values to the console and to the server log. This lets you check whether your changes have an effect.
+With the **Log FPS every** field, your server regularly writes a line with performance values to the console and to the server log. This lets you check whether your changes have an effect.
 
 1. **Open dashboard**\
    Open the dashboard of your server.
@@ -52,7 +52,7 @@ With the **[Advanced] Log FPS Interval** field, your server regularly writes a l
    Navigate to the **Config Editor**.
 
 3. **Enter interval**\
-   In the **[Advanced] Log FPS Interval** field, enter after how many seconds a new line should be written, e.g. `60` for once per minute. With `0`, the output is disabled.
+   Switch to **Expert mode** and, in the **Log FPS every** field in the **Operation and performance** section, enter after how many seconds a new line should be written, e.g. `60` for once per minute. With `0`, the output is disabled.
 
 4. **Restart the server**\
    Save the setting and restart your server.

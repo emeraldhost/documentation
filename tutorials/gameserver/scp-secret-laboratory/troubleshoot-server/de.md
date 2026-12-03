@@ -6,6 +6,7 @@ description: "Häufige Probleme auf einem SCP: Secret Laboratory Server finden u
 tags: []
 date: "2026-10-02"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -76,7 +77,7 @@ Fast jedes Problem hinterlässt Spuren in der Ausgabe des Servers. Die Konsole i
    Trage bei `contact_email` eine gültige E-Mail-Adresse ein und prüfe, dass `online_mode` auf `true` (Standard) steht:
 
    ```text
-   contact_email: admin@example.com
+   contact_email: admin@emerald.game
    online_mode: true
    ```
 
@@ -87,7 +88,7 @@ Fast jedes Problem hinterlässt Spuren in der Ausgabe des Servers. Die Konsole i
    Ist Dein Server noch nicht verifiziert, folge der Anleitung [Server verifizieren lassen](/tutorials/gameserver/scp-secret-laboratory/get-server-verified). Dafür muss `contact_email` gesetzt sein – sonst lehnt der Server den Befehl `!verify` ab.
 
 > [!TIP]
-> Unabhängig von der Serverliste können Deine Spieler jederzeit per Direct Connect beitreten – mit der IP-Adresse und dem Game Port aus der **Übersicht**, z.B. `203.0.113.10:7777`. Wie das geht, zeigt [Server beitreten](/tutorials/gameserver/scp-secret-laboratory/join-server).
+> Unabhängig von der Serverliste können Deine Spieler jederzeit per Direct Connect beitreten – mit der IP-Adresse und dem Game Port aus der **Übersicht**, z.B. `169.254.169.254:7777`. Wie das geht, zeigt [Server beitreten](/tutorials/gameserver/scp-secret-laboratory/join-server).
 
 ## Versionskonflikt nach einem Spiel-Update
 

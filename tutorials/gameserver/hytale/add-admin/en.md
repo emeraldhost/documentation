@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Add Admin"
-sort: 1
+sort: 6
 related: ["gameserver/hytale/change-gamemode", "gameserver/hytale/change-max-players", "gameserver/hytale/change-max-view-radius", "gameserver/hytale/change-motd"]
 ---
 
@@ -72,10 +72,10 @@ Players with admin rights can appoint additional admins directly in-game:
 
 ## What Does the "Allow operators" Setting Do?
 
-In the **Config Editor** of your dashboard, you will find the **Allow operators** field. It is set to `1` by default and enables the `/op self` command. With it, any player can make themselves admin in-game. Running `/op self` again removes the rights.
+In the **Config Editor** of your dashboard, you will find the **Allow operators** setting in the **World and gameplay** section. It is switched on by default and enables the `/op self` command. With it, any player can make themselves admin in-game. Running `/op self` again removes the rights.
 
 > [!WARNING]
-> As long as **Allow operators** is set to `1`, any player who can join your server can give themselves admin rights with `/op self`. It is best to grant admin rights via the console and then set the field to `0`.
+> As long as **Allow operators** is switched on, any player who can join your server can give themselves admin rights with `/op self`. It is best to grant admin rights via the console and then switch the setting off.
 
 How to turn off `/op self`:
 
@@ -85,11 +85,11 @@ How to turn off `/op self`:
 2. **Open the Config Editor**\
    Navigate to the **Config Editor**.
 
-3. **Disable Allow operators**\
-   Set the **Allow operators** field to `0`.
+3. **Switch off Allow operators**\
+   Switch off the **Allow operators** setting.
 
 4. **Restart the Server**\
    Restart your server for the change to take effect.
 
 > [!NOTE]
-> The field only affects the `/op self` command. Admins you have already appointed keep their rights, and `op add` and `op remove` keep working.
+> The setting only affects the `/op self` command. Admins you have already appointed keep their rights, and `op add` and `op remove` keep working.

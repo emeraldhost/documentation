@@ -143,8 +143,8 @@ wirklich, echte Beispiele findest Du unter `tutorials/`.
 
 Erlaubte Top-Level-Gruppen: `gameserver`, `rootserver`, `teamspeak`, `domains`,
 `general`. Das mittlere Segment ist optional und steht für einen Unterbereich:
-unter `gameserver/` ist es das Spiel, unter `rootserver/` und `domains/` bündelt
-es ein Thema, zum Beispiel `linux`, `services-tools` oder `dns-records`. Ein
+unter `gameserver/` ist es das Spiel, unter `rootserver/`, `domains/` und `general/` bündelt
+es ein Thema, zum Beispiel `linux`, `services-tools`, `dns-records` oder `account`. Ein
 Bereich darf eine weitere optionale Unterkategorie vor dem Anleitungsordner
 enthalten.
 

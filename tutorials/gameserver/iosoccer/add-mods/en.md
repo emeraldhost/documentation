@@ -6,6 +6,7 @@ description: "Add mods and plugins to an IOSoccer server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["iosoccer"]
 author: "EmeraldHost Team"
@@ -150,7 +151,7 @@ Players who do not own a custom map cannot join the server. With a download serv
 
 ```text
 sv_allowdownload 1
-sv_downloadurl "https://your-domain.com/fastdl/"
+sv_downloadurl "https://emerald.game/fastdl/"
 ```
 
 > [!NOTE]

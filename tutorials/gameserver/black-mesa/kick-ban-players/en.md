@@ -6,6 +6,7 @@ description: "Kick and ban players on a Black Mesa server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["black-mesa"]
 author: "EmeraldHost Team"
@@ -159,7 +160,7 @@ removeid STEAM_0:1:12345678
 ```
 
 ```text
-removeip 123.45.67.89
+removeip 169.254.169.254
 ```
 
 Afterwards run `writeid` or `writeip` again so the change is saved permanently.
@@ -171,5 +172,5 @@ sm_unban STEAM_0:1:12345678
 ```
 
 ```text
-sm_unban 123.45.67.89
+sm_unban 169.254.169.254
 ```

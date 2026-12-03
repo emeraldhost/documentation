@@ -6,6 +6,7 @@ description: "Join an Arma 3 server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["arma-3"]
 author: "EmeraldHost Team"
@@ -42,7 +43,7 @@ If a password is set for your server, you need that password as well.
    Enter the IP address of your server and the Game Port from the dashboard:
 
    ```text
-   123.45.67.89
+   169.254.169.254
    ```
 
    > [!NOTE]

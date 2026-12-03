@@ -6,6 +6,7 @@ description: "Server-Log eines SCP: Secret Laboratory Servers in der Konsole mit
 tags: []
 date: "2026-10-02"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -113,7 +114,7 @@ Ob ein Plugin überhaupt geladen wurde, siehst Du an den Lade-Meldungen beim Ser
 Hast Du [Geoblocking](/tutorials/gameserver/scp-secret-laboratory/set-up-geoblocking) eingerichtet, schreibt der Server jeden abgewiesenen Verbindungsversuch in die Konsole und damit auch in die LocalAdmin-Logs:
 
 ```text
-Player 76561198000000002@steam (203.0.113.10:51234) tried joined from blocked country US.
+Player 76561198000000002@steam (169.254.169.254:51234) tried joined from blocked country US.
 ```
 
 Die Meldung enthält die UserID, die IP-Adresse samt Port und das Länderkürzel.
@@ -128,7 +129,7 @@ Bans und Kicks über Remote Admin landen im Runden-Log mit dem Typ `Remote Admin
 Versucht ein gebannter Spieler erneut beizutreten, steht im Runden-Log und in der Konsole eine Zeile wie:
 
 ```text
-Banned player 76561198000000002@steam tried to connect from endpoint 203.0.113.10:51234.
+Banned player 76561198000000002@steam tried to connect from endpoint 169.254.169.254:51234.
 ```
 
 Mehr zum Moderieren findest Du unter [Spieler kicken und bannen](/tutorials/gameserver/scp-secret-laboratory/kick-and-ban-players).

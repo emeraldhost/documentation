@@ -6,6 +6,7 @@ description: "Einem SCUM Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["scum"]
 author: "EmeraldHost Team"
@@ -48,7 +49,7 @@ Die Direktverbindung ist der zuverlässigste Weg auf Deinen Server.
    Trage im Eingabefeld für die Direktverbindung (**Direct Connect**) die IP-Adresse und den Port Deines Servers ein, getrennt durch einen Doppelpunkt:
 
    ```text
-   123.45.67.89:7779
+   169.254.169.254:7779
    ```
 
    > [!WARNING]
@@ -78,7 +79,7 @@ Du kannst Deinen Server auch dauerhaft in Steam hinterlegen:
    Klicke auf den Tab **Favoriten**, dann unten rechts auf **+** und trage die IP-Adresse mit dem Query-Port ein:
 
    ```text
-   123.45.67.89:7779
+   169.254.169.254:7779
    ```
 
 3. **Beitreten**\

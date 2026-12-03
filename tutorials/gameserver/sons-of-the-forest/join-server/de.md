@@ -6,6 +6,7 @@ description: "Einem Sons Of The Forest Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["sons-of-the-forest"]
 author: "EmeraldHost Team"
@@ -43,7 +44,7 @@ Du kannst Deinem Server direkt über die IP-Adresse beitreten oder ihn im Server
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:8766
+   > 169.254.169.254:8766
    > ```
 
 5. **Server beitreten**\
@@ -84,7 +85,7 @@ Du kannst Deinem Server direkt über die IP-Adresse beitreten oder ihn im Server
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:27016
+   > 169.254.169.254:27016
    > ```
 
 5. **Server beitreten**\

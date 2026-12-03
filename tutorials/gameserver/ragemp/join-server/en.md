@@ -6,6 +6,7 @@ description: "Join a RAGE:MP server"
 tags: []
 date: "2026-04-09"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["ragemp"]
 author: "EmeraldHost Team"
@@ -49,7 +50,7 @@ related: ["gameserver/ragemp/add-scripts", "gameserver/ragemp/create-backup"]
    > **Example**
    >
    > ```text
-   > 123.45.67.89:22005
+   > 169.254.169.254:22005
    > ```
 
 3. **Connect**\

@@ -6,7 +6,7 @@ description: "Einem Astroneer Server beitreten"
 tags: []
 date: "2026-04-15"
 visibility: "public"
-updated: "2026-05-01"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["astroneer"]
 author: "EmeraldHost Team"
@@ -34,7 +34,7 @@ Um Deinem Server beizutreten, benötigst Du die IP-Adresse und den Port Deines S
    Gib die IP-Adresse und den Port Deines Servers im folgenden Format ein:
 
    ```text
-   123.45.67.89:8777
+   169.254.169.254:8777
    ```
 
 5. **Passwort eingeben (optional)**\

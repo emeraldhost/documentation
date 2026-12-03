@@ -2,10 +2,11 @@
 slug: "read-server-log"
 language: "en"
 title: "How to Read the Server Log of Your SCP: Secret Laboratory Server"
-description: "Follow the server log of a SCP: Secret Laboratory server in the console and download the log files via SFTP"
+description: "Follow the server log of an SCP: Secret Laboratory server in the console and download the log files via SFTP"
 tags: []
 date: "2026-10-02"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["scp-secret-laboratory"]
 author: "EmeraldHost Team"
@@ -113,7 +114,7 @@ Whether a plugin was loaded at all is shown by the load messages during server s
 If you have set up [geoblocking](/tutorials/gameserver/scp-secret-laboratory/set-up-geoblocking), the server writes every rejected connection attempt to the console and therefore also to the LocalAdmin logs:
 
 ```text
-Player 76561198000000002@steam (203.0.113.10:51234) tried joined from blocked country US.
+Player 76561198000000002@steam (169.254.169.254:51234) tried joined from blocked country US.
 ```
 
 The message contains the UserID, the IP address including the port, and the country code.
@@ -128,7 +129,7 @@ Bans and kicks via Remote Admin end up in the round log with the type `Remote Ad
 If a banned player tries to join again, the round log and the console show a line such as:
 
 ```text
-Banned player 76561198000000002@steam tried to connect from endpoint 203.0.113.10:51234.
+Banned player 76561198000000002@steam tried to connect from endpoint 169.254.169.254:51234.
 ```
 
 You can find more about moderation in [Kick and ban players](/tutorials/gameserver/scp-secret-laboratory/kick-and-ban-players).

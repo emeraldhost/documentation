@@ -6,6 +6,7 @@ description: "Connect to a Linux Server via SSH"
 tags: []
 date: "2026-06-14"
 visibility: "public"
+updated: "2026-12-01"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -79,3 +80,4 @@ Alternatively, you can use the graphical SSH client **PuTTY** on Windows.
 ## Next steps
 
 - [Secure SSH Access](/tutorials/rootserver/basic-configuration/secure-ssh-access) – set up SSH keys and disable password login for more security.
+- [Show or reset the root password](/tutorials/rootserver/dashboard/show-or-reset-root-password): find the root password in the dashboard or create a new one there.

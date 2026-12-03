@@ -6,6 +6,7 @@ description: "Join a Craftopia server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["craftopia"]
 author: "EmeraldHost Team"
@@ -50,7 +51,7 @@ Craftopia has **no server browser and no server list**. You always connect direc
    > **Example**
    >
    > ```text
-   > 123.45.67.89:<Game Port from the dashboard>
+   > 169.254.169.254:<Game Port from the dashboard>
    > ```
 
 6. **Connect**\

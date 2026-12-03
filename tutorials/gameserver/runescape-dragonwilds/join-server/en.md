@@ -6,7 +6,7 @@ description: "Join a RuneScape Dragonwilds server"
 tags: []
 date: "2026-04-01"
 visibility: "public"
-updated: "2026-09-15"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["runescape-dragonwilds"]
 author: "EmeraldHost Team"
@@ -56,7 +56,7 @@ You can join your server in two ways: by searching for the **world name** on the
    > **Example**
    >
    > ```text
-   > IP address: 123.45.67.89
+   > IP address: 169.254.169.254
    > Port: 7777
    > ```
 

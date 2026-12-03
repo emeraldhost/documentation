@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Backup erstellen"
-sort: 2
+sort: 11
 related: ["gameserver/fivem/add-admin", "gameserver/fivem/add-resources", "gameserver/fivem/enable-txadmin", "gameserver/fivem/import-database"]
 ---
 
@@ -24,7 +24,7 @@ Ein regelmäßiges Backup Deines FiveM Servers schützt Dich vor Datenverlust �
 ## Wann solltest Du ein Backup erstellen?
 
 - Vor Updates der Server-Version
-- Vor dem Installieren oder Entfernen von Mods, Plugins oder Add-ons
+- Vor dem Installieren oder Entfernen von Mods, Plugins oder Addons
 - Vor größeren Änderungen an der Welt oder Konfiguration
 - In regelmäßigen Abständen, damit Du jederzeit einen sicheren Stand hast
 

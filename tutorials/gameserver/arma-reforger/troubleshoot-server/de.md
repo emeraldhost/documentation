@@ -58,11 +58,11 @@ Startet der Server zwar, aber eine Einstellung wirkt nicht, liegt es oft an der 
    Speichere die Datei und starte Deinen Server. Prüfe in der Konsole, ob er jetzt ohne Fehler startet.
 
 > [!NOTE]
-> Einige Werte der `config.json` – z.B. Servername, Passwörter, Szenario ID, maximale Spieleranzahl, Sichtbarkeit, Third Person und Battle-Eye – überschreibt die Verwaltung bei jedem Serverstart mit den Werten aus dem **Config-Editor**. Änderungen an diesen Werten nimmst Du deshalb immer in der Verwaltung vor, nicht in der Datei.
+> Servername, Passwörter, Szenario, maximale Spieleranzahl und RCON-Passwort in der `config.json` überschreibt die Verwaltung bei jedem Serverstart mit den Werten aus dem **Config-Editor**. Diese Werte änderst Du deshalb immer in der Verwaltung, nicht in der Datei. Andere Einträge wie `visible`, `crossPlatform`, `disableThirdPerson` oder `battlEye` bleiben beim Start erhalten.
 
 ## Server wird im Server-Browser nicht angezeigt
 
-**Ursache:** Im Config-Editor ist **Sichtbar im Server-Browser** auf `false` gesetzt. Prüfe außerdem in der Konsole, ob der Start bereits abgeschlossen ist, bevor Du in der Serverliste suchst.
+**Ursache:** Im Config-Editor ist **In der Serverliste** ausgeschaltet. Prüfe außerdem in der Konsole, ob der Start bereits abgeschlossen ist, bevor Du in der Serverliste suchst.
 
 **Lösung:**
 
@@ -73,7 +73,7 @@ Startet der Server zwar, aber eine Einstellung wirkt nicht, liegt es oft an der 
    Navigiere zum **Config-Editor**.
 
 3. **Sichtbarkeit aktivieren**\
-   Setze das Feld **Sichtbar im Server-Browser** auf `true`.
+   Schalte **In der Serverliste** ein.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu. Warte, bis der Server in der Konsole vollständig gestartet ist, und aktualisiere dann die Serverliste im Spiel.
@@ -83,7 +83,7 @@ Startet der Server zwar, aber eine Einstellung wirkt nicht, liegt es oft an der 
 
 ## Versionskonflikt beim Beitreten
 
-**Ursache:** Spieler erhalten beim Beitreten eine Meldung über eine nicht passende Version oder der Server bleibt auf einer alten Version, obwohl das Spiel bereits aktualisiert wurde. Meist ist im Config-Editor **Auto Update** auf `0` gesetzt – dann wird der Server beim Start nicht aktualisiert.
+**Ursache:** Spieler erhalten beim Beitreten eine Meldung über eine nicht passende Version oder der Server bleibt auf einer alten Version, obwohl das Spiel bereits aktualisiert wurde. Meist ist im Config-Editor **Automatische Updates** ausgeschaltet – dann wird der Server beim Start nicht aktualisiert.
 
 **Lösung:**
 
@@ -93,8 +93,8 @@ Startet der Server zwar, aber eine Einstellung wirkt nicht, liegt es oft an der 
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Auto Update aktivieren**\
-   Setze das Feld **Auto Update** auf `1`.
+3. **Automatische Updates aktivieren**\
+   Schalte **Automatische Updates** ein.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu. Der Server wird dabei auf die aktuelle Version gebracht.
@@ -177,19 +177,21 @@ Wie Du Mods einträgst, zeigt [Mods hinzufügen](/tutorials/gameserver/arma-refo
 
 ## Konsolenspieler können nicht beitreten
 
-**Ursache:** Die Verwaltung aktiviert Crossplay bei jedem Serverstart automatisch. Können Spieler auf Xbox oder PlayStation 5 trotzdem nicht beitreten, können die Mods Deines Servers die Ursache sein: Nicht jeder Mod ist auf jeder Plattform verfügbar.
+**Ursache:** Im Config-Editor ist der Schalter **Crossplay** ausgeschaltet, dann können nur PC-Spieler beitreten. Ist Crossplay eingeschaltet und Spieler auf Xbox oder PlayStation 5 können trotzdem nicht beitreten, können die Mods Deines Servers die Ursache sein: Nicht jeder Mod ist auf jeder Plattform verfügbar.
 
 **Lösung:**
 
+- Schalte im Config-Editor den Schalter **Crossplay** ein und starte Deinen Server neu.
+
 - Prüfe im [Arma Reforger Workshop](https://reforger.armaplatform.com/workshop), ob alle Mods Deines Servers auf der Plattform Deiner Spieler verfügbar sind, und entferne Mods, die das nicht sind.
 - Teste im Zweifel kurz ohne Mods, ob Konsolenspieler dann beitreten können. So siehst Du, ob die Mods die Ursache sind.
-- Lass **Battle-Eye** im Config-Editor aktiviert (`true`). Ohne BattlEye wird Dein Server PlayStation-5-Spielern im Server-Browser nicht angezeigt.
+- Lass **BattlEye** im Config-Editor eingeschaltet. Ohne BattlEye wird Dein Server PlayStation-5-Spielern im Server-Browser nicht angezeigt.
 
 Mehr dazu findest Du in [Crossplay aktivieren](/tutorials/gameserver/arma-reforger/enable-crossplay).
 
 ## RCON funktioniert nicht
 
-**Ursache:** RCON startet nur, wenn ein gültiges Passwort gesetzt ist. Das Passwort muss mindestens 3 Zeichen lang sein und darf keine Leerzeichen enthalten – sonst startet RCON nicht.
+**Ursache:** RCON startet nur, wenn ein gültiges Passwort gesetzt ist. Das Passwort muss mindestens 3 Zeichen lang sein, darf keine Leerzeichen enthalten und nicht nur aus Zahlen, + und - bestehen – sonst startet RCON nicht.
 
 **Lösung:**
 
@@ -199,8 +201,8 @@ Mehr dazu findest Du in [Crossplay aktivieren](/tutorials/gameserver/arma-reforg
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **RCON Passwort anpassen**\
-   Trage im Feld **RCON Passwort** ein Passwort mit mindestens 3 Zeichen und ohne Leerzeichen ein, z.B. `MeinRconPasswort123`.
+3. **RCON-Passwort anpassen**\
+   Wechsle in den **Expertenmodus** und trage im Bereich **Sicherheit und RCON** im Feld **RCON-Passwort** ein Passwort mit mindestens 3 Zeichen und ohne Leerzeichen ein, z.B. `MeinRconPasswort123`.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
@@ -209,7 +211,7 @@ Wie Du Dich anschließend mit RCON verbindest, zeigt [RCON verwenden](/tutorials
 
 ## Admin-Login mit #login schlägt fehl
 
-**Ursache:** Das Admin-Passwort unterstützt keine Leerzeichen. Enthält das Feld **Admin Passwort** ein Leerzeichen, funktioniert der Login mit `#login` nicht.
+**Ursache:** Das Admin-Passwort unterstützt keine Leerzeichen. Enthält das Feld **Admin-Passwort** ein Leerzeichen, funktioniert der Login mit `#login` nicht.
 
 **Lösung:**
 
@@ -219,8 +221,8 @@ Wie Du Dich anschließend mit RCON verbindest, zeigt [RCON verwenden](/tutorials
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Admin Passwort anpassen**\
-   Trage im Feld **Admin Passwort** ein Passwort ohne Leerzeichen ein, z.B. `MeinAdminPasswort123`.
+3. **Admin-Passwort anpassen**\
+   Trage im Feld **Admin-Passwort** ein Passwort ohne Leerzeichen ein, z.B. `MeinAdminPasswort123`.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
@@ -228,7 +230,7 @@ Wie Du Dich anschließend mit RCON verbindest, zeigt [RCON verwenden](/tutorials
 Wie Du Dich anschließend als Admin einloggst, zeigt [Admin werden](/tutorials/gameserver/arma-reforger/become-admin).
 
 > [!TIP]
-> Spieler, deren SteamID64 in der Liste `"admins"` der `config.json` steht, brauchen kein Admin Passwort, um sich mit `#login` einzuloggen. Wie Du sie einträgst, zeigt [Admin hinzufügen](/tutorials/gameserver/arma-reforger/add-admin).
+> Spieler, deren SteamID64 in der Liste `"admins"` der `config.json` steht, brauchen kein Admin-Passwort, um sich mit `#login` einzuloggen. Wie Du sie einträgst, zeigt [Admin hinzufügen](/tutorials/gameserver/arma-reforger/add-admin).
 
 ## Server fährt herunter, wenn die Backend-Verbindung abbricht
 
@@ -296,4 +298,4 @@ Wie Du Dich anschließend als Admin einloggst, zeigt [Admin werden](/tutorials/g
 
 **Ursache:** Viele Spieler, KI-Einheiten, große Sichtweiten oder umfangreiche Mods können Deinen Server stark auslasten. Die Folge sind Ruckler, Verzögerungen oder ein niedriger Server-FPS-Wert.
 
-**Lösung:** Wie Du die Last senkst – z.B. über **Maximale FPS**, Sichtweiten oder ein KI-Limit – zeigt Dir [Performance verbessern](/tutorials/gameserver/arma-reforger/improve-performance).
+**Lösung:** Wie Du die Last senkst – z.B. über **Maximale Server-FPS**, Sichtweiten oder ein KI-Limit – zeigt Dir [Performance verbessern](/tutorials/gameserver/arma-reforger/improve-performance).

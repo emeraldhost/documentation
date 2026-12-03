@@ -13,8 +13,8 @@ author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
-short_title: "SteamID64 Herausfinden"
-sort: 5
+short_title: "SteamID64 herausfinden"
+sort: 14
 related: ["gameserver/establish-sftp-connection", "gameserver/create-database", "gameserver/create-backup", "gameserver/epicgamesid-find-out"]
 ---
 
@@ -25,7 +25,7 @@ related: ["gameserver/establish-sftp-connection", "gameserver/create-database", 
    Gehe auf die [SteamID](https://steamid.io/) Website.
 
 2. **Benutzername eingeben**\
-   Gib dort Deinen `Steam-Benutzername` oder die `Steam-Profil-URL` ein.
+   Gib dort Deinen `Steam-Benutzernamen` oder die `Steam-Profil-URL` ein.
 
 3. **SteamID64 nachschlagen**\
    Klicke auf „Lookup“, danach wird Deine `SteamID64` angezeigt.

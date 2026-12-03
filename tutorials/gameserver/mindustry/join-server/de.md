@@ -6,6 +6,7 @@ description: "Einem Mindustry Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["mindustry"]
 author: "EmeraldHost Team"
@@ -46,7 +47,7 @@ Mindustry hat im Beitritts-Menü eine echte Direktverbindung: Du trägst die **I
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:<Game Port>
+   > 169.254.169.254:<Game Port>
    > ```
    >
    > Ersetze IP-Adresse und Game Port durch die Werte aus Deiner **Verwaltung**.

@@ -6,6 +6,7 @@ description: "Einem Insurgency: Sandstorm Server beitreten"
 tags: []
 date: "2026-06-23"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["insurgency-sandstorm"]
 author: "EmeraldHost Team"
@@ -53,7 +54,7 @@ related: ["gameserver/insurgency-sandstorm/create-backup", "gameserver/insurgenc
    > **Beispiel**
    >
    > ```text
-   > open 123.45.67.89:27102
+   > open 169.254.169.254:27102
    > ```
 
 3. **Verbinden**\

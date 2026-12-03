@@ -6,6 +6,7 @@ description: "Spieler auf einem Fistful of Frags Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["fistful-of-frags"]
 author: "EmeraldHost Team"
@@ -79,7 +80,7 @@ Die Dauer steht in Minuten vor der SteamID, `0` bannt dauerhaft. Ohne den Zusatz
 Eine IP-Adresse bannst Du entsprechend mit:
 
 ```text
-banip 60 123.45.67.89
+banip 60 169.254.169.254
 ```
 
 ### Banns dauerhaft speichern
@@ -135,7 +136,7 @@ sm_unban STEAM_0:1:12345678
 ```
 
 ```text
-sm_unban 123.45.67.89
+sm_unban 169.254.169.254
 ```
 
 ## Votekick

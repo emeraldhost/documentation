@@ -6,6 +6,7 @@ description: "Einem Arma 3 Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["arma-3"]
 author: "EmeraldHost Team"
@@ -42,7 +43,7 @@ Ist für Deinen Server ein Passwort gesetzt, brauchst Du dieses zusätzlich.
    Trage die IP-Adresse Deines Servers und den Game Port aus der Verwaltung ein:
 
    ```text
-   123.45.67.89
+   169.254.169.254
    ```
 
    > [!NOTE]

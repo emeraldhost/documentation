@@ -6,6 +6,7 @@ description: "Set up and use RCON on an Arma Reforger server"
 tags: []
 date: "2026-10-02"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["arma-reforger"]
 author: "EmeraldHost Team"
@@ -30,29 +31,29 @@ RCON only starts when an RCON password is set.
    Navigate to the **Config Editor**.
 
 3. **Enter RCON password**\
-   Enter a password in the **RCON Password** field.
+   Switch to **Expert mode** and enter a password in the **RCON password** field in the **Security and RCON** section.
 
    > [!WARNING]
-   > The RCON password must be at least 3 characters long and must not contain spaces. Without a valid password, RCON does not start.
+   > The RCON password must be at least 3 characters long, must not contain spaces and must not consist of numbers, + and - only. Without a valid password, RCON does not start.
 
 4. **Restart the server**\
    Save the setting and restart your server.
 
 > [!IMPORTANT]
-> Treat the RCON password like an admin password and only share it with trusted people. Also choose a different password than your **Admin Password**.
+> Treat the RCON password like an admin password and only share it with trusted people. Also choose a different password than your **Admin password**.
 
 ## RCON credentials
 
 You need three pieces of information to connect:
 
 - <b>Address</b><br>
-  The IP address of your server (without port), e.g. `203.0.113.10`.
+  The IP address of your server (without port), e.g. `169.254.169.254`.
 
 - <b>RCON port</b><br>
-  You can find the RCON port in the dashboard in the **port overview**. The port is assigned by us and cannot be changed.
+  You can find the RCON port in the dashboard on the **Network** page in the **Game ports** section. The port is assigned by us and cannot be changed.
 
 - <b>Password</b><br>
-  The password from the **RCON Password** field in the **Config Editor**.
+  The password from the **RCON password** field in the **Config Editor** (in **Expert mode**).
 
 > [!NOTE]
 > The RCON address, port and password are written from the dashboard into `config.json` on every server start. If you change `address`, `port` or `password` in the `"rcon"` section directly in the file, these values are overwritten on the next start. Therefore, always change the password in the dashboard.

@@ -6,6 +6,7 @@ description: "Einem Romestead Server beitreten"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -42,7 +43,7 @@ Romestead hat **keinen Serverbrowser**. Du verbindest Dich immer direkt über di
    Trage die IP-Adresse in das Adressfeld ein und den Game Port in das separate Port-Feld.
 
    > [!WARNING]
-   > Es sind **zwei getrennte Felder**. Zeigt Dir die Verwaltung die Adresse zum Beispiel als `123.45.67.89:8123` an, gehört `123.45.67.89` in das IP-Feld und `8123` in das Port-Feld. Trägst Du beides zusammen in ein einziges Feld ein, schlägt die Verbindung fehl.
+   > Es sind **zwei getrennte Felder**. Zeigt Dir die Verwaltung die Adresse zum Beispiel als `169.254.169.254:8123` an, gehört `169.254.169.254` in das IP-Feld und `8123` in das Port-Feld. Trägst Du beides zusammen in ein einziges Feld ein, schlägt die Verbindung fehl.
 
 6. **Verbinden**\
    Klicke auf **Connect**.

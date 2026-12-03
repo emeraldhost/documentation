@@ -6,6 +6,7 @@ description: "Spieler auf einem GTA San Andreas Server kicken und bannen"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["gta-samp"]
 author: "EmeraldHost Team"
@@ -65,7 +66,7 @@ Der Spieler wird vom Server geworfen und ausgesperrt.
 ## IP-Adresse direkt bannen
 
 ```text
-/rcon banip 123.45.67.89
+/rcon banip 169.254.169.254
 ```
 
 Damit sperrst Du eine IP-Adresse aus, auch wenn der Spieler gerade nicht verbunden ist. Platzhalter sind erlaubt, sodass sich ganze Bereiche sperren lassen:
@@ -77,7 +78,7 @@ Damit sperrst Du eine IP-Adresse aus, auch wenn der Spieler gerade nicht verbund
 ## Bann aufheben
 
 ```text
-/rcon unbanip 123.45.67.89
+/rcon unbanip 169.254.169.254
 ```
 
 ## Befehle im Überblick

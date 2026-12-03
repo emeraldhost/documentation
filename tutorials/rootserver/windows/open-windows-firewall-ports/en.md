@@ -6,6 +6,7 @@ description: "Open ports in the Windows Firewall on a Windows Server"
 tags: []
 date: "2026-06-14"
 visibility: "public"
+updated: "2026-12-01"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -14,7 +15,7 @@ author_description: "The EmeraldHost team shares its knowledge so you get the mo
 available_languages: ["de", "en"]
 short_title: "Open Windows Firewall Ports"
 sort: 3
-related: ["rootserver/windows/connect-to-windows-server", "rootserver/windows/windows-hard-drive-expand"]
+related: ["rootserver/windows/connect-to-windows-server", "rootserver/windows/windows-hard-drive-expand", "rootserver/dashboard/set-up-firewall"]
 ---
 
 For services such as game or web servers to be reachable from the outside, you have to open the required **ports** in the Windows Firewall. This guide shows you both ways – via the graphical interface and via PowerShell.
@@ -66,3 +67,5 @@ Alternatively, you can open a port directly via PowerShell – which is often fa
 
 > [!WARNING]
 > Only open ports that are actually needed. Every open port increases the attack surface of your server.
+
+Besides the Windows Firewall, there is the firewall in your server's dashboard. To learn how to create rules there, see [Set up the firewall](/tutorials/rootserver/dashboard/set-up-firewall).

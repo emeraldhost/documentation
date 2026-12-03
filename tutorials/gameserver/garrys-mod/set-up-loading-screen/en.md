@@ -6,6 +6,7 @@ description: "Set up a custom loading screen on a Garry's Mod server"
 tags: []
 date: "2026-10-01"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -20,7 +21,7 @@ related: ["gameserver/garrys-mod/configure-server", "gameserver/garrys-mod/set-u
 While players join your server, Garry's Mod shows a loading screen. Instead of the default loading screen you can display your own web page, for example with your server logo, your rules or a progress bar. You do this with the ConVar `sv_loadingurl`.
 
 > [!NOTE]
-> The loading screen is a **web page**. You do not store it on your game server; it has to be reachable at its own address on the internet, for example `https://example.com/loading/`. You can host it on your own webspace or use one of the free loading screen generators below.
+> The loading screen is a **web page**. You do not store it on your game server; it has to be reachable at its own address on the internet, for example `https://emerald.game/loading/`. You can host it on your own webspace or use one of the free loading screen generators below.
 
 ## Create the Loading Screen Page
 
@@ -32,7 +33,7 @@ If you do not want to code your own web page, you can use a free generator. The 
 | [gmodload.com](https://gmodload.com/) | Free loading screen creator with no coding and no web server of your own |
 | [Load Seed](https://github.com/glua/load-seed) | Template on GitHub for developing your own loading screen |
 
-Either way, in the end you need the full address of your loading screen, for example `https://example.com/loading/`.
+Either way, in the end you need the full address of your loading screen, for example `https://emerald.game/loading/`.
 
 ## Enter the Loading Screen in autoexec.cfg
 
@@ -63,7 +64,7 @@ The Garry's Mod wiki names the file `autoexec.cfg` as the place for `sv_loadingu
    Enter the address of your loading screen there:
 
    ```text
-   sv_loadingurl "https://example.com/loading/"
+   sv_loadingurl "https://emerald.game/loading/"
    ```
 
    > [!WARNING]
@@ -85,10 +86,10 @@ You can use two placeholders in the address, which Garry's Mod replaces automati
 > **Example**
 >
 > ```text
-> sv_loadingurl "https://example.com/loading/?steamid=%s&map=%m"
+> sv_loadingurl "https://emerald.game/loading/?steamid=%s&map=%m"
 > ```
 >
-> A player with the SteamID64 `76561198000000001` on the map `gm_flatgrass` then sees the page `https://example.com/loading/?steamid=76561198000000001&map=gm_flatgrass`.
+> A player with the SteamID64 `76561198000000001` on the map `gm_flatgrass` then sees the page `https://emerald.game/loading/?steamid=76561198000000001&map=gm_flatgrass`.
 
 Your web page can read these values as URL parameters, for example to show the current map or recognise players by their SteamID.
 

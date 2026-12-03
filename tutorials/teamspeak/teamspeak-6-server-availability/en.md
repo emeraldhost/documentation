@@ -13,7 +13,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "TeamSpeak 6 Server Availability"
-sort: 1
+sort: 8
 related: ["teamspeak/serverquery-login"]
 ---
 

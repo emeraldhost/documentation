@@ -6,6 +6,7 @@ description: "Kick and ban players on a Terraria server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["terraria"]
 author: "EmeraldHost Team"
@@ -75,7 +76,7 @@ There is no `unban` command. To unban someone you edit the ban list via SFTP:
    >
    > ```text
    > //PlayerName
-   > 123.45.67.89
+   > 169.254.169.254
    > ```
 
 5. **Start the server**\

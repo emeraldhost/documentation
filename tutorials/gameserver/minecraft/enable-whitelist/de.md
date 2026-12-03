@@ -15,11 +15,11 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Whitelist aktivieren"
-sort: 26
+sort: 17
 related: ["gameserver/minecraft/manage-players", "gameserver/minecraft/grant-op-rights", "gameserver/minecraft/kick-ban-players", "gameserver/minecraft/fix-server-crashes"]
 ---
 
-Eine Whitelist ist eine Funktion in Minecraft, die es Serveradministratoren ermöglicht, eine Liste von Spielern zu erstellen, die den Server betreten dürfen, während andere Spieler abgewiesen werden. Es dient dazu, unerwünschte Spieler fernzuhalten und diejenigen zuzulassen, die vom Serverbetreiber genehmigt wurden.
+Eine Whitelist ist eine Funktion in Minecraft, die es Serveradministratoren ermöglicht, eine Liste von Spielern zu erstellen, die den Server betreten dürfen, während andere Spieler abgewiesen werden. Sie dient dazu, unerwünschte Spieler fernzuhalten und diejenigen zuzulassen, die vom Serverbetreiber genehmigt wurden.
 
 > [!NOTE]
 > Im Dashboard heißt die Whitelist „Allowlist“. Gemeint ist dieselbe Funktion.
@@ -34,8 +34,12 @@ Am einfachsten aktivierst Du die Whitelist auf der Seite **Spieler** in der Verw
 2. **Spieler eintragen**\
    Klicke auf **Spieler hinzufügen**, gib den **Minecraft-Name** ein, wähle unter **Wohin?** die Option **Allowlist** und klicke auf **Zur Allowlist hinzufügen**. Trage am besten zuerst Dich selbst ein. Spieler, die schon einmal auf Deinem Server waren, kannst Du auch über das Menü **…** in der Spielerliste mit **Zur Allowlist hinzufügen** eintragen.
 
+   ![Dialog „Spieler hinzufügen“ mit dem Minecraft-Namen Luca (1), unter „Wohin?“ ist „Allowlist“ gewählt (2), der Button „Zur Allowlist hinzufügen“ (3)](images/01-spieler-hinzufuegen.webp)
+
 3. **Allowlist einschalten**\
    Aktiviere auf der Karte **Allowlist** den Schalter **Allowlist aktiv**. Ab jetzt dürfen nur noch eingetragene Spieler beitreten.
+
+   ![Karte „Allowlist“ der Spieler-Seite mit 2 eingetragenen Spielern, der Schalter „Allowlist aktiv“ ist markiert](images/02-allowlist-aktiv.webp)
 
 Wie Du Spieler wieder entfernst und was die Seite sonst noch kann, erfährst Du unter [Spieler verwalten](/tutorials/gameserver/minecraft/manage-players).
 
@@ -52,6 +56,8 @@ Alternativ kannst Du die Whitelist per Befehl aktivieren. Dafür brauchst Du Zug
    ```text
    /whitelist on
    ```
+
+   ![Karte „Live Konsole“ mit den Startzeilen des Servers, das Eingabefeld mit dem Befehl whitelist on ist markiert](images/03-konsole-whitelist.webp)
 
 3. **Spieler hinzufügen**\
    In der Server-Konsole oder im In-Game Chat gib den Befehl ein, um jemanden zur Whitelist hinzuzufügen. Der Befehl lautet:

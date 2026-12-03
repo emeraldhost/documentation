@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Change World Border"
-sort: 10
+sort: 12
 related: ["gameserver/minecraft/change-version", "gameserver/minecraft/change-view-distance", "gameserver/minecraft/change-world-seed", "gameserver/minecraft/create-backup"]
 ---
 
@@ -43,6 +43,8 @@ The value is the **diameter** in blocks, measured from the center. Example – s
 ```text
 /worldborder set 1000
 ```
+
+!["Live Console" card with the start lines of the server, the input with the command worldborder set 1000 is highlighted](images/01-konsole-worldborder.webp)
 
 ### Change the size over time
 

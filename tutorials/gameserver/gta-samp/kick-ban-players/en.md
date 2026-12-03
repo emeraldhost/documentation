@@ -6,6 +6,7 @@ description: "Kick and ban players on a GTA San Andreas server"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["gta-samp"]
 author: "EmeraldHost Team"
@@ -65,7 +66,7 @@ The player is kicked from the server and locked out.
 ## Ban an IP address directly
 
 ```text
-/rcon banip 123.45.67.89
+/rcon banip 169.254.169.254
 ```
 
 This locks out an IP address even when the player is not currently connected. Wildcards are accepted, so entire ranges can be blocked:
@@ -77,7 +78,7 @@ This locks out an IP address even when the player is not currently connected. Wi
 ## Lift a ban
 
 ```text
-/rcon unbanip 123.45.67.89
+/rcon unbanip 169.254.169.254
 ```
 
 ## Command overview

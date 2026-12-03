@@ -28,7 +28,7 @@ Game Master ist ein Spielmodus, in dem nichts vorgeplant ist. Ein Spieler übern
    Navigiere zum **Config-Editor**.
 
 3. **Szenario ID eintragen**\
-   Trage eine der folgenden Szenario IDs in das Feld **Szenario ID** ein:
+   Trage eine der folgenden Szenario IDs in das Feld **Szenario** ein:
 
    | Szenario | Szenario ID |
    |----------|-------------|
@@ -40,7 +40,7 @@ Game Master ist ein Spielmodus, in dem nichts vorgeplant ist. Ein Spieler übern
    Speichere die Einstellung und starte Deinen Server neu.
 
 > [!NOTE]
-> Das Feld **Szenario ID** überschreibt bei jedem Serverstart den Eintrag `scenarioId` in der `config.json`. Ändere das Szenario deshalb immer in der Verwaltung. Weitere Szenarien findest Du in der Anleitung [Szenario ändern](/tutorials/gameserver/arma-reforger/change-scenario).
+> Das Feld **Szenario** überschreibt bei jedem Serverstart den Eintrag `scenarioId` in der `config.json`. Ändere das Szenario deshalb immer in der Verwaltung. Weitere Szenarien findest Du in der Anleitung [Szenario ändern](/tutorials/gameserver/arma-reforger/change-scenario).
 
 ## Wer Game Master wird
 
@@ -85,7 +85,7 @@ Auf einem Game-Master-Server gelten folgende Regeln:
 
 ### Im Spiel als Admin anmelden
 
-Zusätzlich kannst Du Dich im Spiel als Server-Admin anmelden. Lege dafür in der Verwaltung im **Config-Editor** ein **Admin Passwort** fest. Öffne im Spiel den Chat – in der Lobby mit `C`, im laufenden Spiel mit `Enter` – und gib folgenden Befehl ein:
+Zusätzlich kannst Du Dich im Spiel als Server-Admin anmelden. Lege dafür in der Verwaltung im **Config-Editor** ein **Admin-Passwort** fest. Öffne im Spiel den Chat – in der Lobby mit `C`, im laufenden Spiel mit `Enter` – und gib folgenden Befehl ein:
 
 ```text
 #login DeinAdminPasswort

@@ -6,7 +6,7 @@ description: "Join a Minecraft Bedrock Edition server"
 tags: []
 date: "2026-04-09"
 visibility: "public"
-updated: "2026-04-15"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["minecraft-bedrock"]
 author: "EmeraldHost Team"
@@ -45,7 +45,7 @@ related: ["gameserver/minecraft-bedrock/grant-op-rights", "gameserver/minecraft-
    > **Example**
    >
    > ```text
-   > IP: 123.45.67.89
+   > IP: 169.254.169.254
    > Port: 19132
    > ```
 

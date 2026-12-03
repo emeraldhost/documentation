@@ -6,6 +6,7 @@ description: "Einem Soldat 2 Server beitreten"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["soldat-2"]
 author: "EmeraldHost Team"
@@ -56,7 +57,7 @@ Die Direktverbindung ist der zuverlässigste Weg auf Deinen Server und funktioni
    Trage im Adressfeld die IP-Adresse Deines Servers aus der **Verwaltung** ein:
 
    ```text
-   123.45.67.89
+   169.254.169.254
    ```
 
 4. **Port eintragen**\

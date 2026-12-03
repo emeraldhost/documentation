@@ -6,6 +6,7 @@ description: "Einem Quake Live Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["quake-live"]
 author: "EmeraldHost Team"
@@ -53,10 +54,10 @@ Die Konsole ist der zuverlässigste Weg auf Deinen Server.
 
    > [!TIP]
    > **Beispiel**\
-   > Zeigt Dir die Verwaltung die IP `123.45.67.89` und den Game Port `27043`, lautet der Befehl:
+   > Zeigt Dir die Verwaltung die IP `169.254.169.254` und den Game Port `27043`, lautet der Befehl:
    >
    > ```text
-   > connect 123.45.67.89:27043
+   > connect 169.254.169.254:27043
    > ```
    >
    > Setze hier immer die Werte aus Deiner eigenen Verwaltung ein.
@@ -79,7 +80,7 @@ Hast Du in der Verwaltung ein **Server Password** hinterlegt, musst Du es im Spi
    Verbinde Dich anschließend wie gewohnt:
 
    ```text
-   connect 123.45.67.89:27043
+   connect 169.254.169.254:27043
    ```
 
 > [!NOTE]

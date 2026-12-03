@@ -17,20 +17,30 @@ short_title: "Crossplay nutzen"
 sort: 14
 related: ["gameserver/arma-reforger/join-server", "gameserver/arma-reforger/configure-server", "gameserver/arma-reforger/add-mods", "gameserver/arma-reforger/troubleshoot-server"]
 ---
-Mit Crossplay können Spieler auf PC, Xbox und PlayStation 5 gemeinsam auf Deinem Server spielen. Auf Deinem Server ist Crossplay immer aktiv – Du musst dafür nichts einstellen.
+Mit Crossplay können Spieler auf PC, Xbox und PlayStation 5 gemeinsam auf Deinem Server spielen. Nach der Installation ist Crossplay auf Deinem Server eingeschaltet. Du schaltest es im **Config-Editor** über den Schalter **Crossplay** ein oder aus.
 
-## Crossplay ist immer aktiv
+## Crossplay ein- oder ausschalten
 
-Beim Start Deines Servers wird in der `config.json` automatisch `"crossPlatform": true` gesetzt. Damit akzeptiert Dein Server Spieler von allen Plattformen:
+1. **Verwaltung öffnen**\
+   Öffne die Verwaltung Deines Servers.
 
-| Plattform | Beitritt möglich |
-|-----------|------------------|
-| PC | Ja |
-| Xbox | Ja |
-| PlayStation 5 | Ja |
+2. **Config-Editor öffnen**\
+   Navigiere zum **Config-Editor**.
 
-> [!WARNING]
-> Crossplay lässt sich nicht deaktivieren. Änderst Du `crossPlatform` in der `config.json` auf `false`, wird der Wert beim nächsten Serverstart wieder auf `true` gesetzt. Welche Einträge die Verwaltung bei jedem Start überschreibt, erfährst Du unter [Server konfigurieren](/tutorials/gameserver/arma-reforger/configure-server).
+3. **Crossplay einstellen**\
+   Schalte den Schalter **Crossplay** ein, damit auch Spieler auf Xbox und PlayStation 5 beitreten können. Ausgeschaltet können nur PC-Spieler beitreten.
+
+4. **Server neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
+
+| Plattform | Crossplay eingeschaltet | Crossplay ausgeschaltet |
+|-----------|-------------------------|-------------------------|
+| PC | Ja | Ja |
+| Xbox | Ja | Nein |
+| PlayStation 5 | Ja | Nein |
+
+> [!NOTE]
+> Der Schalter **Crossplay** schreibt den Eintrag `crossPlatform` im Bereich `game` der `config.json`. Die Verwaltung überschreibt diesen Eintrag beim Serverstart nicht, Deine Einstellung bleibt also erhalten. Welche Einträge die Verwaltung bei jedem Start überschreibt, erfährst Du unter [Server konfigurieren](/tutorials/gameserver/arma-reforger/configure-server).
 
 ## Darauf solltest Du für Konsolenspieler achten
 
@@ -52,8 +62,8 @@ Lass für Konsolenspieler BattlEye eingeschaltet. Ohne BattlEye wird Dein Server
 2. **Config-Editor öffnen**\
    Navigiere zum **Config-Editor**.
 
-3. **Battle-Eye prüfen**\
-   Stelle sicher, dass im Feld **Battle-Eye** der Wert `true` eingetragen ist.
+3. **BattlEye prüfen**\
+   Stelle sicher, dass der Schalter **BattlEye** eingeschaltet ist.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
@@ -69,7 +79,7 @@ Konsolenspieler finden Deinen Server über die Suche im Server-Browser. Dafür m
    Navigiere zum **Config-Editor**.
 
 3. **Sichtbarkeit prüfen**\
-   Stelle sicher, dass im Feld **Sichtbar im Server-Browser** der Wert `true` eingetragen ist.
+   Stelle sicher, dass der Schalter **In der Serverliste** eingeschaltet ist.
 
 4. **Server neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.

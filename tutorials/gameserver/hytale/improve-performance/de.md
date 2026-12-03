@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Performance verbessern"
-sort: 13
+sort: 26
 related: ["gameserver/hytale/enable-pvp", "gameserver/hytale/enable-whitelist", "gameserver/hytale/add-mods", "gameserver/hytale/item-loss-on-death"]
 ---
 
@@ -24,7 +24,7 @@ related: ["gameserver/hytale/enable-pvp", "gameserver/hytale/enable-whitelist", 
 Die Performance eines Hytale-Servers kann durch verschiedene Faktoren beeinflusst werden, darunter die Anzahl der Spieler, die Größe der geladenen Welt und die Server-Konfiguration. In diesem Artikel zeigen wir Dir, wie Du die Performance Deines Hytale-Servers optimieren kannst.
 
 > [!NOTE]
-> Stoppe Deinen Server bevor Du Änderungen an Konfigurationsdateien vornimmst, da diese sonst vom Server überschrieben werden.
+> Stoppe Deinen Server, bevor Du Änderungen an Konfigurationsdateien vornimmst, da diese sonst vom Server überschrieben werden.
 
 ## So optimierst Du die Konfiguration auf einem Hytale Server
 
@@ -66,7 +66,7 @@ Wenn Du kein Plugin installieren möchtest, kannst Du die Server-Performance auc
    Navigiere zum **Config-Editor**.
 
 3. **Startparameter anpassen**\
-   Füge im Feld **Zusätzliche Startparameter** Deine gewünschten Parameter hinzu.
+   Wechsle in den **Expertenmodus** und füge im Bereich **Netzwerk und Leistung** im Feld **Zusätzliche Java-Parameter** Deine gewünschten Parameter hinzu.
 
    ```text
    -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200
@@ -86,7 +86,7 @@ Folgende Parameter sind standardmäßig bereits konfiguriert:
 | `-XX:MaxGCPauseMillis=200` | Begrenzt Garbage Collection Pausen auf maximal 200ms |
 
 > [!TIP]
-> Die Standardwerte sind für die meisten Server bereits optimal. Ändere diese nur, wenn Du weißt was Du tust.
+> Die Standardwerte sind für die meisten Server bereits optimal. Ändere diese nur, wenn Du weißt, was Du tust.
 
 ## Empfohlenes Performance-Plugin für Hytale Server
 

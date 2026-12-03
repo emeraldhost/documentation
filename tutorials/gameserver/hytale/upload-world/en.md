@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Upload World"
-sort: 24
+sort: 23
 related: ["gameserver/hytale/pause-game-time", "gameserver/hytale/set-password", "gameserver/hytale/set-spawn-point", "gameserver/hytale/change-world-seed"]
 ---
 
@@ -47,7 +47,7 @@ You can find your Hytale saves here:
 Every save has its own folder there. Navigate to `universe/worlds/` within your save to find the world folders.
 
 > [!NOTE]
-> If you play the pre-release version of Hytale, your saves are not stored under `UserData` but in the `data/pre-release/` folder inside the Hytale folder. Such a world may not open on a server on the `release` patchline. You set your server's patchline in the **dashboard** in the **Config Editor** in the **Hytale Patchline** field.
+> If you play the pre-release version of Hytale, your saves are not stored under `UserData` but in the `data/pre-release/` folder inside the Hytale folder. Such a world may not open on a server on the `release` patchline. You set your server's patchline in the **dashboard** in the **Config Editor** in **Expert mode** in the **Channel** field (**Release** for `release`, **Pre-release** for `pre-release`).
 
 ## How to Upload the World
 

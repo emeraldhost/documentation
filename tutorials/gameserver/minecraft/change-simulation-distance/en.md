@@ -2,11 +2,11 @@
 slug: "change-simulation-distance"
 language: "en"
 title: "How to Change the Simulation Distance on a Minecraft Java Edition Server"
-description: "Change simulation distance on a Minecraft Java Edition server"
+description: "Change the simulation distance on a Minecraft Java Edition server in the Config Editor or in server.properties"
 tags: []
 date: "2025-05-19"
 visibility: "public"
-updated: "2026-08-20"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -15,55 +15,77 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Change Simulation Distance"
-sort: 5
-related: ["gameserver/minecraft/change-motd", "gameserver/minecraft/change-server-icon", "gameserver/minecraft/change-spawn-protection", "gameserver/minecraft/change-difficulty"]
+sort: 29
+related: ["gameserver/use-config-editor", "gameserver/minecraft/change-view-distance", "gameserver/minecraft/improve-performance", "gameserver/minecraft/change-difficulty"]
 ---
+
+The simulation distance (`simulation-distance`) defines how far around the players the world keeps running. In the **Config Editor** the setting is called **Simulation distance**. You change it there in a few clicks or directly in the `server.properties` file.
 
 ## What is the simulation distance?
 
-The `simulation-distance` determines **the radius around the player in which entities and game mechanics are actively ticked**. This includes:
+The `simulation-distance` determines **the radius around the player in which entities and game mechanics are actively ticked**. It is given in chunks. This includes:
 
-- **Other players and mobs** – they are only moved and shown within this area
+- **Mobs and animals**, they are only moved within this area
 - **Redstone circuits**
 - **Mob spawning**
 - **Plant growth** and ticks of fire, water, dripstone, etc.
 
-Chunks outside the simulation distance are still loaded (as long as they are inside the [`view-distance`](/tutorials/gameserver/minecraft/change-view-distance)), but are "frozen" – no active processing happens.
-
-> [!WARNING]
-> **Players only become visible up close?**\
-> This is the most common case: if the simulation distance is set too low (e.g. `5`), other players and entities only appear when they get very close. Try setting the value to `8`–`16` and restart the server.
+Chunks outside the simulation distance are still loaded (as long as they are inside the [`view-distance`](/tutorials/gameserver/minecraft/change-view-distance)), but are "frozen".
 
 ## Effects on the server
 
-- Values that are too low cause farms, redstone, mobs or players outside the player to be inactive.
+- Values that are too low cause farms, redstone and mobs to stop being active even at a short distance from the player.
 - Higher values mean more server load, especially with many players or large systems.
+- Do not set the simulation distance higher than the [view distance](/tutorials/gameserver/minecraft/change-view-distance) (**View distance** in the Config Editor).
 
-## Change the simulation distance
+## Change the simulation distance in the Config Editor
 
-1. **Open server.properties**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection) or use the file browser in the dashboard. Open the file `server.properties`.
+1. **Open the Config Editor**\
+   Open your server's dashboard and click **Config Editor** in the left sidebar.
 
-2. **Find the entry**\
-   Search for the following entry:
-
-   ```text
-   simulation-distance=16
-   ```
+2. **Choose the World category**\
+   On the left under **Settings**, click **World**. The **Simulation distance** setting is already shown when **Simple mode** is selected. Alternatively, search for "simulation distance" in the search field at the top.
 
 3. **Change the value**\
+   Type in the value you want or adjust it with the `-` and `+` buttons. The Config Editor shows you the range `3` to `32` chunks and the default value `10`.
+
+   ![Config editor, search "Simulationsweite", "World" card: the "Simulation distance" field with the value 8 is highlighted](images/01-simulationsweite.webp)
+
+4. **Review and save**\
+   In the **Unsaved changes** bar, click **Review and save**. If your server is stopped, the change is saved right away and applies on the next start.
+
+5. **Choose how to save**\
+   If your server is running, the **Save changes** dialog opens. Under **When saving**, choose either **Restart** or **Keep stopped** and confirm with **Stop, save and start** or **Stop and save**.
+
+   !["Save changes" dialog with the options under "When saving" (1), "Restart" selected, "No restart" locked, and the "Stop, save and start" button (2)](images/02-aenderungen-speichern.webp)
+
+> [!NOTE]
+> The **No restart** option is disabled for this setting. The simulation distance is stored in `server.properties`, which your server overwrites when it stops. That is why the server is stopped before saving.
+
+You find more about the modes, categories and save options in the guide [Use the Config Editor](/tutorials/gameserver/use-config-editor).
+
+## Change the simulation distance in server.properties
+
+1. **Stop the server**\
+   Stop your server before you edit the file. Otherwise it may overwrite your change when it stops.
+
+2. **Open server.properties**\
+   Open the `server.properties` file in the [File Manager](/tutorials/gameserver/use-file-browser) or connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
+
+3. **Find the entry**\
+   Search for the following entry:
+
+   ```properties
+   simulation-distance=10
+   ```
+
+4. **Change the value**\
    Change the value as required (e.g. `8` or `12`).
 
-4. **Restart the server**\
-   Save the changes and restart the server.
+   ![server.properties in the "Edit File" dialog with the line simulation-distance=8, the caret in that line, the "Save" button is highlighted](images/03-server-properties-simulation-distance.webp)
+
+5. **Start the server**\
+   Save the file and start your server again.
 
 > [!TIP]
-> **Recommendation**
->
-> - `4`–`6` → For large numbers of players & low server performance
-> - `16` → Default setting, sufficient for most servers
-> - `16`+ → Only with high server performance
-
-## Client-side note
-
-For players to actually see the full distance, they also need to set the **render distance** in their **video settings** high enough. Otherwise they only see part of the world the server sends – no matter what you configure on the server side.
+> If you notice lag or high server load after a change, set the simulation distance back to a lower value. You find more tips under [Improve performance](/tutorials/gameserver/minecraft/improve-performance).

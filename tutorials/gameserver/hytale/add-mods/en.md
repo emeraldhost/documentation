@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
 short_title: "Add Mods"
-sort: 17
+sort: 20
 related: ["gameserver/hytale/enable-whitelist", "gameserver/hytale/improve-performance", "gameserver/hytale/item-loss-on-death", "gameserver/hytale/join-server"]
 ---
 
@@ -58,7 +58,7 @@ Early plugins are special plugins that modify the server's code as early as star
    Stop your server via the dashboard.
 
 2. **Enable Early Plugins**\
-   Navigate to the **Config Editor** in the dashboard and set the **Enable Early Plugins** field to `1`. Without this setting, the server does not start on its own as soon as early plugins are present, but asks for an additional confirmation.
+   Navigate to the **Config Editor** in the dashboard, switch to **Expert mode** and turn on the **Allow early plugins** setting in the **World and gameplay** section. Without this setting, the server does not start on its own as soon as early plugins are present, but asks for an additional confirmation.
 
 3. **Upload the Early Plugin**\
    Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection) and upload the `.jar` file to the `earlyplugins/` folder in the root directory. If the folder does not exist yet, create it.
@@ -67,7 +67,7 @@ Early plugins are special plugins that modify the server's code as early as star
    Start your server. If the early plugin was loaded, the console shows the warning `This is unsupported and may cause stability issues.` on startup.
 
 > [!TIP]
-> To remove an early plugin, delete the file from the `earlyplugins/` folder. Once there are no more early plugins in it, you can set **Enable Early Plugins** back to `0`.
+> To remove an early plugin, delete the file from the `earlyplugins/` folder. Once there are no more early plugins in it, you can turn **Allow early plugins** off again.
 
 > [!WARNING]
 > Hytale is in Early Access. Mods may cause stability issues. After major Hytale updates, older mods may stop working until their author updates them, and can even prevent your server from starting. Create a [backup](/tutorials/gameserver/hytale/create-backup) of your server before installation.

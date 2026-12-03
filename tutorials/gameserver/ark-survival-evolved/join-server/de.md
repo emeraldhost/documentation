@@ -6,7 +6,7 @@ description: "Einem ARK Survival Evolved Server beitreten"
 tags: []
 date: "2026-04-09"
 visibility: "public"
-updated: "2026-07-30"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["ark-survival-evolved"]
 author: "EmeraldHost Team"
@@ -42,7 +42,7 @@ related: ["gameserver/ark-survival-evolved/add-savegame", "gameserver/ark-surviv
    > **Beispiel**
    >
    > ```text
-   > 123.45.67.89:27015
+   > 169.254.169.254:27015
    > ```
 
 5. **ARK starten**\
@@ -90,7 +90,7 @@ related: ["gameserver/ark-survival-evolved/add-savegame", "gameserver/ark-surviv
    > **Beispiel**
    >
    > ```text
-   > open 123.45.67.89:27015
+   > open 169.254.169.254:27015
    > ```
 
 > [!NOTE]

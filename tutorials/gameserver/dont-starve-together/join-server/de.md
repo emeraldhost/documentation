@@ -6,6 +6,7 @@ description: "Einem Don’t Starve Together Server beitreten"
 tags: []
 date: "2026-07-30"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 product_keys: ["dont-starve-together"]
 author: "EmeraldHost Team"
@@ -54,14 +55,14 @@ Du kannst Deinem Server auf zwei Wegen beitreten: über die Serversuche im Spiel
    Gib den Befehl mit der IP-Adresse und dem Game Port Deines Servers ein und bestätige mit Enter:
 
    ```text
-   c_connect("123.45.67.89", 10999)
+   c_connect("169.254.169.254", 10999)
    ```
 
 4. **Mit Passwort verbinden**\
    Ist auf Deinem Server ein Passwort gesetzt, hängst Du es als dritten Wert an:
 
    ```text
-   c_connect("123.45.67.89", 10999, "meinPasswort")
+   c_connect("169.254.169.254", 10999, "meinPasswort")
    ```
 
 > [!TIP]

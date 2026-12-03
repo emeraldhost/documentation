@@ -15,7 +15,7 @@ author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
 short_title: "Item-Verlust beim Tod"
-sort: 5
+sort: 13
 related: ["gameserver/hytale/improve-performance", "gameserver/hytale/add-mods", "gameserver/hytale/join-server", "gameserver/hytale/kick-ban-players"]
 ---
 

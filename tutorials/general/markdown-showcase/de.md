@@ -7,6 +7,7 @@ description: "Vorschau aller unterstützten Markdown-Features und Custom-Kompone
 tags: ["test", "markdown", "showcase"]
 date: "2026-06-02"
 visibility: "internal"
+updated: "2026-12-01"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -71,8 +72,8 @@ services:
   "enabled": true,
   "owner": null,
   "endpoints": {
-    "primary": "https://api.example.com",
-    "fallback": "https://api.fallback.example.com"
+    "primary": "https://api.emerald.game",
+    "fallback": "https://api.fallback.emerald.game"
   }
 }
 ```
@@ -212,7 +213,7 @@ Zwischen den Aufgaben darf ganz normale Prosa stehen, um zu zeigen, dass die Lis
 
 ## 10. Interne Links
 
-Mehr dazu unter [unsere SFTP-Anleitung](/tutorials/gameserver/establish-sftp-connection). Wenn Du Netzwerkprobleme dokumentieren willst, ist [PCAP-Datei erstellen](/tutorials/rootserver/tips-troubleshooting/create-pcap-file) ein guter Startpunkt.
+Mehr dazu unter [unserer SFTP-Anleitung](/tutorials/gameserver/establish-sftp-connection). Wenn Du Netzwerkprobleme dokumentieren willst, ist [PCAP-Datei erstellen](/tutorials/rootserver/tips-troubleshooting/create-pcap-file) ein guter Startpunkt.
 
 ## 11. Externe Links
 

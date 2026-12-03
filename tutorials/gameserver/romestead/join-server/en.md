@@ -6,6 +6,7 @@ description: "Join a Romestead server"
 tags: []
 date: "2026-07-31"
 visibility: "public"
+updated: "2026-12-01"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -42,7 +43,7 @@ Romestead has **no server browser**. You always connect directly using the **IP 
    Enter the IP address into the address field and the Game Port into the separate port field.
 
    > [!WARNING]
-   > These are **two separate fields**. If the dashboard shows the address as `123.45.67.89:8123` for example, `123.45.67.89` belongs in the IP field and `8123` in the port field. Entering both together in a single field will make the connection fail.
+   > These are **two separate fields**. If the dashboard shows the address as `169.254.169.254:8123` for example, `169.254.169.254` belongs in the IP field and `8123` in the port field. Entering both together in a single field will make the connection fail.
 
 6. **Connect**\
    Click **Connect**.
