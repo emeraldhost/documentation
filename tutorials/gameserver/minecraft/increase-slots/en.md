@@ -40,7 +40,7 @@ The slots of your Minecraft server determine how many players may be online at t
 5. **Choose how to save**\
    Under **When saving**, choose either **Restart** or **Keep stopped** and confirm with **Stop, save and start** or **Stop and save**. With both options your server is stopped first, so every connected player is disconnected. **No restart** is not possible here, because the server overwrites `server.properties` when it stops.
 
-   !["Save changes" dialog with the change to "Maximum players", "When saving" with the chosen option "Restart" (1) and the "Stop, save and start" button (2)](images/02-aenderungen-speichern.webp)
+   !["Save changes" dialog with the change to "Maximum players", "When saving" with the chosen option "Restart" (1) and the "Stop, save and start" button (2)](images/02-aenderungen-speichern.en.webp)
 
 If your server is already stopped, there is no dialog: the change is saved directly and applies on the next start. You can find more about modes, search and saving in [How to use the Config Editor](/tutorials/gameserver/use-config-editor).
 

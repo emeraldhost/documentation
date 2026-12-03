@@ -33,7 +33,7 @@ BlueMap creates a 3D web map of your Minecraft server that you can view in a bro
 
    Alternatively, search for BlueMap on the **Plugins & Mods** page in your server's dashboard and install it there directly (see [Install Plugins](/tutorials/gameserver/minecraft/install-plugins) and [Install Mods](/tutorials/gameserver/minecraft/install-mods)).
 
-   !["Plugins" page with the search for BlueMap (1) and the "Install" button of the BlueMap result (2)](images/01-bluemap-suchen.webp)
+   !["Plugins" page with the search for BlueMap (1) and the "Install" button of the BlueMap result (2)](images/01-bluemap-suchen.en.webp)
 
 2. **Restart server**\
    Restart your server so the config files are created.
@@ -46,7 +46,7 @@ BlueMap creates a 3D web map of your Minecraft server that you can view in a bro
 2. **Choose a port**\
    In the **Free-to-use ports** section, choose a port and note it down. Do not pick a tile with the **Connection port** badge, your players connect through it. No firewall whitelisting is required. If the section is missing, your server has no additional ports assigned. In that case, open a [support ticket](/tutorials/general/create-support-ticket).
 
-   !["Network" page, "Free-to-use ports" section with two additional ports, the port 169.254.169.254:25570 is highlighted](images/02-freier-port.webp)
+   !["Network" page, "Free-to-use ports" section with two additional ports, the port 169.254.169.254:25570 is highlighted](images/02-freier-port.en.webp)
 
 > [!WARNING]
 > Do **not** use any port from the **Game ports** section, including the **Game port**! BlueMap requires a separate port. Learn more in [Understand Network and Ports](/tutorials/gameserver/understand-network-and-ports).
@@ -75,7 +75,7 @@ BlueMap creates a 3D web map of your Minecraft server that you can view in a bro
 4. **Save changes**\
    Save the file.
 
-   ![BlueMap webserver.conf in the "Edit File" dialog with the line port: 25570, the "Save" button is highlighted](images/03-webserver-conf.webp)
+   ![BlueMap webserver.conf in the "Edit File" dialog with the line port: 25570, the "Save" button is highlighted](images/03-webserver-conf.en.webp)
 
 5. **Allow the download**\
    In the same folder, open `core.conf` and change `accept-download: false` to `accept-download: true`. Save this file as well. Without this setting, BlueMap does not render a map.

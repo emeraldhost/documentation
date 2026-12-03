@@ -41,7 +41,7 @@ You can find singleplayer worlds on your PC in the `.minecraft/saves` folder. Ea
 4. **Select the file**\
    Click **Choose file** or drop the file into the dialog. Below the selection, the dialog shows the largest allowed file size as "Up to … per file". If your server is running, the dialog also shows the **Start the server again afterwards** switch. It applies if the server has to be stopped for the takeover, e.g. when you replace a world. Confirm with **Upload** and keep the window open until the upload is done.
 
-   !["Upload world" dialog with the drop area, the allowed formats .zip and .tar.gz and the limit per file, the "Choose file" button is highlighted](images/01-welt-hochladen.webp)
+   !["Upload world" dialog with the drop area, the allowed formats .zip and .tar.gz and the limit per file, the "Choose file" button is highlighted](images/01-welt-hochladen.en.webp)
 
 5. **Wait for the takeover**\
    The dialog then closes. In the table you see how the world is unpacked, its structure is checked and it is taken over. When everything is done, the **World uploaded** dialog opens.
@@ -52,7 +52,7 @@ You can find singleplayer worlds on your PC in the `.minecraft/saves` folder. Ea
    - **Server stopped:** In the **World uploaded** dialog, turn on **Set as standard now** and click **Done**. On the next start, the server loads the new world.
    - **Server running:** Click **Done**. On the **Worlds** page, open the menu (…) in the row of the new world and choose **Switch now**. The **Switch to …** dialog opens. Confirm with **Stop, switch and start**. The server is stopped, switches to the new world and starts again, and connected players are disconnected briefly.
 
-   !["Worlds" page with the menu of the uploaded world survival-2024 open, the "Switch now" entry is highlighted](images/02-jetzt-wechseln.webp)
+   !["Worlds" page with the menu of the uploaded world survival-2024 open, the "Switch now" entry is highlighted](images/02-jetzt-wechseln.en.webp)
 
    You also switch worlds later through this menu: **Set as standard** (on a stopped server, applies from the next start) or **Switch now**.
 
@@ -94,7 +94,7 @@ If your uploaded world has an unwanted name, you can rename it on the **Worlds**
 4. **Rename the world**\
    Click **Stop, rename and start**. The server is stopped, the world is renamed and the server is started again.
 
-   !["Rename world" dialog for survival-2024 with the new name survival (1), the "Start the server again afterwards" switch (2) and the "Stop, rename and start" button (3)](images/03-welt-umbenennen.webp)
+   !["Rename world" dialog for survival-2024 with the new name survival (1), the "Start the server again afterwards" switch (2) and the "Stop, rename and start" button (3)](images/03-welt-umbenennen.en.webp)
 
 > [!TIP]
 > If you rename your standard world, the new name is also written as `level-name` into `server.properties`, so the server keeps loading it.

@@ -63,4 +63,4 @@ related: ["gameserver/minecraft/addons/setup-simple-voice-chat", "gameserver/min
    weather clear
    ```
 
-   !["Live Console" card with the start lines of the server, the input with the command weather clear is highlighted](images/01-konsole-weather.webp)
+   !["Live Console" card with the start lines of the server, the input with the command weather clear is highlighted](images/01-konsole-weather.en.webp)

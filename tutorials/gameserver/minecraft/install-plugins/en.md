@@ -44,7 +44,7 @@ In the dashboard you install plugins directly on your server. On the **Plugins &
 3. **Choose a source**\
    If the page offers several sources, choose under **Source** where to search. If the search finds nothing, the page suggests the other sources as buttons under "Try another source:".
 
-   ![Sidebar of the "Plugins" page with the search term EssentialsX in the "Search" field (1) and the source Modrinth (2), below them "Sort by" and "Categories"](images/01-plugin-suchen.webp)
+   ![Sidebar of the "Plugins" page with the search term EssentialsX in the "Search" field (1) and the source Modrinth (2), below them "Sort by" and "Categories"](images/01-plugin-suchen.en.webp)
 
 4. **Sort and filter the results**\
    Under **Sort by** choose **Popularity**, **Downloads** or **Recently Updated**. Under **Categories** you narrow the results down further, **Clear all** removes the category selection. **Reset filters** resets search and filters.
@@ -56,7 +56,7 @@ Each card shows the name, last update, downloads, author and description. The bu
 1. **Open the install window**\
    Click **Install** on the plugin you want. The **Install** window opens. On the left you see the plugin's downloads and categories, on the right its versions.
 
-   ![Card of the EssentialsX Chat plugin with last update, downloads, author and description, the "Install" button is highlighted](images/02-plugin-karte.webp)
+   ![Card of the EssentialsX Chat plugin with last update, downloads, author and description, the "Install" button is highlighted](images/02-plugin-karte.en.webp)
 
 2. **Select a version**\
    Under **Select version** the newest version of the **Release** channel is already selected. The **Search version…** field finds a specific version, the channel switches to **Beta**, **Alpha** or **All channels**. Versions that match your server's Minecraft version carry the **Compatible** label.
@@ -86,7 +86,7 @@ If a required dependency has no fitting version, the window shows "A required de
 
 Some authors only allow downloads directly at the source, e.g. on CurseForge. **Install** on the card is then grayed out, and when you hover over it you see "Only downloadable on CurseForge". If a dependency is affected, the **Install** window shows the same hint with the **Open on CurseForge** button. To install the plugin anyway:
 
-![Card of a plugin that only downloads on CurseForge: "Install" is grayed out, the button with the external link to CurseForge is highlighted](images/04-nur-ueber-curseforge.webp)
+![Card of a plugin that only downloads on CurseForge: "Install" is grayed out, the button with the external link to CurseForge is highlighted](images/04-nur-ueber-curseforge.en.webp)
 
 1. **Open the source**\
    Click the button with the external link on the card (for a dependency, **Open on CurseForge** in the hint) and download the file there.
@@ -94,7 +94,7 @@ Some authors only allow downloads directly at the source, e.g. on CurseForge. **
 2. **Upload the file**\
    Upload the file to the `plugins` folder in the [File Manager](/tutorials/gameserver/use-file-browser).
 
-   ![File browser in the plugins folder with the file CoreProtect-CE-24.1.jar, the "Upload Files" button is highlighted](images/05-plugins-hochladen.webp)
+   ![File browser in the plugins folder with the file CoreProtect-CE-24.1.jar, the "Upload Files" button is highlighted](images/05-plugins-hochladen.en.webp)
 
 3. **Restart the server**\
    Restart your server.

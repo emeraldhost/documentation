@@ -95,7 +95,7 @@ If your server has never been started, `server.properties` does not exist yet an
    difficulty=hard
    ```
 
-   !["Edit File" dialog with the server.properties and the line difficulty=hard, the "Save" button is highlighted](images/03-server-properties-difficulty.webp)
+   !["Edit File" dialog with the server.properties and the line difficulty=hard, the "Save" button is highlighted](images/03-server-properties-difficulty.en.webp)
 
 5. **Start the server**\
    Save the file and start your server.

@@ -64,7 +64,7 @@ You can run the commands in-game (with [OP rights](/tutorials/gameserver/minecra
 > [!WARNING]
 > In the console, all commands must be entered without `/`!
 
-!["Live Console" card with the start lines of the server, the input with the command spark profiler start is highlighted](images/01-konsole-spark.webp)
+!["Live Console" card with the start lines of the server, the input with the command spark profiler start is highlighted](images/01-konsole-spark.en.webp)
 
 | Command | Description |
 | ------- | ----------- |
@@ -133,7 +133,7 @@ The **Anti-Xray** setting in the **Gameplay** group hides ores from X-ray mods a
 
 If your server runs Paper or Purpur, you can apply further optimizations in the file `config/paper-world-defaults.yml`. In the **Config Editor**, you open it in **Expert mode** under **Files** as `paper-world-defaults.yml`. Alternatively, connect via [SFTP](/tutorials/gameserver/establish-sftp-connection). All settings are described in the [official Paper documentation](https://docs.papermc.io/paper/reference/world-configuration). These ones demonstrably help:
 
-![The file paper-world-defaults.yml in the expert mode of the config editor with max-entity-collisions: 4, optimize-explosions: true and redstone-implementation: ALTERNATE_CURRENT](images/04-paper-welten.webp)
+![The file paper-world-defaults.yml in the expert mode of the config editor with max-entity-collisions: 4, optimize-explosions: true and redstone-implementation: ALTERNATE_CURRENT](images/04-paper-welten.en.webp)
 
 | Setting | Default | Effect |
 | ------- | ------- | ------ |
@@ -155,7 +155,7 @@ If your server still runs Vanilla and you don't need mods, switching to Paper is
 
 You change the software via **Actions** → **Change Version**: select Paper in the **Server Platform** field. In the review, keep **Change version only** selected, so the version changes without deleting files and your worlds stay. **Change version + Delete files**, on the other hand, deletes all existing files and completely reinstalls the server. Your server restarts during the change. The individual steps can be found in [Change Version](/tutorials/gameserver/minecraft/change-version).
 
-!["Change version" dialog, step 1 of 5 "Server Platform": the platform Paper is selected and highlighted](images/05-server-plattform-paper.webp)
+!["Change version" dialog, step 1 of 5 "Server Platform": the platform Paper is selected and highlighted](images/05-server-plattform-paper.en.webp)
 
 ## Further measures against lag
 

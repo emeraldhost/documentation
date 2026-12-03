@@ -49,7 +49,7 @@ Chunks outside the simulation distance are still loaded (as long as they are ins
 3. **Change the value**\
    Type in the value you want or adjust it with the `-` and `+` buttons. The Config Editor shows you the range `3` to `32` chunks and the default value `10`.
 
-   ![Config editor, search "Simulationsweite", "World" card: the "Simulation distance" field with the value 8 is highlighted](images/01-simulationsweite.webp)
+   ![Config editor, search "Simulationsweite", "World" card: the "Simulation distance" field with the value 8 is highlighted](images/01-simulationsweite.en.webp)
 
 4. **Review and save**\
    In the **Unsaved changes** bar, click **Review and save**. If your server is stopped, the change is saved right away and applies on the next start.
@@ -57,7 +57,7 @@ Chunks outside the simulation distance are still loaded (as long as they are ins
 5. **Choose how to save**\
    If your server is running, the **Save changes** dialog opens. Under **When saving**, choose either **Restart** or **Keep stopped** and confirm with **Stop, save and start** or **Stop and save**.
 
-   !["Save changes" dialog with the options under "When saving" (1), "Restart" selected, "No restart" locked, and the "Stop, save and start" button (2)](images/02-aenderungen-speichern.webp)
+   !["Save changes" dialog with the options under "When saving" (1), "Restart" selected, "No restart" locked, and the "Stop, save and start" button (2)](images/02-aenderungen-speichern.en.webp)
 
 > [!NOTE]
 > The **No restart** option is disabled for this setting. The simulation distance is stored in `server.properties`, which your server overwrites when it stops. That is why the server is stopped before saving.
@@ -82,7 +82,7 @@ You find more about the modes, categories and save options in the guide [Use the
 4. **Change the value**\
    Change the value as required (e.g. `8` or `12`).
 
-   ![server.properties in the "Edit File" dialog with the line simulation-distance=8, the caret in that line, the "Save" button is highlighted](images/03-server-properties-simulation-distance.webp)
+   ![server.properties in the "Edit File" dialog with the line simulation-distance=8, the caret in that line, the "Save" button is highlighted](images/03-server-properties-simulation-distance.en.webp)
 
 5. **Start the server**\
    Save the file and start your server again.

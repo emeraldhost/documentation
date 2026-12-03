@@ -35,7 +35,7 @@ squaremap creates a minimalistic 2D web map of your Minecraft server. The map is
 1. **Install plugin**\
    In your dashboard, click **Plugins & Mods** in the sidebar. On a plugin server the page is called **Plugins**. Enter `squaremap` in the **Search** field and click **Install** on the result. The **Install** window opens. Click **Install** there again to start the installation. To learn exactly how, see [Install Plugins](/tutorials/gameserver/minecraft/install-plugins).
 
-   !["Plugins" page with the search term squaremap in the "Search" field (1), the source Modrinth is chosen, the "Install" button of the squaremap plugin (2)](images/01-squaremap-suchen.webp)
+   !["Plugins" page with the search term squaremap in the "Search" field (1), the source Modrinth is chosen, the "Install" button of the squaremap plugin (2)](images/01-squaremap-suchen.en.webp)
 
    Alternatively, download [squaremap](https://modrinth.com/plugin/squaremap) for your server version yourself and place the `.jar` file into the `plugins` folder.
 
@@ -50,7 +50,7 @@ squaremap creates a minimalistic 2D web map of your Minecraft server. The map is
 2. **Choose a port**\
    Choose a port in the **Free-to-use ports** area and note it down. The tiles there are called **Additional port**. No firewall whitelisting is required.
 
-   !["Network" page with the game port 169.254.169.254:25565 and three "Additional port" tiles under "Free-to-use ports", the tile 169.254.169.254:25570 is highlighted](images/02-freier-port.webp)
+   !["Network" page with the game port 169.254.169.254:25565 and three "Additional port" tiles under "Free-to-use ports", the tile 169.254.169.254:25570 is highlighted](images/02-freier-port.en.webp)
 
 > [!WARNING]
 > Do **not** use a port from the **Game ports** area! Your game uses these ports itself. squaremap requires a separate port.
@@ -80,7 +80,7 @@ squaremap creates a minimalistic 2D web map of your Minecraft server. The map is
 4. **Save changes**\
    Save the file.
 
-   !["Edit File" dialog with the squaremap config.yml, the line port: 25570 under internal-webserver (1) and the "Save" button (2) are highlighted](images/03-squaremap-config.webp)
+   !["Edit File" dialog with the squaremap config.yml, the line port: 25570 under internal-webserver (1) and the "Save" button (2) are highlighted](images/03-squaremap-config.en.webp)
 
 ## Step 4: Restart the server
 

@@ -47,7 +47,7 @@ Without this page, you install Dynmap manually:
 2. **Choose a port**\
    In the **Free-to-use ports** section, choose a port and note it down. You can use these ports for your own services such as the Dynmap web server, TCP or UDP. No firewall whitelisting is required.
 
-   !["Network" page with the "Game ports" and "Free-to-use ports" sections, the free port 169.254.169.254:25570 is highlighted](images/01-freier-port.webp)
+   !["Network" page with the "Game ports" and "Free-to-use ports" sections, the free port 169.254.169.254:25570 is highlighted](images/01-freier-port.en.webp)
 
 > [!WARNING]
 > Do not use any port from the **Game ports** section. Your game uses these ports itself. Dynmap needs a port of its own.
@@ -79,7 +79,7 @@ Without this page, you install Dynmap manually:
 4. **Save changes**\
    Save the file.
 
-   !["Edit File" dialog with the Dynmap configuration.txt, the line "webserver-port: 25570" (1) and the "Save" button (2) are highlighted](images/02-configuration-txt.webp)
+   !["Edit File" dialog with the Dynmap configuration.txt, the line "webserver-port: 25570" (1) and the "Save" button (2) are highlighted](images/02-configuration-txt.en.webp)
 
 ## Step 4: Restart the server
 

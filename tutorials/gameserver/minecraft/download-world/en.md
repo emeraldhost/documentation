@@ -29,12 +29,12 @@ You can download your server's world to your PC at any time, for example as an e
 2. **Choose Download**\
    Open the menu (**…**) in the row of the world and choose **Download**. The download dialog of the world opens, for the world `world` e.g. with the title **Download world**.
 
-   !["Worlds" page with the menu of the world world open, the "Download" entry is highlighted](images/01-welten-menue.webp)
+   !["Worlds" page with the menu of the world world open, the "Download" entry is highlighted](images/01-welten-menue.en.webp)
 
 3. **Create the archive**\
    Click **Create archive**. We pack the world into an archive in the format `.tar.gz`. While the archive is being packed, the dialog shows **Creating the archive**.
 
-   !["Download world" dialog with the save-all hint, the "Create archive" button is highlighted](images/02-world-herunterladen.webp)
+   !["Download world" dialog with the save-all hint, the "Create archive" button is highlighted](images/02-world-herunterladen.en.webp)
 
 4. **Download the archive**\
    Once the archive is ready, the dialog shows the file name under **Archive**, the **Size** and, under **Link**, how long the archive is still available ("Valid for …"). Click **Download** and the download starts in your browser.

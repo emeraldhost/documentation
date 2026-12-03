@@ -39,7 +39,7 @@ The easiest way to enable the whitelist is the **Players** page of your server's
 3. **Turn on the allowlist**\
    On the **Allowlist** card, turn on the **Allowlist on** switch. From now on, only players on the list can join.
 
-   !["Allowlist" card of the players page with 2 players entered, the "Allowlist on" switch is highlighted](images/02-allowlist-aktiv.webp)
+   !["Allowlist" card of the players page with 2 players entered, the "Allowlist on" switch is highlighted](images/02-allowlist-aktiv.en.webp)
 
 To learn how to remove players again and what else the page can do, see [Manage players](/tutorials/gameserver/minecraft/manage-players).
 
@@ -57,7 +57,7 @@ Alternatively, you can enable the whitelist by command. For this you need access
    /whitelist on
    ```
 
-   !["Live Console" card with the start lines of the server, the input with the command whitelist on is highlighted](images/03-konsole-whitelist.webp)
+   !["Live Console" card with the start lines of the server, the input with the command whitelist on is highlighted](images/03-konsole-whitelist.en.webp)
 
 3. **Add player**\
    In the server console or in-game chat, enter the command to add someone to the whitelist. The command is:

@@ -41,7 +41,7 @@ In the dashboard you install mods directly on your server. On the **Plugins & Mo
 2. **Search for a mod**\
    Enter the name, ID or link of the mod in the **Search** field. If the page offers several sources, choose under **Source** where to search. If the search finds nothing, the page suggests the other sources under "Try another source:".
 
-   !["Mods" page of a Fabric server: the search term Waystones in the "Search" field (1), the source Modrinth (2) and the "Install" button of the Waystones mod (3)](images/01-mod-suchen.webp)
+   !["Mods" page of a Fabric server: the search term Waystones in the "Search" field (1), the source Modrinth (2) and the "Install" button of the Waystones mod (3)](images/01-mod-suchen.en.webp)
 
 3. **Filter the results**\
    Sort the results under **Sort by** by **Popularity**, **Downloads** or **Recently Updated** and narrow them down further with **Categories**. **Reset filters** resets search and filters. Each card shows the name, last update, downloads, author and description. The button with the external link opens the mod's page.
@@ -85,12 +85,12 @@ If the author only allows downloads directly at the source, e.g. on CurseForge, 
 1. **Open the source**\
    On the card, click the button with the external link, for a dependency click **Open on CurseForge** in the hint, and download the file there.
 
-   ![Card of the mod ServerCore with the greyed out "Install" button, the button to the mod page on CurseForge is highlighted](images/03-nur-ueber-curseforge.webp)
+   ![Card of the mod ServerCore with the greyed out "Install" button, the button to the mod page on CurseForge is highlighted](images/03-nur-ueber-curseforge.en.webp)
 
 2. **Upload the file**\
    Upload the file to the `mods` folder in the [File Manager](/tutorials/gameserver/use-file-browser).
 
-   ![File browser in the mods folder, the "Upload Files" button is highlighted](images/04-mods-hochladen.webp)
+   ![File browser in the mods folder, the "Upload Files" button is highlighted](images/04-mods-hochladen.en.webp)
 
 3. **Restart the server**\
    Restart your server.

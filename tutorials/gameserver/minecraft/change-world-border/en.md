@@ -44,7 +44,7 @@ The value is the **diameter** in blocks, measured from the center. Example – s
 /worldborder set 1000
 ```
 
-!["Live Console" card with the start lines of the server, the input with the command worldborder set 1000 is highlighted](images/01-konsole-worldborder.webp)
+!["Live Console" card with the start lines of the server, the input with the command worldborder set 1000 is highlighted](images/01-konsole-worldborder.en.webp)
 
 ### Change the size over time
 

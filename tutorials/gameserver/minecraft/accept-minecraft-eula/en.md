@@ -39,7 +39,7 @@ Your Minecraft server only starts once the **Minecraft® EULA** has been accepte
 4. **Accept the EULA**\
    Click **Accept**. This means you agree to the Minecraft® EULA. The dashboard writes `eula=true` to the `eula.txt` file and restarts your server. You see the message "EULA accepted" with the note "Server is restarting...".
 
-   !["Accept Minecraft® EULA" dialog with the notice and its "Minecraft® EULA" link (1) and the "Accept" button (2)](images/01-eula-dialog.webp)
+   !["Accept Minecraft® EULA" dialog with the notice and its "Minecraft® EULA" link (1) and the "Accept" button (2)](images/01-eula-dialog.en.webp)
 
 **Cancel** closes the dialog without changing anything. Your server then stays stopped.
 
@@ -62,7 +62,7 @@ If the dialog does not appear, you change the file by hand.
 4. **Save the file**\
    Click **Save** or press `Ctrl+S`.
 
-   !["Edit File" dialog with the file eula.txt, the line eula=true (1) and the "Save" button (2) are highlighted](images/02-eula-txt.webp)
+   !["Edit File" dialog with the file eula.txt, the line eula=true (1) and the "Save" button (2) are highlighted](images/02-eula-txt.en.webp)
 
 5. **Start the server**\
    Click **Start** in the header.
