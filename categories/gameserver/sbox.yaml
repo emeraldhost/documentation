@@ -4,6 +4,10 @@ name:
   en: "s&box"
   de: "s&box"
 
+slug:
+  en: "sbox"
+  de: "sbox"
+
 description:
   en: "Tutorials for the s&box game server."
   de: "Anleitungen für den s&box Gameserver."

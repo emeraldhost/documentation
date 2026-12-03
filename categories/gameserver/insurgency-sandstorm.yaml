@@ -4,6 +4,10 @@ name:
   en: "Insurgency: Sandstorm"
   de: "Insurgency: Sandstorm"
 
+slug:
+  en: "insurgency-sandstorm"
+  de: "insurgency-sandstorm"
+
 description:
   en: "Tutorials for the Insurgency: Sandstorm game server."
   de: "Anleitungen für den Insurgency: Sandstorm Gameserver."

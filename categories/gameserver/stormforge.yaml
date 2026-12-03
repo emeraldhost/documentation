@@ -4,6 +4,10 @@ name:
   en: "Stormforge"
   de: "Stormforge"
 
+slug:
+  en: "stormforge"
+  de: "stormforge"
+
 description:
   en: "Tutorials for the Stormforge game server."
   de: "Anleitungen für den Stormforge Gameserver."

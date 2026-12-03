@@ -4,6 +4,10 @@ name:
   en: "Ground Branch"
   de: "Ground Branch"
 
+slug:
+  en: "ground-branch"
+  de: "ground-branch"
+
 description:
   en: "Tutorials for the Ground Branch game server."
   de: "Anleitungen für den Ground Branch Gameserver."

@@ -4,6 +4,10 @@ name:
   en: "Myth of Empires"
   de: "Myth of Empires"
 
+slug:
+  en: "myth-of-empires"
+  de: "myth-of-empires"
+
 description:
   en: "Tutorials for the Myth of Empires game server."
   de: "Anleitungen für den Myth of Empires Gameserver."

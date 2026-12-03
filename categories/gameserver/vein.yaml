@@ -4,6 +4,10 @@ name:
   en: "VEIN"
   de: "VEIN"
 
+slug:
+  en: "vein"
+  de: "vein"
+
 description:
   en: "Tutorials for the VEIN game server."
   de: "Anleitungen für den VEIN Gameserver."

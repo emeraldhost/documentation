@@ -4,6 +4,10 @@ name:
   en: "Soldat 2"
   de: "Soldat 2"
 
+slug:
+  en: "soldat-2"
+  de: "soldat-2"
+
 description:
   en: "Tutorials for the Soldat 2 game server."
   de: "Anleitungen für den Soldat 2 Gameserver."

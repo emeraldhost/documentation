@@ -4,6 +4,10 @@ name:
   en: "Arma 3"
   de: "Arma 3"
 
+slug:
+  en: "arma-3"
+  de: "arma-3"
+
 description:
   en: "Tutorials for the Arma 3 game server."
   de: "Anleitungen für den Arma 3 Gameserver."

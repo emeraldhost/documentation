@@ -4,6 +4,10 @@ name:
   en: "Left 4 Dead 2"
   de: "Left 4 Dead 2"
 
+slug:
+  en: "left-4-dead-2"
+  de: "left-4-dead-2"
+
 description:
   en: "Tutorials for the Left 4 Dead 2 game server."
   de: "Anleitungen für den Left 4 Dead 2 Gameserver."

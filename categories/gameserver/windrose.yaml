@@ -4,6 +4,10 @@ name:
   en: "Windrose"
   de: "Windrose"
 
+slug:
+  en: "windrose"
+  de: "windrose"
+
 description:
   en: "Tutorials for the Windrose game server."
   de: "Anleitungen für den Windrose Gameserver."

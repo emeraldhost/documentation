@@ -4,6 +4,10 @@ name:
   en: "Conan Exiles"
   de: "Conan Exiles"
 
+slug:
+  en: "conan-exiles"
+  de: "conan-exiles"
+
 description:
   en: "Tutorials for the Conan Exiles game server."
   de: "Anleitungen für den Conan Exiles Gameserver."

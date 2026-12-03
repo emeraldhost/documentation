@@ -4,6 +4,10 @@ name:
   en: "CryoFall"
   de: "CryoFall"
 
+slug:
+  en: "cryofall"
+  de: "cryofall"
+
 description:
   en: "Tutorials for the CryoFall game server."
   de: "Anleitungen für den CryoFall Gameserver."

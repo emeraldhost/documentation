@@ -4,6 +4,10 @@ name:
   en: "GTA San Andreas"
   de: "GTA San Andreas"
 
+slug:
+  en: "gta-samp"
+  de: "gta-samp"
+
 description:
   en: "Tutorials for the GTA San Andreas game server."
   de: "Anleitungen für den GTA San Andreas Gameserver."

@@ -4,6 +4,10 @@ name:
   en: "Mordhau"
   de: "Mordhau"
 
+slug:
+  en: "mordhau"
+  de: "mordhau"
+
 description:
   en: "Tutorials for the Mordhau game server."
   de: "Anleitungen für den Mordhau Gameserver."

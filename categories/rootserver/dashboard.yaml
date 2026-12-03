@@ -6,6 +6,10 @@ name:
   en: "Dashboard"
   de: "Verwaltung"
 
+slug:
+  en: "dashboard"
+  de: "dashboard"
+
 description:
   en: "Guides for managing your rootserver in the EmeraldHost dashboard: power actions, console, password, reinstall, ISO images, SSH keys, backups, firewall, network, traffic, resources and scheduled tasks."
   de: "Anleitungen zur Verwaltung Deines Rootservers im EmeraldHost-Dashboard: Start und Stopp, Konsole, Passwort, Neuinstallation, ISO-Images, SSH-Schlüssel, Backups, Firewall, Netzwerk, Traffic, Ressourcen und geplante Aufgaben."

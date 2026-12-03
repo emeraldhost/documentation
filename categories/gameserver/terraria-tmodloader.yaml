@@ -4,6 +4,10 @@ name:
   en: "Terraria: tModLoader"
   de: "Terraria: tModLoader"
 
+slug:
+  en: "terraria-tmodloader"
+  de: "terraria-tmodloader"
+
 description:
   en: "Tutorials for the Terraria: tModLoader game server."
   de: "Anleitungen für den Terraria: tModLoader Gameserver."

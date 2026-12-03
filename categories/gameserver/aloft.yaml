@@ -4,6 +4,10 @@ name:
   en: "Aloft"
   de: "Aloft"
 
+slug:
+  en: "aloft"
+  de: "aloft"
+
 description:
   en: "Tutorials for the Aloft game server."
   de: "Anleitungen für den Aloft Gameserver."

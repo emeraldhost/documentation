@@ -4,6 +4,10 @@ name:
   en: "Citadel: Forged with Fire"
   de: "Citadel: Forged with Fire"
 
+slug:
+  en: "citadel-forged-with-fire"
+  de: "citadel-forged-with-fire"
+
 description:
   en: "Tutorials for the Citadel: Forged with Fire game server."
   de: "Anleitungen für den Citadel: Forged with Fire Gameserver."

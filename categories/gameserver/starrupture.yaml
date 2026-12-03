@@ -4,6 +4,10 @@ name:
   en: "StarRupture"
   de: "StarRupture"
 
+slug:
+  en: "starrupture"
+  de: "starrupture"
+
 description:
   en: "Tutorials for the StarRupture game server."
   de: "Anleitungen für den StarRupture Gameserver."

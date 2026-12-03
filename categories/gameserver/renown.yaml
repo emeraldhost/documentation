@@ -4,6 +4,10 @@ name:
   en: "Renown"
   de: "Renown"
 
+slug:
+  en: "renown"
+  de: "renown"
+
 description:
   en: "Tutorials for the Renown game server."
   de: "Anleitungen für den Renown Gameserver."

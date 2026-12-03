@@ -4,6 +4,10 @@ name:
   en: "Account and billing"
   de: "Konto und Abrechnung"
 
+slug:
+  en: "general"
+  de: "allgemein"
+
 description:
   en: "Guides for your EmeraldHost account, teams, ordering and billing, plus general topics such as support tickets that apply to every product."
   de: "Anleitungen rund um Dein EmeraldHost-Konto, Teams, Bestellung und Abrechnung sowie allgemeine Themen wie Support-Tickets, die für jedes Produkt gelten."

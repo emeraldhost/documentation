@@ -4,6 +4,10 @@ name:
   en: "Minecraft Java Edition"
   de: "Minecraft Java Edition"
 
+slug:
+  en: "minecraft"
+  de: "minecraft"
+
 description:
   en: "Tutorials for the Minecraft Java Edition game server."
   de: "Anleitungen für den Minecraft Java Edition Gameserver."

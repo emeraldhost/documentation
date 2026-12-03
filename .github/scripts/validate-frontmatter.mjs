@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Validates frontmatter for all tutorials/**/<lang>.md files.
+// Validates frontmatter for all tutorials/**/<lang>.md files and the
+// category files under categories/ (see the category section below).
 //
 // Required fields: slug, language, title, date.
 // Date fields: date (required) and updated (optional), both YYYY-MM-DD.
@@ -175,6 +176,138 @@ for (const file of walk(tutorialsDir)) {
     }
 }
 
+// ---------------------------------------------------------------------------
+// Category files: categories/<path>.yaml
+//
+// Every category needs a `slug` map with one URL segment per language
+// (`slug: { en: "billing", de: "abrechnung" }`). The folder path stays the
+// canonical anchor; the slug only changes the URL of that language.
+//
+// A URL segment has to point at exactly one page on its level, so every
+// spelling of a category (folder name and all language slugs) must differ from
+// every spelling of its sibling categories and of the guides that sit directly
+// inside the same parent category.
+// ---------------------------------------------------------------------------
+
+const CATEGORY_LANGUAGES = ['en', 'de'];
+const CATEGORY_SLUG_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+
+/**
+ * Parent path of a slash-joined path ("" for top level).
+ */
+function parentPath(path) {
+    const index = path.lastIndexOf('/');
+    return index === -1 ? '' : path.slice(0, index);
+}
+
+/**
+ * Leaf segment of a slash-joined path.
+ */
+function leafSegment(path) {
+    return path.slice(path.lastIndexOf('/') + 1);
+}
+
+/**
+ * Register a spelling for a page on its level, keyed by parent path.
+ */
+function addSpelling(spellingsByLevel, level, spelling, owner) {
+    if (!spellingsByLevel.has(level)) {
+        spellingsByLevel.set(level, new Map());
+    }
+    const spellings = spellingsByLevel.get(level);
+    if (!spellings.has(spelling)) {
+        spellings.set(spelling, new Set());
+    }
+    spellings.get(spelling).add(owner);
+}
+
+// level (parent path) -> spelling -> set of owners ("category <path>" / "guide <path>")
+const spellingsByLevel = new Map();
+let categoryCount = 0;
+
+for (const file of walk(categoriesDir)) {
+    if (!file.endsWith('.yaml') && !file.endsWith('.yml')) {
+        continue;
+    }
+    categoryCount++;
+    const rel = relative(repoRoot, file).replace(/\\/g, '/');
+    const categoryPath = relative(categoriesDir, file).replace(/\\/g, '/').replace(/\.(ya?ml)$/, '');
+    const level = parentPath(categoryPath);
+    const owner = `category "${categoryPath}"`;
+
+    addSpelling(spellingsByLevel, level, leafSegment(categoryPath), owner);
+
+    let data;
+    try {
+        data = yaml.load(readFileSync(file, 'utf8'));
+    } catch (e) {
+        errors.push(`${rel}: YAML parse error: ${e.message}`);
+        continue;
+    }
+    if (data === null || typeof data !== 'object') {
+        errors.push(`${rel}: category file is not a YAML mapping`);
+        continue;
+    }
+
+    const slug = data.slug;
+    if (slug === undefined || slug === null) {
+        errors.push(`${rel}: missing required field "slug" (one URL segment per language: ${CATEGORY_LANGUAGES.join(', ')})`);
+        continue;
+    }
+    if (typeof slug !== 'object' || Array.isArray(slug)) {
+        errors.push(`${rel}: slug must be a map with one entry per language (${CATEGORY_LANGUAGES.join(', ')}), not a single value`);
+        continue;
+    }
+
+    for (const language of Object.keys(slug)) {
+        if (!CATEGORY_LANGUAGES.includes(language)) {
+            errors.push(`${rel}: slug has unknown language "${language}" (allowed: ${CATEGORY_LANGUAGES.join(', ')})`);
+        }
+    }
+
+    for (const language of CATEGORY_LANGUAGES) {
+        const value = slug[language];
+        if (value === undefined || value === null || value === '') {
+            errors.push(`${rel}: missing slug.${language}`);
+            continue;
+        }
+        if (typeof value !== 'string' || !CATEGORY_SLUG_PATTERN.test(value)) {
+            errors.push(`${rel}: slug.${language} "${String(value)}" must be lowercase kebab-case (a-z, 0-9 and single hyphens, no umlauts or slashes)`);
+            continue;
+        }
+        addSpelling(spellingsByLevel, level, value, owner);
+    }
+}
+
+// Guides that sit directly inside a category claim their folder name and the
+// slug of every language on that level as well.
+for (const file of walk(tutorialsDir)) {
+    if (!file.endsWith('.md')) {
+        continue;
+    }
+    const folderPath = relative(tutorialsDir, dirname(file)).replace(/\\/g, '/');
+    const level = parentPath(folderPath);
+    const owner = `guide "${folderPath}"`;
+
+    addSpelling(spellingsByLevel, level, leafSegment(folderPath), owner);
+
+    const { data } = parseFrontmatter(readFileSync(file, 'utf8'));
+    if (data && typeof data.slug === 'string' && data.slug !== '') {
+        addSpelling(spellingsByLevel, level, data.slug, owner);
+    }
+}
+
+for (const [level, spellings] of spellingsByLevel) {
+    for (const [spelling, owners] of spellings) {
+        const categoryOwners = [...owners].filter((owner) => owner.startsWith('category '));
+        if (owners.size < 2 || categoryOwners.length === 0) {
+            continue;
+        }
+        const where = level === '' ? 'top level' : `"${level}"`;
+        errors.push(`categories: URL segment "${spelling}" on ${where} is claimed by more than one page: ${[...owners].sort().join(', ')}`);
+    }
+}
+
 if (errors.length > 0) {
     console.error(`Frontmatter validation failed with ${errors.length} error(s):\n`);
     for (const err of errors) {
@@ -183,4 +316,4 @@ if (errors.length > 0) {
     process.exit(1);
 }
 
-console.log(`Frontmatter validation passed (${mdCount} files checked).`);
+console.log(`Frontmatter validation passed (${mdCount} guide files and ${categoryCount} category files checked).`);

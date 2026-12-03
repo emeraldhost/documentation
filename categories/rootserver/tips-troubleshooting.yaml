@@ -6,6 +6,10 @@ name:
   en: "Tips & Troubleshooting"
   de: "Tipps & Fehlerbehebung"
 
+slug:
+  en: "tips-troubleshooting"
+  de: "tipps-fehlerbehebung"
+
 description:
   en: "Tips and solutions for common rootserver problems."
   de: "Tipps und Lösungen für häufige Rootserver-Probleme."

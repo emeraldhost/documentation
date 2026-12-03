@@ -4,6 +4,10 @@ name:
   en: "QANGA"
   de: "QANGA"
 
+slug:
+  en: "qanga"
+  de: "qanga"
+
 description:
   en: "Tutorials for the QANGA game server."
   de: "Anleitungen für den QANGA Gameserver."

@@ -4,6 +4,10 @@ name:
   en: "Gameserver"
   de: "Gameserver"
 
+slug:
+  en: "gameserver"
+  de: "gameserver"
+
 description:
   en: "Tutorials for gameserver hosting and configuration."
   de: "Anleitungen für Gameserver-Hosting und -Konfiguration."

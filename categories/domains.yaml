@@ -4,6 +4,10 @@ name:
   en: "Domains"
   de: "Domains"
 
+slug:
+  en: "domains"
+  de: "domains"
+
 description:
   en: "Tutorials for domain management and DNS configuration."
   de: "Anleitungen für Domain-Verwaltung und DNS-Konfiguration."

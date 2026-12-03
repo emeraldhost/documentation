@@ -4,6 +4,10 @@ name:
   en: "Mindustry"
   de: "Mindustry"
 
+slug:
+  en: "mindustry"
+  de: "mindustry"
+
 description:
   en: "Tutorials for the Mindustry game server."
   de: "Anleitungen für den Mindustry Gameserver."

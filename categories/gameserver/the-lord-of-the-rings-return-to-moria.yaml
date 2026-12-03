@@ -4,6 +4,10 @@ name:
   en: "The Lord of the Rings: Return to Moria"
   de: "The Lord of the Rings: Return to Moria"
 
+slug:
+  en: "the-lord-of-the-rings-return-to-moria"
+  de: "the-lord-of-the-rings-return-to-moria"
+
 description:
   en: "Tutorials for the The Lord of the Rings: Return to Moria game server."
   de: "Anleitungen für den The Lord of the Rings: Return to Moria Gameserver."
