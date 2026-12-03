@@ -47,9 +47,9 @@ After the reinstall, your server has its default name again. Your users can keep
    In the left sidebar, click **Backups** and create a backup of the current state.
 
 2. **Open the reinstall**\
-   On the right in the header, open the **More** dropdown and choose **Reinstall**. The **Reinstall TeamSpeak Server** dialog opens.
+   On the right in the header, open the **Actions** dropdown and choose **Reinstall**. The **Reinstall TeamSpeak Server** dialog opens.
 
-   ![Header of the TeamSpeak server with the "More" dropdown open and the "Reinstall" entry highlighted (1)](images/02-neuinstallation-oeffnen.en.webp)
+   ![Header of the TeamSpeak server with the "Actions" dropdown open and the "Reinstall" entry highlighted (1)](images/02-neuinstallation-oeffnen.en.webp)
 
 3. **Read the notice**\
    The dialog points out that all data will be permanently lost and that the action cannot be undone.

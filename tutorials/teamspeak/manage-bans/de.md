@@ -51,7 +51,7 @@ Ein **Ban** sperrt einen Nutzer von Deinem TeamSpeak-Server aus, z.B. über sein
 | **Erstellt** | Wann der Ban vergeben wurde. |
 | **Läuft ab** | Wann der Ban von selbst endet. **Niemals** bedeutet, dass der Ban dauerhaft gilt, bis Du ihn aufhebst. |
 
-Die Zeiten unter **Erstellt** und **Läuft ab** werden in UTC angezeigt.
+Unter **Erstellt** und **Läuft ab** steht die Zeit relativ, z.B. „vor 2 Tagen“ oder „morgen“. Fährst Du mit der Maus darüber, siehst Du das genaue Datum mit Uhrzeit.
 
 > [!WARNING]
 > Zeigt die Seite **Keine Bans**, obwohl Du sicher bist, dass es welche gibt, ist Dein Server vermutlich gerade nicht erreichbar, z.B. weil er gestoppt ist. Prüfe in der **Übersicht**, ob er läuft, und lade die Seite danach neu.

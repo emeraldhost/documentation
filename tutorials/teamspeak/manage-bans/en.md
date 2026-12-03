@@ -51,7 +51,7 @@ A **ban** locks a user out of your TeamSpeak server, e.g. by their IP address or
 | **Created** | When the ban was created. |
 | **Expires** | When the ban ends by itself. **Never** means the ban applies permanently until you lift it. |
 
-The times under **Created** and **Expires** are shown in UTC.
+Under **Created** and **Expires** the time is shown relative, e.g. "2 days ago" or "tomorrow". Hover over it to see the exact date and time.
 
 > [!WARNING]
 > If the page shows **No bans** although you are sure there are some, your server probably cannot be reached right now, e.g. because it is stopped. Check in the **Overview** whether it is running and reload the page afterwards.

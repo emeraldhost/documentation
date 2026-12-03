@@ -73,7 +73,7 @@ You find the buttons for this on the right in the header of your server.
 1. **Start the server**\
    If your server is **Offline**, click **Start**. The server starts right away, the status changes to **Starting** and then to **Running**.
 
-   ![Buttons of a stopped TeamSpeak server with the "Start" button highlighted (1) and "More" next to it](images/03-server-starten.en.webp)
+   ![Buttons of a stopped TeamSpeak server with the "Start" button highlighted (1) and "Actions" next to it](images/03-server-starten.en.webp)
 
 2. **Stop the server**\
    If your server is running, click **Stop**. The **Confirm Stop** dialog opens and points out that every currently connected user will be disconnected. Click **Stop** to turn the server off.
@@ -81,9 +81,9 @@ You find the buttons for this on the right in the header of your server.
    !["Confirm Stop" dialog with the notice that all connected users are disconnected and the "Stop" button highlighted (1)](images/04-stoppen-bestaetigen.en.webp)
 
 3. **Restart the server**\
-   Open the **More** dropdown and choose **Restart**, or click the restart icon in the status bar at the top. Confirm in the **Confirm Restart** dialog with **Restart**. The running server is interrupted briefly.
+   Open the **Actions** dropdown and choose **Restart**, or click the restart icon in the status bar at the top. Confirm in the **Confirm Restart** dialog with **Restart**. The running server is interrupted briefly.
 
-   ![Header of a running TeamSpeak server with the "More" dropdown open and the "Restart" entry highlighted (1)](images/05-server-neu-starten.en.webp)
+   ![Header of a running TeamSpeak server with the "Actions" dropdown open and the "Restart" entry highlighted (1)](images/05-server-neu-starten.en.webp)
 
 > [!TIP]
 > If you hold Shift while clicking, the action runs without confirmation.
@@ -116,7 +116,7 @@ Under **Settings**, you change how your server appears in the TeamSpeak client. 
 
 You do not set a server password or the number of slots on this page. You book more slots via **Change Resources**.
 
-The name your server has in the dashboard is separate from this. You change it via **More** → **Change Display Name**. Nothing changes in the TeamSpeak client.
+The name your server has in the dashboard is separate from this. You change it via **Actions** → **Change Display Name**. Nothing changes in the TeamSpeak client.
 
 ## View the metrics
 
@@ -133,7 +133,7 @@ At the top, you choose the period (**Hour**, **Day**, **Week**, **Month**, **Yea
 
 ## More actions
 
-In the **More** dropdown on the right in the header, you also find:
+In the **Actions** dropdown on the right in the header, you also find:
 
 | Action | Description |
 | --- | --- |
