@@ -39,7 +39,7 @@ With **Connect Server** you make your game server, root server or TeamSpeak serv
 3. **Select the server**\
    Under **Server**, select the server you want to connect. The list is grouped into game servers, root servers and TeamSpeak servers and shows the location and address of each server. Use **Search server...** to find it faster. Suspended servers are marked **Suspended**.
 
-   ![Open server list in the "Connect Server" dialog with the search term "Pixelschmiede" in the highlighted "Search server..." field (1) and the matches Pixelschmiede Survival in the Gameserver group and Pixelschmiede Voice in the TeamSpeak group, each with location and address](images/02-serverliste.en.webp)
+   ![Open server list in the "Connect Server" dialog with the search term "Pixelschmiede" in the highlighted "Search server..." field (1) and the matches Pixelschmiede Survival in the Game server group and Pixelschmiede Voice in the TeamSpeak group, each with location and address](images/02-serverliste.en.webp)
 
 4. **Set the subdomain**\
    Under **Subdomain**, enter the front part of the address, e.g. `play` for `play.emerald.game`. If you want to connect the domain itself, i.e. `emerald.game`, enter `@`. If you leave the field empty, we use the suggestion shown in grey in the field. It is built from the name of your server.

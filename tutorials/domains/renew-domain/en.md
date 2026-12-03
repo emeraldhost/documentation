@@ -43,7 +43,7 @@ A manual renewal is only possible within the last 90 days before the expiry date
 2. **Choose a period**\
    In the **Runtime** step, choose how many years you want to renew your domain for. Which periods are possible depends on the domain extension.
 
-   !["Renew emerald.game" dialog at the "Runtime" step with the choice of 1 to 10 years highlighted and the total below it](images/02-laufzeit-waehlen.webp)
+   !["Renew emerald.game" dialog at the "Runtime" step with the choice of 1 to 10 years highlighted and the total below it](images/02-laufzeit-waehlen.en.webp)
 
 3. **Choose a payment method**\
    In the **Payment method** step, choose how you want to pay.

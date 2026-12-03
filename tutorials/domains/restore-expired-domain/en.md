@@ -53,12 +53,12 @@ During this phase the domain is read-only: DNS records, redirects, nameservers a
 3. **Choose a payment method**\
    In the **Payment method** step, choose how you want to pay.
 
-   !["Restore domain" dialog at the "Payment method" step with the remaining time, the chosen saved credit card (1) and the amount of €26.22 under "Total" (2)](images/03-domain-wiederherstellen-dialog.webp)
+   !["Restore domain" dialog at the "Payment method" step with the remaining time, the chosen saved credit card (1) and the amount of €26.22 under "Total" (2)](images/03-domain-wiederherstellen-dialog.en.webp)
 
 4. **Check the overview**\
    The **Overview** step shows **Expired on**, the **Restore deadline**, your payment method and the amount under **Total**.
 
-   !["Restore domain" dialog at the "Overview" step with Expired on and Restore deadline (1), the credit card as payment method and the amount under "Total" (2)](images/04-uebersicht-pruefen.webp)
+   !["Restore domain" dialog at the "Overview" step with Expired on and Restore deadline (1), the credit card as payment method and the amount under "Total" (2)](images/04-uebersicht-pruefen.en.webp)
 
 5. **Restore**\
    Click **Restore**.

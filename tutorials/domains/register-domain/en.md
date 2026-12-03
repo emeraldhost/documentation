@@ -72,7 +72,7 @@ After clicking **Register**, the order page opens: your domain is shown at the t
 2. **Provide contact information**\
    Click **Provide contact information**. In the step **Contact Information** you decide who is entered as the owner of the domain. Under **Existing domain contact** you pick a contact you have already created, or **Create a new domain contact**. Sex, first name, last name, country, street, house number, postal code, city and a phone number are required. Fields you have already stored in your account are prefilled.
 
-   !["Contact Information" step with the existing domain contact Max Mustermann selected (1), below it the contact details taken from it with the address Musterstraße 1, 12345 Musterstadt and the phone number](images/03-kontaktinformationen-angeben.webp)
+   !["Contact Information" step with the existing domain contact Max Mustermann selected (1), below it the contact details taken from it with the address Musterstraße 1, 12345 Musterstadt and the phone number](images/03-kontaktinformationen-angeben.en.webp)
 
 3. **Fill in additional requirements**\
    Some extensions require further details. In that case the step **Additional Requirements** appears below the contact information with the fields the registry needs. For some extensions the tax number in the contact becomes required as well.
@@ -80,7 +80,7 @@ After clicking **Register**, the order page opens: your domain is shown at the t
 4. **Choose a payment method**\
    Click **Select payment method**. Choose a payment method or use your balance via **Use your available balance for payment**. If you belong to one or more teams, you then choose under **Team** which team the domain is ordered for.
 
-   !["Payment method" step of the domain order with the option "Use your available balance for payment" (1) and the payment methods with the saved credit card (2)](images/04-zahlungsmethode-waehlen.webp)
+   !["Payment method" step of the domain order with the option "Use your available balance for payment" (1) and the payment methods with the saved credit card (2)](images/04-zahlungsmethode-waehlen.en.webp)
 
 5. **Redeem a voucher (optional)**\
    In the **Order overview**, click **Do you have a voucher?**, enter your code and click **Apply**.
@@ -88,7 +88,7 @@ After clicking **Register**, the order page opens: your domain is shown at the t
 6. **Place the order**\
    In the **Order overview**, tick the checkbox requesting that performance of the service begins immediately. Only then does the button **Order with costs** become active. Click it to complete the order. If billing details are still missing, the button first reads **Complete payment data**. Fill them in in the dialog that follows, then **Order with costs** appears.
 
-   !["Order overview" for mysmp.eu with a 1 year runtime and the total price €16.48, the confirmation for the immediate start of the service ticked (1) and the "Order with costs" button (2)](images/05-bestellen.webp)
+   !["Order overview" for mysmp.eu with a 1 year runtime and the total price €16.48, the confirmation for the immediate start of the service ticked (1) and the "Order with costs" button (2)](images/05-bestellen.en.webp)
 
 > [!IMPORTANT]
 > Check the contact details carefully. They are entered at the registry as the owner of the domain. The registry sends confirmations to the contact's email address, e.g. for the check of the owner's details. If such a confirmation is not completed, the domain can be deactivated (see [NIS2 domain owner verification](/tutorials/domains/nis2-domain-verification)). If you leave the email field empty, we use the email address of your account.
