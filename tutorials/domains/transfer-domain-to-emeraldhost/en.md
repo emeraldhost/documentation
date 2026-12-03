@@ -50,7 +50,7 @@ If your domain is registered with another provider, you can move it to EmeraldHo
 3. **Enter the auth code**\
    In the step **Authorization Code**, enter the code into the field **Enter the domain authorization code**. Make sure you copy it exactly as your provider shows it.
 
-   !["Authorization Code" step of the order page for emeraldhost.de with the auth code entered (1) and the note to turn off DNSSEC at the previous provider before the transfer](images/01-auth-code-eingeben.en.webp)
+   !["Authorization Code" step of the order page with the auth code entered (1) and the note to turn off DNSSEC at the previous provider before the transfer](images/01-auth-code-eingeben.en.webp)
 
 4. **Choose the runtime**\
    Under **Runtime**, choose for how many years you keep the domain with us. The price for each runtime is shown directly in the selection.
