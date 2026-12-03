@@ -49,7 +49,7 @@ You choose which reminders you get in [Manage notifications](/tutorials/general/
    Open your server's dashboard. The **Renew Server** dialog appears automatically. Alternatively, click **Renew** on the server in the **Dashboard**.
 
 2. **Choose a runtime**\
-   Choose the runtime you want in the **Runtime** step. For a game server or TeamSpeak server, leave **Renew unchanged** selected below. Click **Next**.
+   Choose the runtime you want in the **Runtime** step. For a game server or TeamSpeak server, the card **Adjust the configuration before renewing** sits below it in the **Configuration** section. Leave its switch off, which is how it is set when the dialog opens. Click **Next**.
 
 3. **Pay**\
    In the **Payment Method** step, choose whether to pay with balance or a payment method, check the **Summary** and click **Renew**.
@@ -66,8 +66,10 @@ If your server stays in the status **Suspended** after the renewal, there is a r
 
 If the previous price was too high for you or you need more power, you can reactivate an expired **game server** or **TeamSpeak server** with different resources right while renewing. This works on the server page and just the same in the dialog from the **Dashboard**. Root servers do not have this option: renew them unchanged and adjust the resources afterwards, see [Change resources: upgrade and downgrade](/tutorials/general/billing/upgrade-or-downgrade).
 
-1. **Choose Adjust configuration**\
-   In the **Renew Server** dialog, choose the runtime you want in the **Runtime** step and select **Adjust configuration** below. Click **Next**.
+1. **Turn on the configuration switch**\
+   In the **Renew Server** dialog, choose the runtime you want in the **Runtime** step. Below it, in the **Configuration** section, click the card **Adjust the configuration before renewing** so that its switch is on. This adds the **Configuration** step. If you open the dialog from the **Dashboard**, the card appears after a short moment. Click **Next**.
+
+   !["Renew Server" dialog of an expired gameserver at the "Runtime" step with the switched-on card "Adjust the configuration before renewing" in the "Configuration" section (1) and the "Next" button (2) highlighted](images/02-konfiguration-vor-dem-verlaengern-anpassen.webp)
 
 2. **Choose the resources**\
    In the new **Configuration** step you set the resources your server is reactivated with. You get the same options as in **Change Resources**, just without the performance class. **New monthly price** shows the new price with the previous one below it. A notice tells you whether your balance covers this selection. Click **Next**.
@@ -82,7 +84,7 @@ After the payment, we reactivate your server with the new configuration and the 
 
 | Notice in the dialog | What you can do |
 | --- | --- |
-| "Change at least one resource or renew your server unchanged." | Change a value or choose **Renew unchanged** in the first step. |
+| "Change at least one resource or renew your server unchanged." | Change a value, or go back to the **Runtime** step and turn off **Adjust the configuration before renewing**. |
 | "A larger configuration needs a runtime of at least … days. Pick a longer runtime in the first step." | Go back to the **Runtime** step and choose a longer runtime. |
 | Notice about an open payment | An order for your server is still unpaid. Continue the payment right in the dialog or cancel the order, see [Resume or cancel an open payment](/tutorials/general/billing/resume-or-cancel-open-payment). |
 | "The new configuration could not be set up on your server. …" | Your server stays expired and unchanged, our support has been informed. You can renew it again at any time. |

@@ -49,7 +49,7 @@ Welche Erinnerungen Du bekommst, stellst Du unter [Benachrichtigungen verwalten]
    Öffne die Verwaltung Deines Servers. Der Dialog **Server verlängern** erscheint automatisch. Alternativ klickst Du im **Dashboard** auf dem Server auf **Verlängern**.
 
 2. **Laufzeit wählen**\
-   Wähle im Schritt **Laufzeit** die gewünschte Laufzeit. Bei einem Gameserver oder TeamSpeak-Server lässt Du darunter **Unverändert verlängern** ausgewählt. Klicke auf **Weiter**.
+   Wähle im Schritt **Laufzeit** die gewünschte Laufzeit. Bei einem Gameserver oder TeamSpeak-Server steht darunter im Bereich **Konfiguration** die Karte **Konfiguration vor dem Verlängern anpassen**. Lass ihren Schalter ausgeschaltet, so ist er beim Öffnen auch eingestellt. Klicke auf **Weiter**.
 
 3. **Bezahlen**\
    Wähle im Schritt **Zahlungsmethode**, ob Du mit Guthaben oder einer Zahlungsmethode bezahlst, prüfe die **Übersicht** und klicke auf **Verlängern**.
@@ -66,8 +66,10 @@ Bleibt Dein Server nach der Verlängerung im Status **Gesperrt**, hat das einen 
 
 War Dir der bisherige Preis zu hoch oder brauchst Du mehr Leistung, kannst Du einen abgelaufenen **Gameserver** oder **TeamSpeak-Server** direkt beim Verlängern mit anderen Ressourcen reaktivieren. Das geht auf der Serverseite und genauso im Dialog aus dem **Dashboard**. Bei Rootservern gibt es diese Möglichkeit nicht: Verlängere Deinen Rootserver unverändert und passe danach die Ressourcen an, siehe [Ressourcen ändern: Upgrade und Downgrade](/tutorials/general/billing/upgrade-or-downgrade).
 
-1. **Konfiguration anpassen wählen**\
-   Wähle im Dialog **Server verlängern** im Schritt **Laufzeit** die gewünschte Laufzeit und darunter **Konfiguration anpassen**. Klicke auf **Weiter**.
+1. **Schalter für die Konfiguration einschalten**\
+   Wähle im Dialog **Server verlängern** im Schritt **Laufzeit** die gewünschte Laufzeit. Klicke darunter im Bereich **Konfiguration** auf die Karte **Konfiguration vor dem Verlängern anpassen**, sodass ihr Schalter eingeschaltet ist. Dadurch kommt der Schritt **Konfiguration** dazu. Öffnest Du den Dialog aus dem **Dashboard**, erscheint die Karte nach einem kurzen Moment. Klicke auf **Weiter**.
+
+   ![Dialog „Server verlängern“ eines abgelaufenen Gameservers im Schritt „Laufzeit“, markiert die eingeschaltete Karte „Konfiguration vor dem Verlängern anpassen“ im Bereich „Konfiguration“ (1) und der Button „Weiter“ (2)](images/02-konfiguration-vor-dem-verlaengern-anpassen.webp)
 
 2. **Ressourcen wählen**\
    Im neuen Schritt **Konfiguration** stellst Du die Ressourcen ein, mit denen Dein Server reaktiviert wird. Zur Auswahl stehen dieselben Optionen wie bei **Ressourcen ändern**, nur ohne Performance-Klasse. Unter **Neuer Monatspreis** siehst Du den neuen Preis und darunter den bisherigen. Ein Hinweis zeigt Dir, ob Dein Guthaben für diese Auswahl reicht. Klicke auf **Weiter**.
@@ -82,7 +84,7 @@ Nach der Zahlung reaktivieren wir Deinen Server mit der neuen Konfiguration und 
 
 | Hinweis im Dialog | Was Du tun kannst |
 | --- | --- |
-| „Ändere mindestens eine Ressource oder verlängere Deinen Server unverändert.“ | Ändere einen Wert oder wähle im ersten Schritt **Unverändert verlängern**. |
+| „Ändere mindestens eine Ressource oder verlängere Deinen Server unverändert.“ | Ändere einen Wert oder geh zurück zum Schritt **Laufzeit** und schalte **Konfiguration vor dem Verlängern anpassen** aus. |
 | „Für eine größere Konfiguration brauchst Du mindestens … Tage Laufzeit. Wähle im ersten Schritt eine längere Laufzeit.“ | Geh zurück zum Schritt **Laufzeit** und wähle eine längere Laufzeit. |
 | Hinweis auf eine noch offene Zahlung | Für Deinen Server ist noch eine Bestellung unbezahlt. Setze die Zahlung direkt im Dialog fort oder brich die Bestellung ab, siehe [Offene Zahlung fortsetzen oder abbrechen](/tutorials/general/billing/resume-or-cancel-open-payment). |
 | „Die neue Konfiguration konnte auf Deinem Server nicht eingerichtet werden …“ | Dein Server bleibt abgelaufen und unverändert, unser Support ist informiert. Du kannst ihn jederzeit erneut verlängern. |
