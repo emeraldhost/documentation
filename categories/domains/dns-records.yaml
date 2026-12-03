@@ -6,7 +6,7 @@ name:
 
 slug:
   en: "dns-records"
-  de: "dns-eintraege-fuer-server"
+  de: "dns-eintraege"
 
 description:
   en: "Guides for creating and managing DNS records for your domain."

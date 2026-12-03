@@ -1,5 +1,5 @@
 ---
-slug: "dns-eintraege"
+slug: "dns-eintraege-erklaert"
 language: "de"
 title: "DNS-Einträge"
 description: "DNS steht für „Domain Name System“ und ist ein System, das genutzt wird, um Domainnamen wie „www.emerald.game“ in IP-Adressen wie „169.254.169.254“ umzuwandeln."
