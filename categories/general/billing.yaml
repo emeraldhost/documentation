@@ -6,6 +6,10 @@ name:
   en: "Ordering and billing"
   de: "Bestellen und Bezahlen"
 
+slug:
+  en: "billing"
+  de: "abrechnung"
+
 description:
   en: "Guides for ordering, payment, balance, invoices, renewal, expiry and refunds of your servers."
   de: "Anleitungen rund um Bestellung, Bezahlung, Guthaben, Rechnungen, Verlängerung, Ablauf und Rückerstattung Deiner Server."

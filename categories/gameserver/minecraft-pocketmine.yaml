@@ -4,6 +4,10 @@ name:
   en: "Minecraft PocketMine Edition"
   de: "Minecraft PocketMine Edition"
 
+slug:
+  en: "minecraft-pocketmine"
+  de: "minecraft-pocketmine"
+
 description:
   en: "Tutorials for the Minecraft PocketMine Edition game server."
   de: "Anleitungen für den Minecraft PocketMine Edition Gameserver."

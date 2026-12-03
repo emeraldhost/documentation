@@ -4,6 +4,10 @@ name:
   en: "Minecraft Bedrock Edition"
   de: "Minecraft Bedrock Edition"
 
+slug:
+  en: "minecraft-bedrock"
+  de: "minecraft-bedrock"
+
 description:
   en: "Tutorials for the Minecraft Bedrock Edition game server."
   de: "Anleitungen für den Minecraft Bedrock Edition Gameserver."

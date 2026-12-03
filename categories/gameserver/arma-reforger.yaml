@@ -4,6 +4,10 @@ name:
   en: "Arma Reforger"
   de: "Arma Reforger"
 
+slug:
+  en: "arma-reforger"
+  de: "arma-reforger"
+
 description:
   en: "Tutorials for the Arma Reforger game server."
   de: "Anleitungen für den Arma Reforger Gameserver."

@@ -4,6 +4,10 @@ name:
   en: "The Bus"
   de: "The Bus"
 
+slug:
+  en: "the-bus"
+  de: "the-bus"
+
 description:
   en: "Tutorials for the The Bus game server."
   de: "Anleitungen für den The Bus Gameserver."

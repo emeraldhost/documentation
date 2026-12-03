@@ -4,6 +4,10 @@ name:
   en: "Eco"
   de: "Eco"
 
+slug:
+  en: "eco"
+  de: "eco"
+
 description:
   en: "Tutorials for the Eco game server."
   de: "Anleitungen für den Eco Gameserver."

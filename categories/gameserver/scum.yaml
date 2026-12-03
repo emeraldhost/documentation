@@ -4,6 +4,10 @@ name:
   en: "SCUM"
   de: "SCUM"
 
+slug:
+  en: "scum"
+  de: "scum"
+
 description:
   en: "Tutorials for the SCUM game server."
   de: "Anleitungen für den SCUM Gameserver."

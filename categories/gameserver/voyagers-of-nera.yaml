@@ -4,6 +4,10 @@ name:
   en: "Voyagers of Nera"
   de: "Voyagers of Nera"
 
+slug:
+  en: "voyagers-of-nera"
+  de: "voyagers-of-nera"
+
 description:
   en: "Tutorials for the Voyagers of Nera game server."
   de: "Anleitungen für den Voyagers of Nera Gameserver."

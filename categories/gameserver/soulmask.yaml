@@ -4,6 +4,10 @@ name:
   en: "Soulmask"
   de: "Soulmask"
 
+slug:
+  en: "soulmask"
+  de: "soulmask"
+
 description:
   en: "Tutorials for the Soulmask game server."
   de: "Anleitungen für den Soulmask Gameserver."

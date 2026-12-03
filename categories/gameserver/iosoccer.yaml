@@ -4,6 +4,10 @@ name:
   en: "IOSoccer"
   de: "IOSoccer"
 
+slug:
+  en: "iosoccer"
+  de: "iosoccer"
+
 description:
   en: "Tutorials for the IOSoccer game server."
   de: "Anleitungen für den IOSoccer Gameserver."

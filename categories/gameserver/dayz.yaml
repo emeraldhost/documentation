@@ -4,6 +4,10 @@ name:
   en: "DayZ"
   de: "DayZ"
 
+slug:
+  en: "dayz"
+  de: "dayz"
+
 description:
   en: "Tutorials for the DayZ game server."
   de: "Anleitungen für den DayZ Gameserver."

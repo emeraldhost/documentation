@@ -4,6 +4,10 @@ name:
   en: "American Truck Simulator"
   de: "American Truck Simulator"
 
+slug:
+  en: "american-truck-simulator"
+  de: "american-truck-simulator"
+
 description:
   en: "Tutorials for the American Truck Simulator game server."
   de: "Anleitungen für den American Truck Simulator Gameserver."

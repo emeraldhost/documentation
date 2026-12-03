@@ -4,6 +4,10 @@ name:
   en: "FiveM"
   de: "FiveM"
 
+slug:
+  en: "fivem"
+  de: "fivem"
+
 description:
   en: "Tutorials for the FiveM game server."
   de: "Anleitungen für den FiveM Gameserver."

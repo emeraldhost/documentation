@@ -6,6 +6,10 @@ name:
   en: "Basic Configuration"
   de: "Grundkonfiguration"
 
+slug:
+  en: "basic-configuration"
+  de: "grundkonfiguration"
+
 description:
   en: "Guides for the first setup steps on a new rootserver."
   de: "Anleitungen für die ersten Einrichtungsschritte auf einem neuen Rootserver."

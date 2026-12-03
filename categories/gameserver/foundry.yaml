@@ -4,6 +4,10 @@ name:
   en: "FOUNDRY"
   de: "FOUNDRY"
 
+slug:
+  en: "foundry"
+  de: "foundry"
+
 description:
   en: "Tutorials for the FOUNDRY game server."
   de: "Anleitungen für den FOUNDRY Gameserver."

@@ -6,6 +6,10 @@ name:
   en: "Linux"
   de: "Linux"
 
+slug:
+  en: "linux"
+  de: "linux"
+
 description:
   en: "Guides for administering your Linux rootserver from the command line."
   de: "Anleitungen zur Verwaltung Deines Linux-Rootservers über die Kommandozeile."

@@ -4,6 +4,10 @@ name:
   en: "BATTALION: Legacy"
   de: "BATTALION: Legacy"
 
+slug:
+  en: "battalion-legacy"
+  de: "battalion-legacy"
+
 description:
   en: "Tutorials for the BATTALION: Legacy game server."
   de: "Anleitungen für den BATTALION: Legacy Gameserver."

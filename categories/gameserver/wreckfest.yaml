@@ -4,6 +4,10 @@ name:
   en: "Wreckfest"
   de: "Wreckfest"
 
+slug:
+  en: "wreckfest"
+  de: "wreckfest"
+
 description:
   en: "Tutorials for the Wreckfest game server."
   de: "Anleitungen für den Wreckfest Gameserver."

@@ -4,6 +4,10 @@ name:
   en: "Necesse"
   de: "Necesse"
 
+slug:
+  en: "necesse"
+  de: "necesse"
+
 description:
   en: "Tutorials for the Necesse game server."
   de: "Anleitungen für den Necesse Gameserver."

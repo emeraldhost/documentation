@@ -4,6 +4,10 @@ name:
   en: "Minecraft Endstone Edition"
   de: "Minecraft Endstone Edition"
 
+slug:
+  en: "minecraft-endstone-edition"
+  de: "minecraft-endstone-edition"
+
 description:
   en: "Tutorials for the Minecraft Endstone Edition game server."
   de: "Anleitungen für den Minecraft Endstone Edition Gameserver."

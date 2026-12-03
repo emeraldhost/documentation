@@ -40,11 +40,11 @@ tutorials/
           images/       # Screenshots zu dieser Anleitung
           videos/       # kurze Clips, nur wenn eine Anleitung eines braucht
 categories/
-  <gruppe>.yaml         # Name und Beschreibung einer Gruppe
+  <gruppe>.yaml         # Name, URL-Slug und Beschreibung einer Gruppe
   <gruppe>/
-    <bereich>.yaml      # Name und Beschreibung eines Unterbereichs
+    <bereich>.yaml      # Name, URL-Slug und Beschreibung eines Unterbereichs
     <bereich>/
-      <unterkategorie>.yaml  # Name und Beschreibung einer Unterkategorie
+      <unterkategorie>.yaml  # Name, URL-Slug und Beschreibung einer Unterkategorie
 ```
 
 Daraus folgen drei Regeln:
@@ -57,7 +57,9 @@ Daraus folgen drei Regeln:
    ist das Spiel, unter `rootserver/`, `domains/` und `general/` bündelt es ein Thema, zum
    Beispiel `linux`, `account` oder `dns-records`. Zwischen dem Spiel und der Anleitung darf
    eine weitere optionale Unterkategorie liegen, zum Beispiel
-   `gameserver/minecraft/plugins/<anleitung>`.
+   `gameserver/minecraft/plugins/<anleitung>`. Jede Kategorie-Datei legt den
+   URL-Slug pro Sprache fest (`slug: { en: "billing", de: "abrechnung" }`),
+   siehe [Kategorie-Dateien](./CONTRIBUTING.de.md#kategorie-dateien).
 3. **Beide Sprachen liegen nebeneinander.** `de.md` und `en.md` teilen sich den
    Ordner und den `images/`-Ordner.
 

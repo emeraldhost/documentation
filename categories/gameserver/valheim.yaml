@@ -4,6 +4,10 @@ name:
   en: "Valheim"
   de: "Valheim"
 
+slug:
+  en: "valheim"
+  de: "valheim"
+
 description:
   en: "Tutorials for the Valheim game server."
   de: "Anleitungen für den Valheim Gameserver."

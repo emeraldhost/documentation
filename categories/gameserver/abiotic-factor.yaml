@@ -4,6 +4,10 @@ name:
   en: "Abiotic Factor"
   de: "Abiotic Factor"
 
+slug:
+  en: "abiotic-factor"
+  de: "abiotic-factor"
+
 description:
   en: "Tutorials for the Abiotic Factor game server."
   de: "Anleitungen für den Abiotic Factor Gameserver."

@@ -4,6 +4,10 @@ name:
   en: "Satisfactory"
   de: "Satisfactory"
 
+slug:
+  en: "satisfactory"
+  de: "satisfactory"
+
 description:
   en: "Tutorials for the Satisfactory game server."
   de: "Anleitungen für den Satisfactory Gameserver."

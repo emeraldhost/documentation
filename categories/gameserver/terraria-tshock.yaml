@@ -4,6 +4,10 @@ name:
   en: "Terraria: tShock"
   de: "Terraria: tShock"
 
+slug:
+  en: "terraria-tshock"
+  de: "terraria-tshock"
+
 description:
   en: "Tutorials for the Terraria: tShock game server."
   de: "Anleitungen für den Terraria: tShock Gameserver."

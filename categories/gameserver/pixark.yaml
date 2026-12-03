@@ -4,6 +4,10 @@ name:
   en: "PixARK"
   de: "PixARK"
 
+slug:
+  en: "pixark"
+  de: "pixark"
+
 description:
   en: "Tutorials for the PixARK game server."
   de: "Anleitungen für den PixARK Gameserver."

@@ -4,6 +4,10 @@ name:
   en: "Don't Starve Together"
   de: "Don't Starve Together"
 
+slug:
+  en: "dont-starve-together"
+  de: "dont-starve-together"
+
 description:
   en: "Tutorials for the Don't Starve Together game server."
   de: "Anleitungen für den Don't Starve Together Gameserver."

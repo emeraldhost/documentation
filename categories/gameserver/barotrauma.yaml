@@ -4,6 +4,10 @@ name:
   en: "Barotrauma"
   de: "Barotrauma"
 
+slug:
+  en: "barotrauma"
+  de: "barotrauma"
+
 description:
   en: "Tutorials for the Barotrauma game server."
   de: "Anleitungen für den Barotrauma Gameserver."

@@ -4,6 +4,10 @@ name:
   en: "Quake Live"
   de: "Quake Live"
 
+slug:
+  en: "quake-live"
+  de: "quake-live"
+
 description:
   en: "Tutorials for the Quake Live game server."
   de: "Anleitungen für den Quake Live Gameserver."

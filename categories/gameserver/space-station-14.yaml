@@ -4,6 +4,10 @@ name:
   en: "Space Station 14"
   de: "Space Station 14"
 
+slug:
+  en: "space-station-14"
+  de: "space-station-14"
+
 description:
   en: "Tutorials for the Space Station 14 game server."
   de: "Anleitungen für den Space Station 14 Gameserver."

@@ -4,6 +4,10 @@ name:
   en: "Terraria"
   de: "Terraria"
 
+slug:
+  en: "terraria"
+  de: "terraria"
+
 description:
   en: "Tutorials for the Terraria game server."
   de: "Anleitungen für den Terraria Gameserver."

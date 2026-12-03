@@ -4,6 +4,10 @@ name:
   en: "Romestead"
   de: "Romestead"
 
+slug:
+  en: "romestead"
+  de: "romestead"
+
 description:
   en: "Tutorials for the Romestead game server."
   de: "Anleitungen für den Romestead Gameserver."
