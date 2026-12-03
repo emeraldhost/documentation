@@ -81,7 +81,7 @@ In den Zeiträumen **Tag**, **Woche** und **Monat** markieren die Diagramme Stel
 - **Speicherplatz:** Ein Bereich zeigt, seit wann Dein Speicherplatz fast voll ist. Die Beschriftung nennt die Schwelle in Prozent.
 - **Spieler online:** Gestrichelte Linien markieren die Zeitpunkte, an denen die CPU am Limit war. So siehst Du, wie viele Spieler gerade online waren.
 
-![Diagramm „Rechenleistung (CPU)“ der letzten 7 Tage mit der Zeile „2-mal am Limit in den letzten 7 Tagen • insgesamt 4 Std. 22 Min.“, zwei orange hinterlegten Bereichen und der markierten Legende mit dem Eintrag „Am Limit“](images/02-cpu-am-limit.webp)
+![Diagramm „Rechenleistung (CPU)“ der letzten 7 Tage mit der Zeile „2-mal am Limit in den letzten 7 Tagen • insgesamt 4 Std. 22 Min.“, zwei orange hinterlegten, nummerierten Bereichen und der markierten Legende mit dem Eintrag „Am Limit“](images/02-cpu-am-limit.webp)
 
 Fährst Du mit der Maus über eine Markierung, siehst Du Uhrzeit, Dauer und weitere Details. Auf dem Smartphone tippst Du dafür auf die nummerierte Markierung.
 

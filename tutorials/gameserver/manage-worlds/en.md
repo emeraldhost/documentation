@@ -40,7 +40,7 @@ To learn how to assign permissions, see [Manage roles and permissions](/tutorial
 
 Open your server's dashboard and click **Worlds** or **Saves** in the left sidebar. Below the description it says which world the server currently loads. On a phone you also see at the top whether your server is online and how many worlds are on it.
 
-!["Worlds" page with the buttons "Upload" and "New world" (1), the world "world" with the status "Active" (2) and the menu (…) of the row "Testwelt" (3) highlighted](images/01-weltenliste.en.webp)
+!["Worlds" page with the buttons "Upload" and "New world" (1), the world "world" with the status "Active" (2) and the menu (…) of the row "Sandbox" (3) highlighted](images/01-weltenliste.en.webp)
 
 The table shows each world with **Name**, **Path**, **Status**, **Size** and **Last changed**. In the **Status** column you find:
 
@@ -87,12 +87,12 @@ The standard world is the world your server loads on start. In a world's menu (*
 2. **Choose the action**\
    Select **Set as standard** or **Switch now**. When switching, a dialog opens and shows how many players are currently connected.
 
-   ![Open menu (…) of the world "Testwelt" on the running server with the entry "Switch now" highlighted (1)](images/02-menue-jetzt-wechseln.en.webp)
+   ![Open menu (…) of the world "Sandbox" on the running server with the entry "Switch now" highlighted (1)](images/02-menue-jetzt-wechseln.en.webp)
 
 3. **Confirm**\
    Click **Stop, switch and start**, or **Switch and start** if the server is stopped.
 
-   !["Switch to Testwelt" dialog with the note that 2 players are connected and will be disconnected, the "What happens" section (1) and the "Stop, switch and start" button (2) highlighted](images/03-welt-wechseln-bestaetigen.en.webp)
+   !["Switch to Sandbox" dialog with the note that 2 players are connected and will be disconnected, the "What happens" section (1) and the "Stop, switch and start" button (2) highlighted](images/03-welt-wechseln-bestaetigen.en.webp)
 
 > [!NOTE]
 > In some games you choose the running world in the game itself, or the server always loads the most recently saved world. Then these two actions are missing, and the page description tells you how your game chooses the world.
@@ -147,7 +147,7 @@ You bring a world from singleplayer or from another server onto your server with
 2. **Create the archive**\
    Click **Create archive**. The dashboard packs the world into an archive in `.tar.gz` format. If your game keeps its own backups, you can add them to the archive with **Include backups**.
 
-   !["Download Testwelt" dialog with the note about the .tar.gz archive, the note to enter save-all in the console first while the server is running, and the "Create archive" button highlighted](images/06-archiv-erstellen.en.webp)
+   !["Download Sandbox" dialog with the note about the .tar.gz archive, the note to enter save-all in the console first while the server is running, and the "Create archive" button highlighted](images/06-archiv-erstellen.en.webp)
 
 3. **Download the archive**\
    As soon as **Archive ready** appears, click **Download**. The archive then stays available for 30 minutes, and the dialog shows the remaining time.

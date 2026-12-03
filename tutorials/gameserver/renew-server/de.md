@@ -38,7 +38,7 @@ Welche Laufzeiten es für Deinen Server gibt, siehst Du im Dialog **Server verl�
 2. **Laufzeit wählen**\
    Wähle im Schritt **Laufzeit** die gewünschte Verlängerungsdauer. Vorausgewählt ist die Standardlaufzeit Deines Spiels. Unten siehst Du den **Gesamtbetrag** für die gewählte Laufzeit.
 
-   ![Dialog „Server verlängern“ im Schritt „Laufzeit“ mit den Laufzeiten von 10 bis 730 Tagen und ihren Rabatten (1), vorausgewählt 30 Tage, und dem Gesamtbetrag unten links (2)](images/02-laufzeit-waehlen.webp)
+   ![Dialog „Server verlängern“ im Schritt „Laufzeit“ mit den Laufzeiten von 10 bis 730 Tagen und ihren Rabatten (1), vorausgewählt 30 Tage, und dem Gesamtbetrag unten mittig (2)](images/02-laufzeit-waehlen.webp)
 
 3. **Zahlungsmethode wählen**\
    Wähle im Schritt **Zahlungsmethode**, wie Du bezahlen möchtest.
