@@ -44,7 +44,7 @@ In addition, server admin rights on the TeamSpeak server are required to create 
 6. **Note down the address and ports**\
    Note the IP address (e.g. 169.254.169.254), the port behind your IP address (e.g. 9987) and the query port below it (e.g. 10011).
 
-   !["Server Information" card with the IP address and port and the Query Port right below it highlighted (1)](images/06-adresse-und-ports.webp)
+   !["Server Information" card with the IP address and port and the Query Port right below it highlighted (1)](images/06-adresse-und-ports.en.webp)
 
 7. **Install YaTQA**\
    Install [YaTQA](https://yat.qa/download/) and open the program.

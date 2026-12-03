@@ -38,12 +38,12 @@ A **backup** saves the current state of your TeamSpeak server as a so-called sna
 3. **Create a new backup**\
    Click **Create Backup**. The **Create Backup** dialog opens.
 
-   ![Backup list with two backups and the "Create Backup" button highlighted (1)](images/03-backup-erstellen.webp)
+   ![Backup list with two backups and the "Create Backup" button highlighted (1)](images/03-backup-erstellen.en.webp)
 
 4. **Name the backup**\
    Enter a name in the **Backup Name** field that helps you recognize the backup later, e.g. "Before channel rework".
 
-   !["Create Backup" dialog with the backup name "Vor Umbau der Channels" (1) and the "Create" button highlighted (2)](images/04-backup-benennen.en.webp)
+   !["Create Backup" dialog with the backup name "Before reorganizing the channels" (1) and the "Create" button highlighted (2)](images/04-backup-benennen.en.webp)
 
 5. **Start the backup**\
    Click **Create**. The backup then appears in the table with **Name**, **Size** and under **Created** when it was created.
@@ -55,7 +55,7 @@ A **backup** saves the current state of your TeamSpeak server as a so-called sna
 
 How many backups you can create depends on your package. At the top of the **Backups** page, you see how many slots are still free, e.g. "3 of 5 backups left". If the slots are not enough, click **Add backup slots**. This opens the **Change Resources** dialog, where you book more backup slots. You see the price there before you confirm. You only see the button if you may change resources (reserved for the team owner) and your package offers more backup slots. Learn more in [Upgrade or downgrade](/tutorials/general/billing/upgrade-or-downgrade).
 
-![Header of the "Backups" page with the hint "3 of 5 backups left" highlighted (1), the slot bar next to it, and the "Add backup slots" button (2)](images/05-backup-plaetze.webp)
+![Header of the "Backups" page with the hint "3 of 5 backups left" highlighted (1), the slot bar next to it, and the "Add backup slots" button (2)](images/05-backup-plaetze.en.webp)
 
 ### When all slots are used
 
@@ -81,7 +81,7 @@ Without the tick and without a free slot, no new backup is created.
 2. **Choose restore**\
    Click **Restore**. The **Restore Backup** dialog opens and shows you once more which backup you are restoring your server from.
 
-   ![Backup list with the menu of the backup "Vor Umbau der Channels" open and the "Restore" entry highlighted (1)](images/07-backup-wiederherstellen.en.webp)
+   ![Backup list with the menu of the backup "Before reorganizing the channels" open and the "Restore" entry highlighted (1)](images/07-backup-wiederherstellen.en.webp)
 
 3. **Start the restore**\
    Click **Restore** to start, or **Cancel** to leave everything as it is.

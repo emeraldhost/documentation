@@ -41,7 +41,7 @@ A **ban** locks a user out of your TeamSpeak server, e.g. by their IP address or
 3. **Check the list**\
    The table shows all active bans. If there are many entries, the **Search bans...** field helps you.
 
-   ![Ban list with three active bans, one of them permanent ("Never"), and the "Search bans..." field highlighted (1)](images/03-bans-liste.webp)
+   ![Ban list with three active bans, one of them permanent ("Never"), and the "Search bans..." field highlighted (1)](images/03-bans-liste.en.webp)
 
 | Column | Meaning |
 | --- | --- |
@@ -61,7 +61,7 @@ The times under **Created** and **Expires** are shown in UTC.
 1. **Open the menu**\
    In the row of the ban, click the menu (**…**) on the right and choose **Delete**.
 
-   ![Ban list with the menu of the ban "Ruhestörer" open and the "Delete" entry highlighted (1)](images/04-ban-loeschen.webp)
+   ![Ban list with the menu of the ban "Troublemaker" open and the "Delete" entry highlighted (1)](images/04-ban-loeschen.en.webp)
 
 2. **Check the ban**\
    The **Delete Ban** dialog opens. It shows you **Target**, **Reason** and **Banned by** once more, so you lift the right ban.

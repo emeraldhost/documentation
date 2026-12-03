@@ -46,10 +46,10 @@ With a **token**, you give yourself or other users rights on your TeamSpeak serv
 4. **Choose a server group**\
    Under **Server Group**, choose the group the user should get. For full admin rights, choose the "Server Admin" group. Only the regular server groups of your server are offered.
 
-   !["Create Token" dialog with the "Server Group" field set to "Server Admin" highlighted (1) and the description "Admin für Luca" below](images/04-token-erstellen.en.webp)
+   !["Create Token" dialog with the "Server Group" field set to "Server Admin" highlighted (1) and the description "Admin for Luca" below](images/04-token-erstellen.en.webp)
 
 5. **Enter a description**\
-   Optionally, enter what or who the token is for under **Description**, e.g. "Admin für Luca". That way, you recognize it in the list later.
+   Optionally, enter what or who the token is for under **Description**, e.g. "Admin for Luca". That way, you recognize it in the list later.
 
 6. **Create the token**\
    Click **Create**. You receive the message "Your token has been created." and the token appears in the list.

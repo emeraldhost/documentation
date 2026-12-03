@@ -60,7 +60,7 @@ This applies to creating, editing, pausing, deleting and manually running a task
 3. **Create a schedule**\
    Click **Create schedule**. The **Create schedule** wizard opens with the steps **Action**, **Schedule** and **Overview**.
 
-   ![List of scheduled tasks with two schedules, the search field and the "Create schedule" button highlighted (1)](images/03-zeitplan-erstellen.webp)
+   ![List of scheduled tasks with two schedules, the search field and the "Create schedule" button highlighted (1)](images/03-zeitplan-erstellen.en.webp)
 
 4. **Choose the action**\
    Under **Action**, choose what should happen automatically. The **Name** is suggested from the action and the schedule, but you can change it.
@@ -120,7 +120,7 @@ On the **Schedules** page you see all schedules with **Frequency**, **Next Execu
 | **Deactivate** / **Activate** | Pauses the task or turns it back on. A paused task shows **Paused** under **Next Execution**. |
 | **Delete** | Opens the **Delete Schedule** dialog. **Delete Schedule** removes the task for good, this cannot be undone. |
 
-![List of scheduled tasks with the columns Frequency, Next Execution, Status and Last Run, the menu of the backup schedule (daily at 03:00) open and the "Execute Now" entry highlighted (1)](images/10-aufgaben-verwalten.webp)
+![List of scheduled tasks with the columns Frequency, Next Execution, Status and Last Run, the menu of the backup schedule (daily at 03:00) open and the "Execute Now" entry highlighted (1)](images/10-aufgaben-verwalten.en.webp)
 
 You can always open **View History**. You only see the other entries if you have the permission for the task's action. In the history, a run can show up as **Skipped**, e.g. when **Only while the server is running** was enabled and your server was off, or when another schedule was already running for this server at the same time.
 
