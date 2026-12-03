@@ -35,7 +35,7 @@ You can reach the **Change resources** dialog in several ways:
 !["Resource usage" box with CPU, RAM, storage and traffic and the "Change resources" link highlighted](images/01-ressourcen-aendern-oeffnen.en.webp)
 
 - Click the lightning icon **Change Resources** in your server's header.
-- Open the **More** dropdown and choose **Change Resources**.
+- Open the **Actions** dropdown and choose **Change Resources**.
 - In the **Overview**, click **Change Resources** in the **Resource Usage** box.
 - In the **Overview**, click **Change Package** in the **Current Package** box. You only see this box if your server has a package.
 - If your storage is almost full, the **Resource Usage** box shows the notice **Your storage space is full!** with the button **Upgrade Storage Space**.
@@ -102,7 +102,7 @@ The dialog then opens directly with the matching setting.
 Addons are additional services you book on top of your package.
 
 1. **Open addons**\
-   Open the **More** dropdown and choose **Addons**. If you have already booked addons, you also find them in the **Current Package** box with the **Manage** link. The **Manage Addons** dialog opens.
+   Open the **Actions** dropdown and choose **Addons**. If you have already booked addons, you also find them in the **Current Package** box with the **Manage** link. The **Manage Addons** dialog opens.
 
 2. **Select addons**\
    In the **Select Addons** step, choose the addons you want. Each addon shows whether it is **Available**, **Out of Stock** or **Coming Soon**.

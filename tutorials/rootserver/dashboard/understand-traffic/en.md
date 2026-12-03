@@ -74,7 +74,7 @@ You get more volume in two ways, if your package offers them:
 - **Change Resources**\
   Open **Change Resources** in the header. If your package offers a traffic setting there, you can increase the volume.
 - **Addons**\
-  Open the **More** dropdown and choose **Addons**, if the entry is shown. Traffic may be bookable there as an addon.
+  Open the **Actions** dropdown and choose **Addons**, if the entry is shown. Traffic may be bookable there as an addon.
 
 More traffic costs extra. You see the price and the amount due today in the dialog before you confirm.
 

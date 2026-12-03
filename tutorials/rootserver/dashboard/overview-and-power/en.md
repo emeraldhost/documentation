@@ -72,7 +72,7 @@ You find the controls at the top right of the header. Which button appears depen
 1. **Choose shut down**\
    Click **Shut Down**. The **Confirm Shutdown** dialog opens.
 
-   ![Buttons at the top right of a running rootserver with the "Shut Down" button highlighted next to the "More" dropdown](images/02-herunterfahren.en.webp)
+   ![Buttons at the top right of a running rootserver with the "Shut Down" button highlighted next to the "Actions" dropdown](images/02-herunterfahren.en.webp)
 
 2. **Confirm**\
    Click **Shutdown** in the dialog. The server now shuts down cleanly.
@@ -88,12 +88,12 @@ You find the controls at the top right of the header. Which button appears depen
 ## Restart the server
 
 1. **Open the dropdown**\
-   Click the **More** dropdown at the top right.
+   Click the **Actions** dropdown at the top right.
 
 2. **Choose restart**\
    Select **Restart**. The entry only appears while your server is running and no other action is in progress.
 
-   ![Open "More" dropdown of a running rootserver with the "Restart" entry highlighted](images/04-aktionen-neustarten.en.webp)
+   ![Open "Actions" dropdown of a running rootserver with the "Restart" entry highlighted](images/04-aktionen-neustarten.en.webp)
 
 3. **Confirm**\
    Click **Restart** in the **Confirm Restart** dialog.
@@ -118,7 +118,7 @@ The buttons are greyed out or hidden, or an action is refused, when:
 The display name is the name your server has in the dashboard. Nothing changes on the server itself, not even the hostname.
 
 1. **Open the dialog**\
-   Click the name of your server in the header, or open the **More** dropdown and select **Change Display Name**.
+   Click the name of your server in the header, or open the **Actions** dropdown and select **Change Display Name**.
 
 2. **Enter the name**\
    Enter the new name in the **Display Name** field. It must be between 3 and 100 characters long.

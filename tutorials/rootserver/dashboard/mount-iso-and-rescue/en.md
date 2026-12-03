@@ -63,7 +63,7 @@ As long as an ISO is mounted, your server boots from that ISO and not from its d
    Click the screen icon **Console** in the header. There you operate the booted ISO.
 
 > [!NOTE]
-> If you mount an ISO while the server is running, the message points this out: "The server only picks this up on its next stop and start; rebooting from inside the guest is not enough." Then stop and start the server through the dashboard. **Restart** in the **More** dropdown also stops and starts the server, so it counts too.
+> If you mount an ISO while the server is running, the message points this out: "The server only picks this up on its next stop and start; rebooting from inside the guest is not enough." Then stop and start the server through the dashboard. **Restart** in the **Actions** dropdown also stops and starts the server, so it counts too.
 
 ## Use a rescue system
 
