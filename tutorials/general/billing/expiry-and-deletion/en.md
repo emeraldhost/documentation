@@ -69,7 +69,7 @@ If the previous price was too high for you or you need more power, you can react
 1. **Turn on the configuration switch**\
    In the **Renew Server** dialog, choose the runtime you want in the **Runtime** step. Below it, in the **Configuration** section, click the card **Adjust the configuration before renewing** so that its switch is on. This adds the **Configuration** step. If you open the dialog from the **Dashboard**, the card appears after a short moment. Click **Next**.
 
-   !["Renew Server" dialog of an expired gameserver at the "Runtime" step with the switched-on card "Adjust the configuration before renewing" in the "Configuration" section (1) and the "Next" button (2) highlighted](images/02-konfiguration-vor-dem-verlaengern-anpassen.webp)
+   !["Renew Server" dialog of an expired gameserver at the "Runtime" step with the switched-on card "Adjust the configuration before renewing" in the "Configuration" section (1) and the "Next" button (2) highlighted](images/02-konfiguration-vor-dem-verlaengern-anpassen.en.webp)
 
 2. **Choose the resources**\
    In the new **Configuration** step you set the resources your server is reactivated with. You get the same options as in **Change Resources**, just without the performance class. **New monthly price** shows the new price with the previous one below it. A notice tells you whether your balance covers this selection. Click **Next**.
