@@ -6,7 +6,7 @@ description: "Add mods to a Valheim server"
 tags: []
 date: "2026-03-10"
 visibility: "public"
-updated: "2026-10-19"
+updated: "2026-12-04"
 cta: "gameserver"
 product_keys: ["valheim"]
 author: "EmeraldHost Team"
@@ -19,22 +19,24 @@ sort: 4
 related: ["gameserver/valheim/download-savegame", "gameserver/valheim/install-bepinex", "gameserver/valheim/add-savegame", "gameserver/valheim/change-branch"]
 ---
 
-Valheim mods are based on the **BepInEx** framework. You can only use mods on the **Valheim BepInEx** product, where BepInEx is already installed. A regular Valheim server does not load mods. Learn more under [Install BepInEx](/tutorials/gameserver/valheim/install-bepinex).
+Valheim mods are based on the **BepInEx** framework. For your server to load mods, you turn on BepInEx in the **Config Editor** with the **BepInEx (mod loader)** setting. To learn how, see [Install BepInEx](/tutorials/gameserver/valheim/install-bepinex). While the setting is off, your server starts without mods.
 
 > [!WARNING]
 > Stop your server before adding mods. After a game update, mods may be incompatible and cause crashes.
 
-1. **Download mods**\
+1. **Turn on BepInEx**\
+   Turn on the **BepInEx (mod loader)** setting in the **Mods** category of the **Config Editor** and start your server once. It installs BepInEx and creates the `/BepInEx/plugins/` folder. If you have a server with the former **Valheim BepInEx** product, skip this step: it always starts with BepInEx.
+
+   ![Config Editor, "Mods" card: the "BepInEx (mod loader)" setting with its switch set to "On" is highlighted](images/01-bepinex-einschalten.en.webp)
+
+2. **Download mods**\
    Download the desired mods from [Thunderstore](https://thunderstore.io/c/valheim/) or [Nexus Mods](https://www.nexusmods.com/valheim).
 
-2. **Stop the server**\
+3. **Stop the server**\
    Stop your server via the dashboard.
 
-3. **Connect via SFTP**\
-   Connect to your server via [SFTP](/tutorials/gameserver/establish-sftp-connection).
-
 4. **Upload mod files**\
-   Extract the mod and upload the `.dll` file(s) to the following directory:
+   Extract the mod and upload the `.dll` file(s) via [SFTP](/tutorials/gameserver/establish-sftp-connection) or the dashboard's **File Manager** to the following directory:
 
    ```text
    /BepInEx/plugins/
@@ -54,7 +56,7 @@ Valheim mods are based on the **BepInEx** framework. You can only use mods on th
    Start your server.
 
 > [!IMPORTANT]
-> All players must have the **same mods** installed locally to join the server. Players need to install BepInEx and the mods in their local Valheim directory as well.
+> Many mods also have to be installed by the players themselves. Whether this applies to a mod is usually stated on its page on Thunderstore or Nexus Mods. Players then install BepInEx and these mods in their local Valheim directory as well.
 
 > [!NOTE]
-> Some mods automatically create configuration files under `/BepInEx/config/` on first startup. You can adjust these to customize the mods to your liking.
+> Some mods automatically create configuration files under `/BepInEx/config/` on first startup. You can adjust these to customize the mods to your liking. Your server does not change your mods or their configuration files on start.
