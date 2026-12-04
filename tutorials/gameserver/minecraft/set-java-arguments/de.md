@@ -45,7 +45,7 @@ Ein Java-Flag-Paket ist eine fertige Sammlung von Java-Flags, die vor allem die 
    Klicke auf **Prüfen und speichern**. Läuft Dein Server, wähle im Dialog **Änderungen speichern** unter **Beim Speichern** die Option **Neu starten** und bestätige mit **Stoppen, speichern und starten**. Ist Dein Server gestoppt, gilt das Paket beim nächsten Start.
 
 > [!NOTE]
-> Trage die Flags eines Pakets nicht zusätzlich als eigene Java-Parameter ein. Doppelte oder widersprüchliche Flags können den Start verhindern.
+> Trage die Flags eines Pakets nicht zusätzlich als eigene Java-Parameter ein. Doppelte Flags bringen nichts, widersprüchliche Flags können den Start verhindern.
 
 ## Eigene Java- und Server-Parameter eintragen
 
@@ -54,7 +54,7 @@ Die beiden Einstellungen findest Du nur im **Expertenmodus**, in der Kategorie *
 | Einstellung | Was sie macht |
 | ----------- | ------------- |
 | **Zusätzliche Java-Parameter** | Werden beim Start vor `-jar` an Java übergeben, z.B. `-Dfml.readTimeout=180`, damit Spieler bei einem großen Forge-Modpack beim Beitreten nicht in eine Zeitüberschreitung laufen. |
-| **Zusätzliche Server-Parameter** | Werden beim Start nach `nogui` an den Server selbst übergeben, z.B. `--forceUpgrade`, das Vanilla und Paper die Welt beim Start auf die aktuelle Minecraft-Version umwandeln lässt. |
+| **Zusätzliche Server-Parameter** | Werden beim Start nach `nogui` an den Server selbst übergeben, z.B. `--forceUpgrade`, das Vanilla und Paper die Welt beim Start auf die aktuelle Minecraft-Version umwandeln lässt. Weil das bei jedem Start passiert, entfernst Du so einen Parameter nach dem Umwandeln wieder. |
 
 1. **Expertenmodus einschalten**\
    Öffne den **Config-Editor** und klicke oben auf **Expertenmodus**. Wie die beiden Modi funktionieren, zeigt [Config-Editor nutzen](/tutorials/gameserver/use-config-editor).
@@ -67,7 +67,7 @@ Die beiden Einstellungen findest Du nur im **Expertenmodus**, in der Kategorie *
 3. **Prüfen und speichern**\
    Klicke auf **Prüfen und speichern** und wähle bei laufendem Server **Neu starten**. Die Parameter gelten ab dem nächsten Start.
 
-Jeder Parameter wird genau so übergeben, wie Du ihn einträgst. Zeichen wie `"`, `$` oder `;` haben keine besondere Bedeutung, sondern landen als Teil des Parameters bei Java. Brauchst Du einen Wert mit Leerzeichen, schreibst Du die Parameter in eine Textdatei im Server-Ordner und trägst bei **Zusätzliche Java-Parameter** `@` und den Dateinamen ein, z.B. `@meine-args.txt`.
+Jeder Parameter wird genau so übergeben, wie Du ihn einträgst. Zeichen wie `"`, `$` oder `;` haben keine besondere Bedeutung, sondern landen als Teil des Parameters bei Java. Brauchst Du einen Wert mit Leerzeichen, schreibst Du die Parameter in eine Textdatei im Server-Ordner und trägst bei **Zusätzliche Java-Parameter** `@` und den Dateinamen ein, z.B. `@meine-args.txt`. Solche Dateien versteht Java erst ab Version 9.
 
 Willst Du einen Parameter wieder loswerden, löschst Du ihn aus dem Feld, speicherst und startest den Server neu.
 
@@ -84,10 +84,10 @@ Du musst dafür nichts einstellen. Deine **Zusätzlichen Java-Parameter** kommen
 ## Fehlerbehebung
 
 - **Der Server startet nach der Änderung nicht mehr**\
-  Ein falsch geschriebener oder unbekannter Parameter verhindert den Start. In der Konsole steht dann z.B. `Unrecognized option` oder `Error: Could not create the Java Virtual Machine.`. Entferne den zuletzt eingetragenen Parameter wieder, speichere und starte den Server neu. Stammt der Fehler aus einer Argument-Datei, korrigiere oder entferne die Zeile dort.
+  Ein falsch geschriebener oder unbekannter Parameter verhindert den Start. In der Konsole steht dann z.B. `Unrecognized option`, `Unrecognized VM option` oder `Error: Could not create the Java Virtual Machine.`. Entferne den zuletzt eingetragenen Parameter wieder, speichere und starte den Server neu. Stammt der Fehler aus einer Argument-Datei, korrigiere oder entferne die Zeile dort.
 
 - **Mehr Arbeitsspeicher lässt sich so nicht einstellen**\
-  Den Arbeitsspeicher legt immer Dein Paket fest. Ein eigenes `-Xmx` in den Java-Parametern oder in einer Argument-Datei wird davon überschrieben. Wie viel Prozent davon Java nutzen darf, stellst Du im **Expertenmodus** in der Kategorie **Server-Software** bei **Arbeitsspeicher für Java** ein. Brauchst Du mehr, erhöhst Du den RAM über **Ressourcen ändern**, siehe [Ressourcen ändern](/tutorials/gameserver/change-resources).
+  Wie viel Arbeitsspeicher Java bekommt, richtet sich immer nach dem gebuchten RAM Deines Servers. Ein eigenes `-Xmx` in den Java-Parametern oder in einer Argument-Datei wird davon überschrieben. Wie viel Prozent des RAM Java nutzen darf, stellst Du im **Expertenmodus** in der Kategorie **Server-Software** bei **Arbeitsspeicher für Java** ein. Brauchst Du mehr, erhöhst Du den RAM über **Ressourcen ändern**, siehe [Ressourcen ändern](/tutorials/gameserver/change-resources).
 
 - **Ein Parameter kommt nicht so an, wie Du ihn eingetragen hast**\
   Prüfe, ob Du Anführungszeichen gesetzt hast. Sie werden nicht entfernt, sondern als Teil des Parameters übergeben. Trage den Parameter ohne Anführungszeichen ein oder nutze für Werte mit Leerzeichen eine Argument-Datei.

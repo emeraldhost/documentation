@@ -45,7 +45,7 @@ A Java flag preset is a ready-made set of Java flags that mainly tunes Java's ga
    Click **Review and save**. If your server is running, choose **Restart** under **When saving** in the **Save changes** dialog and confirm with **Stop, save and start**. If your server is stopped, the preset applies on the next start.
 
 > [!NOTE]
-> Don't add the flags of a preset again as your own Java arguments. Duplicate or conflicting flags can keep the server from starting.
+> Don't add the flags of a preset again as your own Java arguments. Duplicate flags don't help, conflicting flags can keep the server from starting.
 
 ## Add your own Java and server arguments
 
@@ -54,7 +54,7 @@ You only find these two settings in **Expert mode**, in the **Server software** 
 | Setting | What it does |
 | ------- | ------------ |
 | **Additional Java arguments** | Passed to Java before `-jar` on start, e.g. `-Dfml.readTimeout=180`, so players don't run into a timeout when joining a large Forge modpack. |
-| **Additional server arguments** | Passed to the server itself after `nogui` on start, e.g. `--forceUpgrade`, which makes Vanilla and Paper convert the world to the current Minecraft version on start. |
+| **Additional server arguments** | Passed to the server itself after `nogui` on start, e.g. `--forceUpgrade`, which makes Vanilla and Paper convert the world to the current Minecraft version on start. Because this happens on every start, remove such an argument again after the conversion. |
 
 1. **Switch to expert mode**\
    Open the **Config Editor** and click **Expert mode** at the top. [Use the Config Editor](/tutorials/gameserver/use-config-editor) explains both modes.
@@ -67,7 +67,7 @@ You only find these two settings in **Expert mode**, in the **Server software** 
 3. **Review and save**\
    Click **Review and save** and choose **Restart** if your server is running. The arguments apply from the next start.
 
-Every argument is passed exactly as you enter it. Characters such as `"`, `$` or `;` have no special meaning and reach Java as part of the argument. If you need a value with spaces, write the arguments into a text file in the server folder and enter `@` followed by the file name under **Additional Java arguments**, e.g. `@my-args.txt`.
+Every argument is passed exactly as you enter it. Characters such as `"`, `$` or `;` have no special meaning and reach Java as part of the argument. If you need a value with spaces, write the arguments into a text file in the server folder and enter `@` followed by the file name under **Additional Java arguments**, e.g. `@my-args.txt`. Java only understands such files from version 9 on.
 
 To get rid of an argument, delete it from the field, save and restart the server.
 
@@ -84,10 +84,10 @@ You don't have to set anything for this. Your **Additional Java arguments** are 
 ## Troubleshooting
 
 - **The server no longer starts after the change**\
-  A misspelled or unknown argument keeps the server from starting. The console then shows e.g. `Unrecognized option` or `Error: Could not create the Java Virtual Machine.`. Remove the argument you added last, save and restart the server. If the error comes from an argument file, correct or remove the line there.
+  A misspelled or unknown argument keeps the server from starting. The console then shows e.g. `Unrecognized option`, `Unrecognized VM option` or `Error: Could not create the Java Virtual Machine.`. Remove the argument you added last, save and restart the server. If the error comes from an argument file, correct or remove the line there.
 
 - **You cannot raise the memory this way**\
-  The memory is always set by your plan. Your own `-Xmx` in the Java arguments or in an argument file is overridden by it. How many percent of it Java may use is set in **Expert mode** in the **Server software** category under **Memory for Java**. If you need more, increase the RAM via **Change Resources**, see [Change Resources](/tutorials/gameserver/change-resources).
+  The memory is always set by your plan. Your own `-Xmx` in the Java arguments or in an argument file is overridden by it. The percentage of it Java may use is set in **Expert mode** in the **Server software** category under **Memory for Java**. If you need more, increase the RAM via **Change Resources**, see [Change Resources](/tutorials/gameserver/change-resources).
 
 - **An argument does not arrive the way you entered it**\
   Check whether you used quotation marks. They are not removed but passed as part of the argument. Enter the argument without quotation marks, or use an argument file for values with spaces.
