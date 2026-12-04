@@ -25,7 +25,7 @@ V Rising mods are based on the mod framework **BepInEx**. For your server to loa
 > Stop your server before adding mods. After a game update, mods may be incompatible and cause crashes.
 
 1. **Turn on BepInEx**\
-   Turn on the **BepInEx (mod loader)** setting in the **Mods** category of the **Config Editor** and start your server once. It installs BepInEx and creates the `BepInEx/plugins` folder. This first start takes a few minutes longer.
+   Turn on the **BepInEx (mod loader)** setting in the **Mods** category of the **Config Editor** and start your server once. It installs BepInEx and creates the `BepInEx/plugins` folder. This first start takes a few minutes longer. If you have a server with the former **V Rising BepInEx** product, skip this step: it always starts with BepInEx.
 
 2. **Download mods**\
    Download the desired mods from [Thunderstore](https://thunderstore.io/c/v-rising/) or [Nexus Mods](https://www.nexusmods.com/vrising), for example.
@@ -44,7 +44,7 @@ V Rising mods are based on the mod framework **BepInEx**. For your server to loa
    Start your server.
 
 > [!IMPORTANT]
-> Some mods must be installed on the players' side as well so they can join your server, others only run on the server. What applies to a mod is usually stated on its page on Thunderstore or Nexus Mods.
+> Some mods also need to be installed by the players, others only run on the server. What applies to a mod is usually stated on its page on Thunderstore or Nexus Mods.
 
 > [!NOTE]
 > Some mods automatically create configuration files under `BepInEx/config` on first startup. You can adjust these to customize the mods to your liking. Your server does not change your mods or their configuration files on start.

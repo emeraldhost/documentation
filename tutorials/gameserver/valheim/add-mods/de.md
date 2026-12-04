@@ -22,10 +22,10 @@ related: ["gameserver/valheim/download-savegame", "gameserver/valheim/install-be
 Valheim Mods basieren auf dem **BepInEx**-Framework. Damit Dein Server Mods lädt, schaltest Du BepInEx im **Config-Editor** mit der Einstellung **BepInEx (Mod-Loader)** ein. Wie das geht, erfährst Du unter [BepInEx installieren](/tutorials/gameserver/valheim/install-bepinex). Ist die Einstellung aus, startet Dein Server ohne Mods.
 
 > [!WARNING]
-> Stoppe Deinen Server bevor Du Mods hinzufügst. Nach einem Spielupdate können Mods inkompatibel sein und Abstürze verursachen.
+> Stoppe Deinen Server, bevor Du Mods hinzufügst. Nach einem Spielupdate können Mods inkompatibel sein und Abstürze verursachen.
 
 1. **BepInEx einschalten**\
-   Schalte im **Config-Editor** in der Kategorie **Mods** die Einstellung **BepInEx (Mod-Loader)** ein und starte Deinen Server einmal. Dabei installiert er BepInEx und legt den Ordner `/BepInEx/plugins/` an.
+   Schalte im **Config-Editor** in der Kategorie **Mods** die Einstellung **BepInEx (Mod-Loader)** ein und starte Deinen Server einmal. Dabei installiert er BepInEx und legt den Ordner `/BepInEx/plugins/` an. Hast Du einen Server mit dem früheren Produkt **Valheim BepInEx**, überspringe diesen Schritt: Er startet immer mit BepInEx.
 
 2. **Mods herunterladen**\
    Lade die gewünschten Mods von [Thunderstore](https://thunderstore.io/c/valheim/) oder [Nexus Mods](https://www.nexusmods.com/valheim) herunter.
@@ -54,7 +54,7 @@ Valheim Mods basieren auf dem **BepInEx**-Framework. Damit Dein Server Mods läd
    Starte Deinen Server.
 
 > [!IMPORTANT]
-> Viele Mods müssen auch bei den Spielern installiert sein, damit sie Deinem Server beitreten können. Ob das für einen Mod gilt, steht in der Regel auf seiner Seite bei Thunderstore oder Nexus Mods. Spieler installieren BepInEx und diese Mods dann ebenfalls in ihrem lokalen Valheim-Verzeichnis.
+> Viele Mods müssen auch die Spieler selbst installieren. Ob das für einen Mod gilt, steht in der Regel auf seiner Seite bei Thunderstore oder Nexus Mods. Spieler installieren BepInEx und diese Mods dann ebenfalls in ihrem lokalen Valheim-Verzeichnis.
 
 > [!NOTE]
 > Einige Mods erstellen beim ersten Start automatisch Konfigurationsdateien unter `/BepInEx/config/`. Diese kannst Du anpassen, um die Mods nach Deinen Wünschen einzustellen. Dein Server ändert Deine Mods und ihre Konfigurationsdateien beim Start nicht.

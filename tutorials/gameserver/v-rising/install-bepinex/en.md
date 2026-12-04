@@ -21,7 +21,7 @@ related: ["gameserver/v-rising/add-mods", "gameserver/v-rising/download-savegame
 
 **BepInEx** is the mod framework V Rising mods are built on. Without BepInEx, your server does not load any mods.
 
-On your V Rising server, you turn on BepInEx in the **Config Editor**. You don't need to upload BepInEx for this: while the setting is on, your server installs the [BepInExPack V Rising](https://thunderstore.io/c/v-rising/p/BepInEx/BepInExPack_V_Rising/) itself or brings it up to date on every start and starts with BepInEx. The setting is off by default.
+On your V Rising server, you turn on BepInEx in the **Config Editor**. You don't need to upload BepInEx for this: while the setting is on, your server installs the [BepInExPack V Rising](https://thunderstore.io/c/v-rising/p/BepInEx/BepInExPack_V_Rising/) itself or updates it to the version we provide on every start and starts with BepInEx. If you uploaded a newer version yourself, it keeps that one. The setting is off by default.
 
 ## Turn On BepInEx
 

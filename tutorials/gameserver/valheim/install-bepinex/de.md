@@ -21,7 +21,7 @@ related: ["gameserver/valheim/add-admin", "gameserver/valheim/download-savegame"
 
 **BepInEx** ist das Mod-Framework für Valheim. Ohne BepInEx lädt Dein Server keine Mods.
 
-Auf Deinem Valheim Server schaltest Du BepInEx im **Config-Editor** ein. Hochladen musst Du BepInEx dafür nicht: Ist die Einstellung an, installiert Dein Server BepInEx bei jedem Start selbst oder bringt es auf den neuesten Stand und startet mit BepInEx. Standardmäßig ist die Einstellung aus.
+Auf Deinem Valheim Server schaltest Du BepInEx im **Config-Editor** ein. Hochladen musst Du BepInEx dafür nicht: Ist die Einstellung an, installiert Dein Server BepInEx bei jedem Start selbst oder aktualisiert es auf die Version, die wir bereitstellen, und startet mit BepInEx. Eine neuere Version, die Du selbst hochgeladen hast, behält er. Standardmäßig ist die Einstellung aus.
 
 ## BepInEx einschalten
 

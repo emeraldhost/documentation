@@ -22,10 +22,10 @@ related: ["gameserver/v-rising/add-admin", "gameserver/v-rising/download-savegam
 Mods für V Rising basieren auf dem Mod-Framework **BepInEx**. Damit Dein Server Mods lädt, schaltest Du BepInEx im **Config-Editor** mit der Einstellung **BepInEx (Mod-Loader)** ein. Wie das geht, erfährst Du unter [BepInEx installieren](/tutorials/gameserver/v-rising/install-bepinex). Ist die Einstellung aus, startet Dein Server ohne Mods.
 
 > [!WARNING]
-> Stoppe Deinen Server bevor Du Mods hinzufügst. Nach einem Spielupdate können Mods inkompatibel sein und Abstürze verursachen.
+> Stoppe Deinen Server, bevor Du Mods hinzufügst. Nach einem Spielupdate können Mods inkompatibel sein und Abstürze verursachen.
 
 1. **BepInEx einschalten**\
-   Schalte im **Config-Editor** in der Kategorie **Mods** die Einstellung **BepInEx (Mod-Loader)** ein und starte Deinen Server einmal. Dabei installiert er BepInEx und legt den Ordner `BepInEx/plugins` an. Dieser erste Start dauert einige Minuten länger.
+   Schalte im **Config-Editor** in der Kategorie **Mods** die Einstellung **BepInEx (Mod-Loader)** ein und starte Deinen Server einmal. Dabei installiert er BepInEx und legt den Ordner `BepInEx/plugins` an. Dieser erste Start dauert einige Minuten länger. Hast Du einen Server mit dem früheren Produkt **V Rising BepInEx**, überspringe diesen Schritt: Er startet immer mit BepInEx.
 
 2. **Mods herunterladen**\
    Lade die gewünschten Mods zum Beispiel von [Thunderstore](https://thunderstore.io/c/v-rising/) oder [Nexus Mods](https://www.nexusmods.com/vrising) herunter.
@@ -44,7 +44,7 @@ Mods für V Rising basieren auf dem Mod-Framework **BepInEx**. Damit Dein Server
    Starte Deinen Server.
 
 > [!IMPORTANT]
-> Manche Mods müssen auch bei den Spielern installiert sein, damit sie Deinem Server beitreten können, andere laufen nur auf dem Server. Was für einen Mod gilt, steht in der Regel auf seiner Seite bei Thunderstore oder Nexus Mods.
+> Manche Mods brauchen zusätzlich eine Installation bei den Spielern, andere laufen nur auf dem Server. Was für einen Mod gilt, steht in der Regel auf seiner Seite bei Thunderstore oder Nexus Mods.
 
 > [!NOTE]
 > Einige Mods erstellen beim ersten Start automatisch Konfigurationsdateien unter `BepInEx/config`. Diese kannst Du anpassen, um die Mods nach Deinen Wünschen einzustellen. Dein Server ändert Deine Mods und ihre Konfigurationsdateien beim Start nicht.

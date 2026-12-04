@@ -25,7 +25,7 @@ Valheim mods are based on the **BepInEx** framework. For your server to load mod
 > Stop your server before adding mods. After a game update, mods may be incompatible and cause crashes.
 
 1. **Turn on BepInEx**\
-   Turn on the **BepInEx (mod loader)** setting in the **Mods** category of the **Config Editor** and start your server once. It installs BepInEx and creates the `/BepInEx/plugins/` folder.
+   Turn on the **BepInEx (mod loader)** setting in the **Mods** category of the **Config Editor** and start your server once. It installs BepInEx and creates the `/BepInEx/plugins/` folder. If you have a server with the former **Valheim BepInEx** product, skip this step: it always starts with BepInEx.
 
 2. **Download mods**\
    Download the desired mods from [Thunderstore](https://thunderstore.io/c/valheim/) or [Nexus Mods](https://www.nexusmods.com/valheim).
@@ -54,7 +54,7 @@ Valheim mods are based on the **BepInEx** framework. For your server to load mod
    Start your server.
 
 > [!IMPORTANT]
-> Many mods must be installed on the players' side as well so they can join your server. Whether this applies to a mod is usually stated on its page on Thunderstore or Nexus Mods. Players then install BepInEx and these mods in their local Valheim directory as well.
+> Many mods also have to be installed by the players themselves. Whether this applies to a mod is usually stated on its page on Thunderstore or Nexus Mods. Players then install BepInEx and these mods in their local Valheim directory as well.
 
 > [!NOTE]
 > Some mods automatically create configuration files under `/BepInEx/config/` on first startup. You can adjust these to customize the mods to your liking. Your server does not change your mods or their configuration files on start.
