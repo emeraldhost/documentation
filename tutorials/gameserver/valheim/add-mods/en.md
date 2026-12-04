@@ -16,10 +16,10 @@ author_description: "The EmeraldHost team shares its knowledge so you get the mo
 available_languages: ["de", "en"]
 short_title: "Add Mods"
 sort: 4
-related: ["gameserver/valheim/download-savegame", "gameserver/valheim/install-bepinex", "gameserver/valheim/add-savegame", "gameserver/valheim/change-branch"]
+related: ["gameserver/valheim/download-savegame", "gameserver/valheim/enable-bepinex", "gameserver/valheim/add-savegame", "gameserver/valheim/change-branch"]
 ---
 
-Valheim mods are based on the **BepInEx** framework. For your server to load mods, you turn on BepInEx in the **Config Editor** with the **BepInEx (mod loader)** setting. To learn how, see [Install BepInEx](/tutorials/gameserver/valheim/install-bepinex). While the setting is off, your server starts without mods.
+Valheim mods are based on the **BepInEx** framework. For your server to load mods, you turn on BepInEx in the **Config Editor** with the **BepInEx (mod loader)** setting. To learn how, see [Enable BepInEx](/tutorials/gameserver/valheim/enable-bepinex). While the setting is off, your server starts without mods.
 
 > [!WARNING]
 > Stop your server before adding mods. After a game update, mods may be incompatible and cause crashes.

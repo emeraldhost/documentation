@@ -1,7 +1,7 @@
 ---
-slug: "install-bepinex"
+slug: "enable-bepinex"
 language: "en"
-title: "How to Install BepInEx on Your Valheim Server"
+title: "How to Enable BepInEx on Your Valheim Server"
 description: "Turn on BepInEx in the Config Editor and use mods on a Valheim server"
 tags: []
 date: "2026-04-10"
@@ -14,7 +14,8 @@ author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
 author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
 available_languages: ["de", "en"]
-short_title: "Install BepInEx"
+short_title: "Enable BepInEx"
+redirect_from: ["gameserver/valheim/install-bepinex"]
 sort: 3
 related: ["gameserver/valheim/add-admin", "gameserver/valheim/download-savegame", "gameserver/valheim/add-mods", "gameserver/valheim/add-savegame"]
 ---

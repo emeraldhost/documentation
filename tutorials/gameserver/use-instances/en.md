@@ -15,7 +15,7 @@ author_description: "The EmeraldHost team shares its knowledge so you get the mo
 available_languages: ["de", "en"]
 short_title: "Use Instances"
 sort: 20
-related: ["gameserver/create-backup", "gameserver/server-overview-and-power", "gameserver/change-resources", "gameserver/valheim/install-bepinex"]
+related: ["gameserver/create-backup", "gameserver/server-overview-and-power", "gameserver/change-resources", "gameserver/valheim/enable-bepinex"]
 ---
 
 With **Instances** you create multiple game instances on one server. This lets you switch between different worlds and savegames and rename or reinstall instances without losing any data.

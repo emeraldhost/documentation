@@ -1,7 +1,7 @@
 ---
-slug: "bepinex-installieren"
+slug: "bepinex-aktivieren"
 language: "de"
-title: "So installierst Du BepInEx auf Deinem V Rising Server"
+title: "So aktivierst Du BepInEx auf Deinem V Rising Server"
 description: "BepInEx im Config-Editor einschalten und Mods auf einem V Rising Server nutzen"
 tags: []
 date: "2026-04-10"
@@ -14,7 +14,8 @@ author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
 author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
 available_languages: ["de", "en"]
-short_title: "BepInEx installieren"
+short_title: "BepInEx aktivieren"
+redirect_from: ["gameserver/v-rising/bepinex-installieren", "gameserver/v-rising/install-bepinex"]
 sort: 3
 related: ["gameserver/v-rising/add-mods", "gameserver/v-rising/download-savegame", "gameserver/v-rising/add-savegame", "gameserver/v-rising/change-game-settings"]
 ---

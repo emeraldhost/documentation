@@ -16,7 +16,7 @@ author_description: "The EmeraldHost team shares its knowledge so you get the mo
 available_languages: ["de", "en"]
 short_title: "Add Savegame"
 sort: 5
-related: ["gameserver/valheim/install-bepinex", "gameserver/valheim/add-mods", "gameserver/valheim/change-branch", "gameserver/valheim/change-backup-settings"]
+related: ["gameserver/valheim/enable-bepinex", "gameserver/valheim/add-mods", "gameserver/valheim/change-branch", "gameserver/valheim/change-backup-settings"]
 ---
 
 You can transfer a local save to your server to continue playing with an existing world.

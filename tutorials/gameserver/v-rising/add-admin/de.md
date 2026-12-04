@@ -16,7 +16,7 @@ author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste 
 available_languages: ["de", "en"]
 short_title: "Admin hinzufügen"
 sort: 1
-related: ["gameserver/v-rising/add-mods", "gameserver/v-rising/download-savegame", "gameserver/v-rising/install-bepinex", "gameserver/v-rising/add-savegame"]
+related: ["gameserver/v-rising/add-mods", "gameserver/v-rising/download-savegame", "gameserver/v-rising/enable-bepinex", "gameserver/v-rising/add-savegame"]
 ---
 
 Die Admins Deines V Rising Servers stehen in der Datei `adminlist.txt` im Ordner `save-data/Settings`, eine SteamID64 pro Zeile. Am einfachsten bearbeitest Du die Liste im **Config-Editor**.
