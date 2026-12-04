@@ -6,7 +6,7 @@ description: "Mods auf einem V Rising Server hinzufügen"
 tags: []
 date: "2026-04-10"
 visibility: "public"
-updated: "2026-12-03"
+updated: "2026-12-04"
 cta: "gameserver"
 product_keys: ["v-rising"]
 author: "EmeraldHost Team"
@@ -19,12 +19,32 @@ sort: 5
 related: ["gameserver/v-rising/add-admin", "gameserver/v-rising/download-savegame", "gameserver/v-rising/install-bepinex", "gameserver/v-rising/add-savegame"]
 ---
 
-Mods für V Rising basieren auf dem Mod-Framework **BepInEx**. Mods findest Du zum Beispiel auf [Thunderstore](https://thunderstore.io/c/v-rising/) oder [Nexus Mods](https://www.nexusmods.com/vrising).
+Mods für V Rising basieren auf dem Mod-Framework **BepInEx**. Damit Dein Server Mods lädt, schaltest Du BepInEx im **Config-Editor** mit der Einstellung **BepInEx (Mod-Loader)** ein. Wie das geht, erfährst Du unter [BepInEx installieren](/tutorials/gameserver/v-rising/install-bepinex). Ist die Einstellung aus, startet Dein Server ohne Mods.
+
+> [!WARNING]
+> Stoppe Deinen Server bevor Du Mods hinzufügst. Nach einem Spielupdate können Mods inkompatibel sein und Abstürze verursachen.
+
+1. **BepInEx einschalten**\
+   Schalte im **Config-Editor** in der Kategorie **Mods** die Einstellung **BepInEx (Mod-Loader)** ein und starte Deinen Server einmal. Dabei installiert er BepInEx und legt den Ordner `BepInEx/plugins` an. Dieser erste Start dauert einige Minuten länger.
+
+2. **Mods herunterladen**\
+   Lade die gewünschten Mods zum Beispiel von [Thunderstore](https://thunderstore.io/c/v-rising/) oder [Nexus Mods](https://www.nexusmods.com/vrising) herunter.
+
+3. **Server stoppen**\
+   Stoppe Deinen Server über die Verwaltung.
+
+4. **Mod-Dateien hochladen**\
+   Entpacke den Mod und lade die `.dll`-Datei(en) per [SFTP](/tutorials/gameserver/establish-sftp-connection) oder über den **Datei-Browser** der Verwaltung in folgendes Verzeichnis hoch:
+
+   ```text
+   BepInEx/plugins/
+   ```
+
+5. **Server starten**\
+   Starte Deinen Server.
 
 > [!IMPORTANT]
-> Dein V Rising Server startet ohne BepInEx. Lädst Du BepInEx und Mods (z.B. `.dll`-Dateien im Ordner `BepInEx/plugins`) per SFTP hoch, bleiben die Dateien zwar liegen, der Server lädt sie beim Start aber nicht. Mods kannst Du auf Deinem V Rising Server deshalb derzeit nicht nutzen.
+> Manche Mods müssen auch bei den Spielern installiert sein, damit sie Deinem Server beitreten können, andere laufen nur auf dem Server. Was für einen Mod gilt, steht in der Regel auf seiner Seite bei Thunderstore oder Nexus Mods.
 
-Mehr dazu findest Du unter [BepInEx installieren](/tutorials/gameserver/v-rising/install-bepinex).
-
-> [!TIP]
-> Hast Du Fragen zu Mods auf Deinem V Rising Server, erstelle ein [Support-Ticket](https://emeraldhost.de/de/support).
+> [!NOTE]
+> Einige Mods erstellen beim ersten Start automatisch Konfigurationsdateien unter `BepInEx/config`. Diese kannst Du anpassen, um die Mods nach Deinen Wünschen einzustellen. Dein Server ändert Deine Mods und ihre Konfigurationsdateien beim Start nicht.

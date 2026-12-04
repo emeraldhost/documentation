@@ -6,7 +6,7 @@ description: "Create multiple game instances on one game server, rename them and
 tags: []
 date: "2026-10-20"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-04"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -20,7 +20,7 @@ related: ["gameserver/create-backup", "gameserver/server-overview-and-power", "g
 
 With **Instances** you create multiple game instances on one server. This lets you switch between different worlds and savegames and rename or reinstall instances without losing any data.
 
-You don't have to stick with the same game: when creating an instance, you can choose any game, e.g. an instance with Valheim or Valheim BepInEx on a Minecraft server.
+You don't have to stick with the same game: when creating an instance, you can choose any game, e.g. an instance with Valheim on a Minecraft server.
 
 ## Instance slots
 
