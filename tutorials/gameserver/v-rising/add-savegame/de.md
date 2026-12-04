@@ -16,7 +16,7 @@ author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste 
 available_languages: ["de", "en"]
 short_title: "Savegame hinzufügen"
 sort: 7
-related: ["gameserver/v-rising/download-savegame", "gameserver/v-rising/install-bepinex", "gameserver/v-rising/change-game-settings", "gameserver/v-rising/change-save-interval"]
+related: ["gameserver/v-rising/download-savegame", "gameserver/v-rising/enable-bepinex", "gameserver/v-rising/change-game-settings", "gameserver/v-rising/change-save-interval"]
 ---
 
 > [!CAUTION]

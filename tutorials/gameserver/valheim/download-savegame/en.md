@@ -16,7 +16,7 @@ author_description: "The EmeraldHost team shares its knowledge so you get the mo
 available_languages: ["de", "en"]
 short_title: "Download Savegame"
 sort: 2
-related: ["gameserver/valheim/add-admin", "gameserver/valheim/install-bepinex", "gameserver/valheim/add-mods", "gameserver/valheim/add-savegame"]
+related: ["gameserver/valheim/add-admin", "gameserver/valheim/enable-bepinex", "gameserver/valheim/add-mods", "gameserver/valheim/add-savegame"]
 ---
 
 You can download your server's savegame to your PC at any time – for example as an additional backup, to archive a world, or to move it to another server.

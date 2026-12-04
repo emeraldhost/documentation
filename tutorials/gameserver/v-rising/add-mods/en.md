@@ -16,10 +16,10 @@ author_description: "The EmeraldHost team shares its knowledge so you get the mo
 available_languages: ["de", "en"]
 short_title: "Add Mods"
 sort: 2
-related: ["gameserver/v-rising/add-admin", "gameserver/v-rising/download-savegame", "gameserver/v-rising/install-bepinex", "gameserver/v-rising/add-savegame"]
+related: ["gameserver/v-rising/add-admin", "gameserver/v-rising/download-savegame", "gameserver/v-rising/enable-bepinex", "gameserver/v-rising/add-savegame"]
 ---
 
-V Rising mods are based on the mod framework **BepInEx**. For your server to load mods, you turn on BepInEx in the **Config Editor** with the **BepInEx (mod loader)** setting. To learn how, see [Install BepInEx](/tutorials/gameserver/v-rising/install-bepinex). While the setting is off, your server starts without mods.
+V Rising mods are based on the mod framework **BepInEx**. For your server to load mods, you turn on BepInEx in the **Config Editor** with the **BepInEx (mod loader)** setting. To learn how, see [Enable BepInEx](/tutorials/gameserver/v-rising/enable-bepinex). While the setting is off, your server starts without mods.
 
 > [!WARNING]
 > Stop your server before adding mods. After a game update, mods may be incompatible and cause crashes.

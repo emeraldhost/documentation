@@ -16,7 +16,7 @@ author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste 
 available_languages: ["de", "en"]
 short_title: "Savegame herunterladen"
 sort: 6
-related: ["gameserver/v-rising/add-admin", "gameserver/v-rising/add-mods", "gameserver/v-rising/install-bepinex", "gameserver/v-rising/add-savegame"]
+related: ["gameserver/v-rising/add-admin", "gameserver/v-rising/add-mods", "gameserver/v-rising/enable-bepinex", "gameserver/v-rising/add-savegame"]
 ---
 
 Du kannst das Savegame Deines Servers jederzeit auf Deinen PC herunterladen – zum Beispiel als zusätzliche Sicherung, zum Archivieren eines Spielstands oder um ihn auf einen anderen Server zu übertragen.

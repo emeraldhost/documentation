@@ -16,7 +16,7 @@ author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste 
 available_languages: ["de", "en"]
 short_title: "Spieleinstellungen ändern"
 sort: 14
-related: ["gameserver/v-rising/install-bepinex", "gameserver/v-rising/add-savegame", "gameserver/v-rising/change-save-interval", "gameserver/v-rising/change-server-description"]
+related: ["gameserver/v-rising/enable-bepinex", "gameserver/v-rising/add-savegame", "gameserver/v-rising/change-save-interval", "gameserver/v-rising/change-server-description"]
 ---
 
 Die Spielregeln Deines V Rising Servers legst Du in der Verwaltung im **Config-Editor** fest. Du hast zwei Möglichkeiten: Du wählst eine fertige Voreinstellung von V Rising oder Du stellst die Spielregeln selbst ein.

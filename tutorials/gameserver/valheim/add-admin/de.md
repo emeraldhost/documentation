@@ -16,7 +16,7 @@ author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste 
 available_languages: ["de", "en"]
 short_title: "Admin hinzufügen"
 sort: 1
-related: ["gameserver/valheim/download-savegame", "gameserver/valheim/install-bepinex", "gameserver/valheim/add-mods", "gameserver/valheim/add-savegame"]
+related: ["gameserver/valheim/download-savegame", "gameserver/valheim/enable-bepinex", "gameserver/valheim/add-mods", "gameserver/valheim/add-savegame"]
 ---
 
 Admins dürfen auf Deinem Valheim Server im Spiel Befehle wie `kick` und `ban` nutzen. Der Server speichert sie in der Datei `adminlist.txt`, jeder Admin wird anhand seiner Spieler-ID erkannt. Am einfachsten trägst Du Admins auf der Seite **Spieler** Deiner Verwaltung ein.

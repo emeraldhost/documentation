@@ -15,7 +15,7 @@ author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste 
 available_languages: ["de", "en"]
 short_title: "Instanzen nutzen"
 sort: 20
-related: ["gameserver/create-backup", "gameserver/server-overview-and-power", "gameserver/change-resources", "gameserver/valheim/install-bepinex"]
+related: ["gameserver/create-backup", "gameserver/server-overview-and-power", "gameserver/change-resources", "gameserver/valheim/enable-bepinex"]
 ---
 
 Mit **Instanzen** legst Du mehrere Spiel-Instanzen auf einem Server an. So kannst Du zwischen verschiedenen Welten und Speicherständen wechseln, Instanzen umbenennen oder neu installieren, ohne dass dabei Daten verloren gehen.
