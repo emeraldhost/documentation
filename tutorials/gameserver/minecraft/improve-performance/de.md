@@ -6,7 +6,7 @@ description: "Performance auf einem Minecraft Java Edition Server verbessern"
 tags: []
 date: "2026-08-20"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-04"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -16,7 +16,7 @@ author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste 
 available_languages: ["de", "en"]
 short_title: "Performance verbessern"
 sort: 31
-related: ["gameserver/minecraft/fix-server-crashes", "gameserver/minecraft/grant-op-rights", "gameserver/minecraft/increase-slots", "gameserver/minecraft/install-mods"]
+related: ["gameserver/minecraft/fix-server-crashes", "gameserver/minecraft/set-java-arguments", "gameserver/minecraft/increase-slots", "gameserver/minecraft/install-mods"]
 ---
 
 Ruckelt Dein Minecraft Server, findest Du mit spark heraus, was die Leistung kostet. Danach drehst Du an den passenden Stellschrauben, zum Beispiel im **Config-Editor**.
@@ -126,6 +126,8 @@ Läuft Dein Server mit Paper oder Purpur, findest Du im **Config-Editor** im **E
 | **Chunk-Senderate** | Wie viele Chunks ein Spieler pro Sekunde bekommt. Höher lädt schneller und kostet Bandbreite |
 
 ![Config-Editor im Expertenmodus, Karte „Netzwerk und Leistung“: „Aktive Tiere bis“ mit 16 (1), „Aktive Monster bis“ mit 24 (2) und „Monster-Limit“ mit 50 (3) sind markiert](images/03-netzwerk-und-leistung.webp)
+
+Ganz oben in derselben Gruppe wählst Du das **Java-Flag-Paket**. Läuft Dein Server mit Paper oder Purpur, sorgt **Aikar’s Flags** für weniger Ruckler. Wann Du welches Paket wählst und wie Du eigene Java-Parameter einträgst, zeigt [Java-Parameter festlegen](/tutorials/gameserver/minecraft/set-java-arguments).
 
 Die Einstellung **Anti-Xray** in der Gruppe **Gameplay** versteckt Erze vor Xray-Mods und Texturpaketen, kostet aber etwas Leistung.
 

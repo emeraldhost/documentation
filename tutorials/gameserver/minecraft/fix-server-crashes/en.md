@@ -6,7 +6,7 @@ description: "Find and fix crashes on a Minecraft Java Edition server"
 tags: []
 date: "2026-08-20"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-04"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -27,7 +27,7 @@ Before you start troubleshooting, take a moment to identify what exactly is happ
 
 - **Crash**: The server suddenly shuts down or restarts on its own. That is what this guide is about.
 - **Lag**: The server keeps running, but everything stutters and responds with a delay. In that case, [Improve Performance](/tutorials/gameserver/minecraft/improve-performance) is the right guide for you.
-- **Server won't start at all**: If every start fails immediately, take a look at the console in the dashboard. Common causes are a [Minecraft EULA](/tutorials/gameserver/minecraft/accept-minecraft-eula) that has not been accepted yet or a Java version that doesn't match the Minecraft version. For both, the dashboard automatically shows you a dialog, see the next section.
+- **Server won't start at all**: If every start fails immediately, take a look at the console in the dashboard. Common causes are a [Minecraft EULA](/tutorials/gameserver/minecraft/accept-minecraft-eula) that has not been accepted yet or a Java version that doesn't match the Minecraft version. For both, the dashboard automatically shows you a dialog, see the next section. If you added your own Java or server arguments shortly before, remove them again, see [Set Java Arguments](/tutorials/gameserver/minecraft/set-java-arguments).
 
 ## Automatic dialogs in the dashboard
 

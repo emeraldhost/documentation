@@ -6,7 +6,7 @@ description: "Improve performance on a Minecraft Java Edition server"
 tags: []
 date: "2026-08-20"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-04"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -16,7 +16,7 @@ author_description: "The EmeraldHost team shares its knowledge so you get the mo
 available_languages: ["de", "en"]
 short_title: "Improve Performance"
 sort: 31
-related: ["gameserver/minecraft/fix-server-crashes", "gameserver/minecraft/grant-op-rights", "gameserver/minecraft/increase-slots", "gameserver/minecraft/install-mods"]
+related: ["gameserver/minecraft/fix-server-crashes", "gameserver/minecraft/set-java-arguments", "gameserver/minecraft/increase-slots", "gameserver/minecraft/install-mods"]
 ---
 
 If your Minecraft server lags, spark shows you what costs the performance. Then you adjust the right settings, for example in the **Config Editor**.
@@ -126,6 +126,8 @@ If your server runs Paper or Purpur, the **Config Editor** shows further values 
 | **Chunk send rate** | How many chunks a player gets per second. Higher loads faster and costs bandwidth |
 
 ![Config editor in expert mode, "Network and performance" card: "Active animals up to" with 16 (1), "Active monsters up to" with 24 (2) and "Monster limit" with 50 (3) are highlighted](images/03-netzwerk-und-leistung.en.webp)
+
+At the top of the same group, you choose the **Java flag preset**. If your server runs Paper or Purpur, **Aikar’s flags** give you fewer lag spikes. When to choose which preset and how to add your own Java arguments is shown in [Set Java Arguments](/tutorials/gameserver/minecraft/set-java-arguments).
 
 The **Anti-Xray** setting in the **Gameplay** group hides ores from X-ray mods and texture packs, but costs some performance.
 
