@@ -31,13 +31,15 @@ On your Valheim server, you turn on BepInEx in the **Config Editor**. You don't 
 2. **Turn on the setting**\
    Click the **Mods** category on the left under **Settings** and turn on **BepInEx (mod loader)**.
 
+   ![Config Editor, "Mods" card: the "BepInEx (mod loader)" setting with its switch set to "On" is highlighted](images/01-bepinex-einschalten.en.webp)
+
 3. **Review and save**\
    Click **Review and save**. If your server is running, choose **Restart** under **When saving** in the **Save changes** dialog and confirm with **Stop, save and start**. If your server is stopped, start it afterwards.
 
 On start, your server installs BepInEx and creates the folders `/BepInEx/plugins/` and `/BepInEx/config/`. You then upload your mods as `.dll` files to the `/BepInEx/plugins/` folder. To learn how, see [Add Mods](/tutorials/gameserver/valheim/add-mods).
 
 > [!NOTE]
-> Your mods in `/BepInEx/plugins/` and their settings in `/BepInEx/config/` stay unchanged on every start. The server only updates BepInEx itself, you update your mods yourself.
+> Your mods in `/BepInEx/plugins/` and their settings in `/BepInEx/config/` stay unchanged on every start. The server only updates BepInEx itself; you update your mods yourself.
 
 ## Turn Off BepInEx
 

@@ -31,6 +31,8 @@ Auf Deinem V Rising Server schaltest Du BepInEx im **Config-Editor** ein. Hochla
 2. **Einstellung einschalten**\
    Klicke links unter **Einstellungen** auf die Kategorie **Mods** und schalte **BepInEx (Mod-Loader)** ein.
 
+   ![Config-Editor, Karte „Mods“: die Einstellung „BepInEx (Mod-Loader)“ mit dem Schalter auf „An“ ist markiert](images/01-bepinex-einschalten.webp)
+
 3. **Prüfen und speichern**\
    Klicke auf **Prüfen und speichern**. Läuft Dein Server, wähle im Dialog **Änderungen speichern** unter **Beim Speichern** die Option **Neu starten** und bestätige mit **Stoppen, speichern und starten**. Ist Dein Server gestoppt, starte ihn anschließend.
 

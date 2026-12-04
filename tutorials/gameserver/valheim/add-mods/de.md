@@ -27,6 +27,8 @@ Valheim Mods basieren auf dem **BepInEx**-Framework. Damit Dein Server Mods läd
 1. **BepInEx einschalten**\
    Schalte im **Config-Editor** in der Kategorie **Mods** die Einstellung **BepInEx (Mod-Loader)** ein und starte Deinen Server einmal. Dabei installiert er BepInEx und legt den Ordner `/BepInEx/plugins/` an. Hast Du einen Server mit dem früheren Produkt **Valheim BepInEx**, überspringe diesen Schritt: Er startet immer mit BepInEx.
 
+   ![Config-Editor, Karte „Mods“: die Einstellung „BepInEx (Mod-Loader)“ mit dem Schalter auf „An“ ist markiert](images/01-bepinex-einschalten.webp)
+
 2. **Mods herunterladen**\
    Lade die gewünschten Mods von [Thunderstore](https://thunderstore.io/c/valheim/) oder [Nexus Mods](https://www.nexusmods.com/valheim) herunter.
 

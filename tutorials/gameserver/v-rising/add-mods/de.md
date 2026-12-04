@@ -27,6 +27,8 @@ Mods für V Rising basieren auf dem Mod-Framework **BepInEx**. Damit Dein Server
 1. **BepInEx einschalten**\
    Schalte im **Config-Editor** in der Kategorie **Mods** die Einstellung **BepInEx (Mod-Loader)** ein und starte Deinen Server einmal. Dabei installiert er BepInEx und legt den Ordner `BepInEx/plugins` an. Dieser erste Start dauert einige Minuten länger. Hast Du einen Server mit dem früheren Produkt **V Rising BepInEx**, überspringe diesen Schritt: Er startet immer mit BepInEx.
 
+   ![Config-Editor, Karte „Mods“: die Einstellung „BepInEx (Mod-Loader)“ mit dem Schalter auf „An“ ist markiert](images/01-bepinex-einschalten.webp)
+
 2. **Mods herunterladen**\
    Lade die gewünschten Mods zum Beispiel von [Thunderstore](https://thunderstore.io/c/v-rising/) oder [Nexus Mods](https://www.nexusmods.com/vrising) herunter.
 
