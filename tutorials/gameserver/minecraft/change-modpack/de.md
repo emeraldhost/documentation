@@ -6,7 +6,7 @@ description: "Ein Modpack von CurseForge oder Modrinth auf Deinem Minecraft Java
 tags: []
 date: "2023-10-16"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-04"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -82,6 +82,8 @@ Bei der Installation passiert Folgendes:
 - Der Server wird mit dem Modpack neu aufgesetzt.
 
 Danach zeigt die Seite **Modpacks** oben die Box **Aktuell installiertes Modpack** mit Name und Version des Modpacks, darunter Plattform und Minecraft-Version.
+
+Bringt das Modpack eine Datei mit Java-Parametern mit, z.B. `user_jvm_args.txt` bei Forge, verwendet Dein Server sie beim Start automatisch. Mehr dazu unter [Java-Parameter festlegen](/tutorials/gameserver/minecraft/set-java-arguments).
 
 ## Auf eine andere Version des Modpacks wechseln
 

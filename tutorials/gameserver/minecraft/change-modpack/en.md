@@ -6,7 +6,7 @@ description: "Install a modpack from CurseForge or Modrinth on your Minecraft Ja
 tags: []
 date: "2023-10-16"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-04"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -82,6 +82,8 @@ During the installation the following happens:
 - The server is set up again with the modpack.
 
 Afterwards the **Modpacks** page shows the **Currently Installed Modpack** box at the top with the name and version of the modpack, and the platform and Minecraft version below.
+
+If the modpack ships a file with Java arguments, e.g. `user_jvm_args.txt` on Forge, your server uses it automatically on start. Learn more in [Set Java Arguments](/tutorials/gameserver/minecraft/set-java-arguments).
 
 ## Switch to another version of the modpack
 

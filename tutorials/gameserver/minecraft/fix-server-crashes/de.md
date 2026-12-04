@@ -6,7 +6,7 @@ description: "Abstürze auf einem Minecraft Java Edition Server finden und beheb
 tags: []
 date: "2026-08-20"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-04"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -27,7 +27,7 @@ Bevor Du mit der Fehlersuche beginnst, ordne kurz ein, was genau passiert:
 
 - **Absturz (Crash)**: Der Server beendet sich plötzlich oder startet von selbst neu. Darum geht es in dieser Anleitung.
 - **Lag**: Der Server läuft weiter, aber alles ruckelt und reagiert verzögert. Dann hilft Dir [Performance verbessern](/tutorials/gameserver/minecraft/improve-performance) weiter.
-- **Server startet gar nicht erst**: Bricht jeder Start sofort ab, wirf einen Blick in die Konsole der Verwaltung. Häufige Ursachen sind eine noch nicht akzeptierte [Minecraft EULA](/tutorials/gameserver/minecraft/accept-minecraft-eula) oder eine Java-Version, die nicht zur Minecraft-Version passt. Für beide zeigt Dir die Verwaltung automatisch einen Dialog, siehe den nächsten Abschnitt.
+- **Server startet gar nicht erst**: Bricht jeder Start sofort ab, wirf einen Blick in die Konsole der Verwaltung. Häufige Ursachen sind eine noch nicht akzeptierte [Minecraft EULA](/tutorials/gameserver/minecraft/accept-minecraft-eula) oder eine Java-Version, die nicht zur Minecraft-Version passt. Für beide zeigt Dir die Verwaltung automatisch einen Dialog, siehe den nächsten Abschnitt. Hast Du kurz vorher eigene Java- oder Server-Parameter eingetragen, entferne sie wieder, siehe [Java-Parameter festlegen](/tutorials/gameserver/minecraft/set-java-arguments).
 
 ## Automatische Dialoge der Verwaltung
 
