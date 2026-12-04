@@ -11,3 +11,7 @@ slug:
 description:
   en: "Tutorials for gameserver hosting and configuration."
   de: "Anleitungen für Gameserver-Hosting und -Konfiguration."
+
+redirect_from:
+  - "gameserver/ragemp"
+  - "gameserver/the-cenozoic-era"
