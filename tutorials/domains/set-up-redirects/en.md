@@ -21,7 +21,7 @@ related: ["domains/manage-dns-records", "domains/connect-server-to-domain", "dom
 With a **redirect** you automatically send visitors of your domain to another website. If someone types `emerald.game` into their browser, for example, they end up on your Discord server, your shop or your site at another provider. You do not need a web server of your own for this.
 
 > [!IMPORTANT]
-> A redirect only works when your address is opened via `http://`, e.g. `http://emerald.game` or simply `emerald.game` without a prefix. Opening `https://emerald.game` is not supported and does not reach your target. So share links to your redirect without `https://`. The target URL itself can start with `https://` as usual.
+> A redirect only works when your address is opened via `http://`, e.g. `http://emerald.game` or simply `emerald.game` without a prefix. Opening `https://emerald.game` is not supported: no connection is made. So share links to your redirect without `https://`. The target URL itself can start with `https://` as usual.
 
 ## Prerequisites
 

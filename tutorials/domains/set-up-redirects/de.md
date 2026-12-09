@@ -21,7 +21,7 @@ related: ["domains/manage-dns-records", "domains/connect-server-to-domain", "dom
 Mit einer **Weiterleitung** schickst Du Besucher Deiner Domain automatisch auf eine andere Website. Tippt jemand z.B. `emerald.game` in den Browser, landet er auf Deinem Discord-Server, Deinem Shop oder Deiner Seite bei einem anderen Anbieter. Du brauchst dafür keinen eigenen Webserver.
 
 > [!IMPORTANT]
-> Eine Weiterleitung funktioniert nur, wenn Deine Adresse über `http://` aufgerufen wird, also z.B. `http://emerald.game` oder einfach `emerald.game` ohne Vorsatz. Ein Aufruf über `https://emerald.game` wird nicht unterstützt und landet nicht auf Deinem Ziel. Gib Links zu Deiner Weiterleitung deshalb ohne `https://` weiter. Die Ziel-URL selbst darf ganz normal mit `https://` beginnen.
+> Eine Weiterleitung funktioniert nur, wenn Deine Adresse über `http://` aufgerufen wird, also z.B. `http://emerald.game` oder einfach `emerald.game` ohne Vorsatz. Ein Aufruf über `https://emerald.game` wird nicht unterstützt, dabei kommt keine Verbindung zustande. Gib Links zu Deiner Weiterleitung deshalb ohne `https://` weiter. Die Ziel-URL selbst darf ganz normal mit `https://` beginnen.
 
 ## Voraussetzungen
 
