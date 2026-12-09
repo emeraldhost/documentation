@@ -6,7 +6,7 @@ description: "Redirect your domain or a subdomain to another website with an HTT
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-09"
 cta: "domain"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,9 @@ related: ["domains/manage-dns-records", "domains/connect-server-to-domain", "dom
 ---
 
 With a **redirect** you automatically send visitors of your domain to another website. If someone types `emerald.game` into their browser, for example, they end up on your Discord server, your shop or your site at another provider. You do not need a web server of your own for this.
+
+> [!IMPORTANT]
+> A redirect only works when your address is opened via `http://`, e.g. `http://emerald.game` or simply `emerald.game` without a prefix. Opening `https://emerald.game` is not supported and does not reach your target. So share links to your redirect without `https://`. The target URL itself can start with `https://` as usual.
 
 ## Prerequisites
 
@@ -42,7 +45,7 @@ At the top of the page there is a notice that redirects are routed via a specifi
 | **HTTP Redirect** | The browser is sent to the target URL. The address bar then shows the target URL. |
 | **Frame Redirect (iframe)** | The target page is shown inside a frame (iframe). Your domain stays in the address bar. |
 
-If your target URL starts with `https://`, an HTTP redirect is automatically saved as an encrypted redirect. The **Mode** column then shows `HTTPS`.
+If your target URL starts with `https://`, the **Mode** column shows `HTTPS` for an **HTTP Redirect**. This only refers to the target: the visitor is sent to an `https://` address. It does not make your own address reachable via `https://`, it still has to be opened via `http://` or without a prefix.
 
 > [!TIP]
 > Many websites do not allow being shown inside someone else's frame. If the page stays empty with **Frame Redirect (iframe)**, use **HTTP Redirect**.
@@ -99,6 +102,13 @@ The redirect automatically creates an A record for the same name under **DNS Rec
 
 > [!WARNING]
 > Deleting cannot be undone. The associated A record is deleted automatically along with it. Afterwards the address leads nowhere until you create a new redirect or a new DNS record.
+
+## If the redirect does not work
+
+- Opening via `https://` does not work\
+  If you open your address with `https://` in front, e.g. `https://emerald.game`, no connection is made. This is not a mistake in your settings: redirects only work when opened via `http://`. Open the address with `http://` or without any prefix, and share it that way too.
+- The page stays empty with a frame redirect\
+  The target page does not allow being shown inside someone else's frame. Use **HTTP Redirect**.
 
 ## Next steps
 

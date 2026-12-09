@@ -6,7 +6,7 @@ description: "Deine Domain oder eine Subdomain per HTTP Redirect oder Frame Redi
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-09"
 cta: "domain"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,9 @@ related: ["domains/manage-dns-records", "domains/connect-server-to-domain", "dom
 ---
 
 Mit einer **Weiterleitung** schickst Du Besucher Deiner Domain automatisch auf eine andere Website. Tippt jemand z.B. `emerald.game` in den Browser, landet er auf Deinem Discord-Server, Deinem Shop oder Deiner Seite bei einem anderen Anbieter. Du brauchst dafür keinen eigenen Webserver.
+
+> [!IMPORTANT]
+> Eine Weiterleitung funktioniert nur, wenn Deine Adresse über `http://` aufgerufen wird, also z.B. `http://emerald.game` oder einfach `emerald.game` ohne Vorsatz. Ein Aufruf über `https://emerald.game` wird nicht unterstützt und landet nicht auf Deinem Ziel. Gib Links zu Deiner Weiterleitung deshalb ohne `https://` weiter. Die Ziel-URL selbst darf ganz normal mit `https://` beginnen.
 
 ## Voraussetzungen
 
@@ -42,7 +45,7 @@ Oben auf der Seite steht der Hinweis, dass Weiterleitungen über eine bestimmte 
 | **HTTP Redirect** | Der Browser wird auf die Ziel-URL geschickt. In der Adresszeile steht danach die Ziel-URL. |
 | **Frame Redirect (iframe)** | Die Zielseite wird in einem Rahmen (iframe) angezeigt. In der Adresszeile bleibt Deine Domain stehen. |
 
-Beginnt Deine Ziel-URL mit `https://`, wird eine HTTP-Weiterleitung automatisch als verschlüsselte Weiterleitung gespeichert. In der Spalte **Modus** steht dann `HTTPS`.
+Beginnt Deine Ziel-URL mit `https://`, steht bei einem **HTTP Redirect** in der Spalte **Modus** `HTTPS`. Das bezieht sich nur auf das Ziel: Der Besucher wird auf eine `https://`-Adresse geschickt. Deine eigene Adresse wird dadurch nicht über `https://` erreichbar, sie muss weiterhin über `http://` oder ohne Vorsatz aufgerufen werden.
 
 > [!TIP]
 > Viele Websites erlauben nicht, dass sie in einem fremden Rahmen angezeigt werden. Bleibt die Seite beim **Frame Redirect (iframe)** leer, nutze **HTTP Redirect**.
@@ -99,6 +102,13 @@ Die Weiterleitung legt unter **DNS-Einträge** automatisch einen A-Eintrag für 
 
 > [!WARNING]
 > Das Löschen kann nicht rückgängig gemacht werden. Der zugehörige A-Record wird dabei automatisch mit gelöscht. Danach führt die Adresse nirgendwohin, bis Du eine neue Weiterleitung oder einen neuen DNS-Eintrag anlegst.
+
+## Wenn die Weiterleitung nicht klappt
+
+- Aufruf über `https://` funktioniert nicht\
+  Öffnest Du Deine Adresse mit `https://` davor, z.B. `https://emerald.game`, kommt keine Verbindung zustande. Das ist kein Fehler Deiner Einstellungen: Weiterleitungen funktionieren nur beim Aufruf über `http://`. Ruf die Adresse mit `http://` oder ganz ohne Vorsatz auf und gib sie auch so weiter.
+- Die Seite bleibt beim Frame Redirect leer\
+  Die Zielseite erlaubt nicht, dass sie in einem fremden Rahmen angezeigt wird. Nutze **HTTP Redirect**.
 
 ## Nächste Schritte
 
