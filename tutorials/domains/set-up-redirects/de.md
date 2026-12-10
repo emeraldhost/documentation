@@ -64,7 +64,7 @@ Oben auf der Seite steht der Hinweis, dass Weiterleitungen über eine bestimmte 
    Wähle unter **Art der Weiterleitung** zwischen **Direkte Weiterleitung** und **Eingebettet (iframe)**. Vorausgewählt ist **Direkte Weiterleitung**.
 
 4. **Ziel eintragen**\
-   Trag unter **Ziel-URL** die vollständige Adresse ein, auf die weitergeleitet werden soll, inklusive `https://`, z.B. `https://emeraldhost.de/shop`. Die Ziel-URL darf höchstens 255 Zeichen lang sein. Der Hinweis darunter erinnert Dich daran, dass die Weiterleitung nur beim Aufruf Deiner Adresse über `http://` funktioniert.
+   Trag unter **Ziel-URL** die vollständige Adresse ein, auf die weitergeleitet werden soll, inklusive `https://`, z.B. `https://emeraldhost.de/shop`. Die Ziel-URL darf höchstens 255 Zeichen lang sein. Darunter steht der Hinweis: „Die Weiterleitung funktioniert nur beim Aufruf Deiner Adresse über http://. Ein Aufruf über https:// wird nicht unterstützt, auch wenn die Ziel-URL mit https:// beginnt.“
 
 5. **Weiterleitung speichern**\
    Klicke auf **Erstellen**. Es erscheint die Meldung „Weiterleitung erstellt. Der A-Record wurde automatisch angelegt.“

@@ -64,7 +64,7 @@ At the top of the page there is a notice that redirects are routed via a specifi
    Under **Redirect type**, choose between **Direct redirect** and **Embedded (iframe)**. **Direct redirect** is preselected.
 
 4. **Enter the target**\
-   Under **Target URL**, enter the full address to redirect to, including `https://`, e.g. `https://emeraldhost.de/shop`. The target URL may be at most 255 characters long. The notice below reminds you that the redirect only works when your address is opened via `http://`.
+   Under **Target URL**, enter the full address to redirect to, including `https://`, e.g. `https://emeraldhost.de/shop`. The target URL may be at most 255 characters long. Below it, the notice reads: "The redirect only works when your address is opened via http://. Opening it via https:// is not supported, even if the target URL starts with https://."
 
 5. **Save the redirect**\
    Click **Create**. The message "Redirect created. The A record was created automatically." appears.
