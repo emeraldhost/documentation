@@ -6,7 +6,7 @@ description: "Schedule start, stop, restart and backups of your TeamSpeak server
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-27"
 cta: "teamspeak"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -71,12 +71,12 @@ This applies to creating, editing, pausing, deleting and manually running a task
    If **Only while the server is running** is enabled, the run is skipped while your server is off. This option is not shown for the **Start** action. Then click **Next**.
 
 6. **Set the schedule**\
-   At the top, choose **Minutes**, **Hours**, **Weekly** or **Monthly**. Depending on your choice, you set every how many minutes or hours the task runs, at which minute or at what time, and, except for **Monthly**, on which days (**Daily**, **Weekdays**, **Weekend** or individual weekdays). For **Minutes** and **Hours**, **Only within a time window** limits the task to a period with **From** and **To**. Then click **Next**.
+   At the top, choose **Time**, **Minutes**, **Hours** or **Monthly**. With **Time**, the task runs exact to the minute at the time you set under **At**. With **Minutes** and **Hours**, you set every how many minutes or hours it runs. Except for **Monthly**, you also choose on which days it runs (**Daily**, **Weekdays**, **Weekend** or individual weekdays). For **Minutes** and **Hours**, **Only within a time window** limits the task to a period in full hours with **From** and **To**. Then click **Next**.
 
    > [!NOTE]
    > All times are in your time zone. The wizard shows you which one that is.
 
-   !["Create schedule" wizard at the "Schedule" step with the choice between minutes, hours, weekly and monthly (1) and the "Next" button (2) highlighted](images/06-zeitplan-festlegen.en.webp)
+   !["Create schedule" wizard at the "Schedule" step with the choice between time, minutes, hours and monthly (1) and the "Next" button (2) highlighted](images/06-zeitplan-festlegen.en.webp)
 
 7. **Save the schedule**\
    In the **Overview**, check the action, the schedule and **The next runs**. **Change** takes you back to the matching step. Click **Save schedule**. The task is active right after saving.
@@ -117,6 +117,7 @@ On the **Schedules** page you see all schedules with **Frequency**, **Next Execu
 | **Execute Now** | Runs the task once right away, regardless of its schedule. You get the message "Schedule execution started". |
 | **View History** | Opens the **Execution History** with the previous runs and their output. |
 | **Edit** | Opens the **Edit schedule** wizard on the **Overview**. Changes apply from the next run, previous runs stay in the history. |
+| **Duplicate** | Opens the **Create schedule** wizard with all values of the task as a copy. It is only created when you save. |
 | **Deactivate** / **Activate** | Pauses the task or turns it back on. A paused task shows **Paused** under **Next Execution**. |
 | **Delete** | Opens the **Delete Schedule** dialog. **Delete Schedule** removes the task for good, this cannot be undone. |
 

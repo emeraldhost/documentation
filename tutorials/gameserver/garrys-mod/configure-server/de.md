@@ -6,7 +6,7 @@ description: "Garry's Mod Server über den Config-Editor und die server.cfg konf
 tags: []
 date: "2026-10-01"
 visibility: "public"
-updated: "2026-12-03"
+updated: "2026-12-27"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -43,7 +43,7 @@ Die Einstellungen Deines Garry's Mod Servers findest Du an zwei Stellen:
 | **Gameplay** | **PvP**, **Unverwundbarkeit**, **Noclip erlauben**, **Waffen beim Spawn**, **Clientseitiges Lua erlauben** (Expertenmodus) |
 | **Sandbox-Limits** | **Props**, **Ragdolls**, **NPCs**, **Fahrzeuge**, **Scripted Entities**, im Expertenmodus zusätzlich **Ballons**, **Effekte**, **Dynamit**, **Lampen**, **Düsen**, **Räder**, **Hoverballs**, **Knöpfe** und **Emitter** |
 | **Netzwerk und Downloads** | **FastDL-URL**, **Downloads vom Server erlauben** (Expertenmodus) |
-| **Server** | **Steam-Gameserver-Token**, **Automatische Updates**, **Tickrate** (Expertenmodus), **RCON-Passwort** (Expertenmodus), **Lua-Refresh** (Expertenmodus) |
+| **Server** | **Steam-Gameserver-Token**, **Automatische Updates**, **Version (32 oder 64 Bit)**, **Tickrate** (Expertenmodus), **RCON-Passwort** (Expertenmodus), **Lua-Refresh** (Expertenmodus) |
 
 Felder mit dem Zusatz (Expertenmodus) siehst Du erst, wenn Du im **Config-Editor** in den **Expertenmodus** wechselst.
 
