@@ -6,7 +6,7 @@ description: "Dateien und Ordner Deines Gameservers direkt im Dashboard anlegen,
 tags: []
 date: "2026-10-20"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["gameserver/establish-sftp-connection", "gameserver/use-config-editor"
 ---
 
 Mit dem **Datei-Browser** verwaltest Du die Dateien Deines Servers direkt im Dashboard, ganz ohne zusätzliches Programm. Du kannst Dateien und Ordner anlegen, hochladen, bearbeiten, kopieren, verschieben, umbenennen, packen, entpacken und löschen.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 1:13](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=73s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 > [!NOTE]
 > Für den Datei-Browser brauchst Du in Deinem Team das Recht **Datei-Browser**. Mit diesem Recht kannst Du alle Dateien Deines Servers ansehen, hochladen, bearbeiten und löschen, auch alle Einstellungsdateien. Mehr dazu unter [Rollen und Rechte verwalten](/tutorials/general/teams/manage-roles-and-permissions).

@@ -6,7 +6,7 @@ description: "Deine persönliche Spendenseite aktivieren, mit Deinem Server verk
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -18,6 +18,11 @@ related: ["general/billing/renew-services", "general/billing/gift-cards", "gener
 ---
 
 Mit Deiner **Spendenseite** kann Deine Community Dich direkt unterstützen, z.B. damit Dein Gameserver weiterläuft. Jedes Konto hat genau eine solche öffentliche Seite. Spenden landen als Guthaben auf Deinem Konto, und Du kannst damit z.B. die Verlängerung Deines Servers bezahlen.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 2:11](https://www.youtube.com/watch?v=f3zu7ysaIZY&t=131s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=f3zu7ysaIZY
 
 > [!NOTE]
 > Deine Spendenseite ist anfangs ausgeschaltet. Solange sie deaktiviert ist, kann niemand an Dich spenden.

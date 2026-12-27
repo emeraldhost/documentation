@@ -6,6 +6,7 @@ description: "Transaktionen im Dashboard finden, Rechnungen und Belege ansehen o
 tags: []
 date: "2026-12-01"
 visibility: "public"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -17,6 +18,11 @@ related: ["general/account/manage-profile-and-billing-details", "general/billing
 ---
 
 Alle Zahlungen, Bestellungen und Gutschriften Deines Kontos findest Du auf der Seite **Transaktionen**. Dort lädst Du Rechnungen und Belege als PDF herunter oder öffnest sie direkt im Browser. Eine Transaktion ist dabei jede Bewegung auf Deinem Konto, z.B. eine Zahlung, eine Bestellung oder eine Gutschrift.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 1:23](https://www.youtube.com/watch?v=f3zu7ysaIZY&t=83s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=f3zu7ysaIZY
 
 > [!NOTE]
 > Transaktionen gehören zu Deinem persönlichen Konto, nicht zu einem Team. Du siehst nur Deine eigenen Transaktionen, auch wenn Du für ein Team bestellt hast.

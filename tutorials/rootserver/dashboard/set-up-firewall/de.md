@@ -6,7 +6,7 @@ description: "Firewall-Regeln für Deinen Rootserver anlegen, typische Fehler ve
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["rootserver/dashboard/use-vnc-console", "rootserver/basic-configuratio
 ---
 
 Mit der **Firewall** in der Verwaltung Deines Rootservers legst Du fest, welcher Datenverkehr Deinen Server erreichen und verlassen darf. Die Regeln wirken vor Deinem Server, also unabhängig davon, welches Betriebssystem darauf läuft. Diese Anleitung erklärt Dir die Begriffe, zeigt Dir jedes Feld beim Anlegen einer Regel und hilft Dir, wenn Du Dich ausgesperrt hast.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 2:05](https://www.youtube.com/watch?v=w6-gGOYewME&t=125s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=w6-gGOYewME
 
 > [!NOTE]
 > Für die Firewall brauchst Du im Team das Recht **Firewall**. Ist Dein Server abgelaufen, ist die Seite nicht erreichbar. Ist er gesperrt oder läuft gerade eine andere Aktion wie ein Backup oder eine Neuinstallation, kannst Du keine Regeln ändern. Versuche es dann nach Abschluss der Aktion erneut.

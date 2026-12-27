@@ -6,6 +6,7 @@ description: "Sehen, wer online ist, Spieler eintragen, kicken, bannen und Nachr
 tags: []
 date: "2026-12-01"
 visibility: "public"
+updated: "2026-12-28"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -18,6 +19,11 @@ related: ["gameserver/minecraft/manage-players", "gameserver/steamid64-find-out"
 ---
 
 Auf der Seite **Spieler** siehst Du, wer gerade auf Deinem Gameserver spielt, und verwaltest die Listen Deines Spiels, zum Beispiel Admins, Banns oder eine Allowlist. Du kannst Spieler kicken, bannen und allen eine Nachricht schicken, ohne Befehle in der Konsole tippen zu müssen.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 5:12](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=312s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 ## Für welche Spiele es die Seite gibt
 

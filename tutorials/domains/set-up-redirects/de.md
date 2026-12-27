@@ -6,7 +6,7 @@ description: "Deine Domain oder eine Subdomain per HTTP Redirect oder Frame Redi
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "domain"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["domains/manage-dns-records", "domains/connect-server-to-domain", "dom
 ---
 
 Mit einer **Weiterleitung** schickst Du Besucher Deiner Domain automatisch auf eine andere Website. Tippt jemand z.B. `emerald.game` in den Browser, landet er auf Deinem Discord-Server, Deinem Shop oder Deiner Seite bei einem anderen Anbieter. Du brauchst dafür keinen eigenen Webserver.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 2:58](https://www.youtube.com/watch?v=vB7jXxc9GpE&t=178s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=vB7jXxc9GpE
 
 ## Voraussetzungen
 

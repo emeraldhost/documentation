@@ -6,7 +6,7 @@ description: "Automatische Backups, Starts, Stopps und Neustarts für Deinen Roo
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-27"
+updated: "2026-12-28"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["rootserver/dashboard/create-and-restore-backups", "rootserver/dashboa
 ---
 
 Unter **Geplante Aufgaben** in der Verwaltung Deines Rootservers lässt Du Deinen Server Dinge automatisch erledigen, z.B. jede Nacht ein Backup erstellen oder zu festen Zeiten starten und stoppen. Du legst fest, was passieren soll, wie oft und zu welcher Uhrzeit, und kannst jede Aufgabe jederzeit pausieren, ändern oder sofort ausführen.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 2:58](https://www.youtube.com/watch?v=w6-gGOYewME&t=178s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=w6-gGOYewME
 
 > [!NOTE]
 > Geplante Aufgaben in der Verwaltung steuern den Server von außen, z.B. Starten, Stoppen und Backups. Willst Du Befehle oder Skripte innerhalb Deines Betriebssystems zeitgesteuert ausführen, nutze Cronjobs, siehe [Cronjobs erstellen](/tutorials/rootserver/tips-troubleshooting/create-cronjobs).

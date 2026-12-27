@@ -6,6 +6,7 @@ description: "Angemeldete Geräte abmelden, vergangene Anmeldungen kontrollieren
 tags: []
 date: "2026-12-01"
 visibility: "public"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -17,6 +18,11 @@ related: ["general/account/set-up-two-factor-authentication", "general/account/s
 ---
 
 Unter **Aktive Sitzungen** siehst Du, auf welchen Geräten Du gerade angemeldet bist, und meldest Geräte ab, die Du nicht mehr nutzt. Der **Anmeldeverlauf** zeigt Dir vergangene Anmeldeversuche, und im **E-Mail Log** findest Du jede E-Mail, die wir Dir geschickt haben. So erkennst Du schnell, ob jemand Fremdes Zugriff auf Dein Konto hat, oder findest eine E-Mail wieder, die nicht angekommen ist.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 3:26](https://www.youtube.com/watch?v=_H234hyZNR0&t=206s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=_H234hyZNR0
 
 ## Aktive Sitzungen verwalten
 

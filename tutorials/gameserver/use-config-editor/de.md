@@ -6,7 +6,7 @@ description: "Servereinstellungen im Config-Editor ändern, mit einfachem Modus,
 tags: []
 date: "2026-10-20"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["gameserver/create-backup", "gameserver/server-overview-and-power", "g
 ---
 
 Mit dem **Config-Editor** änderst Du die Einstellungen Deines Servers direkt in der Verwaltung, ohne Konfigurationsdateien per SFTP herunterladen und bearbeiten zu müssen. Jede Einstellung wird mit einer kurzen Erklärung, ihrem Standardwert und dem erlaubten Wertebereich angezeigt.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 1:43](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=103s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 > [!NOTE]
 > In dieser Anleitung dient ein Minecraft-Server als Beispiel. Welche Kategorien, Einstellungen und Dateien Du im Config-Editor siehst, hängt vom Spiel und von der Server-Software ab. Den Config-Editor gibt es nur für Spiele, für die wir ihn eingerichtet haben.

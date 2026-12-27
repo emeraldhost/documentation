@@ -6,7 +6,7 @@ description: "Deinen Rootserver in der Verwaltung neu installieren, dabei ein an
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["rootserver/dashboard/create-and-restore-backups", "rootserver/dashboa
 ---
 
 Mit **Server neu installieren** setzt Du Deinen Rootserver auf ein frisches Betriebssystem zurück. Das hilft, wenn Dein System nicht mehr sauber läuft, Du von vorn beginnen möchtest oder ein anderes Betriebssystem nutzen willst, z.B. eine neuere Linux-Version. Dabei werden alle Daten auf dem Server gelöscht.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 0:44](https://www.youtube.com/watch?v=w6-gGOYewME&t=44s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=w6-gGOYewME
 
 > [!CAUTION]
 > Eine Neuinstallation löscht alle Daten, Konfigurationen und installierte Software auf Deinem Server unwiderruflich. Sichere vorher alles, was Du behalten möchtest, z.B. mit einem Backup, siehe [Backups erstellen und wiederherstellen](/tutorials/rootserver/dashboard/create-and-restore-backups).

@@ -6,6 +6,7 @@ description: "Ereignisse Deines Kontos automatisch an Discord, Slack, Microsoft 
 tags: []
 date: "2026-12-01"
 visibility: "public"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -17,6 +18,11 @@ related: ["general/account/manage-notifications", "general/account/manage-sessio
 ---
 
 Mit **Webhooks** schicken wir Ereignisse Deines Kontos automatisch an eine Adresse Deiner Wahl, z.B. eine neue Ticket-Antwort oder einen ablaufenden Server direkt in Deinen Discord-Kanal. Ein Webhook ist dabei eine Internetadresse (URL), an die wir bei jedem passenden Ereignis eine Nachricht senden. Du legst fest, welche Ereignisse das sind und in welchem Format die Nachricht ankommt.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 3:08](https://www.youtube.com/watch?v=_H234hyZNR0&t=188s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=_H234hyZNR0
 
 > [!NOTE]
 > Webhooks gehören zu Deinem persönlichen Konto, nicht zu einem Team. Du kannst bis zu 50 Webhooks anlegen. Sie laufen unabhängig von Deinen Einstellungen unter **Benachrichtigungen**.

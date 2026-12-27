@@ -6,6 +6,7 @@ description: "Zahlungsmethoden als Mandat hinterlegen, als Standard festlegen od
 tags: []
 date: "2026-12-01"
 visibility: "public"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -17,6 +18,11 @@ related: ["general/billing/renew-services", "general/billing/top-up-balance", "g
 ---
 
 Eine hinterlegte Zahlungsmethode heißt im Dashboard **Mandat**. Das ist Deine Erlaubnis, dass wir eine Zahlungsart wie PayPal, Kreditkarte oder Lastschrift über unseren Zahlungsdienstleister belasten dürfen, ohne dass Du Deine Daten jedes Mal neu eingibst. Du brauchst ein Mandat für die automatische Verlängerung und bezahlst damit Bestellungen und Aufladungen schneller.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 1:18](https://www.youtube.com/watch?v=_H234hyZNR0&t=78s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=_H234hyZNR0
 
 > [!NOTE]
 > Mandate gehören zu Deinem persönlichen Konto, nicht zu einem Team. Andere Teammitglieder sehen und nutzen Deine Zahlungsmethoden nicht.

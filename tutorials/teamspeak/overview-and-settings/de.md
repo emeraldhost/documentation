@@ -6,7 +6,7 @@ description: "Status, Adresse und Server Baum Deines TeamSpeak-Servers ansehen, 
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "teamspeak"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["teamspeak/create-privilege-key", "teamspeak/create-and-restore-backup
 ---
 
 In der **Verwaltung** Deines TeamSpeak-Servers siehst Du auf einen Blick, ob Dein Server läuft, unter welcher Adresse er erreichbar ist und wer gerade verbunden ist. Von hier aus startest und stoppst Du den Server, änderst seinen Namen und seine Willkommensnachricht und siehst Dir an, wie viele Nutzer im Laufe der Zeit online waren.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 0:14](https://www.youtube.com/watch?v=HBYagU8C3Xk&t=14s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=HBYagU8C3Xk
 
 ## Verwaltung öffnen
 

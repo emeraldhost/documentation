@@ -6,6 +6,7 @@ description: "Einen Export Deiner gespeicherten Daten anfordern und Dein Emerald
 tags: []
 date: "2026-12-01"
 visibility: "public"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -17,6 +18,11 @@ related: ["general/account/manage-profile-and-billing-details", "general/billing
 ---
 
 Mit dem **DSGVO Export** forderst Du eine Datei mit allen Daten an, die wir zu Deinem Konto gespeichert haben. Unter **Konto löschen** löschst Du Dein EmeraldHost-Konto endgültig. Diese Anleitung zeigt Dir beide Abläufe und was Du vor einer Löschung erledigen musst.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 3:47](https://www.youtube.com/watch?v=_H234hyZNR0&t=227s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=_H234hyZNR0
 
 ## Daten exportieren
 

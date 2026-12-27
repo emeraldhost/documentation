@@ -6,7 +6,7 @@ description: "Schritt-für-Schritt-Anleitung, wie Du Dich per SFTP mit Deinem Se
 tags: []
 date: "2025-06-24"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["gameserver/use-file-browser", "gameserver/create-backup", "gameserver
 ---
 
 Mit einer **SFTP-Verbindung** greifst Du über ein Programm auf Deinem Computer auf alle Dateien Deines Gameservers zu. SFTP ist eine verschlüsselte Dateiübertragung und eignet sich besonders für große Dateien oder viele Dateien auf einmal, z.B. eine komplette Welt oder ein Modpack.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 1:13](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=73s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 > [!NOTE]
 > Die Zugangsdaten siehst Du nur mit dem Team-Recht **SFTP-Zugangsdaten ansehen**. Fehlt es Dir, steht an ihrer Stelle der Hinweis „Die SFTP-Zugangsdaten sind für Deine Rolle nicht freigegeben.“ Ein neues Passwort erzeugen darf nur, wer das Recht **SFTP-Passwort zurücksetzen** hat. Mehr dazu unter [Rollen und Rechte verwalten](/tutorials/general/teams/manage-roles-and-permissions).

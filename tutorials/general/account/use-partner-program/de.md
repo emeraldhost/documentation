@@ -6,7 +6,7 @@ description: "Affiliate-Links erstellen und teilen, Klicks und Conversions auswe
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -18,6 +18,11 @@ related: ["general/billing/top-up-balance", "general/billing/redeem-voucher", "g
 ---
 
 Im **Partnerprogramm** empfiehlst Du EmeraldHost mit Deinen eigenen Links weiter und verdienst eine Provision, wenn darüber bestellt wird. Jedes Konto kann mitmachen, Du musst Dich dafür nicht extra bewerben. In dieser Anleitung erfährst Du, wie Du Links erstellst, Deine Statistiken liest und wie Deine Provision bei Dir ankommt.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 1:36](https://www.youtube.com/watch?v=f3zu7ysaIZY&t=96s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=f3zu7ysaIZY
 
 > [!NOTE]
 > Provision, Rabatt, Link-Limit, Mindestbetrag und wie lange wir uns einen Klick merken, legen wir fest und können sie ändern. Die aktuellen Werte für Dein Konto siehst Du immer direkt im Partnerprogramm.

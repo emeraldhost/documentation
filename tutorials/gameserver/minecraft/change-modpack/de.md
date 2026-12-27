@@ -6,7 +6,7 @@ description: "Ein Modpack von CurseForge oder Modrinth auf Deinem Minecraft Java
 tags: []
 date: "2023-10-16"
 visibility: "public"
-updated: "2026-12-04"
+updated: "2026-12-28"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -20,6 +20,11 @@ related: ["gameserver/minecraft/install-mods", "gameserver/minecraft/change-vers
 ---
 
 Ein Modpack ist eine fertig zusammengestellte Sammlung von Mods und Einstellungen. Auf der Seite **Modpacks** in der Verwaltung Deines Servers suchst Du Modpacks von CurseForge und Modrinth, installierst sie, wechselst zwischen ihren Versionen oder deinstallierst sie wieder.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 4:47](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=287s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 > [!WARNING]
 > Installieren, Version wechseln und Deinstallieren setzen Deinen Server jedes Mal neu auf. Dabei werden alle Dateien auf dem Server gelöscht, auch Deine Welten, Plugins und Konfigurationen. Das lässt sich nicht rückgängig machen und es wird kein automatisches Backup angelegt. Erstelle deshalb vorher ein [Backup](/tutorials/gameserver/create-backup).

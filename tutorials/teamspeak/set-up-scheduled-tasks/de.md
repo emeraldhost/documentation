@@ -6,7 +6,7 @@ description: "Start, Stopp, Neustart und Backups Deines TeamSpeak-Servers zeitge
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-27"
+updated: "2026-12-28"
 cta: "teamspeak"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["teamspeak/create-and-restore-backups", "teamspeak/overview-and-settin
 ---
 
 Unter **Geplante Aufgaben** lässt Du Deinen TeamSpeak-Server Dinge automatisch erledigen, z.B. jede Nacht neu starten oder regelmäßig ein Backup anlegen. Du legst fest, wie oft und um welche Uhrzeit eine Aufgabe läuft, und kannst sie jederzeit pausieren, ändern oder von Hand starten.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 1:23](https://www.youtube.com/watch?v=HBYagU8C3Xk&t=83s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=HBYagU8C3Xk
 
 ## Voraussetzungen
 

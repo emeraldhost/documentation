@@ -6,7 +6,7 @@ description: "MySQL-Datenbank für Deinen Gameserver erstellen und mit phpMyAdmi
 tags: []
 date: "2026-04-14"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["gameserver/establish-sftp-connection", "gameserver/create-backup", "g
 ---
 
 Du kannst für Deinen Gameserver eigene MySQL-Datenbanken anlegen, zum Beispiel für Plugins, Mods oder Web-Oberflächen. Die Zugangsdaten wie Host, Port und Benutzer kopierst Du direkt aus der Verwaltung, und über phpMyAdmin verwaltest Du Deine Datenbank bequem im Browser.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 3:17](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=197s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 > [!NOTE]
 > Für Datenbanken brauchst Du in Deinem Team das Recht **Datenbanken**. Damit kannst Du Datenbanken erstellen, verwalten und löschen. Mehr dazu unter [Rollen und Rechte verwalten](/tutorials/general/teams/manage-roles-and-permissions).

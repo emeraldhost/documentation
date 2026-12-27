@@ -6,7 +6,7 @@ description: "Gebannte Nutzer Deines TeamSpeak-Servers im Dashboard ansehen und 
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "teamspeak"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["teamspeak/overview-and-settings", "teamspeak/create-privilege-key", "
 ---
 
 Ein **Ban** sperrt einen Nutzer von Deinem TeamSpeak-Server aus, z.B. über seine IP-Adresse oder seine Identität. Auf der Seite **Bans** in der Verwaltung siehst Du alle aktiven Bans Deines Servers und hebst sie mit wenigen Klicks wieder auf, wenn jemand zurück auf Deinen Server darf.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 2:40](https://www.youtube.com/watch?v=HBYagU8C3Xk&t=160s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=HBYagU8C3Xk
 
 > [!NOTE]
 > Neue Bans legst Du nicht im Dashboard an, sondern im TeamSpeak-Client. Das Dashboard zeigt die Bans an und hebt sie auf.

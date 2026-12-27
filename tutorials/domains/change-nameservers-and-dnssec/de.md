@@ -6,7 +6,7 @@ description: "Eigene Nameserver eintragen, auf die EmeraldHost-Nameserver zurüc
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "domain"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["domains/manage-dns-records", "domains/transfer-domain-away", "domains
 ---
 
 Die **Nameserver** sind die Server, die im Internet beantworten, wohin Deine Domain zeigt. Standardmäßig nutzt Deine Domain die Nameserver von EmeraldHost, dann pflegst Du Deine DNS-Einträge direkt in der Verwaltung Deiner Domain. Verwaltest Du Deine DNS-Einträge lieber bei einem anderen DNS-Anbieter, trägst Du dessen Nameserver ein und kannst die Domain dort zusätzlich mit **DNSSEC** absichern.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 0:54](https://www.youtube.com/watch?v=vB7jXxc9GpE&t=54s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=vB7jXxc9GpE
 
 ## Voraussetzungen
 
