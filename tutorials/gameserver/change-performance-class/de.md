@@ -6,7 +6,7 @@ description: "Deinen Gameserver auf einen schnelleren Prozessor umstellen: Klass
 tags: []
 date: "2026-10-20"
 visibility: "public"
-updated: "2026-10-20"
+updated: "2026-12-28"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["gameserver/view-metrics", "gameserver/renew-server", "gameserver/chan
 ---
 
 Die **Klasse** legt fest, auf welchem Prozessor Dein Server läuft. Braucht Dein Server mehr Tempo, hilft ein schnellerer Prozessor oft mehr als zusätzlicher RAM. Deine Ressourcen wie Arbeitsspeicher und Speicherplatz bleiben beim Klassenwechsel gleich, Deine **Serveradresse ändert sich aber**.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 5:53](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=353s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 ## Die Klassen im Vergleich
 

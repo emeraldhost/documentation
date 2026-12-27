@@ -6,7 +6,7 @@ description: "Mehrere Spiel-Instanzen auf einem Gameserver anlegen, umbenennen u
 tags: []
 date: "2026-10-20"
 visibility: "public"
-updated: "2026-12-04"
+updated: "2026-12-28"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["gameserver/create-backup", "gameserver/server-overview-and-power", "g
 ---
 
 Mit **Instanzen** legst Du mehrere Spiel-Instanzen auf einem Server an. So kannst Du zwischen verschiedenen Welten und Speicherständen wechseln, Instanzen umbenennen oder neu installieren, ohne dass dabei Daten verloren gehen.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 3:25](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=205s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 Dabei musst Du nicht beim gleichen Spiel bleiben: Beim Anlegen kannst Du jedes Spiel auswählen, z.B. eine Instanz mit Valheim auf einem Minecraft Server.
 

@@ -6,7 +6,7 @@ description: "Den Auth-Code Deiner Domain abrufen, vorher Transfer-Sperre und DN
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "domain"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["domains/change-nameservers-and-dnssec", "domains/transfer-domain-to-a
 ---
 
 Möchtest Du Deine Domain bei einem anderen Domainanbieter weiterführen, brauchst Du den **Auth-Code**. Das ist ein Transfer-Code, mit dem Du beim neuen Anbieter nachweist, dass Du die Domain umziehen darfst. Du findest ihn in der Verwaltung Deiner Domain in der Box **Transfer**.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 1:38](https://www.youtube.com/watch?v=vB7jXxc9GpE&t=98s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=vB7jXxc9GpE
 
 > [!NOTE]
 > Soll die Domain bei EmeraldHost bleiben und nur in ein anderes Team oder zu einem anderen Nutzer wechseln, brauchst Du keinen Auth-Code. Nutze dafür die Anleitung [Domain an ein anderes Team oder einen anderen Nutzer übertragen](/tutorials/domains/transfer-domain-to-another-team).

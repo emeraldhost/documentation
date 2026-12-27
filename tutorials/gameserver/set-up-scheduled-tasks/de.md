@@ -6,7 +6,7 @@ description: "Automatische Backups, Neustarts und Konsolenbefehle auf einem Game
 tags: []
 date: "2026-10-20"
 visibility: "public"
-updated: "2026-12-27"
+updated: "2026-12-28"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["gameserver/create-backup", "gameserver/server-overview-and-power", "g
 ---
 
 Seit EmeraldHost 2.0 kannst Du in der Verwaltung Deines Servers **geplante Aufgaben** anlegen. Damit erledigt Dein Server Dinge automatisch, z.B. regelmäßige Neustarts, Backups oder Konsolenbefehle. Du legst fest, wie oft und um welche Uhrzeit eine Aufgabe läuft, und kannst sie jederzeit pausieren, ändern oder manuell starten.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 2:27](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=147s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 > [!NOTE]
 > Pro Server kannst Du bis zu 20 geplante Aufgaben anlegen. Wie viele Du noch anlegen kannst, siehst Du oben auf der Seite **Geplante Aufgaben**.

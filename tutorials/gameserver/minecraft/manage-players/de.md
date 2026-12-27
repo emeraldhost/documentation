@@ -6,7 +6,7 @@ description: "Allowlist, Operatoren, Banns, Spielmodus, Inventar und Statistiken
 tags: []
 date: "2026-10-20"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -20,6 +20,11 @@ related: ["gameserver/minecraft/grant-op-rights", "gameserver/minecraft/enable-w
 ---
 
 Auf der Seite **Spieler** in der Verwaltung Deines Minecraft-Servers siehst Du, wer gerade spielt, wer schon einmal auf Deinem Server war und wer welche Rechte hat. Allowlist, Operatoren und Banns verwaltest Du dort an einem Ort, ganz ohne Befehle.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 5:12](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=312s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 > [!NOTE]
 > Solange Dein Server läuft, wirken Änderungen sofort (außer dem Operator-Level, siehe unten): Jede Änderung wird als Befehl an die **Konsole** Deines Servers geschickt. Dort siehst Du dann z.B. `Made <Name> a server operator`.

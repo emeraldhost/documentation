@@ -6,7 +6,7 @@ description: "Backup auf einem Gameserver erstellen, herunterladen, sperren und 
 tags: []
 date: "2026-04-14"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["gameserver/set-up-scheduled-tasks", "gameserver/change-resources", "g
 ---
 
 Mit einem Backup sicherst Du Deinen kompletten Server mit einem Klick: Welt, Konfigurationen und alle weiteren Daten. Frühere Stände kannst Du jederzeit wiederherstellen, Backups herunterladen und wichtige Sicherungen vor versehentlichem Löschen sperren.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 2:51](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=171s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 > [!NOTE]
 > Für Backups brauchst Du in Deinem Team das Recht **Backups**. Damit kannst Du Backups erstellen, wiederherstellen und löschen. Bei einem Test-Server stehen Backups nicht zur Verfügung: „Diese Seite steht beim Test-Server nicht zur Verfügung.“

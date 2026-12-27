@@ -6,7 +6,7 @@ description: "Backups Deines TeamSpeak-Servers mit Channels, Rechten und Serverg
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "teamspeak"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["teamspeak/reinstall-server", "teamspeak/overview-and-settings", "gene
 ---
 
 Ein **Backup** sichert den aktuellen Stand Deines TeamSpeak-Servers als sogenannten Snapshot, also als Momentaufnahme mit Channels, Rechten und Servergruppen. Geht bei einer Änderung etwas schief, setzt Du Deinen Server mit wenigen Klicks auf diesen Stand zurück. Backups kannst Du von Hand anlegen oder automatisch nach Zeitplan erstellen lassen.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 1:46](https://www.youtube.com/watch?v=HBYagU8C3Xk&t=106s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=HBYagU8C3Xk
 
 ## Voraussetzungen
 

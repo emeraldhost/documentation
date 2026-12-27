@@ -6,7 +6,7 @@ description: "DNS-Einträge Deiner Domain anlegen, bearbeiten und löschen: alle
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "domain"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["domains/about-dns-records", "domains/connect-server-to-domain", "doma
 ---
 
 Auf der Seite **DNS-Einträge** legst Du fest, wohin Deine Domain zeigt: auf welchen Server, welchen Mailserver oder welchen anderen Dienst. Ein DNS-Eintrag (englisch Record) ist eine Zeile in der Zone Deiner Domain, z.B. „`www` zeigt auf die IP-Adresse `169.254.169.254`“. Was die einzelnen Typen bedeuten, erklärt Dir auch [DNS-Einträge](/tutorials/domains/about-dns-records).
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 2:15](https://www.youtube.com/watch?v=vB7jXxc9GpE&t=135s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=vB7jXxc9GpE
 
 ## Voraussetzungen
 

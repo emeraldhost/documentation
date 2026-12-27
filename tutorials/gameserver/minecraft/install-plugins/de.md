@@ -6,7 +6,7 @@ description: "Plugins auf einem Minecraft Java Edition Server installieren"
 tags: []
 date: "2026-02-04"
 visibility: "public"
-updated: "2026-12-02"
+updated: "2026-12-28"
 cta: "gameserver"
 product_keys: ["minecraft"]
 author: "EmeraldHost Team"
@@ -20,6 +20,11 @@ related: ["gameserver/minecraft/increase-slots", "gameserver/minecraft/install-m
 ---
 
 Du kannst Plugins auf Deinem Server installieren, um neue Funktionen, Verwaltungstools oder Spielmechaniken hinzuzufügen.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 4:16](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=256s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 > [!NOTE]
 > Plugins laufen nur auf Plugin-Servern wie **Paper** oder einem Proxy wie **Velocity**. Vanilla-Server laden keine Plugins. Wenn Du stattdessen Mods (Forge, Fabric etc.) verwenden möchtest, findest Du hier die Anleitung: [Mods hinzufügen](/tutorials/gameserver/minecraft/install-mods).

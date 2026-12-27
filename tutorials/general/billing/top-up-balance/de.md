@@ -6,7 +6,7 @@ description: "Guthaben auf Dein EmeraldHost-Konto laden, den Aufladebonus nutzen
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -18,6 +18,11 @@ related: ["general/billing/gift-cards", "general/billing/order-a-server", "gener
 ---
 
 Guthaben ist ein Betrag, den Du im Voraus auf Dein EmeraldHost-Konto lädst. Damit bezahlst Du später Bestellungen, Verlängerungen und andere Änderungen, ohne jedes Mal zum Zahlungsanbieter zu wechseln. Über **Guthaben aufladen** zahlst Du Geld ein. Deinen aktuellen Stand siehst Du in der Navigationsleiste neben Deinem Profilbild oder im Menü, das sich mit einem Klick darauf öffnet.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 1:10](https://www.youtube.com/watch?v=f3zu7ysaIZY&t=70s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=f3zu7ysaIZY
 
 > [!NOTE]
 > Guthaben gehört zu Deinem persönlichen Konto, nicht zu einem Team. Bestellst Du für ein Team, wird Dein eigenes Guthaben verwendet.

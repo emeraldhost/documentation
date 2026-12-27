@@ -6,7 +6,7 @@ description: "Rollen im Team verstehen, eigene Rollen erstellen, Rechte vergeben
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -18,6 +18,11 @@ related: ["general/teams/create-and-switch-teams", "general/teams/leave-or-delet
 ---
 
 Jedes Mitglied Deines Teams hat eine **Rolle**. Die Rolle ist ein Bündel aus Rechten und legt fest, was das Mitglied mit den Servern und Domains des Teams tun darf. In dieser Anleitung erfährst Du, welche Rollen es gibt, wie Du eigene Rollen anlegst und was jedes einzelne Recht bedeutet.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 1:59](https://www.youtube.com/watch?v=70itS22ZgZY&t=119s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=70itS22ZgZY
 
 ## Rollen und Rang verstehen
 

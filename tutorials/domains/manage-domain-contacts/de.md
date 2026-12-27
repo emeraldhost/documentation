@@ -6,7 +6,7 @@ description: "Inhaber und Admin Deiner Domain ändern, Domain-Kontakte im Konto 
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "domain"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["domains/nis2-domain-verification", "domains/transfer-domain-to-anothe
 ---
 
 Zu jeder Domain sind bei der Registry, also der Vergabestelle der Domainendung, Kontakte hinterlegt: der **Inhaber**, dem die Domain gehört, und der **Admin**. Diese Kontakte heißen im Dashboard **Domain-Kontakte**. Hier erfährst Du, wie Du sie bei einer Domain wechselst, im Konto pflegst und fehlende Inhaberdaten nachträgst.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 1:18](https://www.youtube.com/watch?v=vB7jXxc9GpE&t=78s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=vB7jXxc9GpE
 
 > [!NOTE]
 > Domain-Kontakte sieht und ändert nur der Inhaber des Teams, dem die Domain gehört. Andere Teammitglieder sehen in der Box **Domain-Kontakte** den Hinweis „Die Domain-Kontakte sieht nur der Team-Inhaber.“ Eine eigene Team-Berechtigung dafür gibt es nicht.

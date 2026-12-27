@@ -6,7 +6,7 @@ description: "Die Übersicht Deines Rootservers lesen, den Server starten, herun
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["rootserver/dashboard/use-vnc-console", "rootserver/dashboard/show-or-
 ---
 
 In der **Übersicht** Deines Rootservers siehst Du auf einen Blick, ob Dein Server läuft, wie stark er ausgelastet ist und was zuletzt mit ihm passiert ist. Oben rechts startest, stoppst und startest Du ihn neu. Diese Anleitung erklärt Dir die Übersicht und die Unterschiede zwischen den Aktionen, denn nicht jede Aktion beendet Deinen Server sauber.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 0:10](https://www.youtube.com/watch?v=w6-gGOYewME&t=10s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=w6-gGOYewME
 
 ## Übersicht öffnen
 

@@ -6,7 +6,7 @@ description: "SSH-Schlüssel in Deinem Konto hinterlegen, im Team teilen und bei
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["rootserver/basic-configuration/secure-ssh-access", "rootserver/linux/
 ---
 
 Mit einem SSH-Schlüssel meldest Du Dich ohne Passwort an Deinem Linux-Rootserver an. Ein SSH-Schlüssel besteht aus zwei Teilen: dem privaten Schlüssel, der auf Deinem Rechner bleibt, und dem öffentlichen Schlüssel, den Du auf dem Server hinterlegst. Unter **SSH-Schlüssel** in Deinem Konto speicherst Du öffentliche Schlüssel einmal und wählst sie bei jeder Bestellung eines Rootservers aus.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 2:29](https://www.youtube.com/watch?v=_H234hyZNR0&t=149s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=_H234hyZNR0
 
 > [!CAUTION]
 > Füge im Dashboard nur Deinen öffentlichen Schlüssel ein, also den Inhalt der Datei mit der Endung `.pub`. Gib Deinen privaten Schlüssel niemals weiter.

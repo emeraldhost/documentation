@@ -6,6 +6,7 @@ description: "Passkeys hinzufügen, Dich ohne Passwort anmelden, Passkeys als zw
 tags: []
 date: "2026-12-01"
 visibility: "public"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -17,6 +18,11 @@ related: ["general/account/set-up-two-factor-authentication", "general/account/c
 ---
 
 Ein **Passkey** ersetzt Dein Passwort durch Dein Gerät: Du bestätigst die Anmeldung z.B. per Fingerabdruck, Gesichtserkennung oder mit einem Sicherheitsschlüssel, statt ein Passwort einzutippen. Deine Passkeys verwaltest Du in Deinem Konto unter **Sicherheit**.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 0:29](https://www.youtube.com/watch?v=_H234hyZNR0&t=29s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=_H234hyZNR0
 
 ## Voraussetzungen
 

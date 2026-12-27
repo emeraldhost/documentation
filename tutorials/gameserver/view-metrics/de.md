@@ -6,7 +6,7 @@ description: "CPU, RAM, Speicherplatz, Spieler und Datenverkehr Deines Gameserve
 tags: []
 date: "2026-10-20"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["gameserver/change-resources", "gameserver/change-performance-class", 
 ---
 
 In der Verwaltung Deines Servers findest Du unter **Metriken** Diagramme zur Auslastung Deines Gameservers. Dort siehst Du, wie stark CPU, Arbeitsspeicher und Speicherplatz genutzt werden, wie viele Spieler online waren und wie viele Daten Dein Server empfängt und verschickt. So erkennst Du Engpässe und kannst entscheiden, ob Dein Server mehr Ressourcen braucht.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 5:34](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=334s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 > [!NOTE]
 > Für die Metriken brauchst Du in Deinem Team das Recht **Metriken**. Ohne dieses Recht ist der Eintrag in der Seitenleiste ausgegraut.

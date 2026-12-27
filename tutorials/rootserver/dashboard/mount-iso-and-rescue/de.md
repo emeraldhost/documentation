@@ -6,7 +6,7 @@ description: "Ein ISO-Image an Deinen Rootserver anhängen, davon starten, ein R
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["rootserver/dashboard/use-vnc-console", "rootserver/dashboard/reinstal
 ---
 
 Unter **ISO-Images** hängst Du ein ISO-Image an ein virtuelles Laufwerk Deines Rootservers, so als würdest Du eine CD oder DVD einlegen. Ein ISO-Image ist eine Datei mit dem Inhalt eines solchen Datenträgers. Damit installierst Du ein eigenes Betriebssystem oder startest ein Rescue-System: Das ist ein Notfallsystem, das direkt vom ISO läuft, ohne Dein installiertes System zu starten, z.B. um Dateien zu retten oder eine Fehlkonfiguration zu reparieren.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 2:32](https://www.youtube.com/watch?v=w6-gGOYewME&t=152s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=w6-gGOYewME
 
 ## Voraussetzungen
 

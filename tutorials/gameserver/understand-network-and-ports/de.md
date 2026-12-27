@@ -6,7 +6,7 @@ description: "Auf der Seite Netzwerk sehen, welche Ports Dein Gameserver hat, wo
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["gameserver/server-overview-and-power", "gameserver/change-subdomain",
 ---
 
 Auf der Seite **Netzwerk** siehst Du alle Ports, die für Deinen Gameserver reserviert sind, und kopierst die fertige Verbindungsadresse. Ein **Port** ist eine Nummer, die zusammen mit der IP-Adresse festlegt, welches Programm auf dem Server eine Verbindung annimmt. Die IP-Adresse ist sozusagen die Hausadresse Deines Servers, der Port die Wohnungstür.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 3:57](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=237s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 ## Netzwerk öffnen
 

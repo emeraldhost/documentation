@@ -6,6 +6,7 @@ description: "Welten und Spielstände in der Verwaltung wechseln, anlegen, hochl
 tags: []
 date: "2026-12-01"
 visibility: "public"
+updated: "2026-12-28"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -18,6 +19,11 @@ related: ["gameserver/create-backup", "gameserver/manage-players", "gameserver/e
 ---
 
 Auf der Seite **Welten** verwaltest Du die Welten Deines Gameservers, ohne Dateien von Hand zu verschieben. Du legst fest, welche Welt der Server lädt, legst neue Welten an, lädst eigene hoch oder sicherst sie auf Deinen PC. Bei Spielen, die von Spielständen sprechen, heißt die Seite **Spielstände**, sie funktioniert genauso.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 2:06](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=126s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 ## Für welche Spiele es die Seite gibt
 

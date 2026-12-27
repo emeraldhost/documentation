@@ -6,6 +6,7 @@ description: "Dein Konto mit Authenticator-App, Wiederherstellungscodes oder E-M
 tags: []
 date: "2026-12-01"
 visibility: "public"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -17,6 +18,11 @@ related: ["general/account/set-up-passkeys", "general/account/create-account-and
 ---
 
 Bei der **Zwei-Faktor-Authentifizierung** (kurz 2FA) brauchst Du für die Anmeldung neben Deinem Passwort einen zweiten Nachweis, z.B. einen Code aus einer App auf Deinem Smartphone. Selbst wenn jemand Dein Passwort kennt, kommt er so nicht in Dein Konto. Alle Einstellungen dazu findest Du in Deinem Konto unter **Sicherheit**.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 0:29](https://www.youtube.com/watch?v=_H234hyZNR0&t=29s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=_H234hyZNR0
 
 ## Welche zweiten Faktoren es gibt
 

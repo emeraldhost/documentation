@@ -6,7 +6,7 @@ description: "Das Root-Passwort Deines Rootservers in der Verwaltung anzeigen, k
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["rootserver/basic-configuration/change-root-password", "rootserver/das
 ---
 
 Das **Root-Passwort** brauchst Du, um Dich als Administrator an Deinem Rootserver anzumelden, z.B. per SSH oder über die VNC-Konsole. Root ist unter Linux der Benutzer mit allen Rechten. Du findest das Passwort in der Verwaltung und kannst dort jederzeit ein neues, zufälliges Passwort erzeugen.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 0:30](https://www.youtube.com/watch?v=w6-gGOYewME&t=30s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=w6-gGOYewME
 
 ## Root-Passwort anzeigen und kopieren
 
