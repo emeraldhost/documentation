@@ -6,7 +6,7 @@ description: "Configure a Garry's Mod server via the Config Editor and the serve
 tags: []
 date: "2026-10-01"
 visibility: "public"
-updated: "2026-12-03"
+updated: "2026-12-27"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -43,7 +43,7 @@ You find the settings of your Garry's Mod server in two places:
 | **Gameplay** | **PvP**, **God mode**, **Allow noclip**, **Weapons on spawn**, **Allow clientside Lua** (Expert mode) |
 | **Sandbox limits** | **Props**, **Ragdolls**, **NPCs**, **Vehicles**, **Scripted entities**, in expert mode also **Balloons**, **Effects**, **Dynamite**, **Lamps**, **Thrusters**, **Wheels**, **Hoverballs**, **Buttons** and **Emitters** |
 | **Network and downloads** | **FastDL URL**, **Allow downloads from the server** (Expert mode) |
-| **Server** | **Steam game server token**, **Automatic updates**, **Tick rate** (Expert mode), **RCON password** (Expert mode), **Lua refresh** (Expert mode) |
+| **Server** | **Steam game server token**, **Automatic updates**, **Version (32 or 64 bit)**, **Tick rate** (Expert mode), **RCON password** (Expert mode), **Lua refresh** (Expert mode) |
 
 You only see fields marked (Expert mode) once you switch to **Expert mode** in the **Config Editor**.
 
