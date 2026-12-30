@@ -25,7 +25,7 @@ The map setting determines which world Rust uses on your server.
 > In the **Map** field you choose between **Procedural map**, **Barren**, **Hapis Island**, **Savas Island** and **Craggy Island**. The **Procedural map** builds a map from **World size** and **Seed**, the others are fixed maps. Default: **Procedural map**.
 
 > [!WARNING]
-> The change only takes effect when a new map is generated. To do so, wipe your server on the **Worlds** page, see [Wipe the server](/tutorials/gameserver/rust/wipe-server). The wipe deletes the map and player data.
+> After the next restart, Rust loads a different map without the previous buildings and boxes. So only change this value together with a wipe and create a backup first, see [Wipe the server](/tutorials/gameserver/rust/wipe-server).
 
 1. **Open dashboard**\
    Open the dashboard of your server.

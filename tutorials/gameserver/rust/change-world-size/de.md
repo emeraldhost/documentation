@@ -25,7 +25,7 @@ Die Weltgröße bestimmt, wie groß die generierte Welt auf Deinem Server ist.
 > Erlaubt sind Werte von 1000 (klein) bis 6000 (groß), Standard: 3000. Größere Maps benötigen mehr RAM und längere Ladezeiten. Hast Du eine **Eigene Karte (URL)** eingetragen, wird die Weltgröße nicht verwendet.
 
 > [!WARNING]
-> Die Änderung greift erst, wenn eine neue Map generiert wird. Dafür wipst Du Deinen Server auf der Seite **Welten**, siehe [Server wipen](/tutorials/gameserver/rust/wipe-server). Der Wipe löscht Karte und Spielerdaten.
+> Rust lädt nach dem nächsten Neustart eine andere Karte, auf der die bisherigen Bauten und Kisten fehlen. Ändere den Wert deshalb nur zusammen mit einem Wipe und erstelle vorher ein Backup, siehe [Server wipen](/tutorials/gameserver/rust/wipe-server).
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.

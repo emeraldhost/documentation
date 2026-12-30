@@ -25,7 +25,7 @@ Mit der Map legst Du fest, welche Welt Rust auf Deinem Server verwenden soll.
 > Im Feld **Karte** wählst Du zwischen **Zufallskarte**, **Barren**, **Hapis Island**, **Savas Island** und **Craggy Island**. Die **Zufallskarte** erzeugt eine Karte aus **Größe der Welt** und **Seed**, die übrigen sind feste Karten. Standard: **Zufallskarte**.
 
 > [!WARNING]
-> Die Änderung greift erst, wenn eine neue Map generiert wird. Dafür wipst Du Deinen Server auf der Seite **Welten**, siehe [Server wipen](/tutorials/gameserver/rust/wipe-server). Der Wipe löscht Karte und Spielerdaten.
+> Rust lädt nach dem nächsten Neustart eine andere Karte, auf der die bisherigen Bauten und Kisten fehlen. Ändere den Wert deshalb nur zusammen mit einem Wipe und erstelle vorher ein Backup, siehe [Server wipen](/tutorials/gameserver/rust/wipe-server).
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.

@@ -25,7 +25,7 @@ The world size determines how large the generated world on your server is.
 > Values from 1000 (small) to 6000 (large) are allowed, default: 3000. Larger maps need more RAM and time to load. If you have entered a **Custom map (URL)**, the world size is not used.
 
 > [!WARNING]
-> The change only takes effect when a new map is generated. To do so, wipe your server on the **Worlds** page, see [Wipe the server](/tutorials/gameserver/rust/wipe-server). The wipe deletes the map and player data.
+> After the next restart, Rust loads a different map without the previous buildings and boxes. So only change this value together with a wipe and create a backup first, see [Wipe the server](/tutorials/gameserver/rust/wipe-server).
 
 1. **Open dashboard**\
    Open the dashboard of your server.
