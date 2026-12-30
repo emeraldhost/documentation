@@ -1,0 +1,136 @@
+---
+slug: "server-wipen"
+language: "de"
+title: "So wipst Du Deinen Rust Server und stellst den Wipe-Countdown ein"
+description: "Rust Server wipen, Blueprints behalten oder löschen, eine neue Karte erzeugen und den Wipe-Countdown im Spiel richtig einstellen"
+tags: []
+date: "2026-12-30"
+visibility: "public"
+cta: "gameserver"
+product_keys: ["rust"]
+author: "EmeraldHost Team"
+author_link: "https://emeraldhost.de"
+author_img: "emeraldhost-team"
+author_description: "Das EmeraldHost-Team teilt sein Wissen, damit Du das Beste aus Deinem Server herausholst."
+available_languages: ["de", "en"]
+short_title: "Server wipen"
+sort: 15
+related: ["gameserver/rust/change-seed", "gameserver/rust/change-world-size", "gameserver/rust/create-backup", "gameserver/manage-worlds"]
+---
+
+Bei einem Wipe fängt Dein Rust Server von vorne an: Karte, Bauten und Spielstände werden gelöscht, und der Server erzeugt beim nächsten Start alles neu. Den Wipe startest Du auf der Seite **Welten**.
+
+> [!IMPORTANT]
+> Der Wipe-Countdown im Spiel löscht nichts. Er zeigt nur einen Termin an und steuert die Events vor dem Wipe. Den Wipe selbst führst Du immer in der Verwaltung durch.
+
+## Was gelöscht wird
+
+Beim Wipe wählst Du zwischen zwei Stufen:
+
+| Stufe | Weg | Bleibt |
+| ----- | --- | ------ |
+| **Map-Wipe** | Karte, Bauten, Kisten und Spielerpositionen | gelernte Blueprints, Einstellungen, Plugins |
+| **Map- und Blueprint-Wipe** | wie beim Map-Wipe, dazu alle gelernten Blueprints | Einstellungen, Plugins |
+
+> [!NOTE]
+> Daten von Plugins im Ordner `oxide/data`, z.B. Kits oder Teleport-Punkte, bleiben bei beiden Stufen erhalten. Sollen sie auch zurückgesetzt werden, lösche die passenden Dateien im **Datei-Browser**, während der Server gestoppt ist.
+
+## Server wipen
+
+1. **Welten öffnen**\
+   Öffne die Verwaltung Deines Servers und klicke in der linken Seitenleiste auf **Welten**.
+
+2. **Zurücksetzen wählen**\
+   Klicke in der Karte Deiner Welt auf **Zurücksetzen**. Es öffnet sich der Dialog **Welt zurücksetzen**.
+
+3. **Umfang wählen**\
+   Wähle unter **Umfang** entweder **Map-Wipe** oder **Map- und Blueprint-Wipe**.
+
+4. **Backup erstellen**\
+   Lass **Vorher Backup erstellen** eingeschaltet. Ohne Backup lässt sich der alte Stand nicht zurückholen.
+
+5. **Bestätigen**\
+   Klicke auf **Stoppen, zurücksetzen und starten**. Dein Server stoppt, wird gewipt und startet wieder. Das Erzeugen einer neuen Karte kann einige Minuten dauern.
+
+> [!WARNING]
+> Ein normaler Neustart wipt Deinen Server nicht.
+
+## Eine andere Karte erzeugen
+
+Gleicher **Seed** und gleiche **Größe der Welt** ergeben dieselbe Karte. Möchtest Du nach dem Wipe auf einer neuen Karte spielen, trägst Du vorher einen neuen Seed ein:
+
+1. **Server stoppen**\
+   Stoppe Deinen Server über die Verwaltung.
+
+2. **Seed ändern**\
+   Öffne den **Config-Editor** und trage im Bereich **Welt und Karte** eine neue Zahl im Feld **Seed** ein. Speichere die Einstellung.
+
+3. **Server wipen**\
+   Führe den Wipe wie oben beschrieben durch. Beim nächsten Start erzeugt Rust die neue Karte.
+
+Mehr dazu findest Du unter [Seed ändern](/tutorials/gameserver/rust/change-seed) und [Größe der Welt ändern](/tutorials/gameserver/rust/change-world-size).
+
+## Wipe zum monatlichen Update
+
+Am ersten Donnerstag im Monat erscheint das große Rust-Update, in der Regel gegen 20:00 Uhr deutscher Zeit. Rust setzt dabei in der Regel auch die Karte zurück. So gehst Du an diesem Tag vor:
+
+1. **Spieler informieren**\
+   Sag Deinen Spielern vorher Bescheid, wann Du wipst.
+
+2. **Update abwarten**\
+   Warte, bis das Update veröffentlicht ist. Das kann sich um eine oder zwei Stunden verschieben.
+
+3. **Server wipen**\
+   Führe den Wipe durch. Ist **Automatische Updates** im **Config-Editor** eingeschaltet, lädt Dein Server beim Start auch gleich die neue Version.
+
+> [!NOTE]
+> Einen Wipe kannst Du nicht als geplante Aufgabe anlegen. Neustarts, Backups und Ankündigungen im Chat schon, siehe [Geplante Aufgaben einrichten](/tutorials/gameserver/set-up-scheduled-tasks).
+
+## Wipe-Countdown einstellen
+
+Rust zeigt im Raketensilo einen Countdown bis zum nächsten Wipe. Kurz vor dem Termin löst er auch Events aus, z.B. den Überflug einer F-15. Den Termin berechnet Rust aus dem Wipe-Tag Deines Servers:
+
+| Tag | Nächster Termin |
+| --- | --------------- |
+| `weekly` | jeden Donnerstag |
+| `biweekly` | am ersten und dritten Donnerstag im Monat, bei drei Wochen Abstand kommt ein weiterer Donnerstag dazu |
+| `monthly` | am ersten Donnerstag im Monat |
+
+Ohne weitere Einstellungen gilt 19:00 Uhr Londoner Zeit, also 20:00 Uhr deutscher Zeit.
+
+1. **Config-Editor öffnen**\
+   Öffne in der Verwaltung den **Config-Editor**.
+
+2. **Tag eintragen**\
+   Trage im Bereich **Allgemein** im Feld **Server-Tags** den Tag ein, der zu Deinem Wipe-Rhythmus passt. Nutze nur einen der drei Tags. Insgesamt sind bis zu vier Tags möglich, z.B. `monthly`, `vanilla` und `EU`.
+
+3. **Speichern und neu starten**\
+   Speichere die Einstellung und starte Deinen Server neu.
+
+4. **Termin prüfen**\
+   Gib in der **Konsole** `PrintWipe` ein. Rust zeigt Dir dann, wie der Countdown eingestellt ist.
+
+> [!TIP]
+> Siehst Du Events vor dem Wipe, obwohl Du gar keinen planst, passt meist der Tag nicht zu Deinem Rhythmus. Dein Spielstand ist dadurch nicht in Gefahr.
+
+### Einen eigenen Termin festlegen
+
+Wipst Du an einem anderen Tag, legst Du den Termin mit einem UNIX-Zeitstempel fest. Öffne dafür im **Config-Editor** den **Expertenmodus**, wähle links unter **Dateien** die `server.cfg` und füge eine Zeile hinzu:
+
+```text title="server.cfg"
+wipetimer.wipeUnixTimestampOverride 1799348400
+```
+
+Der Zeitstempel im Beispiel steht für den 7. Januar 2027 um 20:00 Uhr deutscher Zeit. Er hat Vorrang vor dem Tag. Liegt er in der Vergangenheit, ignoriert Rust ihn und richtet sich wieder nach dem Tag.
+
+Soll der Countdown regelmäßig an einem anderen Wochentag oder zu einer anderen Uhrzeit enden, nutzt Du diese Zeilen zusammen mit dem Tag:
+
+```text title="server.cfg"
+wipetimer.wipeDayofWeek 5
+wipetimer.wipeHourofDay 18
+wipetimer.wipeTimezone "Europe/Berlin"
+```
+
+Das Beispiel stellt den Countdown auf Freitag um 18:00 Uhr deutscher Zeit. `4` steht für Donnerstag, `5` für Freitag.
+
+Alle Einstellungen des Countdowns erklärt das [Rust Wiki](https://wiki.facepunch.com/rust/server-wipe-timer). Wenn etwas nicht klappt, öffne im Dashboard ein [Support-Ticket](/tutorials/general/create-support-ticket).

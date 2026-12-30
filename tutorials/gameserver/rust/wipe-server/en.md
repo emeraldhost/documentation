@@ -1,0 +1,136 @@
+---
+slug: "wipe-server"
+language: "en"
+title: "How to Wipe Your Rust Server and Set the Wipe Countdown"
+description: "Wipe a Rust server, keep or delete blueprints, generate a new map and set the in-game wipe countdown correctly"
+tags: []
+date: "2026-12-30"
+visibility: "public"
+cta: "gameserver"
+product_keys: ["rust"]
+author: "EmeraldHost Team"
+author_link: "https://emeraldhost.de"
+author_img: "emeraldhost-team"
+author_description: "The EmeraldHost team shares its knowledge so you get the most out of your server."
+available_languages: ["de", "en"]
+short_title: "Wipe Server"
+sort: 15
+related: ["gameserver/rust/change-seed", "gameserver/rust/change-world-size", "gameserver/rust/create-backup", "gameserver/manage-worlds"]
+---
+
+With a wipe, your Rust server starts over: the map, buildings and saves are deleted, and the server creates everything again on the next start. You start the wipe on the **Worlds** page.
+
+> [!IMPORTANT]
+> The wipe countdown in the game deletes nothing. It only shows a date and controls the events before the wipe. You always run the wipe itself in the dashboard.
+
+## What gets deleted
+
+For the wipe, you choose between two levels:
+
+| Level | Gone | Stays |
+| ----- | ---- | ----- |
+| **Map wipe** | map, buildings, boxes and player positions | learned blueprints, settings, plugins |
+| **Map and blueprint wipe** | the same as with the map wipe, plus all learned blueprints | settings, plugins |
+
+> [!NOTE]
+> Plugin data in the `oxide/data` folder, e.g. kits or teleport points, stays with both levels. To reset it as well, delete the matching files in the **File Browser** while the server is stopped.
+
+## Wipe the server
+
+1. **Open the worlds page**\
+   Open the dashboard of your server and click **Worlds** in the left sidebar.
+
+2. **Select reset**\
+   Click **Reset** on the card of your world. The **Reset world** dialog opens.
+
+3. **Choose the scope**\
+   Under **Scope**, choose either **Map wipe** or **Map and blueprint wipe**.
+
+4. **Create a backup**\
+   Leave **Create a backup first** turned on. Without a backup, the old state cannot be brought back.
+
+5. **Confirm**\
+   Click **Stop, reset and start**. Your server stops, is wiped and starts again. Generating a new map can take a few minutes.
+
+> [!WARNING]
+> A normal restart does not wipe your server.
+
+## Generate a different map
+
+The same **Seed** and the same **World size** give the same map. To play on a new map after the wipe, enter a new seed first:
+
+1. **Stop the server**\
+   Stop your server in the dashboard.
+
+2. **Change the seed**\
+   Open the **Config Editor** and enter a new number in the **Seed** field in the **World and map** section. Save the setting.
+
+3. **Wipe the server**\
+   Run the wipe as described above. Rust generates the new map on the next start.
+
+Learn more in [Change the seed](/tutorials/gameserver/rust/change-seed) and [Change the world size](/tutorials/gameserver/rust/change-world-size).
+
+## Wipe for the monthly update
+
+The big Rust update is released on the first Thursday of the month, usually around 19:00 London time. As a rule, Rust also resets the map with it. On that day, proceed as follows:
+
+1. **Inform your players**\
+   Tell your players in advance when you are going to wipe.
+
+2. **Wait for the update**\
+   Wait until the update has been released. It can be an hour or two late.
+
+3. **Wipe the server**\
+   Run the wipe. If **Automatic updates** is turned on in the **Config Editor**, your server also downloads the new version on that start.
+
+> [!NOTE]
+> You cannot create a wipe as a scheduled task. Restarts, backups and chat announcements are possible, see [Set up scheduled tasks](/tutorials/gameserver/set-up-scheduled-tasks).
+
+## Set the wipe countdown
+
+Rust shows a countdown to the next wipe in the missile silo. Shortly before the date, it also triggers events, e.g. the flyover of an F-15. Rust calculates the date from the wipe tag of your server:
+
+| Tag | Next date |
+| --- | --------- |
+| `weekly` | every Thursday |
+| `biweekly` | on the first and third Thursday of the month, with an extra Thursday when three weeks lie in between |
+| `monthly` | on the first Thursday of the month |
+
+Without further settings, the time is 19:00 London time.
+
+1. **Open the Config Editor**\
+   Open the **Config Editor** in the dashboard.
+
+2. **Enter the tag**\
+   In the **General** section, enter the tag that matches your wipe rhythm in the **Server tags** field. Use only one of the three tags. You can set up to four tags in total, e.g. `monthly`, `vanilla` and `EU`.
+
+3. **Save and restart**\
+   Save the setting and restart your server.
+
+4. **Check the date**\
+   Enter `PrintWipe` in the **Console**. Rust then shows you how the countdown is set.
+
+> [!TIP]
+> If you see events before a wipe although you are not planning one, the tag usually does not match your rhythm. Your save is not in danger.
+
+### Set your own date
+
+If you wipe on a different day, set the date with a UNIX timestamp. To do so, open **Expert mode** in the **Config Editor**, select `server.cfg` under **Files** on the left and add a line:
+
+```text title="server.cfg"
+wipetimer.wipeUnixTimestampOverride 1799348400
+```
+
+The timestamp in the example stands for January 7, 2027 at 19:00 London time. It takes precedence over the tag. Once it is in the past, Rust ignores it and follows the tag again.
+
+If the countdown should regularly end on a different weekday or at a different time, use these lines together with the tag:
+
+```text title="server.cfg"
+wipetimer.wipeDayofWeek 5
+wipetimer.wipeHourofDay 18
+wipetimer.wipeTimezone "Europe/Berlin"
+```
+
+The example sets the countdown to Friday at 18:00 German time. `4` stands for Thursday, `5` for Friday.
+
+The [Rust Wiki](https://wiki.facepunch.com/rust/server-wipe-timer) explains all countdown settings. If something does not work, open a [support ticket](/tutorials/general/create-support-ticket) in the dashboard.
