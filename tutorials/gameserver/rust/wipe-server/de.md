@@ -2,7 +2,7 @@
 slug: "server-wipen"
 language: "de"
 title: "So wipst Du Deinen Rust Server und stellst den Wipe-Countdown ein"
-description: "Rust Server wipen, Blueprints behalten oder löschen, eine neue Karte erzeugen und den Wipe-Countdown im Spiel richtig einstellen"
+description: "Rust Server von Hand oder automatisch wipen, Blueprints behalten oder löschen, eine neue Karte erzeugen und den Wipe-Countdown im Spiel richtig einstellen"
 tags: []
 date: "2026-12-30"
 visibility: "public"
@@ -18,10 +18,10 @@ sort: 15
 related: ["gameserver/rust/change-seed", "gameserver/rust/change-world-size", "gameserver/rust/create-backup", "gameserver/manage-worlds"]
 ---
 
-Bei einem Wipe fängt Dein Rust Server von vorne an: Karte, Bauten und Spielstände werden gelöscht, und der Server erzeugt beim nächsten Start alles neu. Den Wipe startest Du auf der Seite **Welten**.
+Bei einem Wipe fängt Dein Rust Server von vorne an: Karte, Bauten und Spielstände werden gelöscht, und der Server erzeugt beim nächsten Start alles neu. Du startest ihn von Hand auf der Seite **Welten** oder planst ihn unter **Geplante Aufgaben**, dann wipt sich Dein Server automatisch.
 
 > [!IMPORTANT]
-> Der Wipe-Countdown im Spiel löscht nichts. Er zeigt nur einen Termin an und steuert die Events vor dem Wipe. Den Wipe selbst führst Du immer in der Verwaltung durch.
+> Der Wipe-Countdown im Spiel löscht nichts. Er zeigt nur einen Termin an und steuert die Events vor dem Wipe. Den Wipe selbst startest oder planst Du immer in der Verwaltung.
 
 ## Was gelöscht wird
 
@@ -86,8 +86,34 @@ Am ersten Donnerstag im Monat erscheint das große Rust-Update, in der Regel geg
 3. **Server wipen**\
    Führe den Wipe durch. Ist **Automatische Updates** im **Config-Editor** eingeschaltet, lädt Dein Server beim Start auch gleich die neue Version.
 
+Möchtest Du an diesem Tag nicht selbst dabei sein, plane den Wipe, wie im nächsten Abschnitt beschrieben.
+
+## Wipe automatisch planen
+
+1. **Geplante Aufgaben öffnen**\
+   Öffne die Verwaltung Deines Servers, klicke in der linken Seitenleiste auf **Geplante Aufgaben** und dann auf **Zeitplan erstellen**.
+
+2. **Wipe wählen**\
+   Wähle unter **Aktion** den **Wipe** und unter **Was wird gelöscht?** entweder **Map-Wipe** oder **Map- und Blueprint-Wipe**. Soll jedes Mal eine neue Karte entstehen, schalte **Bei jedem Wipe neue Karte** ein.
+
+3. **Backup-Plätze beachten**\
+   Vor jedem Wipe entsteht ein Backup, das einen Backup-Platz belegt. Sind alle Plätze belegt, wird nichts gelöscht und der Wipe fällt aus. Mit **Alte Backups automatisch löschen** macht das älteste nicht gesperrte Backup Platz, sobald das neue fertig ist.
+
+4. **Termin festlegen**\
+   Wähle Uhrzeit, Wochentag und **Rhythmus**. Klicke anschließend auf **Weiter**, prüfe die nächsten Termine und speichere den Zeitplan.
+
+| Rhythmus | Donnerstags läuft der Wipe | Passender Server-Tag |
+| -------- | -------------------------- | -------------------- |
+| **Jede Woche** | jeden Donnerstag | `weekly` |
+| **Alle zwei Wochen** | am ersten, dritten und fünften Donnerstag im Monat | `biweekly` |
+| **Erste Woche im Monat** | am ersten Donnerstag im Monat | `monthly` |
+
+Für den Wipe zum monatlichen Update passen Donnerstag, 21:00 Uhr und **Erste Woche im Monat**. Kommt das Update einmal später, läuft der Wipe trotzdem zur geplanten Zeit. Plane ihn dann lieber etwas später.
+
 > [!NOTE]
-> Einen Wipe kannst Du nicht als geplante Aufgabe anlegen. Neustarts, Backups und Ankündigungen im Chat schon, siehe [Geplante Aufgaben einrichten](/tutorials/gameserver/set-up-scheduled-tasks).
+> Klappt das Backup nicht, bleibt Dein Spielstand unverändert und Du bekommst eine Benachrichtigung. Halte deshalb etwas Abstand zu anderen geplanten Backups. War Dein Server aus, bleibt er nach dem Wipe aus.
+
+Im Team brauchst Du dafür die Rechte **Geplante Aufgaben** und **Welten**. Mehr zu Zeitplänen findest Du unter [Geplante Aufgaben einrichten](/tutorials/gameserver/set-up-scheduled-tasks).
 
 ## Wipe-Countdown einstellen
 

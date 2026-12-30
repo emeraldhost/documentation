@@ -2,7 +2,7 @@
 slug: "wipe-server"
 language: "en"
 title: "How to Wipe Your Rust Server and Set the Wipe Countdown"
-description: "Wipe a Rust server, keep or delete blueprints, generate a new map and set the in-game wipe countdown correctly"
+description: "Wipe a Rust server by hand or automatically, keep or delete blueprints, generate a new map and set the in-game wipe countdown correctly"
 tags: []
 date: "2026-12-30"
 visibility: "public"
@@ -18,10 +18,10 @@ sort: 15
 related: ["gameserver/rust/change-seed", "gameserver/rust/change-world-size", "gameserver/rust/create-backup", "gameserver/manage-worlds"]
 ---
 
-With a wipe, your Rust server starts over: the map, buildings and saves are deleted, and the server creates everything again on the next start. You start the wipe on the **Worlds** page.
+With a wipe, your Rust server starts over: the map, buildings and saves are deleted, and the server creates everything again on the next start. You start it by hand on the **Worlds** page or schedule it under **Schedules**, so your server wipes itself automatically.
 
 > [!IMPORTANT]
-> The wipe countdown in the game deletes nothing. It only shows a date and controls the events before the wipe. You always run the wipe itself in the dashboard.
+> The wipe countdown in the game deletes nothing. It only shows a date and controls the events before the wipe. You always start or schedule the wipe itself in the dashboard.
 
 ## What gets deleted
 
@@ -86,8 +86,34 @@ The big Rust update is released on the first Thursday of the month, usually arou
 3. **Wipe the server**\
    Run the wipe. If **Automatic updates** is turned on in the **Config Editor**, your server also downloads the new version on that start.
 
+If you do not want to be there yourself on that day, schedule the wipe as described in the next section.
+
+## Schedule the wipe
+
+1. **Open Schedules**\
+   Open the dashboard of your server, click **Schedules** in the left sidebar and then **Create schedule**.
+
+2. **Choose the wipe**\
+   Under **Action**, choose **Wipe**, and under **What gets deleted?** either **Map wipe** or **Map and blueprint wipe**. To get a new map every time, turn on **New map with every wipe**.
+
+3. **Mind the backup slots**\
+   A backup is created before every wipe and takes up a backup slot. Once all slots are used, nothing is deleted and the wipe does not take place. With **Auto-cleanup old backups**, the oldest unlocked backup makes room as soon as the new one is finished.
+
+4. **Set the date**\
+   Choose the time, the weekday and the **Rhythm**. Then click **Next**, check the next dates and save the schedule.
+
+| Rhythm | On Thursdays the wipe runs | Matching server tag |
+| ------ | -------------------------- | ------------------- |
+| **Every week** | every Thursday | `weekly` |
+| **Every two weeks** | on the first, third and fifth Thursday of the month | `biweekly` |
+| **First week of the month** | on the first Thursday of the month | `monthly` |
+
+For the monthly update, Thursday, 21:00 German time and **First week of the month** work well. If the update is late, the wipe still runs at the scheduled time, so choose a slightly later time to be safe.
+
 > [!NOTE]
-> You cannot create a wipe as a scheduled task. Restarts, backups and chat announcements are possible, see [Set up scheduled tasks](/tutorials/gameserver/set-up-scheduled-tasks).
+> If the backup fails, your game data stays untouched and you get a notification. So keep some distance to other scheduled backups. If your server was off, it stays off after the wipe.
+
+In a team, you need the **Scheduled Tasks** and **Worlds** permissions for this. Learn more about schedules in [Set up scheduled tasks](/tutorials/gameserver/set-up-scheduled-tasks).
 
 ## Set the wipe countdown
 

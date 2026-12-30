@@ -6,7 +6,7 @@ description: "Automatische Backups, Neustarts und Konsolenbefehle auf einem Game
 tags: []
 date: "2026-10-20"
 visibility: "public"
-updated: "2026-12-28"
+updated: "2026-12-30"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -37,6 +37,7 @@ https://www.youtube.com/watch?v=3WMzKlHt1gg
 | **Neustart** | Fährt Deinen Server sauber herunter und startet ihn neu. | 30 Minuten |
 | **Backup** | Erstellt ein Backup Deines Servers. | 60 Minuten |
 | **Befehl senden** | Schickt einen Befehl an die Konsole, z.B. eine Nachricht an alle Spieler. | 5 Minuten |
+| **Wipe** | Erstellt ein Backup und setzt danach die Welt zurück. Nur bei Spielen, die Wipes unterstützen, z.B. [Rust](/tutorials/gameserver/rust/wipe-server). | 1 Tag |
 
 Die Spalte **Höchstens alle** zeigt den kürzesten Abstand zwischen zwei Läufen derselben Aufgabe. Kürzere Abstände bietet Dir der Assistent nicht an, er zeigt dann z.B. „Neustarts laufen höchstens alle 30 Minuten.“ Wechselst Du die Aktion, passt er den Zeitplan automatisch an und weist Dich darauf hin.
 
@@ -49,6 +50,7 @@ Bist Du nicht Inhaber des Teams, brauchst Du in Deiner Rolle das Recht **Geplant
 | **Start**, **Stopp**, **Neustart** | **Starten & Stoppen** |
 | **Befehl senden** | **Konsole: Befehle senden** |
 | **Backup** | **Backups** |
+| **Wipe** | **Welten** |
 
 Das gilt für das Anlegen, Bearbeiten, Pausieren, Löschen und manuelle Ausführen einer Aufgabe. Fehlt Dir das Recht für eine Aktion, kannst Du Aufgaben mit dieser Aktion nicht verwalten. Fehlen Dir alle, zeigt der Assistent den Hinweis „Dir fehlen die Rechte für alle Aktionen. Der Inhaber des Teams kann sie Dir freigeben.“ Wie Rollen funktionieren, erfährst Du unter [Rollen und Rechte verwalten](/tutorials/general/teams/manage-roles-and-permissions).
 

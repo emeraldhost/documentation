@@ -6,7 +6,7 @@ description: "Schedule automatic backups, restarts and console commands on a gam
 tags: []
 date: "2026-10-20"
 visibility: "public"
-updated: "2026-12-27"
+updated: "2026-12-30"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -32,6 +32,7 @@ Since EmeraldHost 2.0, you can create scheduled tasks under **Schedules** in you
 | **Restart** | Shuts your server down cleanly and starts it again. | 30 minutes |
 | **Backup** | Creates a backup of your server. | 60 minutes |
 | **Send command** | Sends a command to the console, e.g. a message to all players. | 5 minutes |
+| **Wipe** | Creates a backup and then resets the world. Only for games that support wipes, e.g. [Rust](/tutorials/gameserver/rust/wipe-server). | 1 day |
 
 The **At most every** column shows the shortest gap between two runs of the same task. The wizard does not offer shorter intervals and shows e.g. "Restarts run at most every 30 minutes." If you change the action, it adjusts the schedule automatically and tells you so.
 
@@ -44,6 +45,7 @@ If you are not the owner of the team, your role needs the **Scheduled Tasks** pe
 | **Start**, **Stop**, **Restart** | **Start & Stop** |
 | **Send command** | **Console: Send Commands** |
 | **Backup** | **Backups** |
+| **Wipe** | **Worlds** |
 
 This applies to creating, editing, pausing, deleting and manually running a task. If you lack the permission for an action, you cannot manage tasks with that action. If you lack all of them, the wizard shows the hint "You are missing the rights for every action. The team owner can grant them to you." To learn how roles work, see [Manage roles and permissions](/tutorials/general/teams/manage-roles-and-permissions).
 
