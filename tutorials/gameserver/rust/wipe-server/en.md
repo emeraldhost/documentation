@@ -43,6 +43,8 @@ For the wipe, you choose between two levels:
 2. **Select reset**\
    Click **Reset** on the card of your world. The **Reset world** dialog opens.
 
+   !["Worlds" page of a Rust server with the "World" card (location "rust"): the "Reset" button next to "Download" is highlighted](images/01-welt-zuruecksetzen.en.webp)
+
 3. **Choose the scope**\
    Under **Scope**, choose either **Map wipe** or **Map and blueprint wipe**.
 
@@ -51,6 +53,8 @@ For the wipe, you choose between two levels:
 
 5. **Confirm**\
    Click **Stop, reset and start**. Your server stops, is wiped and starts again. Generating a new map can take a few minutes.
+
+   !["Reset world" dialog: "Map wipe" is selected under "Scope" (1), "Create a backup first" is turned on (2), below it the button "Stop, reset and start" (3)](images/02-umfang-waehlen.en.webp)
 
 > [!WARNING]
 > A normal restart does not wipe your server. But if you have changed the **Seed**, **World size** or **Map**, Rust loads a different map on the next start, without the previous buildings. So only change these values together with a wipe.
@@ -64,6 +68,8 @@ The same **Seed** and the same **World size** give the same map. To play on a ne
 
 2. **Change the seed**\
    Open the **Config Editor** and enter a new number in the **Seed** field in the **World and map** section. Save the setting.
+
+   ![Config Editor, search "Seed" in the "World and map" section: the "Seed" field holds the number 1337420 and is highlighted](images/03-seed-aendern.en.webp)
 
 3. **Wipe the server**\
    Run the wipe as described above. Because your server is stopped, the button is called **Reset** here.
@@ -94,13 +100,27 @@ If you do not want to be there yourself on that day, schedule the wipe as descri
    Open the dashboard of your server, click **Schedules** in the left sidebar and then **Create schedule**.
 
 2. **Choose the wipe**\
-   Under **Action**, choose **Wipe**, and under **What gets deleted?** either **Map wipe** or **Map and blueprint wipe**. To get a new map every time, turn on **New map with every wipe**.
+   Under **Action**, choose **Wipe**, and under **What gets deleted?** either **Map wipe** or **Map and blueprint wipe**.
+
+   !["Create schedule" wizard at the "Action" step: "Wipe" is selected (1), "Map wipe" under "What gets deleted?" (2)](images/04-wipe-planen.en.webp)
 
 3. **Mind the backup slots**\
    A backup is created before every wipe and takes up a backup slot. Once all slots are used, nothing is deleted and the wipe does not take place. With **Auto-cleanup old backups**, the oldest unlocked backup makes room as soon as the new one is finished.
 
-4. **Set the date**\
-   Choose the time, the weekday and the **Rhythm**. Then click **Next**, check the next dates and save the schedule.
+4. **Choose a new map**\
+   To get a new map every time, turn on **New map with every wipe**. When it is off, the map stays the same. Then click **Next**.
+
+   !["Create schedule" wizard at the "Action" step, further down: 2 of 5 backup slots are used, highlighted are the switches "Auto-cleanup old backups" (1) and "New map with every wipe" (2, turned on)](images/05-backups-und-karte.en.webp)
+
+5. **Set the date**\
+   Choose the time, the weekday and the **Rhythm** and click **Next**. The table below shows what the three rhythms mean.
+
+   !["Create schedule" wizard at the "Schedule" step: 21:00 (1), Thursday (2) and the rhythm "First week of the month" (3) are set](images/06-rhythmus.en.webp)
+
+6. **Check and save**\
+   At the bottom of the **Overview**, check **The next runs** and click **Save schedule**.
+
+   !["Create schedule" wizard at the summary: the next dates of the wipe are highlighted at the bottom, each the first Thursday of the month at 09:00 PM](images/07-naechste-termine.en.webp)
 
 | Rhythm | On Thursdays the wipe runs | Matching server tag |
 | ------ | -------------------------- | ------------------- |
@@ -132,6 +152,8 @@ Without further settings, the time is 19:00 London time.
 
 2. **Enter the tag**\
    In the **General** section, enter the tag that matches your wipe rhythm in the **Server tags** field. Use only one of the three tags. You can set up to four tags in total, e.g. `monthly`, `vanilla` and `EU`.
+
+   ![Config Editor, search "Server tags" in the "General" section: the "Server tags" field holds "monthly", "vanilla" and "EU" and is highlighted](images/08-server-tags.en.webp)
 
 3. **Save and restart**\
    Save the setting and restart your server.
