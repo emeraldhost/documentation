@@ -4,7 +4,7 @@ language: "en"
 title: "How to Wipe Your Rust Server and Set the Wipe Countdown"
 description: "Wipe a Rust server by hand or automatically, keep or delete blueprints, generate a new map and set the in-game wipe countdown correctly"
 tags: []
-date: "2026-12-30"
+date: "2026-12-31"
 visibility: "public"
 cta: "gameserver"
 product_keys: ["rust"]
@@ -77,6 +77,8 @@ The same **Seed** and the same **World size** give the same map. To play on a ne
 4. **Start the server**\
    Start your server. Rust generates the new map while starting.
 
+To set the next maps in advance, use **My maps** in the [scheduled wipe](#schedule-the-wipe).
+
 Learn more in [Change the seed](/tutorials/gameserver/rust/change-seed) and [Change the world size](/tutorials/gameserver/rust/change-world-size).
 
 ## Wipe for the monthly update
@@ -104,23 +106,33 @@ If you do not want to be there yourself on that day, schedule the wipe as descri
 
    !["Create schedule" wizard at the "Action" step: "Wipe" is selected (1), "Map wipe" under "What gets deleted?" (2)](images/04-wipe-planen.en.webp)
 
-3. **Mind the backup slots**\
-   A backup is created before every wipe and takes up a backup slot. Once all slots are used, nothing is deleted and the wipe does not take place. With **Auto-cleanup old backups**, the oldest unlocked backup makes room as soon as the new one is finished.
+3. **Choose the map**\
+   Under **Map after the wipe**, choose which map comes next:
 
-4. **Choose a new map**\
-   To get a new map every time, turn on **New map with every wipe**. When it is off, the map stays the same. Then click **Next**.
+   | Choice | Map after the wipe |
+   | ------ | ------------------ |
+   | **Same map** | stays as set in the **Config Editor** |
+   | **Random map** | a new seed every time, the size stays the same |
+   | **My maps** | the next map from your own list |
 
-   !["Create schedule" wizard at the "Action" step, further down: 2 of 5 backup slots are used, highlighted are the switches "Auto-cleanup old backups" (1) and "New map with every wipe" (2, turned on)](images/05-backups-und-karte.en.webp)
+   With **My maps**, you enter **Seed** and **Size** for each map, up to 20 maps are possible. The map for the next wipe is at the top, and you change the order with the arrows. After the last map, the list starts again from the beginning.
+
+   !["Create schedule" wizard at the "Action" step: "My maps" is selected under "Map after the wipe" (1), below it are two maps with seed and size (2)](images/05-karte-waehlen.en.webp)
+
+4. **Mind the backup slots**\
+   A backup is created before every wipe and takes up a backup slot. Once all slots are used, nothing is deleted and the wipe does not take place. With **Auto-cleanup old backups**, the oldest unlocked backup makes room as soon as the new one is finished. Then click **Next**.
+
+   !["Create schedule" wizard at the "Action" step, at the very bottom: 2 of 5 backup slots are used, the switch "Auto-cleanup old backups" is highlighted](images/06-backup-plaetze.en.webp)
 
 5. **Set the date**\
    Choose the time, the weekday and the **Rhythm** and click **Next**. The table below shows what the three rhythms mean.
 
-   !["Create schedule" wizard at the "Schedule" step: 21:00 (1), Thursday (2) and the rhythm "First week of the month" (3) are set](images/06-rhythmus.en.webp)
+   !["Create schedule" wizard at the "Schedule" step: 21:00 (1), Thursday (2) and the rhythm "First week of the month" (3) are set](images/07-rhythmus.en.webp)
 
 6. **Check and save**\
-   At the bottom of the **Overview**, check **The next runs** and click **Save schedule**.
+   At the bottom of the **Overview**, check **The next runs**. With **My maps**, it also shows which map comes when. Then click **Save schedule**.
 
-   !["Create schedule" wizard at the summary: the next dates of the wipe are highlighted at the bottom, each the first Thursday of the month at 09:00 PM](images/07-naechste-termine.en.webp)
+   !["Create schedule" wizard at the summary: the next dates of the wipe are highlighted at the bottom, each the first Thursday of the month at 09:00 PM with the map that comes afterwards](images/08-naechste-termine.en.webp)
 
 | Rhythm | On Thursdays the wipe runs | Matching server tag |
 | ------ | -------------------------- | ------------------- |
@@ -153,7 +165,7 @@ Without further settings, the time is 19:00 London time.
 2. **Enter the tag**\
    In the **General** section, enter the tag that matches your wipe rhythm in the **Server tags** field. Use only one of the three tags. You can set up to four tags in total, e.g. `monthly`, `vanilla` and `EU`.
 
-   ![Config Editor, search "Server tags" in the "General" section: the "Server tags" field holds "monthly", "vanilla" and "EU" and is highlighted](images/08-server-tags.en.webp)
+   ![Config Editor, search "Server tags" in the "General" section: the "Server tags" field holds "monthly", "vanilla" and "EU" and is highlighted](images/09-server-tags.en.webp)
 
 3. **Save and restart**\
    Save the setting and restart your server.
