@@ -4,7 +4,7 @@ language: "de"
 title: "So wipst Du Deinen Rust Server und stellst den Wipe-Countdown ein"
 description: "Rust Server von Hand oder automatisch wipen, Blueprints behalten oder löschen, eine neue Karte erzeugen und den Wipe-Countdown im Spiel richtig einstellen"
 tags: []
-date: "2026-12-30"
+date: "2026-12-31"
 visibility: "public"
 cta: "gameserver"
 product_keys: ["rust"]
@@ -77,6 +77,8 @@ Gleicher **Seed** und gleiche **Größe der Welt** ergeben dieselbe Karte. Möch
 4. **Server starten**\
    Starte Deinen Server. Rust erzeugt dabei die neue Karte.
 
+Möchtest Du die nächsten Karten im Voraus festlegen, nutze **Meine Karten** beim [geplanten Wipe](#wipe-automatisch-planen).
+
 Mehr dazu findest Du unter [Seed ändern](/tutorials/gameserver/rust/change-seed) und [Größe der Welt ändern](/tutorials/gameserver/rust/change-world-size).
 
 ## Wipe zum monatlichen Update
@@ -104,23 +106,33 @@ Möchtest Du an diesem Tag nicht selbst dabei sein, plane den Wipe, wie im näch
 
    ![Assistent „Zeitplan erstellen“ im Schritt „Aktion“: „Wipe“ ist gewählt (1), unter „Was wird gelöscht?“ der „Map-Wipe“ (2)](images/04-wipe-planen.webp)
 
-3. **Backup-Plätze beachten**\
-   Vor jedem Wipe entsteht ein Backup, das einen Backup-Platz belegt. Sind alle Plätze belegt, wird nichts gelöscht und der Wipe fällt aus. Mit **Alte Backups automatisch löschen** macht das älteste nicht gesperrte Backup Platz, sobald das neue fertig ist.
+3. **Karte wählen**\
+   Lege unter **Karte nach dem Wipe** fest, welche Karte danach kommt:
 
-4. **Neue Karte wählen**\
-   Soll jedes Mal eine neue Karte entstehen, schalte **Bei jedem Wipe neue Karte** ein. Ausgeschaltet bleibt die Karte gleich. Klicke anschließend auf **Weiter**.
+   | Auswahl | Karte nach dem Wipe |
+   | ------- | ------------------- |
+   | **Gleiche Karte** | bleibt, wie sie im **Config-Editor** steht |
+   | **Zufällige Karte** | jedes Mal ein neuer Seed, die Größe bleibt gleich |
+   | **Meine Karten** | die nächste Karte aus Deiner eigenen Liste |
 
-   ![Assistent „Zeitplan erstellen“ im Schritt „Aktion“, weiter unten: 2 von 5 Backup-Plätzen sind belegt, markiert sind die Schalter „Alte Backups automatisch löschen“ (1) und „Bei jedem Wipe neue Karte“ (2, eingeschaltet)](images/05-backups-und-karte.webp)
+   Bei **Meine Karten** trägst Du für jede Karte **Seed** und **Größe** ein, bis zu 20 Karten sind möglich. Oben steht die Karte für den nächsten Wipe, mit den Pfeilen änderst Du die Reihenfolge. Nach der letzten Karte geht es wieder von vorne los.
+
+   ![Assistent „Zeitplan erstellen“ im Schritt „Aktion“: unter „Karte nach dem Wipe“ ist „Meine Karten“ gewählt (1), darunter stehen zwei Karten mit Seed und Größe (2)](images/05-karte-waehlen.webp)
+
+4. **Backup-Plätze beachten**\
+   Vor jedem Wipe entsteht ein Backup, das einen Backup-Platz belegt. Sind alle Plätze belegt, wird nichts gelöscht und der Wipe fällt aus. Mit **Alte Backups automatisch löschen** macht das älteste nicht gesperrte Backup Platz, sobald das neue fertig ist. Klicke anschließend auf **Weiter**.
+
+   ![Assistent „Zeitplan erstellen“ im Schritt „Aktion“, ganz unten: 2 von 5 Backup-Plätzen sind belegt, der Schalter „Alte Backups automatisch löschen“ ist markiert](images/06-backup-plaetze.webp)
 
 5. **Termin festlegen**\
    Wähle Uhrzeit, Wochentag und **Rhythmus** und klicke auf **Weiter**. Was die drei Rhythmen bedeuten, zeigt die Tabelle unten.
 
-   ![Assistent „Zeitplan erstellen“ im Schritt „Zeitplan“: 21:00 Uhr (1), Donnerstag (2) und der Rhythmus „Erste Woche im Monat“ (3) sind eingestellt](images/06-rhythmus.webp)
+   ![Assistent „Zeitplan erstellen“ im Schritt „Zeitplan“: 21:00 Uhr (1), Donnerstag (2) und der Rhythmus „Erste Woche im Monat“ (3) sind eingestellt](images/07-rhythmus.webp)
 
 6. **Prüfen und speichern**\
-   Prüfe in der **Übersicht** ganz unten **Die nächsten Läufe** und klicke auf **Zeitplan speichern**.
+   Prüfe in der **Übersicht** ganz unten **Die nächsten Läufe**. Bei **Meine Karten** steht dort auch, welche Karte wann kommt. Klicke dann auf **Zeitplan speichern**.
 
-   ![Assistent „Zeitplan erstellen“ in der Übersicht: unten sind die nächsten Termine des Wipes markiert, jeweils der erste Donnerstag im Monat um 21:00 Uhr](images/07-naechste-termine.webp)
+   ![Assistent „Zeitplan erstellen“ in der Übersicht: unten sind die nächsten Termine des Wipes markiert, jeweils der erste Donnerstag im Monat um 21:00 Uhr mit der Karte, die danach kommt](images/08-naechste-termine.webp)
 
 | Rhythmus | Donnerstags läuft der Wipe | Passender Server-Tag |
 | -------- | -------------------------- | -------------------- |
@@ -153,7 +165,7 @@ Ohne weitere Einstellungen gilt 19:00 Uhr Londoner Zeit, also 20:00 Uhr deutsche
 2. **Tag eintragen**\
    Trage im Bereich **Allgemein** im Feld **Server-Tags** den Tag ein, der zu Deinem Wipe-Rhythmus passt. Nutze nur einen der drei Tags. Insgesamt sind bis zu vier Tags möglich, z.B. `monthly`, `vanilla` und `EU`.
 
-   ![Config-Editor, Suche „Server-Tags“ im Bereich „Allgemein“: im Feld „Server-Tags“ stehen „monthly“, „vanilla“ und „EU“, das Feld ist markiert](images/08-server-tags.webp)
+   ![Config-Editor, Suche „Server-Tags“ im Bereich „Allgemein“: im Feld „Server-Tags“ stehen „monthly“, „vanilla“ und „EU“, das Feld ist markiert](images/09-server-tags.webp)
 
 3. **Speichern und neu starten**\
    Speichere die Einstellung und starte Deinen Server neu.
