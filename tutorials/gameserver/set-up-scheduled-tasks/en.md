@@ -6,7 +6,7 @@ description: "Schedule automatic backups, restarts and console commands on a gam
 tags: []
 date: "2026-10-20"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-30"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -32,6 +32,7 @@ Since EmeraldHost 2.0, you can create scheduled tasks under **Schedules** in you
 | **Restart** | Shuts your server down cleanly and starts it again. | 30 minutes |
 | **Backup** | Creates a backup of your server. | 60 minutes |
 | **Send command** | Sends a command to the console, e.g. a message to all players. | 5 minutes |
+| **Wipe** | Creates a backup and then resets the world. Only for games that support wipes, e.g. [Rust](/tutorials/gameserver/rust/wipe-server). | 1 day |
 
 The **At most every** column shows the shortest gap between two runs of the same task. The wizard does not offer shorter intervals and shows e.g. "Restarts run at most every 30 minutes." If you change the action, it adjusts the schedule automatically and tells you so.
 
@@ -44,6 +45,7 @@ If you are not the owner of the team, your role needs the **Scheduled Tasks** pe
 | **Start**, **Stop**, **Restart** | **Start & Stop** |
 | **Send command** | **Console: Send Commands** |
 | **Backup** | **Backups** |
+| **Wipe** | **Worlds** |
 
 This applies to creating, editing, pausing, deleting and manually running a task. If you lack the permission for an action, you cannot manage tasks with that action. If you lack all of them, the wizard shows the hint "You are missing the rights for every action. The team owner can grant them to you." To learn how roles work, see [Manage roles and permissions](/tutorials/general/teams/manage-roles-and-permissions).
 
@@ -66,12 +68,23 @@ This applies to creating, editing, pausing, deleting and manually running a task
    If **Only while the server is running** is enabled, this run is skipped while your server is off. This option is not shown for the **Start** action. Then click **Next**.
 
 5. **Set the schedule**\
-   In the **Schedule** step, define when and how often the task should run. You can choose **Minutes**, **Hours**, **Weekly** and **Monthly**. Depending on your choice, you set e.g. every how many hours and at which minute the task runs, or at what time, and on which days (**Daily**, **Weekdays**, **Weekend** or individual weekdays). With **Only within a time window** you limit the task to a specific period. Then click **Next**.
+   In the **Schedule** step, define when and how often the task should run. At the top, choose the kind of schedule:
+
+   | Choice | When the task runs |
+   | ------ | ------------------ |
+   | **Time** | Once on every selected day, exact to the minute at the time under **At**, e.g. 01:58 |
+   | **Minutes** | Every few minutes, e.g. every 30 minutes |
+   | **Hours** | Every few hours, e.g. every 6 hours |
+   | **Monthly** | On a certain day of the month at the time under **At** |
+
+   Except for **Monthly**, you choose the weekdays under **On these days** (**Daily**, **Weekdays**, **Weekend** or individual days). Then click **Next**.
 
    > [!NOTE]
    > All times are in your time zone, e.g. Europe/Berlin.
 
-   !["Create schedule" wizard at the "Schedule" step with the choice of Minutes, Hours, Weekly and Monthly (1), the days with Daily, Weekdays and Weekend (2) and the "Only within a time window" switch (3)](images/02-zeitplan-festlegen.en.webp)
+   For **Minutes** and **Hours**, **Only within a time window** limits the task to a specific period. The time window applies to full hours. If a task should run at an exact time, use **Time**.
+
+   !["Create schedule" wizard at the "Schedule" step with the choice of Time, Minutes, Hours and Monthly, "Time" picked (1), the time 04:00 under "At" (2) and the weekdays under "On these days" (3)](images/02-zeitplan-festlegen.en.webp)
 
 6. **Save the schedule**\
    In the **Overview**, check the action, the schedule and the next runs, and click **Save schedule**. The task is active immediately after saving.
@@ -99,15 +112,22 @@ A few things apply to backups in particular:
 
 On a trial server you cannot schedule backups. The other actions are available there.
 
-## Example: daily restart with a warning
+## Example: daily restart with announcements
 
-With two tasks, you announce a restart in the game beforehand:
+This way your server restarts every night at 02:00 and your players are warned in the game beforehand. You create a separate task for each announcement and for the restart:
 
-1. **Create the warning**\
-   Create a task with the **Send command** action that sends a message to all players daily at 03:55. The command you need depends on the game, e.g. `say The server restarts in 5 minutes` in Minecraft.
+1. **Create the first announcement**\
+   Create a task with the **Send command** action. Under **Command**, enter the message to all players. The command you need depends on the game, e.g. `say The server restarts in 15 minutes` in Minecraft. In the **Schedule** step, set 01:45 under **Time** and save the schedule.
 
-2. **Create the restart**\
-   Create a second task with the **Restart** action that runs daily at 04:00.
+2. **Duplicate further announcements**\
+   In the row of the announcement, click the menu (**…**) and then **Duplicate**. Adjust the text and the time, e.g. to 01:55 and 01:58, and save.
+
+   !["Create schedule" wizard at the "Schedule" step for the announcement: the time 01:58 is set under "At" and highlighted (1)](images/06-ansage-uhrzeit.en.webp)
+
+3. **Create the restart**\
+   Create a task with the **Restart** action that runs daily at 02:00.
+
+Each announcement uses one slot for scheduled tasks.
 
 ## Manage tasks
 
@@ -118,10 +138,11 @@ On the **Schedules** page you see all schedules you have created with **Frequenc
 | **Execute Now** | Runs the task once right away, regardless of its schedule. |
 | **View History** | Opens the **Execution History** with the previous runs and their output. The last 50 runs are kept per task. |
 | **Edit** | Opens the wizard again to change the action or the schedule. Changes apply from the next run. |
+| **Duplicate** | Opens the wizard with all values of the task as a copy. Change e.g. the time and save, only then is the new task created. |
 | **Deactivate** / **Activate** | Pauses the task or turns it back on. A paused task shows **Paused** under **Next Execution**. |
 | **Delete** | Removes the task for good. This cannot be undone. |
 
-![Table of the scheduled tasks with the open menu (…) of the task "Daily Restart at 4 AM": "Execute Now", "View History" (highlighted), "Edit", "Deactivate" and "Delete"](images/05-aufgaben-menue.en.webp)
+![Table of the scheduled tasks with the open menu (…) of the task "Daily Restart at 4 AM": "Execute Now", "View History", "Edit", "Duplicate" (highlighted, 1), "Deactivate" and "Delete"](images/05-aufgaben-menue.en.webp)
 
 In the history, a run can show up as **Skipped**, e.g. when **Only while the server is running** was enabled and your server was off, or with the hint "Another schedule is already running for this server".
 

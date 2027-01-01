@@ -6,7 +6,7 @@ description: "Festlegen, welche Meldungen per E-Mail und im Dashboard ankommen, 
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -18,6 +18,11 @@ related: ["general/account/dashboard-overview", "general/account/set-up-webhooks
 ---
 
 Unter **Benachrichtigungen** legst Du fest, worüber wir Dich per E-Mail informieren und was Du nur im Dashboard siehst. Außerdem zeigt Dir diese Anleitung, wie Du die Glocke im Dashboard nutzt und wo Du Ankündigungen zu Wartungen und Störungen findest.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 2:52](https://www.youtube.com/watch?v=_H234hyZNR0&t=172s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=_H234hyZNR0
 
 ## Wo Benachrichtigungen ankommen
 

@@ -6,7 +6,7 @@ description: "Teams verstehen, ein neues Team erstellen, zwischen Deinen Teams w
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -18,6 +18,11 @@ related: ["general/teams/manage-roles-and-permissions", "general/teams/leave-or-
 ---
 
 Mit einem **Team** verwaltest Du Deine Server und Domains gemeinsam mit Freunden. Hier erfährst Du, wie Teams funktionieren, wie Du ein neues Team erstellst, zwischen Deinen Teams wechselst und andere Personen in Dein Team einlädst.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 0:43](https://www.youtube.com/watch?v=70itS22ZgZY&t=43s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=70itS22ZgZY
 
 ## So funktionieren Teams
 

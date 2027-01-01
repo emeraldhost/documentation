@@ -6,7 +6,7 @@ description: "Server Seed auf einem Rust Server ändern"
 tags: []
 date: "2026-04-15"
 visibility: "public"
-updated: "2026-12-03"
+updated: "2026-12-30"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -25,7 +25,7 @@ Mit dem Seed bestimmst Du, welche Welt auf Deinem Server generiert wird.
 > Der Seed ist eine Zahl mit bis zu 10 Ziffern. Gleicher Seed und gleiche **Größe der Welt** ergeben dieselbe Karte. Mit `0` behält Dein Server den bisherigen Seed. Hast Du eine **Eigene Karte (URL)** eingetragen, wird der Seed nicht verwendet.
 
 > [!WARNING]
-> Das Ändern des Seeds auf einem bestehenden Savegame hat keinen Effekt, die Änderung greift erst, wenn eine neue Map generiert wird. Dafür kannst Du im Bereich **Wipe** den Schalter **Beim nächsten Start wipen** einschalten. Der Wipe löscht Karte und Spielerdaten.
+> Rust lädt nach dem nächsten Neustart eine andere Karte, auf der die bisherigen Bauten und Kisten fehlen. Ändere den Wert deshalb nur zusammen mit einem Wipe und erstelle vorher ein Backup, siehe [Server wipen](/tutorials/gameserver/rust/wipe-server).
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.

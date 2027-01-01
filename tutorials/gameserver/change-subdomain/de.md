@@ -6,7 +6,7 @@ description: "Subdomain eines Gameservers kopieren, ändern oder löschen und Di
 tags: []
 date: "2026-10-20"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["gameserver/create-backup", "gameserver/set-up-scheduled-tasks", "game
 ---
 
 Neue Gameserver bekommen bei EmeraldHost automatisch eine eigene Subdomain im Format `<name>.emerald.game`. Hat Dein Server noch keine, steht in der Zeile **Subdomain** „Subdomain erstellen“ und Du legst sie wie unten beschrieben an. Statt einer IP-Adresse können sich Deine Spieler mit dieser Adresse verbinden – sie ist leichter zu merken und einfacher weiterzugeben. Du kannst die Subdomain jederzeit ändern, eine andere Domain wählen oder sie löschen.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 0:43](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=43s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 ## Subdomain kopieren
 

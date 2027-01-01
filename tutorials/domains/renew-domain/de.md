@@ -6,7 +6,7 @@ description: "Eine Domain manuell verlängern, die automatische Verlängerung ei
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "domain"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["domains/restore-expired-domain", "domains/understand-domain-status", 
 ---
 
 Eine Domain läuft immer für eine feste **Laufzeit** von einem oder mehreren Jahren. Damit sie Dir erhalten bleibt, verlängerst Du sie rechtzeitig, entweder selbst über **Verlängern** oder automatisch mit der **Automatischen Verlängerung**. Möchtest Du eine Domain nicht mehr behalten, lässt Du sie auslaufen.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 0:29](https://www.youtube.com/watch?v=vB7jXxc9GpE&t=29s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=vB7jXxc9GpE
 
 ## Voraussetzungen
 

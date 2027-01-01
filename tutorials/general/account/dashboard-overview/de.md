@@ -6,6 +6,7 @@ description: "Startseite, Produktliste, Schnellaktionen, Seitenleiste und Team-A
 tags: []
 date: "2026-12-01"
 visibility: "public"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -17,6 +18,11 @@ related: ["general/account/manage-profile-and-billing-details", "general/account
 ---
 
 Das **Dashboard** ist Dein Kundenbereich bei EmeraldHost. Hier siehst Du alle Gameserver, Rootserver, TeamSpeak Server und Domains Deines Teams, öffnest ihre Verwaltung und erreichst Konto, Rechnungen und Support. Diese Anleitung zeigt Dir, wo Du was findest.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 0:30](https://www.youtube.com/watch?v=f3zu7ysaIZY&t=30s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=f3zu7ysaIZY
 
 > [!NOTE]
 > Das Dashboard kannst Du erst nutzen, wenn Du Deine E-Mail-Adresse bestätigt hast. Wie das geht, erfährst Du unter [Konto erstellen und anmelden](/tutorials/general/account/create-account-and-sign-in).

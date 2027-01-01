@@ -6,6 +6,7 @@ description: "Avatar, Benutzername, E-Mail-Adresse, Sprache und Zeitzone ändern
 tags: []
 date: "2026-12-01"
 visibility: "public"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -17,6 +18,11 @@ related: ["general/account/dashboard-overview", "general/account/connect-social-
 ---
 
 Unter **Mein Profil** passt Du Deinen Avatar, Benutzernamen, Deine E-Mail-Adresse, Sprache und Zeitzone an. In den **Rechnungsdaten** hinterlegst Du Name und Anschrift, die auf Deinen Rechnungen stehen sollen.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 0:15](https://www.youtube.com/watch?v=_H234hyZNR0&t=15s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=_H234hyZNR0
 
 ## Konto öffnen
 

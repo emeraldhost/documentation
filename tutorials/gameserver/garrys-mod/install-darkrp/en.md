@@ -6,7 +6,7 @@ description: "Install and customize DarkRP on a Garry's Mod server"
 tags: []
 date: "2026-10-01"
 visibility: "public"
-updated: "2026-12-03"
+updated: "2026-12-27"
 cta: "gameserver"
 product_keys: ["garrys-mod"]
 author: "EmeraldHost Team"
@@ -310,7 +310,7 @@ By default, DarkRP stores all data such as the players' money in the SQLite data
    lua_run print(jit.os, jit.arch)
    ```
 
-   The output is, for example, `Linux x86`. `x86` stands for 32-bit, `x64` for 64-bit.
+   The output is, for example, `Linux x86`. `x86` stands for 32-bit, `x64` for 64-bit. To learn how to switch the version, see [Switch to 64 Bit](/tutorials/gameserver/garrys-mod/switch-to-64-bit).
 
 3. **Download MySQLOO**\
    Download the matching file from the [MySQLOO releases on GitHub](https://github.com/FredyH/MySQLOO/releases/latest):

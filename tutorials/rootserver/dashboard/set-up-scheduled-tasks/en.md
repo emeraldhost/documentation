@@ -6,7 +6,7 @@ description: "Schedule and manage automatic backups, starts, stops and restarts 
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-27"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -67,9 +67,9 @@ How many tasks you can create depends on your package. Next to the **Schedules**
    !["Create schedule" dialog in the "Action" step with the "Action" choice (Start, Stop, Restart, Backup, Force stop) (1) and the enabled "Only while the server is running" switch (2)](images/02-zeitplan-aktion.en.webp)
 
 5. **Set the schedule**\
-   At the top of the **Schedule** step, choose how often the task runs: **Minutes**, **Hours**, **Weekly** or **Monthly**. Depending on your choice, set the time under **At** and the days under **On these days** (**Daily**, **Weekdays**, **Weekend** or individual weekdays). For **Minutes** and **Hours**, **Only within a time window** limits the task to a specific period. Then click **Next**.
+   At the top of the **Schedule** step, choose when the task runs: at a **Time**, every few **Minutes** or **Hours**, or **Monthly**. For **Time**, set the time exact to the minute under **At** and the days under **On these days** (**Daily**, **Weekdays**, **Weekend** or individual weekdays). For **Minutes** and **Hours**, **Only within a time window** limits the task to a period in full hours. Then click **Next**.
 
-   !["Create schedule" dialog in the "Schedule" step with the choice Minutes, Hours, Weekly or Monthly, "Weekly" picked (1), the time 04:00 under "At" (2) and the weekdays under "On these days" (3)](images/03-zeitplan-wiederholung.en.webp)
+   !["Create schedule" dialog in the "Schedule" step with the choice Time, Minutes, Hours or Monthly, "Time" picked (1), the time 04:00 under "At" (2) and the weekdays under "On these days" (3)](images/03-zeitplan-wiederholung.en.webp)
 
 6. **Save the schedule**\
    In the **Overview** step, check the action, the schedule and the next runs and click **Save schedule**. The task is active immediately.
@@ -101,7 +101,7 @@ The 15-minute waiting time between two manual backups does not apply to schedule
 ## Example: nightly backup with a clean restart
 
 1. **Schedule the backup**\
-   Create a task with the **Backup** action. In the **Schedule** step choose **Weekly**, under **On these days** choose **Daily** and under **At** 03:00. Leave **Auto-cleanup old backups** enabled.
+   Create a task with the **Backup** action. In the **Schedule** step choose **Time**, under **On these days** choose **Daily** and under **At** 03:00. Leave **Auto-cleanup old backups** enabled.
 
 2. **Schedule the shutdown**\
    Create a task with the **Stop** action that runs daily at 04:00 in the same way, and enable **Force stop after timeout**.
@@ -120,6 +120,7 @@ On the **Schedules** page you see all tasks with **Frequency**, **Next Execution
 | **Execute Now** | Runs the task once right away, regardless of the schedule. |
 | **View History** | Shows the previous runs with their result. |
 | **Edit** | Opens the **Edit schedule** dialog. Changes apply from the next run. |
+| **Duplicate** | Opens the **Create schedule** dialog with all values of the task as a copy. It is only created when you save. |
 | **Deactivate** / **Activate** | Pauses or resumes the task. |
 | **Delete** | Removes the task after you confirm in the **Delete Schedule** dialog. |
 

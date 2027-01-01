@@ -6,7 +6,7 @@ description: "Automatische Backups, Starts, Stopps und Neustarts für Deinen Roo
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["rootserver/dashboard/create-and-restore-backups", "rootserver/dashboa
 ---
 
 Unter **Geplante Aufgaben** in der Verwaltung Deines Rootservers lässt Du Deinen Server Dinge automatisch erledigen, z.B. jede Nacht ein Backup erstellen oder zu festen Zeiten starten und stoppen. Du legst fest, was passieren soll, wie oft und zu welcher Uhrzeit, und kannst jede Aufgabe jederzeit pausieren, ändern oder sofort ausführen.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 2:58](https://www.youtube.com/watch?v=w6-gGOYewME&t=178s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=w6-gGOYewME
 
 > [!NOTE]
 > Geplante Aufgaben in der Verwaltung steuern den Server von außen, z.B. Starten, Stoppen und Backups. Willst Du Befehle oder Skripte innerhalb Deines Betriebssystems zeitgesteuert ausführen, nutze Cronjobs, siehe [Cronjobs erstellen](/tutorials/rootserver/tips-troubleshooting/create-cronjobs).
@@ -67,9 +72,9 @@ Wie viele Aufgaben Du anlegen kannst, hängt von Deinem Paket ab. Neben der Übe
    ![Dialog „Zeitplan erstellen“ im Schritt „Aktion“ mit der Auswahl „Aktion“ (Start, Stopp, Neustart, Backup, Stoppen erzwingen) (1) und dem aktivierten Schalter „Nur wenn der Server läuft“ (2)](images/02-zeitplan-aktion.webp)
 
 5. **Zeitplan festlegen**\
-   Wähle im Schritt **Zeitplan** oben, wie oft die Aufgabe läuft: **Minuten**, **Stunden**, **Wöchentlich** oder **Monatlich**. Je nach Auswahl stellst Du die Uhrzeit unter **Um** und die Tage unter **An diesen Tagen** ein (**Täglich**, **Werktags**, **Wochenende** oder einzelne Wochentage). Bei **Minuten** und **Stunden** beschränkst Du die Aufgabe mit **Nur in einem Zeitfenster** auf einen Zeitraum. Klicke anschließend auf **Weiter**.
+   Wähle im Schritt **Zeitplan** oben, wann die Aufgabe läuft: zu einer **Uhrzeit**, alle paar **Minuten** oder **Stunden** oder **Monatlich**. Bei **Uhrzeit** stellst Du unter **Um** die Uhrzeit minutengenau ein und wählst unter **An diesen Tagen** die Tage aus (**Täglich**, **Werktags**, **Wochenende** oder einzelne Wochentage). Bei **Minuten** und **Stunden** beschränkst Du die Aufgabe mit **Nur in einem Zeitfenster** auf einen Zeitraum in vollen Stunden. Klicke anschließend auf **Weiter**.
 
-   ![Dialog „Zeitplan erstellen“ im Schritt „Zeitplan“ mit der Auswahl Minuten, Stunden, Wöchentlich oder Monatlich, gewählt ist „Wöchentlich“ (1), der Uhrzeit 04:00 unter „Um“ (2) und den Wochentagen unter „An diesen Tagen“ (3)](images/03-zeitplan-wiederholung.webp)
+   ![Dialog „Zeitplan erstellen“ im Schritt „Zeitplan“ mit der Auswahl Uhrzeit, Minuten, Stunden oder Monatlich, gewählt ist „Uhrzeit“ (1), der Uhrzeit 04:00 unter „Um“ (2) und den Wochentagen unter „An diesen Tagen“ (3)](images/03-zeitplan-wiederholung.webp)
 
 6. **Zeitplan speichern**\
    Prüfe im Schritt **Übersicht** die Aktion, den Zeitplan und die nächsten Läufe und klicke auf **Zeitplan speichern**. Die Aufgabe ist sofort aktiv.
@@ -101,7 +106,7 @@ Die Wartezeit von 15 Minuten zwischen zwei manuellen Backups gilt für geplante 
 ## Beispiel: Nächtliches Backup mit sauberem Neustart
 
 1. **Backup planen**\
-   Lege eine Aufgabe mit der Aktion **Backup** an. Wähle im Schritt **Zeitplan** **Wöchentlich**, unter **An diesen Tagen** **Täglich** und unter **Um** 03:00. Lass **Alte Backups automatisch löschen** aktiviert.
+   Lege eine Aufgabe mit der Aktion **Backup** an. Wähle im Schritt **Zeitplan** **Uhrzeit**, unter **An diesen Tagen** **Täglich** und unter **Um** 03:00. Lass **Alte Backups automatisch löschen** aktiviert.
 
 2. **Herunterfahren planen**\
    Lege eine Aufgabe mit der Aktion **Stopp** an, die auf dieselbe Weise täglich um 04:00 läuft, und aktiviere **Nach Timeout hart stoppen**.
@@ -120,6 +125,7 @@ Auf der Seite **Geplante Aufgaben** siehst Du alle Aufgaben mit **Häufigkeit**,
 | **Jetzt ausführen** | Führt die Aufgabe sofort einmal aus, unabhängig vom Zeitplan. |
 | **Verlauf anzeigen** | Zeigt die bisherigen Läufe mit Ergebnis. |
 | **Bearbeiten** | Öffnet den Dialog **Zeitplan bearbeiten**. Änderungen gelten ab dem nächsten Lauf. |
+| **Duplizieren** | Öffnet den Dialog **Zeitplan erstellen** mit allen Werten der Aufgabe als Kopie. Angelegt wird sie erst, wenn Du speicherst. |
 | **Deaktivieren** / **Aktivieren** | Pausiert die Aufgabe oder setzt sie fort. |
 | **Löschen** | Entfernt die Aufgabe nach Bestätigung im Dialog **Zeitplan löschen**. |
 

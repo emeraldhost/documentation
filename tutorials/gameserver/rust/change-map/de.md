@@ -6,7 +6,7 @@ description: "Map auf einem Rust Server ändern"
 tags: []
 date: "2026-04-15"
 visibility: "public"
-updated: "2026-12-03"
+updated: "2026-12-30"
 cta: "gameserver"
 product_keys: ["rust"]
 author: "EmeraldHost Team"
@@ -25,7 +25,7 @@ Mit der Map legst Du fest, welche Welt Rust auf Deinem Server verwenden soll.
 > Im Feld **Karte** wählst Du zwischen **Zufallskarte**, **Barren**, **Hapis Island**, **Savas Island** und **Craggy Island**. Die **Zufallskarte** erzeugt eine Karte aus **Größe der Welt** und **Seed**, die übrigen sind feste Karten. Standard: **Zufallskarte**.
 
 > [!WARNING]
-> Die Änderung greift erst, wenn eine neue Map generiert wird. Dafür kannst Du im Bereich **Wipe** den Schalter **Beim nächsten Start wipen** einschalten. Der Wipe löscht Karte und Spielerdaten.
+> Rust lädt nach dem nächsten Neustart eine andere Karte, auf der die bisherigen Bauten und Kisten fehlen. Ändere den Wert deshalb nur zusammen mit einem Wipe und erstelle vorher ein Backup, siehe [Server wipen](/tutorials/gameserver/rust/wipe-server).
 
 1. **Verwaltung öffnen**\
    Öffne die Verwaltung Deines Servers.

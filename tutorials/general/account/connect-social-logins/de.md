@@ -6,6 +6,7 @@ description: "Dich mit Discord, Google oder Twitch registrieren und anmelden, An
 tags: []
 date: "2026-12-01"
 visibility: "public"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -17,6 +18,11 @@ related: ["general/account/create-account-and-sign-in", "general/account/set-up-
 ---
 
 Statt mit E-Mail und Passwort kannst Du Dich auch über **Discord**, **Google** oder **Twitch** anmelden. Diese Anbieter nennt man auch Social Login: Du bestätigst die Anmeldung bei dem Anbieter, und wir lassen Dich dann in Dein EmeraldHost-Konto. Unter **Verbindungen** verknüpfst Du die Anbieter mit Deinem Konto oder trennst sie wieder.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 0:59](https://www.youtube.com/watch?v=_H234hyZNR0&t=59s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=_H234hyZNR0
 
 ## Mit einem Anbieter registrieren oder anmelden
 

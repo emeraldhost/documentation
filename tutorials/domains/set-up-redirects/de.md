@@ -6,7 +6,7 @@ description: "Deine Domain oder eine Subdomain direkt oder eingebettet (iframe) 
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-10"
+updated: "2026-12-28"
 cta: "domain"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -22,6 +22,11 @@ Mit einer **Weiterleitung** schickst Du Besucher Deiner Domain automatisch auf e
 
 > [!IMPORTANT]
 > Eine Weiterleitung funktioniert nur, wenn Deine Adresse über `http://` aufgerufen wird, also z.B. `http://emerald.game` oder einfach `emerald.game` ohne Vorsatz. Ein Aufruf über `https://emerald.game` wird nicht unterstützt, dabei kommt keine Verbindung zustande. Gib Links zu Deiner Weiterleitung deshalb ohne `https://` weiter. Die Ziel-URL selbst darf ganz normal mit `https://` beginnen.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 2:58](https://www.youtube.com/watch?v=vB7jXxc9GpE&t=178s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=vB7jXxc9GpE
 
 ## Voraussetzungen
 

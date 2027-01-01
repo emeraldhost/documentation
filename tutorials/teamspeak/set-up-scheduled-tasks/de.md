@@ -6,7 +6,7 @@ description: "Start, Stopp, Neustart und Backups Deines TeamSpeak-Servers zeitge
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "teamspeak"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["teamspeak/create-and-restore-backups", "teamspeak/overview-and-settin
 ---
 
 Unter **Geplante Aufgaben** lässt Du Deinen TeamSpeak-Server Dinge automatisch erledigen, z.B. jede Nacht neu starten oder regelmäßig ein Backup anlegen. Du legst fest, wie oft und um welche Uhrzeit eine Aufgabe läuft, und kannst sie jederzeit pausieren, ändern oder von Hand starten.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 1:23](https://www.youtube.com/watch?v=HBYagU8C3Xk&t=83s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=HBYagU8C3Xk
 
 ## Voraussetzungen
 
@@ -71,12 +76,12 @@ Das gilt für das Anlegen, Bearbeiten, Pausieren, Löschen und manuelle Ausführ
    Ist die Option **Nur wenn der Server läuft** aktiv, wird der Lauf übersprungen, solange Dein Server aus ist. Bei der Aktion **Start** gibt es diese Option nicht. Klicke anschließend auf **Weiter**.
 
 6. **Zeitplan festlegen**\
-   Wähle oben zwischen **Minuten**, **Stunden**, **Wöchentlich** und **Monatlich**. Je nach Auswahl gibst Du an, alle wie viele Minuten oder Stunden die Aufgabe läuft, zu welcher Minute oder um welche Uhrzeit, und außer bei **Monatlich** an welchen Tagen (**Täglich**, **Werktags**, **Wochenende** oder einzelne Wochentage). Bei **Minuten** und **Stunden** beschränkst Du die Aufgabe mit **Nur in einem Zeitfenster** auf einen Zeitraum mit **Von** und **Bis**. Klicke anschließend auf **Weiter**.
+   Wähle oben zwischen **Uhrzeit**, **Minuten**, **Stunden** und **Monatlich**. Bei **Uhrzeit** läuft die Aufgabe minutengenau zu der Zeit, die Du unter **Um** einstellst. Bei **Minuten** und **Stunden** gibst Du an, alle wie viele Minuten oder Stunden sie läuft. Du legst außer bei **Monatlich** auch fest, an welchen Tagen sie läuft (**Täglich**, **Werktags**, **Wochenende** oder einzelne Wochentage). Bei **Minuten** und **Stunden** beschränkst Du die Aufgabe mit **Nur in einem Zeitfenster** auf einen Zeitraum in vollen Stunden mit **Von** und **Bis**. Klicke anschließend auf **Weiter**.
 
    > [!NOTE]
    > Alle Uhrzeiten gelten in Deiner Zeitzone. Welche das ist, zeigt Dir der Assistent an.
 
-   ![Assistent „Zeitplan erstellen“ im Schritt „Zeitplan“ mit markierter Auswahl zwischen Minuten, Stunden, Wöchentlich und Monatlich (1) und der Schaltfläche „Weiter“ (2)](images/06-zeitplan-festlegen.webp)
+   ![Assistent „Zeitplan erstellen“ im Schritt „Zeitplan“ mit markierter Auswahl zwischen Uhrzeit, Minuten, Stunden und Monatlich (1) und der Schaltfläche „Weiter“ (2)](images/06-zeitplan-festlegen.webp)
 
 7. **Zeitplan speichern**\
    Prüfe in der **Übersicht** Aktion, Zeitplan und **Die nächsten Läufe**. Über **Ändern** springst Du zurück zum passenden Schritt. Klicke auf **Zeitplan speichern**. Die Aufgabe ist sofort nach dem Speichern aktiv.
@@ -117,6 +122,7 @@ Auf der Seite **Geplante Aufgaben** siehst Du alle Zeitpläne mit **Häufigkeit*
 | **Jetzt ausführen** | Führt die Aufgabe sofort einmal aus, unabhängig vom Zeitplan. Du bekommst die Meldung „Zeitplan-Ausführung gestartet“. |
 | **Verlauf anzeigen** | Öffnet den **Ausführungsverlauf** mit den bisherigen Läufen und ihrer Ausgabe. |
 | **Bearbeiten** | Öffnet den Assistenten **Zeitplan bearbeiten** in der **Übersicht**. Änderungen gelten ab dem nächsten Lauf, bisherige Läufe bleiben im Verlauf. |
+| **Duplizieren** | Öffnet den Assistenten **Zeitplan erstellen** mit allen Werten der Aufgabe als Kopie. Angelegt wird sie erst, wenn Du speicherst. |
 | **Deaktivieren** / **Aktivieren** | Pausiert die Aufgabe oder schaltet sie wieder ein. Eine pausierte Aufgabe zeigt unter **Nächste Ausführung** den Eintrag **Pausiert**. |
 | **Löschen** | Öffnet den Dialog **Zeitplan löschen**. Mit **Zeitplan löschen** entfernst Du die Aufgabe endgültig, das lässt sich nicht rückgängig machen. |
 

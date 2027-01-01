@@ -6,7 +6,7 @@ description: "Backups Deines Rootservers erstellen, vor dem Löschen schützen, 
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["rootserver/dashboard/set-up-scheduled-tasks", "rootserver/dashboard/r
 ---
 
 Ein **Backup** sichert Deinen kompletten Rootserver: Betriebssystem, Programme, Einstellungen und Daten. Läuft nach einem Update etwas schief oder hast Du versehentlich etwas gelöscht, setzt Du den Server auf den gesicherten Stand zurück. Diese Anleitung zeigt Dir, wie Du Backups erstellst, sperrst, wiederherstellst und löschst.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 1:21](https://www.youtube.com/watch?v=w6-gGOYewME&t=81s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=w6-gGOYewME
 
 > [!NOTE]
 > Für Backups brauchst Du im Team das Recht **Backups**. Damit kann ein Mitglied Backups auch wiederherstellen und löschen. Ist Dein Server abgelaufen, ist die Seite nicht erreichbar. Ist er gesperrt, kannst Du keine Backups erstellen.

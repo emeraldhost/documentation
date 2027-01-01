@@ -6,7 +6,7 @@ description: "IPv4- und IPv6-Adressen Deines Rootservers ansehen und Reverse-DNS
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "rootserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["rootserver/dashboard/set-up-firewall", "domains/manage-dns-records", 
 ---
 
 Auf der Seite **Netzwerk** in der Verwaltung Deines Rootservers siehst Du alle IP-Adressen Deines Servers und setzt für sie Reverse-DNS-Einträge. Einen solchen Eintrag brauchst Du vor allem, wenn Du einen eigenen Mailserver betreibst, denn viele Mailserver prüfen ihn beim Empfang.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 1:40](https://www.youtube.com/watch?v=w6-gGOYewME&t=100s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=w6-gGOYewME
 
 > [!NOTE]
 > Für diese Seite brauchst Du im Team das Recht **Netzwerk & rDNS**. Ist Dein Server abgelaufen, ist die Seite nicht erreichbar. Ist er gesperrt, kannst Du keine Einträge ändern.

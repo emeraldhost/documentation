@@ -6,7 +6,7 @@ description: "Ein Support-Ticket mit passender Kategorie, verknüpftem Server un
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
 author_img: "emeraldhost-team"
@@ -18,6 +18,11 @@ related: ["general/teams/manage-roles-and-permissions", "general/teams/create-an
 ---
 
 Kommst Du allein nicht weiter, schreibst Du unserem Support über ein **Support-Ticket**. Ein Ticket ist eine Unterhaltung mit unserem Team, die im Dashboard gespeichert bleibt. Hier erfährst Du, wie Du ein Ticket erstellst, damit wir Dir schnell helfen können, und wie Du es danach verwaltest.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 0:53](https://www.youtube.com/watch?v=HRHANP2cvR4&t=53s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=HRHANP2cvR4
 
 ## Voraussetzungen
 

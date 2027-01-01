@@ -6,7 +6,7 @@ description: "Die Live Konsole Deines Gameservers öffnen, Ausgaben mitlesen und
 tags: []
 date: "2026-10-20"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["gameserver/set-up-scheduled-tasks", "gameserver/server-overview-and-p
 ---
 
 In der **Konsole** Deiner Serververwaltung siehst Du live, was Dein Server ausgibt, und kannst Befehle direkt an ihn senden. So prüfst Du z.B., ob Dein Server sauber startet, findest Fehlermeldungen oder führst Admin-Befehle aus, ohne selbst im Spiel zu sein.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 0:50](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=50s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 > [!NOTE]
 > Für die Konsole brauchst Du in Deinem Team das Recht **Konsole: Befehle senden**. Ohne dieses Recht ist der Eintrag **Konsole** in der Seitenleiste ausgegraut, und in der **Übersicht** zeigt die Box **Live Konsole** statt der Ausgaben den Hinweis „Kein Zugriff auf die Konsole“. Wende Dich dann an den Inhaber oder einen Admin Deines Teams. Mehr dazu unter [Rollen und Rechte verwalten](/tutorials/general/teams/manage-roles-and-permissions).

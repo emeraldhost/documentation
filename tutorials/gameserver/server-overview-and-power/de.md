@@ -6,7 +6,7 @@ description: "Status und Adresse Deines Gameservers ablesen, ihn starten, stoppe
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "gameserver"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["gameserver/understand-network-and-ports", "gameserver/use-console", "
 ---
 
 Die **Übersicht** ist die Startseite der Verwaltung Deines Gameservers. Hier siehst Du auf einen Blick, ob Dein Server läuft, mit welcher Adresse sich Deine Spieler verbinden und wie lange er noch läuft. Über die Kopfzeile startest, stoppst und startest Du ihn neu.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 0:13](https://www.youtube.com/watch?v=3WMzKlHt1gg&t=13s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=3WMzKlHt1gg
 
 ## Übersicht öffnen
 

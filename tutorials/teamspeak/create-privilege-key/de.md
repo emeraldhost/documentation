@@ -6,7 +6,7 @@ description: "Einen Berechtigungsschlüssel (Token) für eine Servergruppe erste
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-28"
 cta: "teamspeak"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,11 @@ related: ["teamspeak/overview-and-settings", "teamspeak/serverquery-login", "tea
 ---
 
 Mit einem **Token** gibst Du Dir selbst oder anderen Nutzern Rechte auf Deinem TeamSpeak-Server, z.B. Admin-Rechte. Ein Token ist ein Berechtigungsschlüssel (in TeamSpeak „Privilege Key“ genannt): eine lange Zeichenfolge, die beim Einlösen im TeamSpeak-Client den Nutzer einer bestimmten Servergruppe zuordnet. So holst Du Dir nach der Bestellung oder nach einer Neuinstallation die Admin-Rechte auf Deinen Server.
+
+Lieber als Video? [Hier zeigen wir es Dir ab Minute 2:09](https://www.youtube.com/watch?v=HBYagU8C3Xk&t=129s):
+
+<!-- markdownlint-disable-next-line MD034 -->
+https://www.youtube.com/watch?v=HBYagU8C3Xk
 
 ## Voraussetzungen
 
