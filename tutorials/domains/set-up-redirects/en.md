@@ -2,11 +2,11 @@
 slug: "set-up-redirects"
 language: "en"
 title: "How to Set Up Redirects for Your Domain"
-description: "Redirect your domain or a subdomain to another website with an HTTP redirect or a frame redirect, and change or delete it"
+description: "Redirect your domain or a subdomain to another website directly or embedded in an iframe, and change or delete it"
 tags: []
 date: "2026-12-01"
 visibility: "public"
-updated: "2026-12-01"
+updated: "2026-12-10"
 cta: "domain"
 author: "EmeraldHost Team"
 author_link: "https://emeraldhost.de"
@@ -19,6 +19,9 @@ related: ["domains/manage-dns-records", "domains/connect-server-to-domain", "dom
 ---
 
 With a **redirect** you automatically send visitors of your domain to another website. If someone types `emerald.game` into their browser, for example, they end up on your Discord server, your shop or your site at another provider. You do not need a web server of your own for this.
+
+> [!IMPORTANT]
+> A redirect only works when your address is opened via `http://`, e.g. `http://emerald.game` or simply `emerald.game` without a prefix. Opening `https://emerald.game` is not supported: no connection is made. So share links to your redirect without `https://`. The target URL itself can start with `https://` as usual.
 
 ## Prerequisites
 
@@ -33,19 +36,17 @@ You can reach the page in two ways:
 - Open your domain's dashboard and click **Redirects** in the left sidebar.
 - In the dashboard, open the **Actions** dropdown and choose **Redirects**.
 
-At the top of the page there is a notice that redirects are routed via a specific IP address and that an A record is created automatically. The table below shows your redirects with **Name**, **Mode** and **Target URL**. Use **Search redirects...** to filter the list.
+At the top of the page there is a notice that redirects are routed via a specific IP address, that an A record is created automatically and that redirects only work when opened via `http://`. The table below shows your redirects with **Name**, **Type** and **Target URL**. Use **Search redirects...** to filter the list.
 
-## The two modes
+## The two types
 
-| Mode | What happens |
+| Type | What happens |
 | --- | --- |
-| **HTTP Redirect** | The browser is sent to the target URL. The address bar then shows the target URL. |
-| **Frame Redirect (iframe)** | The target page is shown inside a frame (iframe). Your domain stays in the address bar. |
-
-If your target URL starts with `https://`, an HTTP redirect is automatically saved as an encrypted redirect. The **Mode** column then shows `HTTPS`.
+| **Direct redirect** | The browser is sent to the target URL. The address bar then shows the target URL. |
+| **Embedded (iframe)** | The target page is shown inside a frame (iframe). Your domain stays in the address bar. |
 
 > [!TIP]
-> Many websites do not allow being shown inside someone else's frame. If the page stays empty with **Frame Redirect (iframe)**, use **HTTP Redirect**.
+> Many websites do not allow being shown inside someone else's frame. If the page stays empty with **Embedded (iframe)**, use **Direct redirect**.
 
 ## Create a redirect
 
@@ -57,13 +58,13 @@ If your target URL starts with `https://`, an HTTP redirect is automatically sav
 2. **Enter the name**\
    Under **Name**, enter which address should redirect: `@` for the domain itself (`emerald.game`) or e.g. `www` for `www.emerald.game`.
 
-   !["Create Redirect" dialog with name "@" (1), the preselected mode "HTTP Redirect" and the target URL https://emeraldhost.de/shop (2)](images/02-weiterleitung-dialog.en.webp)
+   !["Create Redirect" dialog with name "@" (1), the preselected redirect type "Direct redirect" and the target URL https://emeraldhost.de/shop (2)](images/02-weiterleitung-dialog.en.webp)
 
-3. **Choose the mode**\
-   Under **Mode**, choose between **HTTP Redirect** and **Frame Redirect (iframe)**. **HTTP Redirect** is preselected.
+3. **Choose the type**\
+   Under **Redirect type**, choose between **Direct redirect** and **Embedded (iframe)**. **Direct redirect** is preselected.
 
 4. **Enter the target**\
-   Under **Target URL**, enter the full address to redirect to, including `https://`, e.g. `https://emeraldhost.de/shop`. The target URL may be at most 255 characters long.
+   Under **Target URL**, enter the full address to redirect to, including `https://`, e.g. `https://emeraldhost.de/shop`. The target URL may be at most 255 characters long. Below it, the notice reads: "The redirect only works when your address is opened via http://. Opening it via https:// is not supported, even if the target URL starts with https://."
 
 5. **Save the redirect**\
    Click **Create**. The message "Redirect created. The A record was created automatically." appears.
@@ -81,10 +82,10 @@ The redirect automatically creates an A record for the same name under **DNS Rec
 1. **Open the redirect**\
    Click the row of the redirect in the table, or open the menu (**…**) on the right and choose **Edit**. The **Edit Redirect** dialog opens.
 
-   ![Redirect list with "@" (HTTPS to https://emeraldhost.de/shop) and "www" (frame redirect), the menu open and the "Edit" entry highlighted](images/03-weiterleitung-bearbeiten-menue.en.webp)
+   ![Redirect list with "@" as "Direct redirect" to https://emeraldhost.de/shop and "www" as "Embedded (iframe)", the menu open and the "Edit" entry highlighted](images/03-weiterleitung-bearbeiten-menue.en.webp)
 
-2. **Change mode or target**\
-   Change the **Mode** or the **Target URL**. You cannot change the name. If you need a different name, delete the redirect and create a new one.
+2. **Change type or target**\
+   Change the **Redirect type** or the **Target URL**. You cannot change the name. If you need a different name, delete the redirect and create a new one.
 
 3. **Save the change**\
    Click **Update**. The message "Redirect updated." appears.
@@ -95,10 +96,17 @@ The redirect automatically creates an A record for the same name under **DNS Rec
    In the row of the redirect, open the menu (**…**) and choose **Delete**.
 
 2. **Confirm the deletion**\
-   The **Delete Redirect** dialog shows the mode and target once more. Click **Delete** to remove it, or **Cancel**.
+   The **Delete Redirect** dialog asks whether you really want to permanently delete the redirect. Click **Delete** to remove it, or **Cancel**.
 
 > [!WARNING]
 > Deleting cannot be undone. The associated A record is deleted automatically along with it. Afterwards the address leads nowhere until you create a new redirect or a new DNS record.
+
+## If the redirect does not work
+
+- Opening via `https://` does not work\
+  If you open your address with `https://` in front, e.g. `https://emerald.game`, no connection is made. This is not a mistake in your settings: redirects only work when opened via `http://`. Open the address with `http://` or without any prefix, and share it that way too.
+- The embedded page stays empty\
+  The target page does not allow being shown inside someone else's frame. Use **Direct redirect** instead of **Embedded (iframe)**.
 
 ## Next steps
 
